@@ -3,7 +3,7 @@
   "scope": "Selected Daoist native graphics installation bundle",
   "sourceContract": {
     "file": "assets/native-client-bundle/review-v1/source-contract.json",
-    "sha256": "fc11a6d30617fc595d03ce808fe800e2ae9e253095334220e749764e46de7961"
+    "sha256": "c428c19a74a69c70411c080077e8d1a9d9b9f7dbec086132f46ec4f5edcac610"
   },
   "inputManifests": [
     {
@@ -21,6 +21,10 @@
     {
       "file": "assets/native-client-ui/emotion-symbols-v1/manifest.json",
       "sha256": "7d1fa979b50f621932ea112b551dde96247fae84a04b2aa9103b43d345ac4409"
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/manifest.json",
+      "sha256": "5aa1f6550ec0e81ae657263985a3d0979c3103b537163792d826b540155375a7"
     },
     {
       "file": "assets/native-client-heads/world-v1/manifest.json",
@@ -70,6 +74,16 @@
       },
       "nativeResources": 3,
       "sourcePositions": 3,
+      "selection": "all prepared items"
+    },
+    {
+      "group": "emotion-static",
+      "manifest": {
+        "file": "assets/native-client-ui/emotion-static-v1/manifest.json",
+        "sha256": "5aa1f6550ec0e81ae657263985a3d0979c3103b537163792d826b540155375a7"
+      },
+      "nativeResources": 25,
+      "sourcePositions": 25,
       "selection": "all prepared items"
     },
     {
@@ -94686,6 +94700,1194 @@
       "nativeRuntimeVerified": false
     },
     {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/084.img",
+      "sha256": "bdd15645c8ae7765563c883c2d72add05df31c2e76f3cd754122aa065c565dfb",
+      "nativePath": "res/uiRes/face/faces/084.img",
+      "sourceId": "084",
+      "slotIndex": 0,
+      "sourceSha256": "102e2cdae5e7919ca8f464487c93463b4b22451494423e7f1b747ed22ba2a9d3",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        19,
+        20
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/084.png",
+          "sha256": "c4db4c0fee6bc2a3bcf699562813f92d39a23884e15aecd04b8772a6912c6e29",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 19,
+          "height": 20,
+          "pixelMode": 3,
+          "frameOffset": [
+            1,
+            0
+          ],
+          "decodedRgbaSha256": "d12856b75a326b4108866fc1aa3d8c1c5faf94ebe9f3871ca8b384d33c108f6b",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            1,
+            0,
+            17,
+            20
+          ],
+          "decodedAlpha128BBox": [
+            1,
+            0,
+            17,
+            19
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/084.png",
+            "sha256": "530f945d706ca926eb9bf8d796ec58b932e9d125d4bc6707e4fc3c7c6a92456d",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/084.png.provenance.json",
+              "sha256": "638f93ffd00dde0087351d1abf9efa54717a84f4722bd93350034a556da950d5"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 0,
+              "slotRow": 0,
+              "slotColumn": 0,
+              "sourceRectLTRB": [
+                0,
+                0,
+                250,
+                253
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                51,
+                29,
+                236,
+                250
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              250,
+              253
+            ],
+            "sourceAlphaNonzeroBBox": [
+              0,
+              26,
+              241,
+              253
+            ],
+            "sourceVisibleAlpha8BBox": [
+              51,
+              29,
+              236,
+              250
+            ],
+            "idealUniformScale": 0.09049773755656108,
+            "uniformScale": 0.09049773755656108,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              23,
+              23
+            ],
+            "transformedVisibleAlpha8BBox": [
+              5,
+              3,
+              21,
+              23
+            ],
+            "placementPx": [
+              -4,
+              -3
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              19,
+              20
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              4,
+              3,
+              23,
+              23
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 1,
+            "alphaZeroPixelsOutsideNativeFrame": 148,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/084.png",
+          "sha256": "530f945d706ca926eb9bf8d796ec58b932e9d125d4bc6707e4fc3c7c6a92456d"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/084.png.provenance.json",
+          "sha256": "638f93ffd00dde0087351d1abf9efa54717a84f4722bd93350034a556da950d5"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/085.img",
+      "sha256": "d34588602e7aa277d4b1fcc2665dbe9a3f8094e592752dbf47ca7fb2c4283cc2",
+      "nativePath": "res/uiRes/face/faces/085.img",
+      "sourceId": "085",
+      "slotIndex": 1,
+      "sourceSha256": "b72c8f888ca217333d3bcfa2d685956b3e95fa374931704ead97cd2c5cb0e187",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        18,
+        18
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/085.png",
+          "sha256": "7dd7a75e215895bf61b86c0f3629ea93127a8017cb617d0aa4411f2297a701c7",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 18,
+          "height": 18,
+          "pixelMode": 3,
+          "frameOffset": [
+            2,
+            0
+          ],
+          "decodedRgbaSha256": "b4653ca7e31f30c33e3b2f4a91c55383f72375563093c9318619df63a776d045",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            0,
+            0,
+            18,
+            17
+          ],
+          "decodedAlpha128BBox": [
+            0,
+            0,
+            18,
+            17
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/085.png",
+            "sha256": "7ac81e9c331c8145184280e9dfc0be9ece021005a6f385255f6e3bc931f9da08",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/085.png.provenance.json",
+              "sha256": "cdd0f80a0a00e0deffdfd65ae7ceaf686367c86ea13e69eab15080be6bdaef37"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 1,
+              "slotRow": 0,
+              "slotColumn": 1,
+              "sourceRectLTRB": [
+                250,
+                0,
+                501,
+                253
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                49,
+                61,
+                230,
+                235
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              251,
+              253
+            ],
+            "sourceAlphaNonzeroBBox": [
+              16,
+              0,
+              251,
+              249
+            ],
+            "sourceVisibleAlpha8BBox": [
+              49,
+              61,
+              230,
+              235
+            ],
+            "idealUniformScale": 0.09944751381215469,
+            "uniformScale": 0.09944751381215469,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              25,
+              26
+            ],
+            "transformedVisibleAlpha8BBox": [
+              5,
+              6,
+              23,
+              23
+            ],
+            "placementPx": [
+              -5,
+              -6
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              18,
+              18
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              5,
+              6,
+              23,
+              24
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 10,
+            "alphaZeroPixelsOutsideNativeFrame": 316,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/085.png",
+          "sha256": "7ac81e9c331c8145184280e9dfc0be9ece021005a6f385255f6e3bc931f9da08"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/085.png.provenance.json",
+          "sha256": "cdd0f80a0a00e0deffdfd65ae7ceaf686367c86ea13e69eab15080be6bdaef37"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/098.img",
+      "sha256": "2713e780db5de07515abb41c79d9529452afcf924dcd75691383c6e8b207f887",
+      "nativePath": "res/uiRes/face/faces/098.img",
+      "sourceId": "098",
+      "slotIndex": 2,
+      "sourceSha256": "65dc0fcefadd158947e900237725bef067be699c8b3e7a7f8b123e0f8bd3bc20",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        15,
+        16
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/098.png",
+          "sha256": "b9c9a2403d92fff4cc591d92c84d82d04f57a496be23b221dd8c45cb378bd71e",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 15,
+          "height": 16,
+          "pixelMode": 3,
+          "frameOffset": [
+            3,
+            2
+          ],
+          "decodedRgbaSha256": "7a84c8e9c54b430c883699f9c3b92b911075f4166cea5b125d1fd9c856bf190f",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            0,
+            0,
+            14,
+            16
+          ],
+          "decodedAlpha128BBox": [
+            0,
+            0,
+            14,
+            16
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/098.png",
+            "sha256": "9ab0b21acb3f5e3b1111b8d6cb70b96b6870bfb92fc977aef667ff1feaee2453",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/098.png.provenance.json",
+              "sha256": "d928f65c4264b3384eafe6b7edc407feedf37c4084240ebd3ab305b23b529293"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 2,
+              "slotRow": 0,
+              "slotColumn": 2,
+              "sourceRectLTRB": [
+                501,
+                0,
+                752,
+                253
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                51,
+                56,
+                222,
+                242
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              251,
+              253
+            ],
+            "sourceAlphaNonzeroBBox": [
+              0,
+              25,
+              249,
+              253
+            ],
+            "sourceVisibleAlpha8BBox": [
+              51,
+              56,
+              222,
+              242
+            ],
+            "idealUniformScale": 0.08602150537634409,
+            "uniformScale": 0.08602150537634409,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              22,
+              22
+            ],
+            "transformedVisibleAlpha8BBox": [
+              5,
+              5,
+              19,
+              21
+            ],
+            "placementPx": [
+              -5,
+              -5
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              15,
+              16
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              5,
+              5,
+              20,
+              21
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 2,
+            "alphaZeroPixelsOutsideNativeFrame": 242,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/098.png",
+          "sha256": "9ab0b21acb3f5e3b1111b8d6cb70b96b6870bfb92fc977aef667ff1feaee2453"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/098.png.provenance.json",
+          "sha256": "d928f65c4264b3384eafe6b7edc407feedf37c4084240ebd3ab305b23b529293"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/100.img",
+      "sha256": "21b21406e3acf85d3c2c13ea42c5086444056b891f67d1ac42732803f8d15615",
+      "nativePath": "res/uiRes/face/faces/100.img",
+      "sourceId": "100",
+      "slotIndex": 3,
+      "sourceSha256": "d4eb26159a6bd73213c1259d3ec51a49a64228e907d4829b33fbe627c7efaf55",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        16,
+        18
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/100.png",
+          "sha256": "a1156e54c915fc643564503029296f216b1c1e4138d4e2c5a4ce53a098d57806",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 16,
+          "height": 18,
+          "pixelMode": 3,
+          "frameOffset": [
+            2,
+            1
+          ],
+          "decodedRgbaSha256": "6ea00f5cc4ecacc0fe291182930db787a04911c75c245cbb4a5cd05e8d52a9a4",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            2,
+            0,
+            14,
+            18
+          ],
+          "decodedAlpha128BBox": [
+            2,
+            0,
+            13,
+            18
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/100.png",
+            "sha256": "f7cda0d3a54a40950e06b69a074d977170b21212f243575e166fcdbac7979afd",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/100.png.provenance.json",
+              "sha256": "dd4117f50d20b740319f9ca5c0f5b3be1a73f5a13828a24a960bec5a47ee2cb2"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 3,
+              "slotRow": 0,
+              "slotColumn": 3,
+              "sourceRectLTRB": [
+                752,
+                0,
+                1003,
+                253
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                60,
+                47,
+                190,
+                241
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              251,
+              253
+            ],
+            "sourceAlphaNonzeroBBox": [
+              0,
+              42,
+              251,
+              243
+            ],
+            "sourceVisibleAlpha8BBox": [
+              60,
+              47,
+              190,
+              241
+            ],
+            "idealUniformScale": 0.09278350515463918,
+            "uniformScale": 0.09278350515463918,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              24,
+              24
+            ],
+            "transformedVisibleAlpha8BBox": [
+              6,
+              4,
+              18,
+              22
+            ],
+            "placementPx": [
+              -4,
+              -4
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              16,
+              18
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              4,
+              4,
+              20,
+              22
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 1,
+            "alphaZeroPixelsOutsideNativeFrame": 287,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/100.png",
+          "sha256": "f7cda0d3a54a40950e06b69a074d977170b21212f243575e166fcdbac7979afd"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/100.png.provenance.json",
+          "sha256": "dd4117f50d20b740319f9ca5c0f5b3be1a73f5a13828a24a960bec5a47ee2cb2"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/102.img",
+      "sha256": "8f2eeafb17a92baf736d8d8d7d2edb176ee0e272624e17acaafa76303fb349da",
+      "nativePath": "res/uiRes/face/faces/102.img",
+      "sourceId": "102",
+      "slotIndex": 4,
+      "sourceSha256": "c064c052274d5813b3028dbaee9cb5f2b2fb82afecdbb7f8359fc3ed70ccfc9b",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        13,
+        19
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/102.png",
+          "sha256": "7b2ad4a688d2fbf04d3242e0828f28fd9548248b4f0b5559e0f50788819e77b2",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 13,
+          "height": 19,
+          "pixelMode": 3,
+          "frameOffset": [
+            4,
+            1
+          ],
+          "decodedRgbaSha256": "30371ce835523b1f31c7c474ae4d84924fac4a7099ebfbd7802ad77cc876af32",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            0,
+            0,
+            13,
+            18
+          ],
+          "decodedAlpha128BBox": [
+            0,
+            1,
+            13,
+            18
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/102.png",
+            "sha256": "8f6c8db260b1bfd96163035553dcc5b8bc99462646a1b80bd3652a1e5d3c89f6",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/102.png.provenance.json",
+              "sha256": "7a58e90d9ca7cf43505c08cdfe5d4d3d185be02e9f1c5ca0b6c52b400cbe8a7c"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 4,
+              "slotRow": 0,
+              "slotColumn": 4,
+              "sourceRectLTRB": [
+                1003,
+                0,
+                1254,
+                253
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                57,
+                47,
+                197,
+                242
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              251,
+              253
+            ],
+            "sourceAlphaNonzeroBBox": [
+              1,
+              19,
+              237,
+              245
+            ],
+            "sourceVisibleAlpha8BBox": [
+              57,
+              47,
+              197,
+              242
+            ],
+            "idealUniformScale": 0.09285714285714286,
+            "uniformScale": 0.09285714285714286,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              24,
+              24
+            ],
+            "transformedVisibleAlpha8BBox": [
+              5,
+              4,
+              18,
+              22
+            ],
+            "placementPx": [
+              -5,
+              -4
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              13,
+              19
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              5,
+              4,
+              18,
+              23
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 1,
+            "alphaZeroPixelsOutsideNativeFrame": 328,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/102.png",
+          "sha256": "8f6c8db260b1bfd96163035553dcc5b8bc99462646a1b80bd3652a1e5d3c89f6"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/102.png.provenance.json",
+          "sha256": "7a58e90d9ca7cf43505c08cdfe5d4d3d185be02e9f1c5ca0b6c52b400cbe8a7c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/103.img",
+      "sha256": "78b6d9fe66bf24f75775e412b8999b7d792e2c984e37f94e0814c565a536a790",
+      "nativePath": "res/uiRes/face/faces/103.img",
+      "sourceId": "103",
+      "slotIndex": 5,
+      "sourceSha256": "512dfbaf940ddb53ad2cb3c61831f0c6627e6ddfac72ea21eb31545f34f06c3d",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        20,
+        19
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/103.png",
+          "sha256": "bc1e4c46e0f76fc7fc3506eca971e4c940a72d0686d7e983ddd4af2516a88535",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 20,
+          "height": 19,
+          "pixelMode": 3,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "decodedRgbaSha256": "f5a8e91159f29eddef141a94b54c895efa2f9a82f9b62edc83a2eb12e705b337",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            1,
+            0,
+            18,
+            19
+          ],
+          "decodedAlpha128BBox": [
+            1,
+            0,
+            18,
+            19
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/103.png",
+            "sha256": "d1aed3d7d83a7b3abc9cd4edf956d023923caeee6f3c5723e19ef8b2f7d54aec",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/103.png.provenance.json",
+              "sha256": "64948b91fba53d3c1f34a05c72a59e251aa177d39c45c38350203a41a781873b"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 5,
+              "slotRow": 1,
+              "slotColumn": 0,
+              "sourceRectLTRB": [
+                0,
+                253,
+                250,
+                501
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                48,
+                31,
+                222,
+                235
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              250,
+              248
+            ],
+            "sourceAlphaNonzeroBBox": [
+              41,
+              0,
+              228,
+              245
+            ],
+            "sourceVisibleAlpha8BBox": [
+              48,
+              31,
+              222,
+              235
+            ],
+            "idealUniformScale": 0.09313725490196079,
+            "uniformScale": 0.09313725490196079,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              24,
+              24
+            ],
+            "transformedVisibleAlpha8BBox": [
+              4,
+              3,
+              21,
+              22
+            ],
+            "placementPx": [
+              -3,
+              -3
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              20,
+              19
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              3,
+              3,
+              23,
+              22
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 2,
+            "alphaZeroPixelsOutsideNativeFrame": 194,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/103.png",
+          "sha256": "d1aed3d7d83a7b3abc9cd4edf956d023923caeee6f3c5723e19ef8b2f7d54aec"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/103.png.provenance.json",
+          "sha256": "64948b91fba53d3c1f34a05c72a59e251aa177d39c45c38350203a41a781873b"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
       "file": "assets/native-client-ui/emotion-symbols-v1/patch/res/uiRes/face/faces/105.img",
       "sha256": "0f79a61e303c3d062167e543c964adc78d8933ce8663f8a34a7f0b745cdb461e",
       "nativePath": "res/uiRes/face/faces/105.img",
@@ -94834,6 +96036,600 @@
       "technicalFormatVerified": true,
       "nonpixelSourceBytesPreserved": true,
       "sourceFrameOrderPreserved": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/106.img",
+      "sha256": "0d97726820da9f2fe074f4deb6c36e124e15d2896d696ed4875e6a9673e3ae63",
+      "nativePath": "res/uiRes/face/faces/106.img",
+      "sourceId": "106",
+      "slotIndex": 6,
+      "sourceSha256": "7064d0174dcedfdebae59155b6f37104bbf19f658748dfb8d92ba861e905e752",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        17,
+        19
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/106.png",
+          "sha256": "cdfd4f3d3cd1b5dd2e82ebf831420fdc661ea6901aafca6827f8c186dd7a1d58",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 17,
+          "height": 19,
+          "pixelMode": 3,
+          "frameOffset": [
+            2,
+            0
+          ],
+          "decodedRgbaSha256": "0b30b695518dce9aeee50d37931c34a572514b8d23658c4f7698b73d49e0a163",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            0,
+            0,
+            17,
+            19
+          ],
+          "decodedAlpha128BBox": [
+            0,
+            0,
+            17,
+            19
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/106.png",
+            "sha256": "eacec07f55b209366f3f2bdca53829a022fc8757f16d9dea2065807df67fa63b",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/106.png.provenance.json",
+              "sha256": "f774e738e13ec38089c885041eacf53e346ed2915df4fa60f7ccc74639b36ab5"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 6,
+              "slotRow": 1,
+              "slotColumn": 1,
+              "sourceRectLTRB": [
+                250,
+                253,
+                501,
+                501
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                51,
+                38,
+                218,
+                225
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              251,
+              248
+            ],
+            "sourceAlphaNonzeroBBox": [
+              40,
+              5,
+              251,
+              248
+            ],
+            "sourceVisibleAlpha8BBox": [
+              51,
+              38,
+              218,
+              225
+            ],
+            "idealUniformScale": 0.10160427807486631,
+            "uniformScale": 0.10160427807486631,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              26,
+              26
+            ],
+            "transformedVisibleAlpha8BBox": [
+              5,
+              4,
+              22,
+              23
+            ],
+            "placementPx": [
+              -5,
+              -4
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              17,
+              19
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              5,
+              4,
+              22,
+              23
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 1,
+            "alphaZeroPixelsOutsideNativeFrame": 352,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/106.png",
+          "sha256": "eacec07f55b209366f3f2bdca53829a022fc8757f16d9dea2065807df67fa63b"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/106.png.provenance.json",
+          "sha256": "f774e738e13ec38089c885041eacf53e346ed2915df4fa60f7ccc74639b36ab5"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/109.img",
+      "sha256": "5e9c42f95071c655c93465f745c40588e7675b81e38851c31c635348fabade6b",
+      "nativePath": "res/uiRes/face/faces/109.img",
+      "sourceId": "109",
+      "slotIndex": 7,
+      "sourceSha256": "24391cc8d465cd60349ecd99b0ff15c0fd8477a11887c9900fc2b447aadaef5e",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        18,
+        19
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/109.png",
+          "sha256": "36bf6a84d196d755c9f921220484578f06900e3b7c26ae5f4bee35d2c605e6c5",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 18,
+          "height": 19,
+          "pixelMode": 3,
+          "frameOffset": [
+            1,
+            1
+          ],
+          "decodedRgbaSha256": "a781072f4ea0403c9f3b39f650c1a057d0f9d11cc16fe96eae954f449ffa26ab",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            0,
+            1,
+            18,
+            17
+          ],
+          "decodedAlpha128BBox": [
+            0,
+            2,
+            18,
+            17
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/109.png",
+            "sha256": "e6927d5ca7d10bf02502ce9fd5cef035010a950537d5111037d78500f7184352",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/109.png.provenance.json",
+              "sha256": "7261c8c7e92211bccd85ccddeb9ef9e159429d20a5c41098a62d542362959ec9"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 7,
+              "slotRow": 1,
+              "slotColumn": 2,
+              "sourceRectLTRB": [
+                501,
+                253,
+                752,
+                501
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                21,
+                50,
+                226,
+                228
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              251,
+              248
+            ],
+            "sourceAlphaNonzeroBBox": [
+              0,
+              1,
+              251,
+              245
+            ],
+            "sourceVisibleAlpha8BBox": [
+              21,
+              50,
+              226,
+              228
+            ],
+            "idealUniformScale": 0.08780487804878048,
+            "uniformScale": 0.08780487804878048,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              23,
+              22
+            ],
+            "transformedVisibleAlpha8BBox": [
+              2,
+              4,
+              20,
+              20
+            ],
+            "placementPx": [
+              -2,
+              -3
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              18,
+              19
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              2,
+              3,
+              20,
+              22
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 1,
+            "alphaZeroPixelsOutsideNativeFrame": 163,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/109.png",
+          "sha256": "e6927d5ca7d10bf02502ce9fd5cef035010a950537d5111037d78500f7184352"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/109.png.provenance.json",
+          "sha256": "7261c8c7e92211bccd85ccddeb9ef9e159429d20a5c41098a62d542362959ec9"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/110.img",
+      "sha256": "c2f4441d6ac467250ad018063f68abe698482f5c201549b0196a6f1ac63889d0",
+      "nativePath": "res/uiRes/face/faces/110.img",
+      "sourceId": "110",
+      "slotIndex": 8,
+      "sourceSha256": "ae6b7e520560d7ecffc09863388b45fc56b049ba08b4a927e5dd6045bf7c7a6d",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        17,
+        19
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/110.png",
+          "sha256": "58489a9b53abc66cb64a275ce7ff7b1e89a3d227940f1b924b7ca487102c8d08",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 17,
+          "height": 19,
+          "pixelMode": 3,
+          "frameOffset": [
+            1,
+            0
+          ],
+          "decodedRgbaSha256": "c7e3e5089e0fe2b56859058d51a2e9205f4c9aa57400bf407b4c4d0c227bcfce",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            0,
+            2,
+            17,
+            17
+          ],
+          "decodedAlpha128BBox": [
+            0,
+            2,
+            17,
+            17
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/110.png",
+            "sha256": "06cd717bf8514aa96c15b44edac0c5d6d44c75e1c9c222258909db6f2ebdc361",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/110.png.provenance.json",
+              "sha256": "021efbba7bcd94ece56b3d39aca4bf7a4ad8d1ac0be797e9a946c0f62d37c37a"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 8,
+              "slotRow": 1,
+              "slotColumn": 3,
+              "sourceRectLTRB": [
+                752,
+                253,
+                1003,
+                501
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                29,
+                54,
+                214,
+                216
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              251,
+              248
+            ],
+            "sourceAlphaNonzeroBBox": [
+              0,
+              8,
+              241,
+              243
+            ],
+            "sourceVisibleAlpha8BBox": [
+              29,
+              54,
+              214,
+              216
+            ],
+            "idealUniformScale": 0.0918918918918919,
+            "uniformScale": 0.0918918918918919,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              24,
+              23
+            ],
+            "transformedVisibleAlpha8BBox": [
+              3,
+              5,
+              20,
+              20
+            ],
+            "placementPx": [
+              -3,
+              -3
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              17,
+              19
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              3,
+              3,
+              20,
+              22
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 1,
+            "alphaZeroPixelsOutsideNativeFrame": 228,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/110.png",
+          "sha256": "06cd717bf8514aa96c15b44edac0c5d6d44c75e1c9c222258909db6f2ebdc361"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/110.png.provenance.json",
+          "sha256": "021efbba7bcd94ece56b3d39aca4bf7a4ad8d1ac0be797e9a946c0f62d37c37a"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
       "sourceAlphaReused": false,
       "sourcePixelsReused": false,
       "sourceFrameDurationMs": null,
@@ -95094,6 +96890,1194 @@
       "accepted": false
     },
     {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/112.img",
+      "sha256": "4e24163a0aa8af97754f9b58c42d4e707aa73570a75de8cea5f1468a4a11fad2",
+      "nativePath": "res/uiRes/face/faces/112.img",
+      "sourceId": "112",
+      "slotIndex": 9,
+      "sourceSha256": "6c866a7cfeba5b0f63a2c0abd5fe88ccfbaa434b8c21d7257e790d7394cf882b",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        17,
+        19
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/112.png",
+          "sha256": "263114cf8ab40c53dcbb1dcb402f8000120924e3ee8cd98f460cfa4ee31553b5",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 17,
+          "height": 19,
+          "pixelMode": 3,
+          "frameOffset": [
+            2,
+            1
+          ],
+          "decodedRgbaSha256": "10b8c8fad55738c2c1ec1c693a0ce65d001b48cbc6030186f294c542453362d3",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            0,
+            1,
+            17,
+            18
+          ],
+          "decodedAlpha128BBox": [
+            0,
+            2,
+            17,
+            18
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/112.png",
+            "sha256": "afa94bf0d536b044fab2bf9f1177755b8883655353abb5805e6cc3cc457946e2",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/112.png.provenance.json",
+              "sha256": "cd02748d29ca7fe4980fc9202e5525832e2492eda50f8eeb096d8d07fd4ddfd6"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 9,
+              "slotRow": 1,
+              "slotColumn": 4,
+              "sourceRectLTRB": [
+                1003,
+                253,
+                1254,
+                501
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                16,
+                31,
+                225,
+                234
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              251,
+              248
+            ],
+            "sourceAlphaNonzeroBBox": [
+              3,
+              1,
+              227,
+              247
+            ],
+            "sourceVisibleAlpha8BBox": [
+              16,
+              31,
+              225,
+              234
+            ],
+            "idealUniformScale": 0.08133971291866028,
+            "uniformScale": 0.08133971291866028,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              21,
+              21
+            ],
+            "transformedVisibleAlpha8BBox": [
+              1,
+              2,
+              18,
+              19
+            ],
+            "placementPx": [
+              -1,
+              -1
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              17,
+              19
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              1,
+              1,
+              18,
+              20
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 0,
+            "alphaZeroPixelsOutsideNativeFrame": 118,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/112.png",
+          "sha256": "afa94bf0d536b044fab2bf9f1177755b8883655353abb5805e6cc3cc457946e2"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/112.png.provenance.json",
+          "sha256": "cd02748d29ca7fe4980fc9202e5525832e2492eda50f8eeb096d8d07fd4ddfd6"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/113.img",
+      "sha256": "608c76c9ed3bd56b2c61fa10c41d10cf04029559b51721031c7313b48ebdbe04",
+      "nativePath": "res/uiRes/face/faces/113.img",
+      "sourceId": "113",
+      "slotIndex": 10,
+      "sourceSha256": "c5b90d1a289aaf82158c02cbebf024e9a380d1a442acdd844df2c3e1981a16d4",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        18,
+        12
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/113.png",
+          "sha256": "c13b25959ba9b061e4d549ac6282f846f5961a0dbb2c473d77492fff979f38d3",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 18,
+          "height": 12,
+          "pixelMode": 3,
+          "frameOffset": [
+            1,
+            3
+          ],
+          "decodedRgbaSha256": "ccd4c0402f153c595321ce2319df8282fa9dea50fd6c005bf8680ababfcab39f",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            0,
+            0,
+            18,
+            12
+          ],
+          "decodedAlpha128BBox": [
+            0,
+            0,
+            18,
+            12
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/113.png",
+            "sha256": "52acf802a7ad05015dd40af553a7127beab0357e4002050c0d347fc04ad41678",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/113.png.provenance.json",
+              "sha256": "018a3823c5f50c9c19c0bfa97998da9f91f627bc13371ca950a48299ab950c99"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 10,
+              "slotRow": 2,
+              "slotColumn": 0,
+              "sourceRectLTRB": [
+                0,
+                501,
+                250,
+                752
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                34,
+                62,
+                239,
+                201
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              250,
+              251
+            ],
+            "sourceAlphaNonzeroBBox": [
+              31,
+              60,
+              241,
+              247
+            ],
+            "sourceVisibleAlpha8BBox": [
+              34,
+              62,
+              239,
+              201
+            ],
+            "idealUniformScale": 0.08633093525179857,
+            "uniformScale": 0.08633093525179857,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              22,
+              22
+            ],
+            "transformedVisibleAlpha8BBox": [
+              3,
+              5,
+              21,
+              17
+            ],
+            "placementPx": [
+              -3,
+              -5
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              18,
+              12
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              3,
+              5,
+              21,
+              17
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 2,
+            "alphaZeroPixelsOutsideNativeFrame": 266,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/113.png",
+          "sha256": "52acf802a7ad05015dd40af553a7127beab0357e4002050c0d347fc04ad41678"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/113.png.provenance.json",
+          "sha256": "018a3823c5f50c9c19c0bfa97998da9f91f627bc13371ca950a48299ab950c99"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/116.img",
+      "sha256": "61b59894335232dbf01805dddc4e03b89f2294e62208d990959e978607c35659",
+      "nativePath": "res/uiRes/face/faces/116.img",
+      "sourceId": "116",
+      "slotIndex": 11,
+      "sourceSha256": "b1cceeb5466293ec1774c695f35c5774f13d7b44b84a8fb4d051391c15226738",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        20,
+        16
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/116.png",
+          "sha256": "4cdfcbaca5f07e01ee6e85828573f15fa4343bab9e018905a65c5d951f19f856",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 20,
+          "height": 16,
+          "pixelMode": 3,
+          "frameOffset": [
+            0,
+            2
+          ],
+          "decodedRgbaSha256": "c9abd00be8eae2df7cd0d628d1d927508b5a9820504ffc475be59486e9a7ceb4",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            3,
+            0,
+            17,
+            16
+          ],
+          "decodedAlpha128BBox": [
+            3,
+            0,
+            17,
+            16
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/116.png",
+            "sha256": "4d488267dbab307f1990214c0205a2eee794437ae05dc727a26480285bcfa2cf",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/116.png.provenance.json",
+              "sha256": "42d71fe6b8e0acf71d299dc18f50d6ceabe509c4c36b78c1245980127afd420a"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 11,
+              "slotRow": 2,
+              "slotColumn": 1,
+              "sourceRectLTRB": [
+                250,
+                501,
+                501,
+                752
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                35,
+                16,
+                222,
+                222
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              251,
+              251
+            ],
+            "sourceAlphaNonzeroBBox": [
+              2,
+              0,
+              250,
+              251
+            ],
+            "sourceVisibleAlpha8BBox": [
+              35,
+              16,
+              222,
+              222
+            ],
+            "idealUniformScale": 0.07766990291262135,
+            "uniformScale": 0.07766990291262135,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              20,
+              20
+            ],
+            "transformedVisibleAlpha8BBox": [
+              3,
+              1,
+              17,
+              17
+            ],
+            "placementPx": [
+              0,
+              -1
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              20,
+              16
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              0,
+              1,
+              20,
+              17
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 0,
+            "alphaZeroPixelsOutsideNativeFrame": 80,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/116.png",
+          "sha256": "4d488267dbab307f1990214c0205a2eee794437ae05dc727a26480285bcfa2cf"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/116.png.provenance.json",
+          "sha256": "42d71fe6b8e0acf71d299dc18f50d6ceabe509c4c36b78c1245980127afd420a"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/117.img",
+      "sha256": "aaff0573e972577dd936b071914072753b0cf6f2aab069d85228f08898fe4bc1",
+      "nativePath": "res/uiRes/face/faces/117.img",
+      "sourceId": "117",
+      "slotIndex": 12,
+      "sourceSha256": "ec12c738b74d686d3064dc8c9699f9f6943b14daeb3c8200a83c359a61103872",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        17,
+        16
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/117.png",
+          "sha256": "9d24c392b7c852295029e93c319c8c30070f9ca8002dd73a39b892cf9f35bd7d",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 17,
+          "height": 16,
+          "pixelMode": 3,
+          "frameOffset": [
+            3,
+            2
+          ],
+          "decodedRgbaSha256": "1b3ce3d80c81894b485b73c97b2201bae6732083a2dc2e33526b1d3b17c616b6",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "decodedAlpha128BBox": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/117.png",
+            "sha256": "6e86f4ab24a91fec1e02388c4a8f074efa07bc8338175d9eca8864d35c3136d7",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/117.png.provenance.json",
+              "sha256": "cb9711eab844aa1145c457ae5401846a5beab240f9f1a3a156fdc44aad7f3e05"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 12,
+              "slotRow": 2,
+              "slotColumn": 2,
+              "sourceRectLTRB": [
+                501,
+                501,
+                752,
+                752
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                22,
+                21,
+                230,
+                226
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              251,
+              251
+            ],
+            "sourceAlphaNonzeroBBox": [
+              0,
+              1,
+              239,
+              251
+            ],
+            "sourceVisibleAlpha8BBox": [
+              22,
+              21,
+              230,
+              226
+            ],
+            "idealUniformScale": 0.07804878048780488,
+            "uniformScale": 0.07804878048780488,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              20,
+              20
+            ],
+            "transformedVisibleAlpha8BBox": [
+              2,
+              2,
+              18,
+              18
+            ],
+            "placementPx": [
+              -2,
+              -2
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              17,
+              16
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              2,
+              2,
+              19,
+              18
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 6,
+            "alphaZeroPixelsOutsideNativeFrame": 122,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/117.png",
+          "sha256": "6e86f4ab24a91fec1e02388c4a8f074efa07bc8338175d9eca8864d35c3136d7"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/117.png.provenance.json",
+          "sha256": "cb9711eab844aa1145c457ae5401846a5beab240f9f1a3a156fdc44aad7f3e05"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/118.img",
+      "sha256": "16322651c20c5f7d806e850f4e4e2a4eb18c82a6ed01ff4db5bee65c1b273446",
+      "nativePath": "res/uiRes/face/faces/118.img",
+      "sourceId": "118",
+      "slotIndex": 13,
+      "sourceSha256": "d571e4d0f07dcbb27c357d7c6c253d1d16633a9bc1bb1769d85b59d0a1d65557",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        18,
+        20
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/118.png",
+          "sha256": "094538cd18552377a8972fdd7f61d8fc198303220215d791b4ec69431bca665e",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 18,
+          "height": 20,
+          "pixelMode": 3,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "decodedRgbaSha256": "be196cd41d513ce01124e43ed19c0eafbdf3c19faf485556b5cd1ac3b8c77020",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            1,
+            0,
+            17,
+            20
+          ],
+          "decodedAlpha128BBox": [
+            2,
+            0,
+            17,
+            20
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/118.png",
+            "sha256": "fc096b5341c69634f33a03d56a31484915590229ba9e8e969d0da714f158677f",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/118.png.provenance.json",
+              "sha256": "8652de60d4c9fa813533493ef4ae0caffd0903de0d37648dea653a983bf6fc11"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 13,
+              "slotRow": 2,
+              "slotColumn": 3,
+              "sourceRectLTRB": [
+                752,
+                501,
+                1003,
+                752
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                46,
+                18,
+                209,
+                225
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              251,
+              251
+            ],
+            "sourceAlphaNonzeroBBox": [
+              37,
+              14,
+              214,
+              229
+            ],
+            "sourceVisibleAlpha8BBox": [
+              46,
+              18,
+              209,
+              225
+            ],
+            "idealUniformScale": 0.0966183574879227,
+            "uniformScale": 0.0966183574879227,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              25,
+              25
+            ],
+            "transformedVisibleAlpha8BBox": [
+              4,
+              2,
+              20,
+              22
+            ],
+            "placementPx": [
+              -3,
+              -2
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              18,
+              20
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              3,
+              2,
+              21,
+              22
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 2,
+            "alphaZeroPixelsOutsideNativeFrame": 263,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/118.png",
+          "sha256": "fc096b5341c69634f33a03d56a31484915590229ba9e8e969d0da714f158677f"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/118.png.provenance.json",
+          "sha256": "8652de60d4c9fa813533493ef4ae0caffd0903de0d37648dea653a983bf6fc11"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/119.img",
+      "sha256": "4c74bc676017d1a809eddd873186b8cafa294a72e9059fe96b0e1d9f164fdfb8",
+      "nativePath": "res/uiRes/face/faces/119.img",
+      "sourceId": "119",
+      "slotIndex": 14,
+      "sourceSha256": "da4c8c104015bc81e736f683c503cb932fbe2de79e58b03abac3162f3bfdee90",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        18,
+        19
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/119.png",
+          "sha256": "c72f12dbd9aa4d5e389e559fb8ec670d741abc1ef3c938210320bd4027bb9751",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 18,
+          "height": 19,
+          "pixelMode": 3,
+          "frameOffset": [
+            1,
+            0
+          ],
+          "decodedRgbaSha256": "5f291682d4c2079803046038e3c5747de9bb9dbc5bc22f7bf7719c61bc7ee04f",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            0,
+            0,
+            17,
+            19
+          ],
+          "decodedAlpha128BBox": [
+            0,
+            1,
+            17,
+            19
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/119.png",
+            "sha256": "46a173ec451bb2ee78ef468ce294ae592800e760cba08226bbbbc5948d2d2902",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/119.png.provenance.json",
+              "sha256": "57e4b5639c3305470b76ca19e030b70cc21767f58b9cf469960ab86d658a6625"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 14,
+              "slotRow": 2,
+              "slotColumn": 4,
+              "sourceRectLTRB": [
+                1003,
+                501,
+                1254,
+                752
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                21,
+                16,
+                216,
+                231
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              251,
+              251
+            ],
+            "sourceAlphaNonzeroBBox": [
+              11,
+              6,
+              239,
+              239
+            ],
+            "sourceVisibleAlpha8BBox": [
+              21,
+              16,
+              216,
+              231
+            ],
+            "idealUniformScale": 0.08837209302325581,
+            "uniformScale": 0.08837209302325581,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              23,
+              23
+            ],
+            "transformedVisibleAlpha8BBox": [
+              2,
+              1,
+              19,
+              20
+            ],
+            "placementPx": [
+              -2,
+              -1
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              18,
+              19
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              2,
+              1,
+              20,
+              20
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 5,
+            "alphaZeroPixelsOutsideNativeFrame": 182,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/119.png",
+          "sha256": "46a173ec451bb2ee78ef468ce294ae592800e760cba08226bbbbc5948d2d2902"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/119.png.provenance.json",
+          "sha256": "57e4b5639c3305470b76ca19e030b70cc21767f58b9cf469960ab86d658a6625"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
       "file": "assets/native-client-ui/emotion-symbols-v1/patch/res/uiRes/face/faces/120.img",
       "sha256": "bf19706cc9c9cd83f6ce6b5a128d50d5481dfdba0ec5f6ae7778a5306394e88f",
       "nativePath": "res/uiRes/face/faces/120.img",
@@ -95306,6 +98290,1986 @@
       "technicalFormatVerified": true,
       "nonpixelSourceBytesPreserved": true,
       "sourceFrameOrderPreserved": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/121.img",
+      "sha256": "9c9a3745c75c3986d43f2138d13f1af42f68551e83f6a8b030f9c0f28f8e55ab",
+      "nativePath": "res/uiRes/face/faces/121.img",
+      "sourceId": "121",
+      "slotIndex": 15,
+      "sourceSha256": "843d32972536bd4cf89f8f8f31b705372fe42e7e113053be8268dcdf8b341482",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        16,
+        19
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/121.png",
+          "sha256": "6c6c3105cbc6bbe65d2c8c0f9743674cad3df65b6591d86dcb84d72935764149",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 16,
+          "height": 19,
+          "pixelMode": 3,
+          "frameOffset": [
+            4,
+            0
+          ],
+          "decodedRgbaSha256": "4da3b5240c428600a15481a9cb89ac7255c13390eedd97d5b335173bd3b584ad",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            0,
+            0,
+            16,
+            17
+          ],
+          "decodedAlpha128BBox": [
+            0,
+            1,
+            16,
+            17
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/121.png",
+            "sha256": "a395601f69c15354eb0d69c63fe1070007a65fcaa2a8f6bc523109553b959e80",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/121.png.provenance.json",
+              "sha256": "d5ea0f4298b6ae32cb154643033dbc6a7338465af4988cdf092e3d8d706c71f3"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 15,
+              "slotRow": 3,
+              "slotColumn": 0,
+              "sourceRectLTRB": [
+                0,
+                752,
+                250,
+                1003
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                33,
+                7,
+                237,
+                222
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              250,
+              251
+            ],
+            "sourceAlphaNonzeroBBox": [
+              0,
+              3,
+              243,
+              251
+            ],
+            "sourceVisibleAlpha8BBox": [
+              33,
+              7,
+              237,
+              222
+            ],
+            "idealUniformScale": 0.0784313725490196,
+            "uniformScale": 0.0784313725490196,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              20,
+              20
+            ],
+            "transformedVisibleAlpha8BBox": [
+              3,
+              1,
+              19,
+              17
+            ],
+            "placementPx": [
+              -3,
+              0
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              16,
+              19
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              3,
+              0,
+              19,
+              19
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 3,
+            "alphaZeroPixelsOutsideNativeFrame": 93,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/121.png",
+          "sha256": "a395601f69c15354eb0d69c63fe1070007a65fcaa2a8f6bc523109553b959e80"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/121.png.provenance.json",
+          "sha256": "d5ea0f4298b6ae32cb154643033dbc6a7338465af4988cdf092e3d8d706c71f3"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/122.img",
+      "sha256": "d55513beaf6ba8f991dc298f28d756bfd9f3531f7186fb58709505db90c3b800",
+      "nativePath": "res/uiRes/face/faces/122.img",
+      "sourceId": "122",
+      "slotIndex": 16,
+      "sourceSha256": "3b4d5122e7d245175e6de55f577dc64e230044a5143caa889212874f3efa61e1",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        20,
+        19
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/122.png",
+          "sha256": "4924c6cab1a75cdd0964b68aa8a6e92cc7ff52bdaf0af05091f2eb4f80e31636",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 20,
+          "height": 19,
+          "pixelMode": 3,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "decodedRgbaSha256": "7e017a95a95b62b1296442e8811b77be043c00668ed1c6aef19227f983059deb",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            0,
+            0,
+            20,
+            19
+          ],
+          "decodedAlpha128BBox": [
+            0,
+            0,
+            19,
+            19
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/122.png",
+            "sha256": "8dfa6e6877c23f35189c08afbe54dbb6157ee227710ec818c37cda6134f4e6ba",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/122.png.provenance.json",
+              "sha256": "d8b68ba2b415d252f327a43763ed8df04054bbd043f69d8959dfed3265ee03b3"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 16,
+              "slotRow": 3,
+              "slotColumn": 1,
+              "sourceRectLTRB": [
+                250,
+                752,
+                501,
+                1003
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                32,
+                12,
+                239,
+                213
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              251,
+              251
+            ],
+            "sourceAlphaNonzeroBBox": [
+              14,
+              5,
+              251,
+              251
+            ],
+            "sourceVisibleAlpha8BBox": [
+              32,
+              12,
+              239,
+              213
+            ],
+            "idealUniformScale": 0.0945273631840796,
+            "uniformScale": 0.0945273631840796,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              24,
+              24
+            ],
+            "transformedVisibleAlpha8BBox": [
+              3,
+              1,
+              23,
+              20
+            ],
+            "placementPx": [
+              -3,
+              -1
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              20,
+              19
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              3,
+              1,
+              23,
+              20
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 2,
+            "alphaZeroPixelsOutsideNativeFrame": 194,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/122.png",
+          "sha256": "8dfa6e6877c23f35189c08afbe54dbb6157ee227710ec818c37cda6134f4e6ba"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/122.png.provenance.json",
+          "sha256": "d8b68ba2b415d252f327a43763ed8df04054bbd043f69d8959dfed3265ee03b3"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/123.img",
+      "sha256": "812b6ce1b37aa5b23bcd96883bfcf0f96c88566ecc08bcddf1ac576a8970c4e4",
+      "nativePath": "res/uiRes/face/faces/123.img",
+      "sourceId": "123",
+      "slotIndex": 17,
+      "sourceSha256": "0dcb2e4310e39bd6de98d905eb30d56a68d729a29f0a8666d73996b5978ae3c1",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        19,
+        18
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/123.png",
+          "sha256": "098539aff126b8c25cc534e81fe5d49cc9b6db589857cc46fec90662ac61a65d",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 19,
+          "height": 18,
+          "pixelMode": 3,
+          "frameOffset": [
+            1,
+            1
+          ],
+          "decodedRgbaSha256": "797ec31bbbcadef0a901260cdb9db2061bb452ed7b7c0691bb62c2bc76ba05b2",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            0,
+            0,
+            18,
+            18
+          ],
+          "decodedAlpha128BBox": [
+            0,
+            0,
+            18,
+            18
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/123.png",
+            "sha256": "9a3a811ba4592502e0889247f584b00dc1106ab04a0990fa5a99486d559e0783",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/123.png.provenance.json",
+              "sha256": "19a8697012015398aaa39cff556207a6ece7e09535625ffdfe626a4abc5662fe"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 17,
+              "slotRow": 3,
+              "slotColumn": 2,
+              "sourceRectLTRB": [
+                501,
+                752,
+                752,
+                1003
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                28,
+                18,
+                220,
+                210
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              251,
+              251
+            ],
+            "sourceAlphaNonzeroBBox": [
+              0,
+              0,
+              251,
+              251
+            ],
+            "sourceVisibleAlpha8BBox": [
+              28,
+              18,
+              220,
+              210
+            ],
+            "idealUniformScale": 0.09375,
+            "uniformScale": 0.09375,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              24,
+              24
+            ],
+            "transformedVisibleAlpha8BBox": [
+              3,
+              2,
+              21,
+              20
+            ],
+            "placementPx": [
+              -3,
+              -2
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              19,
+              18
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              3,
+              2,
+              22,
+              20
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 6,
+            "alphaZeroPixelsOutsideNativeFrame": 228,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/123.png",
+          "sha256": "9a3a811ba4592502e0889247f584b00dc1106ab04a0990fa5a99486d559e0783"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/123.png.provenance.json",
+          "sha256": "19a8697012015398aaa39cff556207a6ece7e09535625ffdfe626a4abc5662fe"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/135.img",
+      "sha256": "872904ab04ed1e3304d7f59688a9757ef3208e905fe67e4f8fb545c23f8b4313",
+      "nativePath": "res/uiRes/face/faces/135.img",
+      "sourceId": "135",
+      "slotIndex": 18,
+      "sourceSha256": "67f269adab412d8a381c678bcda405231dcb8179f0f39aa48de26c4cc81268bb",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        11,
+        20
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/135.png",
+          "sha256": "67b92c7626bd66316bb2fffc61b7e2ee09c1089aac4fa40f0fefd30502f1d0f1",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 11,
+          "height": 20,
+          "pixelMode": 3,
+          "frameOffset": [
+            5,
+            0
+          ],
+          "decodedRgbaSha256": "78e0bf3e93d21a7fa5e269383afd626cee3d226f22676bea4fc93a63703385a8",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            1,
+            0,
+            10,
+            20
+          ],
+          "decodedAlpha128BBox": [
+            1,
+            0,
+            10,
+            20
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/135.png",
+            "sha256": "dc349a04579dc77ec114043f82af961e3ba6addb79c8ba45e8ffacaaf401a024",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/135.png.provenance.json",
+              "sha256": "99669c93fea8fa4041dbf6e0d6f05c17b59e7432cd27d81586501221577d0308"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 18,
+              "slotRow": 3,
+              "slotColumn": 3,
+              "sourceRectLTRB": [
+                752,
+                752,
+                1003,
+                1003
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                79,
+                10,
+                174,
+                227
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              251,
+              251
+            ],
+            "sourceAlphaNonzeroBBox": [
+              0,
+              3,
+              251,
+              251
+            ],
+            "sourceVisibleAlpha8BBox": [
+              79,
+              10,
+              174,
+              227
+            ],
+            "idealUniformScale": 0.09216589861751152,
+            "uniformScale": 0.09216589861751152,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              24,
+              24
+            ],
+            "transformedVisibleAlpha8BBox": [
+              7,
+              1,
+              16,
+              21
+            ],
+            "placementPx": [
+              -6,
+              -1
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              11,
+              20
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              6,
+              1,
+              17,
+              21
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 1,
+            "alphaZeroPixelsOutsideNativeFrame": 355,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/135.png",
+          "sha256": "dc349a04579dc77ec114043f82af961e3ba6addb79c8ba45e8ffacaaf401a024"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/135.png.provenance.json",
+          "sha256": "99669c93fea8fa4041dbf6e0d6f05c17b59e7432cd27d81586501221577d0308"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/136.img",
+      "sha256": "f3779b10a3507e5c25ced183202d817ae13d7c73d145045386a65936a2592813",
+      "nativePath": "res/uiRes/face/faces/136.img",
+      "sourceId": "136",
+      "slotIndex": 19,
+      "sourceSha256": "e2b592eb6e344a64c47c990a5a12435fd065b61d8ed3ca3536759095e0823de2",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        11,
+        17
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/136.png",
+          "sha256": "d83fd8ba54ca56284ba6b6effaa9d1e906fbbb104a3e6ff880530ec6e31cff42",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 11,
+          "height": 17,
+          "pixelMode": 3,
+          "frameOffset": [
+            4,
+            2
+          ],
+          "decodedRgbaSha256": "4e08c33d24c0eb4003e7c4fe678065787de5b70335f9fdcc93710da74af5f104",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            0,
+            0,
+            11,
+            16
+          ],
+          "decodedAlpha128BBox": [
+            0,
+            0,
+            11,
+            16
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/136.png",
+            "sha256": "707279d72fb368ae0b5d40ae1d65e7bd8d03954f0f0904395f98c23fc4db11e4",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/136.png.provenance.json",
+              "sha256": "79999cfb2aaf937543e6359be6ec48978456a90f3a39652e767fb6f3b7da02da"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 19,
+              "slotRow": 3,
+              "slotColumn": 4,
+              "sourceRectLTRB": [
+                1003,
+                752,
+                1254,
+                1003
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                51,
+                17,
+                196,
+                222
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              251,
+              251
+            ],
+            "sourceAlphaNonzeroBBox": [
+              3,
+              4,
+              221,
+              251
+            ],
+            "sourceVisibleAlpha8BBox": [
+              51,
+              17,
+              196,
+              222
+            ],
+            "idealUniformScale": 0.07586206896551724,
+            "uniformScale": 0.07586206896551724,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              20,
+              20
+            ],
+            "transformedVisibleAlpha8BBox": [
+              4,
+              1,
+              15,
+              17
+            ],
+            "placementPx": [
+              -4,
+              -1
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              11,
+              17
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              4,
+              1,
+              15,
+              18
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 9,
+            "alphaZeroPixelsOutsideNativeFrame": 204,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/136.png",
+          "sha256": "707279d72fb368ae0b5d40ae1d65e7bd8d03954f0f0904395f98c23fc4db11e4"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/136.png.provenance.json",
+          "sha256": "79999cfb2aaf937543e6359be6ec48978456a90f3a39652e767fb6f3b7da02da"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/137.img",
+      "sha256": "b9b74ccfd815a0b9cb31fd06305864792d38fbb4292831b7b43ad52081d23a21",
+      "nativePath": "res/uiRes/face/faces/137.img",
+      "sourceId": "137",
+      "slotIndex": 20,
+      "sourceSha256": "abd60de2d212cff35bacb23f742365a88b5d28b9fbb396dc19b224db924ca9b1",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        15,
+        13
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/137.png",
+          "sha256": "75b9efd9d6bb9445742fb2a68f3232279dfd675a4c762618fda5dcb7b92efe3e",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 15,
+          "height": 13,
+          "pixelMode": 3,
+          "frameOffset": [
+            2,
+            4
+          ],
+          "decodedRgbaSha256": "8c73aa0419e41983cfcd5cf55b951476f2edc07155ab29768e2017d986b52fa7",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            0,
+            0,
+            15,
+            13
+          ],
+          "decodedAlpha128BBox": [
+            1,
+            0,
+            15,
+            13
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/137.png",
+            "sha256": "c7657394fb85a7dc6e82cb31a0f06f75fa68a39f4ae51b6f05b21bf58cf6c2d4",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/137.png.provenance.json",
+              "sha256": "cb025b40cb6e1a6e9ca8be6d19771a31ad2de2c37015453e17e1d1e48f731aa2"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 20,
+              "slotRow": 4,
+              "slotColumn": 0,
+              "sourceRectLTRB": [
+                0,
+                1003,
+                250,
+                1254
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                34,
+                24,
+                233,
+                204
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              250,
+              251
+            ],
+            "sourceAlphaNonzeroBBox": [
+              25,
+              0,
+              250,
+              207
+            ],
+            "sourceVisibleAlpha8BBox": [
+              34,
+              24,
+              233,
+              204
+            ],
+            "idealUniformScale": 0.07222222222222222,
+            "uniformScale": 0.07222222222222222,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              19,
+              19
+            ],
+            "transformedVisibleAlpha8BBox": [
+              2,
+              2,
+              17,
+              15
+            ],
+            "placementPx": [
+              -2,
+              -2
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              15,
+              13
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              2,
+              2,
+              17,
+              15
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 0,
+            "alphaZeroPixelsOutsideNativeFrame": 166,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/137.png",
+          "sha256": "c7657394fb85a7dc6e82cb31a0f06f75fa68a39f4ae51b6f05b21bf58cf6c2d4"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/137.png.provenance.json",
+          "sha256": "cb025b40cb6e1a6e9ca8be6d19771a31ad2de2c37015453e17e1d1e48f731aa2"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/138.img",
+      "sha256": "329bbec40570168e694977c98756c44e811cdb110f9e39ef29f6afc236744660",
+      "nativePath": "res/uiRes/face/faces/138.img",
+      "sourceId": "138",
+      "slotIndex": 21,
+      "sourceSha256": "de31cb9c381f365122ad339b214678407fa493291f39d642e44189dab8bb1a1f",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        17,
+        15
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/138.png",
+          "sha256": "fd7e5b2a30944db5aec61d38aced51dbebc38d4966583633dadf322e826aa719",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 17,
+          "height": 15,
+          "pixelMode": 3,
+          "frameOffset": [
+            1,
+            3
+          ],
+          "decodedRgbaSha256": "115f3dc8747261eb595d4750b66d3af056d9baef2558b12c3603cf62558f9938",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            0,
+            0,
+            16,
+            15
+          ],
+          "decodedAlpha128BBox": [
+            0,
+            0,
+            16,
+            15
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/138.png",
+            "sha256": "8a14d6373ecff6b097813e2e420f7db2ada540590dcc3d2785f564099d04ed73",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/138.png.provenance.json",
+              "sha256": "837fb10fc48139182eed8535466e21636852a9d450bf18c8e67ea833ca5a316b"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 21,
+              "slotRow": 4,
+              "slotColumn": 1,
+              "sourceRectLTRB": [
+                250,
+                1003,
+                501,
+                1254
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                19,
+                13,
+                231,
+                199
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              251,
+              251
+            ],
+            "sourceAlphaNonzeroBBox": [
+              0,
+              0,
+              246,
+              203
+            ],
+            "sourceVisibleAlpha8BBox": [
+              19,
+              13,
+              231,
+              199
+            ],
+            "idealUniformScale": 0.08018867924528301,
+            "uniformScale": 0.08018867924528301,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              21,
+              21
+            ],
+            "transformedVisibleAlpha8BBox": [
+              2,
+              1,
+              18,
+              16
+            ],
+            "placementPx": [
+              -2,
+              -1
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              17,
+              15
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              2,
+              1,
+              19,
+              16
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 2,
+            "alphaZeroPixelsOutsideNativeFrame": 184,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/138.png",
+          "sha256": "8a14d6373ecff6b097813e2e420f7db2ada540590dcc3d2785f564099d04ed73"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/138.png.provenance.json",
+          "sha256": "837fb10fc48139182eed8535466e21636852a9d450bf18c8e67ea833ca5a316b"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/139.img",
+      "sha256": "473f72a6ef6f11f55edcd85ec4333a41eecbd8bb84e85727422ce62af9c278a1",
+      "nativePath": "res/uiRes/face/faces/139.img",
+      "sourceId": "139",
+      "slotIndex": 22,
+      "sourceSha256": "39cffa59786c711d687ec9e2c1e2b81011a8e7e99d52e6cf4ddd83db52820089",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        16,
+        15
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/139.png",
+          "sha256": "c3e885f9eaa00dc2357993143de05ee146435785c1867d7a46e36533b7fabc15",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 16,
+          "height": 15,
+          "pixelMode": 3,
+          "frameOffset": [
+            2,
+            2
+          ],
+          "decodedRgbaSha256": "85c2e131627c37ebfbd8f0b098473f1ddde791b6ee868d12e43bb85f5f66942f",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            0,
+            0,
+            16,
+            14
+          ],
+          "decodedAlpha128BBox": [
+            0,
+            0,
+            16,
+            14
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/139.png",
+            "sha256": "50e0ec42cebc5736d69ca54a91e554e5088e75acab118b2962904e6353e40c9d",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/139.png.provenance.json",
+              "sha256": "0c5550978b63191c3e53bb8eeb6480af1a8b65c3b9c889da6d4b0bda295f476f"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 22,
+              "slotRow": 4,
+              "slotColumn": 2,
+              "sourceRectLTRB": [
+                501,
+                1003,
+                752,
+                1254
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                13,
+                9,
+                235,
+                204
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              251,
+              251
+            ],
+            "sourceAlphaNonzeroBBox": [
+              2,
+              1,
+              251,
+              229
+            ],
+            "sourceVisibleAlpha8BBox": [
+              13,
+              9,
+              235,
+              204
+            ],
+            "idealUniformScale": 0.07207207207207207,
+            "uniformScale": 0.07207207207207207,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              19,
+              19
+            ],
+            "transformedVisibleAlpha8BBox": [
+              1,
+              1,
+              17,
+              15
+            ],
+            "placementPx": [
+              -1,
+              -1
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              16,
+              15
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              1,
+              1,
+              17,
+              16
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 0,
+            "alphaZeroPixelsOutsideNativeFrame": 121,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/139.png",
+          "sha256": "50e0ec42cebc5736d69ca54a91e554e5088e75acab118b2962904e6353e40c9d"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/139.png.provenance.json",
+          "sha256": "0c5550978b63191c3e53bb8eeb6480af1a8b65c3b9c889da6d4b0bda295f476f"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/140.img",
+      "sha256": "0171566d64e50d13d937ce7ba9c28586c8cd70c21ba9068c1b9e6bd5be363b2a",
+      "nativePath": "res/uiRes/face/faces/140.img",
+      "sourceId": "140",
+      "slotIndex": 23,
+      "sourceSha256": "0e4f81509c1e4058db50028d12708cb884ce4cc05a8e54e3480b2231f1df1d0f",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        14,
+        16
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/140.png",
+          "sha256": "bd78f85cc4874b434891a69ec9e108d4f1abfac18fac72748387b9d81c85ad34",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 14,
+          "height": 16,
+          "pixelMode": 3,
+          "frameOffset": [
+            3,
+            2
+          ],
+          "decodedRgbaSha256": "126f28f13f339bb8978a37ea0aa5ffe5a63b46c58e52687c97d6cd6f22bc9cc3",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            0,
+            1,
+            13,
+            15
+          ],
+          "decodedAlpha128BBox": [
+            0,
+            1,
+            13,
+            15
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/140.png",
+            "sha256": "ecc135e0738cf85a8fba31e9e0a4f93ebdb8efdab4ec31bf7eaf94b4764c38a8",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/140.png.provenance.json",
+              "sha256": "e983dd8537a3823b48f239cb0a46458612710492bc8379892e122db03c8aa95b"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 23,
+              "slotRow": 4,
+              "slotColumn": 3,
+              "sourceRectLTRB": [
+                752,
+                1003,
+                1003,
+                1254
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                22,
+                8,
+                228,
+                216
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              251,
+              251
+            ],
+            "sourceAlphaNonzeroBBox": [
+              1,
+              0,
+              251,
+              251
+            ],
+            "sourceVisibleAlpha8BBox": [
+              22,
+              8,
+              228,
+              216
+            ],
+            "idealUniformScale": 0.06796116504854369,
+            "uniformScale": 0.06796116504854369,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              18,
+              18
+            ],
+            "transformedVisibleAlpha8BBox": [
+              2,
+              1,
+              15,
+              15
+            ],
+            "placementPx": [
+              -2,
+              0
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              14,
+              16
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              2,
+              0,
+              16,
+              16
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 1,
+            "alphaZeroPixelsOutsideNativeFrame": 99,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/140.png",
+          "sha256": "ecc135e0738cf85a8fba31e9e0a4f93ebdb8efdab4ec31bf7eaf94b4764c38a8"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/140.png.provenance.json",
+          "sha256": "e983dd8537a3823b48f239cb0a46458612710492bc8379892e122db03c8aa95b"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
+      "sourceAlphaReused": false,
+      "sourcePixelsReused": false,
+      "sourceFrameDurationMs": null,
+      "nativeTimingVerified": false,
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false,
+      "accepted": false
+    },
+    {
+      "file": "assets/native-client-ui/emotion-static-v1/patch/res/uiRes/face/faces/141.img",
+      "sha256": "9a48f3c829a7b59e8abe9c4bbffcfd0f6c12992086363cb94b40018324a187e8",
+      "nativePath": "res/uiRes/face/faces/141.img",
+      "sourceId": "141",
+      "slotIndex": 24,
+      "sourceSha256": "0e9aff682bf7d1b717ad1114be3e1ff334a33574591fca5a867e6b93dd57cc3b",
+      "sourceLoose": true,
+      "sourcePacked": false,
+      "sourceDeclaredCanvas": [
+        13,
+        14
+      ],
+      "frames": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/decoded/141.png",
+          "sha256": "191947f17541fca121c196d50961d13930ee01d3331418bf1a5f2f9e2b91cee6",
+          "index": 0,
+          "sourceFrameIndex": 0,
+          "empty": false,
+          "width": 13,
+          "height": 14,
+          "pixelMode": 3,
+          "frameOffset": [
+            4,
+            3
+          ],
+          "decodedRgbaSha256": "ad66eff2df302b73a3cba619702a14a6edd468643e07f0538bf27bf2a3ad23b7",
+          "alphaExtrema": [
+            0,
+            255
+          ],
+          "decodedAlpha8BBox": [
+            0,
+            1,
+            13,
+            13
+          ],
+          "decodedAlpha128BBox": [
+            0,
+            1,
+            13,
+            12
+          ],
+          "derivedFrom": {
+            "file": "assets/native-client-ui/emotion-static-v1/painted-cells/141.png",
+            "sha256": "bbcb3b19011420e7ec52425ac5847134bd258714866f1847b7ee6620700d9228",
+            "provenance": {
+              "file": "assets/native-client-ui/emotion-static-v1/painted-cells/141.png.provenance.json",
+              "sha256": "0d019b41ef78857397b261b2cb1500b56eaff76b666854aeb8b2a96649255201"
+            },
+            "master": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+              "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+            },
+            "generationRecord": {
+              "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+              "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+            },
+            "operation": {
+              "type": "complete explicit 5x5 cell ownership crop",
+              "slotIndex": 24,
+              "slotRow": 4,
+              "slotColumn": 4,
+              "sourceRectLTRB": [
+                1003,
+                1003,
+                1254,
+                1254
+              ],
+              "masterSize": [
+                1254,
+                1254
+              ],
+              "visibleAlpha8BBoxWithinCell": [
+                27,
+                24,
+                215,
+                195
+              ],
+              "allComponentsRetained": true,
+              "largestComponentSelection": false,
+              "subjectPartsDeleted": false,
+              "resampled": false,
+              "newModelGeneration": false
+            }
+          },
+          "operation": {
+            "type": "whole original RGBA cell, visible-alpha>=8 uniform fit with measured native clipping",
+            "sourceCellSize": [
+              251,
+              251
+            ],
+            "sourceAlphaNonzeroBBox": [
+              1,
+              0,
+              218,
+              235
+            ],
+            "sourceVisibleAlpha8BBox": [
+              27,
+              24,
+              215,
+              195
+            ],
+            "idealUniformScale": 0.06914893617021277,
+            "uniformScale": 0.06914893617021277,
+            "scaleRoundingAdjustmentAttempts": 0,
+            "transformedWholeCellSize": [
+              18,
+              18
+            ],
+            "transformedVisibleAlpha8BBox": [
+              2,
+              2,
+              15,
+              13
+            ],
+            "placementPx": [
+              -2,
+              -1
+            ],
+            "resampler": "premultiplied-alpha uniform AFFINE BICUBIC",
+            "nativeFrameSize": [
+              13,
+              14
+            ],
+            "nativeFrameClipSourceRectLTRB": [
+              2,
+              1,
+              15,
+              15
+            ],
+            "visibleAlpha8PixelsClipped": 0,
+            "lowAlpha1To7PixelsClipped": 1,
+            "alphaZeroPixelsOutsideNativeFrame": 141,
+            "clipPolicy": "Only resampled alpha1..7 tails may fall outside native frame. Full original mother and complete RGBA cells remain unchanged.",
+            "fullOriginalCellRetained": true,
+            "allVisibleComponentsRetained": true,
+            "largestComponentSelection": false,
+            "sourceAlphaReused": false,
+            "sourcePixelsReused": false,
+            "newModelGeneration": false
+          },
+          "sourceFrameDurationMs": null
+        }
+      ],
+      "verifiedPaintEvidenceFiles": [
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png",
+          "sha256": "5c5dd61a450d2685a8e78362e8bd2ad15e3e1c3fa04c4e997c9cdf6f56b7690c"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/mother-symbols-v1.png.generation.json",
+          "sha256": "68fbc085196d51dbb76e61a85c2d9b1053775efdb870a09325315b386a3ec882"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/141.png",
+          "sha256": "bbcb3b19011420e7ec52425ac5847134bd258714866f1847b7ee6620700d9228"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/painted-cells/141.png.provenance.json",
+          "sha256": "0d019b41ef78857397b261b2cb1500b56eaff76b666854aeb8b2a96649255201"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/prompt-symbols-v1.txt",
+          "sha256": "f541853f3135503ac69118b0354bb37c3bc21e11af3822576371f48aa9630866"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/result-symbols-v1.json",
+          "sha256": "70c6e2a1999750c91377a90874c411afd9f1635e0d0f777f4a03a0f081b7eb61"
+        },
+        {
+          "file": "assets/native-client-ui/emotion-static-v1/submission-symbols-v1.json",
+          "sha256": "6ffaa81b4676b90225b8f23dcc4280f0851205a4f48a4fbb4ad9fdf331524288"
+        },
+        {
+          "file": "references/image/01-mail-event.png",
+          "sha256": "3cf0b7d7b3bae337d51e947719588419a01ae21bdce9bccedd6258ce1feef0a2"
+        },
+        {
+          "file": "references/image/team-ui-v2.png",
+          "sha256": "5fab5229de7030ac48172cfa39bb45f612a545cee0dba6303ae6f2dcfdf38750"
+        }
+      ],
+      "technicalFormatVerified": true,
+      "nonpixelSourceBytesPreserved": true,
+      "sourceFrameOrderPreserved": true,
+      "nativeEncodedRoundTripVerified": true,
+      "packageCompressionRoundTripVerified": true,
       "sourceAlphaReused": false,
       "sourcePixelsReused": false,
       "sourceFrameDurationMs": null,
@@ -130117,11 +135081,11 @@
       "nativeRuntimeVerified": false
     }
   ],
-  "nativeResources": 1543,
-  "sourcePositions": 2609,
+  "nativeResources": 1568,
+  "sourcePositions": 2634,
   "builder": {
     "file": "scripts/build-native-art-bundle.py",
-    "sha256": "ca069bc9b330fc3455ccaf361b16cfb0a0afcdf2fe6e92c833b2d1d2b67e68e2"
+    "sha256": "a22742d03eafd796aedbe6d5511ece07cada85a16f6d9a2ac7248682f0e086eb"
   },
   "newModelGeneration": false,
   "nativeBuildInvokesImageModel": false,

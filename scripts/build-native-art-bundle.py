@@ -11,6 +11,7 @@ INPUTS = (
     ('inventory','assets/native-client-ui/inventory-v1/manifest.json'),
     ('inventory-phases','assets/native-client-ui/inventory-phases-v1/manifest.json'),
     ('emotion-symbols','assets/native-client-ui/emotion-symbols-v1/manifest.json'),
+    ('emotion-static','assets/native-client-ui/emotion-static-v1/manifest.json'),
     ('head-world','assets/native-client-heads/world-v1/manifest.json'),
 )
 
