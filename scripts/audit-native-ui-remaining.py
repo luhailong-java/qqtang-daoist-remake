@@ -1,5 +1,6 @@
 """Audit native source-path coverage from any number of explicit export manifests."""
 import argparse
+from datetime import date
 import importlib.util
 from collections import Counter, defaultdict
 import hashlib
@@ -91,6 +92,7 @@ def main():
     parser.add_argument('--source', type=Path, default=Path('references/qqtang-ui-data/native-ui-inventory.json'))
     parser.add_argument('--output-json', type=Path, default=Path('docs/native-ui-remaining-20261114.json'))
     parser.add_argument('--output-md', type=Path, default=Path('docs/NATIVE_UI_REMAINING_20261114.md'))
+    parser.add_argument('--captured-on', type=date.fromisoformat, default=date.today())
     args = parser.parse_args()
     source_path = ROOT / args.source
     census = read(source_path)
@@ -165,7 +167,7 @@ def main():
                                     'status': 'renderer-defined; native export and visual checks pending'})
     pending = [item for item in pending if key(item.get('nativePath', '')) not in converted]
     body = {
-        'schemaVersion': 1, 'capturedOn': '2026-11-14', 'auditScript': record(Path(__file__)),
+        'schemaVersion': 1, 'capturedOn': args.captured_on.isoformat(), 'auditScript': record(Path(__file__)),
         'sourceCensus': record(source_path), 'sourceFormatRefinements':format_refinements,
         'exportManifests': manifests, 'installedReceipts': receipts,
         'sourceScope': 'Native object/ui, ui and res/uiRes graphic/resource paths from the pinned archive',
@@ -212,8 +214,9 @@ def main():
             lines.append(f"| {row['group']} | {row['sourceImagePaths']} | {row['convertedImagePaths']} | {row['installedReceiptImagePaths']} | {row['remainingUnconvertedImagePaths']} |")
     lines += ['', f"现有绘制资源中，{len(ready_renderers)} 个原生路径已有独立 renderer 定义、尚未出现在本次转换清单里；{len(pending)} 件库存候选仍在转换器的 pendingItems 中。对应精确路径、源尺寸和原因见机器清单。数值会随新增模块和转换清单变化，脚本接受多个 --manifest 与 --installation 参数后重算。", '',
               '启动器标题／品牌、原生系统窗口标题、PYC 文案、运行时动态文字和 GBK12.bmp 字库均需单独核对。它们的替换状态保持 unknown 或 pending，本路径统计没有证明这些内容已换完。角色佩戴、地图、怪物、特效与音频属于整款游戏的另一个制作分母。', '',
-              '[完整机器清单](native-ui-remaining-20261114.json)保留输入哈希、逐路径差额、待转候选和审核边界。', '', '```powershell',
+              f'[完整机器清单]({args.output_json.name})保留输入哈希、逐路径差额、待转候选和审核边界。', '', '```powershell',
               'python -B scripts/audit-native-ui-remaining.py `',
+              f'  --captured-on {args.captured_on.isoformat()} --output-json {args.output_json.as_posix()} --output-md {args.output_md.as_posix()} `',
               *[f'  --manifest {entry["file"]} `' for entry in manifests],
               *[f'  --installation {entry["file"]}' + (' `' if index + 1 < len(receipts) else '') for index, entry in enumerate(receipts)],
               '```', '']

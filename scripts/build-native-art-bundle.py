@@ -10,6 +10,7 @@ INPUTS = (
     ('ui','assets/native-client-ui/login-v1/manifest.json'),
     ('inventory','assets/native-client-ui/inventory-v1/manifest.json'),
     ('inventory-phases','assets/native-client-ui/inventory-phases-v1/manifest.json'),
+    ('emotion-symbols','assets/native-client-ui/emotion-symbols-v1/manifest.json'),
     ('head-world','assets/native-client-heads/world-v1/manifest.json'),
 )
 
@@ -48,7 +49,7 @@ def write_json(path,data,check):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--maps-manifest',type=Path,
-                        default=Path('assets/native-client-maps/town-common-v1/manifest.json'),
+                        default=Path('assets/native-client-maps/selected-v1/manifest.json'),
                         help='Map candidates; include only their defaultInstallNativePaths subset')
     parser.add_argument('--check',action='store_true')
     args = parser.parse_args()

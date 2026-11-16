@@ -1,5 +1,6 @@
 """Read back installed native art batches without starting any client program."""
 import argparse
+from datetime import date
 import hashlib
 import importlib.util
 import json
@@ -22,7 +23,7 @@ def record(path):
     return {'file':path.relative_to(ROOT).as_posix(),'sha256':sha(path.read_bytes())}
 
 
-def verify(client, manifest_paths):
+def verify(client, manifest_paths, verified_on=None):
     package = installer.child(client,'data/object.pkg').read_bytes()
     index = installer.child(client,'data/object.idx').read_bytes()
     entries = installer.codec.reader.parse_index(index,len(package))['entries']
@@ -86,7 +87,7 @@ def verify(client, manifest_paths):
     executable = installer.child(client,'Client.exe').read_bytes()
     if executable != original_exe:
         raise ValueError('Client.exe differs from the supplied baseline')
-    return {'schemaVersion':1,'verifiedOn':'2026-11-14','clientRootAlias':'QQTang-Local/runtime/client-patched',
+    return {'schemaVersion':1,'verifiedOn':verified_on or date.today().isoformat(),'clientRootAlias':'QQTang-Local/runtime/client-patched',
             'verification':'Static file readback, native image decode and source index comparison; no client executed',
             'batches':batches,'nativeResources':len(resources),
             'sourcePositions':sum(e['sourcePositions'] for e in resources),
@@ -102,8 +103,9 @@ def main():
     parser.add_argument('--client-root',type=Path,required=True)
     parser.add_argument('--manifest',type=Path,action='append',required=True)
     parser.add_argument('--output',type=Path)
+    parser.add_argument('--verified-on', type=date.fromisoformat, default=date.today(), help='Receipt date (YYYY-MM-DD)')
     args = parser.parse_args()
-    result = verify(args.client_root.resolve(strict=True),[p.resolve(strict=True) for p in args.manifest])
+    result = verify(args.client_root.resolve(strict=True),[p.resolve(strict=True) for p in args.manifest], args.verified_on.isoformat())
     if args.output:
         args.output.write_bytes((json.dumps(result,ensure_ascii=False,indent=2)+'\n').encode())
     print(json.dumps({k:v for k,v in result.items() if k not in ('resources','batches')},ensure_ascii=False))
