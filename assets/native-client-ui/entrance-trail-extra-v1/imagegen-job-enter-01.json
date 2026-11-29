@@ -1,0 +1,989 @@
+{
+  "schemaVersion": 1,
+  "jobId": "enter-01",
+  "category": "enter",
+  "grid": {
+    "columns": 6,
+    "rows": 4,
+    "cellCount": 24,
+    "order": "row-major"
+  },
+  "motherOutput": "assets/native-client-ui/entrance-trail-extra-v1/mother-enter-01-v1.png",
+  "generationRecordOutput": "assets/native-client-ui/entrance-trail-extra-v1/mother-enter-01-v1.png.generation.json",
+  "prompt": {
+    "file": "assets/native-client-ui/entrance-trail-extra-v1/prompts/enter-01.txt",
+    "sha256": "9e582d64ecad9a5c2c3b7baeceaa9fdb02426614b1e2e32584c54d529d9d1348"
+  },
+  "referencesInActualAttachmentOrder": [
+    {
+      "file": "references/image/current-20261127/01-mail-event.png",
+      "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413"
+    },
+    {
+      "file": "references/image/current-20261127/team-ui-v2.png",
+      "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94"
+    },
+    {
+      "file": "assets/native-client-ui/cladorn-extra-v1/references/character-calligrapher-style.png",
+      "sha256": "34d13fe2558dee7ab8403180a7cd4c26e95b0b9795181053057b5759c69a5614"
+    },
+    {
+      "file": "assets/native-client-ui/entrance-trail-extra-v1/job-source-contacts/enter-01.png",
+      "sha256": "2f522739a22f4758f6e0a3c791e3d9bd1c1a854d73587c52d88118befd0f3380"
+    },
+    {
+      "file": "assets/native-client-ui/entrance-trail-extra-v1/references/own-identity-board.png",
+      "sha256": "2756ede5e0744cf6c73c3349904b541fee85c66f8b5f73c49be9e819bd827bc3"
+    }
+  ],
+  "styleSnapshotSources": [
+    {
+      "snapshot": {
+        "file": "references/image/current-20261127/01-mail-event.png",
+        "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413"
+      },
+      "sourceRecord": {
+        "file": "references/image/current-20261127/01-mail-event.png.source.json",
+        "sha256": "ab32f65b474bb948310acfec9ac607143b94af1cb4fa04b4519e6633613b7ea9"
+      },
+      "sourceAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+      "purpose": "界面颜色和金玉手绘材质"
+    },
+    {
+      "snapshot": {
+        "file": "references/image/current-20261127/team-ui-v2.png",
+        "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94"
+      },
+      "sourceRecord": {
+        "file": "references/image/current-20261127/team-ui-v2.png.source.json",
+        "sha256": "a0e9e0679f6a1e6c92e2312f77e617fb7af5c682c9ded60d7aa72fb480e27654"
+      },
+      "sourceAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+      "purpose": "界面面板控件及同套图标画法"
+    },
+    {
+      "snapshot": {
+        "file": "assets/native-client-ui/cladorn-extra-v1/references/character-calligrapher-style.png",
+        "sha256": "34d13fe2558dee7ab8403180a7cd4c26e95b0b9795181053057b5759c69a5614"
+      },
+      "sourceRecord": {
+        "file": "assets/native-client-ui/cladorn-extra-v1/references/character-calligrapher-style.png.source.json",
+        "sha256": "396b7de024d86b26000cb0b29563b61bc920cd6d7e531abeafb82979e2c01e03"
+      },
+      "sourceAbsolutePath": "E:\\work\\image\\Forge_道家卡牌美术_20261029_021828\\references\\art\\character-calligrapher-style.png",
+      "purpose": "用户指定Q版人物比例、短身体服装、宽袖与绢料/玉金材质的实际图像输入；不复制参考人物身份或法器"
+    }
+  ],
+  "sourceSemanticPage": {
+    "file": "assets/native-client-ui/entrance-trail-extra-v1/semantic-parts/enter-01.json",
+    "sha256": "6f3d02bcf7f82af3291b85cc95ce3bacc197431a90ddbab35875d33481ec1046"
+  },
+  "cells": [
+    {
+      "slot": 0,
+      "classIndex": 0,
+      "nativePath": "res/uiRes/icon/enter/enter1.img",
+      "itemId": 12,
+      "category": "enter",
+      "resourceNumber": 1,
+      "sourceName": "灯光四射",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "166f9de606df79e7519725855089dbded1d6e391f861152fae5601d2d8d565e9",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter1.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            5,
+            6
+          ],
+          "classIndex": 0
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter1.img",
+          "itemId": 12,
+          "category": "enter",
+          "resourceNumber": 1,
+          "sourceName": "灯光四射"
+        }
+      ],
+      "sourceVisualObservation": "绿金灯束照向中央空台",
+      "ownArtworkRequest": "玉绿暖金三道灯束照一座完整云台，保上宽下窄光路与中央空位，无底板框。"
+    },
+    {
+      "slot": 1,
+      "classIndex": 1,
+      "nativePath": "res/uiRes/icon/enter/enter2.img",
+      "itemId": 13,
+      "category": "enter",
+      "resourceNumber": 2,
+      "sourceName": "明星登场",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "11b9c7474ef857cbae2a459d0eecedc1f6adabc8439121477589c40742aac7f6",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter2.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 1
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter2.img",
+          "itemId": 13,
+          "category": "enter",
+          "resourceNumber": 2,
+          "sourceName": "明星登场"
+        }
+      ],
+      "sourceVisualObservation": "红黄双大星与竖灯列",
+      "ownArtworkRequest": "朱砂双星灯架、玉金竖灯珠与短红绢台阶，完整星尖灯列，无旧字。"
+    },
+    {
+      "slot": 2,
+      "classIndex": 2,
+      "nativePath": "res/uiRes/icon/enter/enter3.img",
+      "itemId": 14,
+      "category": "enter",
+      "resourceNumber": 3,
+      "sourceName": "结婚典礼",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "9f989c9f2badad947bbf0e39d5dd357fadcce08976c14688e666ab48c238369a",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter3.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 2
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter3.img",
+          "itemId": 14,
+          "category": "enter",
+          "resourceNumber": 3,
+          "sourceName": "结婚典礼"
+        }
+      ],
+      "sourceVisualObservation": "两只白鸽相对红绢底",
+      "ownArtworkRequest": "两只象牙白鸽相对展翼，衔青玉双叶结，后方朱砂喜绢，双喙双尾完整。"
+    },
+    {
+      "slot": 3,
+      "classIndex": 3,
+      "nativePath": "res/uiRes/icon/enter/enter4.img",
+      "itemId": 15,
+      "category": "enter",
+      "resourceNumber": 4,
+      "sourceName": "海盗进行曲",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "f00c559eaf2740688e2513599c3065ad26592faeeab5049faca45f6b1ac6084e",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter4.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 3
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter4.img",
+          "itemId": 15,
+          "category": "enter",
+          "resourceNumber": 4,
+          "sourceName": "海盗进行曲"
+        }
+      ],
+      "sourceVisualObservation": "棕圆桶鼓与多色碎纸",
+      "ownArtworkRequest": "栗木云纹圆鼓、斜放双鼓槌和5片彩绢碎花，保鼓圆体，去海盗标。"
+    },
+    {
+      "slot": 4,
+      "classIndex": 4,
+      "nativePath": "res/uiRes/icon/enter/enter6.img",
+      "itemId": 17,
+      "category": "enter",
+      "resourceNumber": 6,
+      "sourceName": "拉拉队",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "25f2ea6003dc66a9d7fd054380305392a83f293eaddc756e0e50c58368943775",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter6.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            5,
+            6
+          ],
+          "classIndex": 4
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter6.img",
+          "itemId": 17,
+          "category": "enter",
+          "resourceNumber": 6,
+          "sourceName": "拉拉队"
+        }
+      ],
+      "sourceVisualObservation": "三名黄衣欢呼人物正面",
+      "ownArtworkRequest": "已有道童居中举双手、莲花与月影两侧持彩绢欢呼，锁既有人脸发饰服装，无旧头像。"
+    },
+    {
+      "slot": 5,
+      "classIndex": 5,
+      "nativePath": "res/uiRes/icon/enter/enter7.img",
+      "itemId": 18,
+      "category": "enter",
+      "resourceNumber": 7,
+      "sourceName": "热情彩带",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "258c3e158363239399112b1c9495a79f288e9e44bd40a7d9b115222a712aab80",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter7.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 5
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter7.img",
+          "itemId": 18,
+          "category": "enter",
+          "resourceNumber": 7,
+          "sourceName": "热情彩带"
+        }
+      ],
+      "sourceVisualObservation": "彩色蝴蝶结与双长带",
+      "ownArtworkRequest": "完整五彩绢蝶结、左右弯垂带和4枚彩纸，青玉中心扣，保结孔与长尾。"
+    },
+    {
+      "slot": 6,
+      "classIndex": 6,
+      "nativePath": "res/uiRes/icon/enter/enter8.img",
+      "itemId": 59,
+      "category": "enter",
+      "resourceNumber": 8,
+      "sourceName": "核心玩家",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "3114580ce71179b9f0fd95afb4389004de4b6c6bff2444cb177621e9a830a214",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter8.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 6
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter8.img",
+          "itemId": 59,
+          "category": "enter",
+          "resourceNumber": 8,
+          "sourceName": "核心玩家"
+        }
+      ],
+      "sourceVisualObservation": "蓝底红色内测字",
+      "ownArtworkRequest": "朱砂方形绢试练签，金云框内单枚玉葫芦浮雕，保双竖块牌形，不用原字或蓝框。"
+    },
+    {
+      "slot": 7,
+      "classIndex": 7,
+      "nativePath": "res/uiRes/icon/enter/enter10.img",
+      "itemId": 289,
+      "category": "enter",
+      "resourceNumber": 10,
+      "sourceName": "机枪扫射",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "ea06aaa012b876da0430af15871c140b163e7dbaf610a5df96c9f6f538294ca3",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter10.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 7
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter10.img",
+          "itemId": 289,
+          "category": "enter",
+          "resourceNumber": 10,
+          "sourceName": "机枪扫射"
+        }
+      ],
+      "sourceVisualObservation": "灰色枪管向右喷火",
+      "ownArtworkRequest": "可爱栗木金铜连珠礼炮向右喷3枚小金火花，保长管与右侧爆花，非写实枪。"
+    },
+    {
+      "slot": 8,
+      "classIndex": 8,
+      "nativePath": "res/uiRes/icon/enter/enter11.img",
+      "itemId": 1040,
+      "category": "enter",
+      "resourceNumber": 11,
+      "sourceName": "玫瑰花飘落",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "bbc94d3ca277268f5d5ea51463d9bba0ae28d1dfe3638bf7747c231f73bb09b0",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter11.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 8
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter11.img",
+          "itemId": 1040,
+          "category": "enter",
+          "resourceNumber": 11,
+          "sourceName": "玫瑰花飘落"
+        }
+      ],
+      "sourceVisualObservation": "粉色背景红玫瑰花瓣",
+      "ownArtworkRequest": "5片朱粉玫瑰花瓣自上向下疏落，两片翻卷，玉金细光点，透明无粉幕。"
+    },
+    {
+      "slot": 9,
+      "classIndex": 9,
+      "nativePath": "res/uiRes/icon/enter/enter12.img",
+      "itemId": 1041,
+      "category": "enter",
+      "resourceNumber": 12,
+      "sourceName": "爱心飘落",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "923c496287b70bb08eadb7dc713695de12c84ea25d3e8b86c561fe31d0ffb3b9",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter12.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 9
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter12.img",
+          "itemId": 1041,
+          "category": "enter",
+          "resourceNumber": 12,
+          "sourceName": "爱心飘落"
+        }
+      ],
+      "sourceVisualObservation": "粉色竖列大小爱心",
+      "ownArtworkRequest": "5枚大小桃粉软玉心疏落成竖S，2枚小米金点，透明无底雾。"
+    },
+    {
+      "slot": 10,
+      "classIndex": 10,
+      "nativePath": "res/uiRes/icon/enter/enter14.img",
+      "itemId": 1112,
+      "category": "enter",
+      "resourceNumber": 14,
+      "sourceName": "暴风雨",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "7d04c07fa0ae4480186078351e9144091b8071627508f07ab3ca189eeb21ca88",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter14.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 10
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter14.img",
+          "itemId": 1112,
+          "category": "enter",
+          "resourceNumber": 14,
+          "sourceName": "暴风雨"
+        }
+      ],
+      "sourceVisualObservation": "深蓝云幕横电与雨",
+      "ownArtworkRequest": "两层深青圆云、完整横向分叉冰蓝电光及6条短雨线，透明不画矩形天幕。"
+    },
+    {
+      "slot": 11,
+      "classIndex": 11,
+      "nativePath": "res/uiRes/icon/enter/enter17.img",
+      "itemId": 1162,
+      "category": "enter",
+      "resourceNumber": 17,
+      "sourceName": "球星登场",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "652e4e84b3e5f80b2b03ee8102d28e4fcb5797e1de78988ce7be5c4b25f64aff",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter17.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 11
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter17.img",
+          "itemId": 1162,
+          "category": "enter",
+          "resourceNumber": 17,
+          "sourceName": "球星登场"
+        }
+      ],
+      "sourceVisualObservation": "边缘足球与彩色圆点",
+      "ownArtworkRequest": "左右上沿3只米白青绿云纹小足球和3颗暖金点，保分散悬落关系。"
+    },
+    {
+      "slot": 12,
+      "classIndex": 12,
+      "nativePath": "res/uiRes/icon/enter/enter18.img",
+      "itemId": 1163,
+      "category": "enter",
+      "resourceNumber": 18,
+      "sourceName": "烟火表演",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "992070b13c320a513973481c2f9e15f8270f0a74e25be197f0a5e68ed647ef57",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter18.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 12
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter18.img",
+          "itemId": 1163,
+          "category": "enter",
+          "resourceNumber": 18,
+          "sourceName": "烟火表演"
+        }
+      ],
+      "sourceVisualObservation": "大圆烟花亮点爆开",
+      "ownArtworkRequest": "一朵完整金玉圆烟花，中心留空、外围12短放射与5颗朱粉星，不画火球底板。"
+    },
+    {
+      "slot": 13,
+      "classIndex": 13,
+      "nativePath": "res/uiRes/icon/enter/enter19.img",
+      "itemId": 1164,
+      "category": "enter",
+      "resourceNumber": 19,
+      "sourceName": "射门",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "a4b8a8f811010a04fcaeb8ebc2726eb8a9194ab4b78ba308911abfdbf49c6cc2",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter19.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 13
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter19.img",
+          "itemId": 1164,
+          "category": "enter",
+          "resourceNumber": 19,
+          "sourceName": "射门"
+        }
+      ],
+      "sourceVisualObservation": "黑白足球带向上火尾",
+      "ownArtworkRequest": "一只象牙青玉足球向右下冲，左上三束暖金火尾，保球体和所有细尾。"
+    },
+    {
+      "slot": 14,
+      "classIndex": 14,
+      "nativePath": "res/uiRes/icon/enter/enter20.img",
+      "itemId": 1201,
+      "category": "enter",
+      "resourceNumber": 20,
+      "sourceName": "神偷谍影",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "506625bf0562df410f6cca016c4d9edae981d8c17d70b01d7458b967f7f66e25",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter20.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 14
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter20.img",
+          "itemId": 1201,
+          "category": "enter",
+          "resourceNumber": 20,
+          "sourceName": "神偷谍影"
+        }
+      ],
+      "sourceVisualObservation": "长条暗窗与一排亮灯",
+      "ownArtworkRequest": "深青短潜影屏、顶端6枚铜金小灯和底部两条玉绿暗栏，单件完整器物无黑背景。"
+    },
+    {
+      "slot": 15,
+      "classIndex": 15,
+      "nativePath": "res/uiRes/icon/enter/enter22.img",
+      "itemId": 1274,
+      "category": "enter",
+      "resourceNumber": 22,
+      "sourceName": "女巫登场",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "385963b0c07532439760fe438658f434f1a34296baf2f69c67dc2d6a1a91b041",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter22.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 15
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter22.img",
+          "itemId": 1274,
+          "category": "enter",
+          "resourceNumber": 22,
+          "sourceName": "女巫登场"
+        }
+      ],
+      "sourceVisualObservation": "紫帽黄发侧面女巫",
+      "ownArtworkRequest": "沿用莲花棕发脸与莲饰，穿深梅披绢侧面向左坐完整小竹扫帚，保人和扫帚，不旧巫脸。"
+    },
+    {
+      "slot": 16,
+      "classIndex": 16,
+      "nativePath": "res/uiRes/icon/enter/enter24.img",
+      "itemId": 1275,
+      "category": "enter",
+      "resourceNumber": 24,
+      "sourceName": "晚会马车",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "70e633b9d758a189dc6e475c1b97aca2491e9c7d42b6cbcd8242562e445166d0",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter24.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 16
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter24.img",
+          "itemId": 1275,
+          "category": "enter",
+          "resourceNumber": 24,
+          "sourceName": "晚会马车"
+        }
+      ],
+      "sourceVisualObservation": "红金马车正面双轮",
+      "ownArtworkRequest": "朱砂金云小喜车，中央帘窗、左右完整两大轮和弯轴，青玉花结，不额外马匹。"
+    },
+    {
+      "slot": 17,
+      "classIndex": 17,
+      "nativePath": "res/uiRes/icon/enter/enter25.img",
+      "itemId": 1341,
+      "category": "enter",
+      "resourceNumber": 25,
+      "sourceName": "行星撞击",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "f700a76b1b8c1c77cdf9ab8d3bc71ca40041ef0ca3c096431ca0c11569059682",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter25.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 17
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter25.img",
+          "itemId": 1341,
+          "category": "enter",
+          "resourceNumber": 25,
+          "sourceName": "行星撞击"
+        }
+      ],
+      "sourceVisualObservation": "蓝绿行星斜向撞光",
+      "ownArtworkRequest": "青玉圆行星带细金环，左下完整象牙彗尾向右上冲，保球尾对角关系，透明无宇宙底。"
+    },
+    {
+      "slot": 18,
+      "classIndex": 18,
+      "nativePath": "res/uiRes/icon/enter/enter26.img",
+      "itemId": 1342,
+      "category": "enter",
+      "resourceNumber": 26,
+      "sourceName": "外星人登场",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "cce135bd104001cc4ab42898a7e7033d7caab2fa33018adb8e7bb3012976ade3",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter26.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 18
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter26.img",
+          "itemId": 1342,
+          "category": "enter",
+          "resourceNumber": 26,
+          "sourceName": "外星人登场"
+        }
+      ],
+      "sourceVisualObservation": "蓝小外星人处光束下",
+      "ownArtworkRequest": "圆小玉芽星灵、两枚高耳芽和大黑亮眼，站在米白金边小飞碟光束下，保飞碟与完整小脚。"
+    },
+    {
+      "slot": 19,
+      "classIndex": 19,
+      "nativePath": "res/uiRes/icon/enter/enter27.img",
+      "itemId": 1426,
+      "category": "enter",
+      "resourceNumber": 27,
+      "sourceName": "千军万马",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "8254b721646504c52abec2fe53321d094ccaafc85769d2d48eb319d9889fefd1",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter27.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 19
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter27.img",
+          "itemId": 1426,
+          "category": "enter",
+          "resourceNumber": 27,
+          "sourceName": "千军万马"
+        }
+      ],
+      "sourceVisualObservation": "三匹棕马配竖旗",
+      "ownArtworkRequest": "三匹枣棕Q小马错落向左跑，左右各一朱金云旗，完整马腿、尾与旗杆，不旧军徽。"
+    },
+    {
+      "slot": 20,
+      "classIndex": 20,
+      "nativePath": "res/uiRes/icon/enter/enter28.img",
+      "itemId": 1427,
+      "category": "enter",
+      "resourceNumber": 28,
+      "sourceName": "天降元宝",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "847e785e1087736117275562fdbbfc1cf487e65c0d83786fc98f4f9aebd61f38",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter28.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 20
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter28.img",
+          "itemId": 1427,
+          "category": "enter",
+          "resourceNumber": 28,
+          "sourceName": "天降元宝"
+        }
+      ],
+      "sourceVisualObservation": "金色大元宝特写",
+      "ownArtworkRequest": "一只完整暖金元宝，中央玉叶珠与双翘金端，上方3小金点，透明去大黄底。"
+    },
+    {
+      "slot": 21,
+      "classIndex": 21,
+      "nativePath": "res/uiRes/icon/enter/enter29.img",
+      "itemId": 1490,
+      "category": "enter",
+      "resourceNumber": 29,
+      "sourceName": "辉煌2周年",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "f84184b4049f22f9bed91dbe3719daad50a209288c02eff2745c93ed52e43302",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter29.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 21
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter29.img",
+          "itemId": 1490,
+          "category": "enter",
+          "resourceNumber": 29,
+          "sourceName": "辉煌2周年"
+        }
+      ],
+      "sourceVisualObservation": "双周年竖字与彩花",
+      "ownArtworkRequest": "两盏并列青金周年灯柱，顶端各一金莲，前方2颗玉珠和彩绢，去QQ及原周年字。"
+    },
+    {
+      "slot": 22,
+      "classIndex": 22,
+      "nativePath": "res/uiRes/icon/enter/enter30.img",
+      "itemId": 1567,
+      "category": "enter",
+      "resourceNumber": 30,
+      "sourceName": "满地尽带小猪头",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "99989f5e7d3c2f2d02bc807ce8d90d02e86745567a39c067ab84ac62050eca78",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter30.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 22
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter30.img",
+          "itemId": 1567,
+          "category": "enter",
+          "resourceNumber": 30,
+          "sourceName": "满地尽带小猪头"
+        }
+      ],
+      "sourceVisualObservation": "粉猪正面圆头身",
+      "ownArtworkRequest": "原创桃绒小猪正面短身，两小圆耳、青玉叶围兜与完整双蹄，保大圆鼻，去旧猪脸线。"
+    },
+    {
+      "slot": 23,
+      "classIndex": 23,
+      "nativePath": "res/uiRes/icon/enter/enter33.img",
+      "itemId": 1659,
+      "category": "enter",
+      "resourceNumber": 33,
+      "sourceName": "陨石落下",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "18d0b1f1fef9e8f37d64c6c12a6b9d1c5eedb008e74f38d0463e34e62e9b3b95",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter33.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 23
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter33.img",
+          "itemId": 1659,
+          "category": "enter",
+          "resourceNumber": 33,
+          "sourceName": "陨石落下"
+        }
+      ],
+      "sourceVisualObservation": "一枚金黄陨石斜尾",
+      "ownArtworkRequest": "一枚栗金多面灵石向左下坠，右上完整三股橙金火尾，保单石长尾、透明。"
+    }
+  ],
+  "input": {
+    "prompt": "Use case: stylized-concept. 为原创游戏《灵葫大作战》绘制道家Q版高清手绘入场/幻影库存静图母图，精确6列×4行，恰好24件完整独立图标，横向逐行，没有空格占位。每格是一个原生库存图标的完整组合，并非世界动画帧。附件1邮件/2组队锁精致圆润手绘、玉绿象牙白暖金、朱砂桃粉点缀、绢料/金玉/木器细腻材质；附件3是Q版人物服装画法和短身比例参考，不能用附件3人物替换本项目已有角色。附件4本页原件仅核类型、朝向、数量、完整组件关系；绝不抄旧IP人物、旧徽标、旧文字、蓝框、投影或像素线。所有主体重新原创，逐格保持其独立用途和不同形状，不用通用葫芦/太极牌填满。原图有幕布/天幕/方底时仅保具体灯束、物件和局部绢云，不把整个格子画成有色矩形。所有格真正RGBA透明，主体外Alpha0；不画纸/白/灰/彩雾/棋盘底，不画编号、标签、字母、商标、水印或网格。每件居中适度缩小、完整落本格，四边至少24px真透明、件间尽量48px；长尾、翅、灯穗、绢带、弓枪、衣袖、轮子、分离粒子都不得截断或跨格。附件5是本项目既有身份板：左上道童=棕刺发金带玉绿白衣葫芦；右上月影=银短发紫眼深蓝围巾；左下莲花=棕髻长发莲饰粉白衣莲灯药瓶；右下山岳=棕髻玉带木珠金玉甲环杖圆盾。条目指定的角色严格沿用其脸、发型、发饰、衣料和服装主色，只改变本条要求的姿态或手持用途。同类幻影中的道童必须每格同一身份，侧面统一朝左，身后效果在右。身份板只锁我们自己的静态示范身份，不代表原头像的roleID或世界挂点已查明。\n\n第1格(行1列1，enter资源1)：玉绿暖金三道灯束照一座完整云台，保上宽下窄光路与中央空位，无底板框。\n第2格(行1列2，enter资源2)：朱砂双星灯架、玉金竖灯珠与短红绢台阶，完整星尖灯列，无旧字。\n第3格(行1列3，enter资源3)：两只象牙白鸽相对展翼，衔青玉双叶结，后方朱砂喜绢，双喙双尾完整。\n第4格(行1列4，enter资源4)：栗木云纹圆鼓、斜放双鼓槌和5片彩绢碎花，保鼓圆体，去海盗标。\n第5格(行1列5，enter资源6)：已有道童居中举双手、莲花与月影两侧持彩绢欢呼，锁既有人脸发饰服装，无旧头像。\n第6格(行1列6，enter资源7)：完整五彩绢蝶结、左右弯垂带和4枚彩纸，青玉中心扣，保结孔与长尾。\n第7格(行2列1，enter资源8)：朱砂方形绢试练签，金云框内单枚玉葫芦浮雕，保双竖块牌形，不用原字或蓝框。\n第8格(行2列2，enter资源10)：可爱栗木金铜连珠礼炮向右喷3枚小金火花，保长管与右侧爆花，非写实枪。\n第9格(行2列3，enter资源11)：5片朱粉玫瑰花瓣自上向下疏落，两片翻卷，玉金细光点，透明无粉幕。\n第10格(行2列4，enter资源12)：5枚大小桃粉软玉心疏落成竖S，2枚小米金点，透明无底雾。\n第11格(行2列5，enter资源14)：两层深青圆云、完整横向分叉冰蓝电光及6条短雨线，透明不画矩形天幕。\n第12格(行2列6，enter资源17)：左右上沿3只米白青绿云纹小足球和3颗暖金点，保分散悬落关系。\n第13格(行3列1，enter资源18)：一朵完整金玉圆烟花，中心留空、外围12短放射与5颗朱粉星，不画火球底板。\n第14格(行3列2，enter资源19)：一只象牙青玉足球向右下冲，左上三束暖金火尾，保球体和所有细尾。\n第15格(行3列3，enter资源20)：深青短潜影屏、顶端6枚铜金小灯和底部两条玉绿暗栏，单件完整器物无黑背景。\n第16格(行3列4，enter资源22)：沿用莲花棕发脸与莲饰，穿深梅披绢侧面向左坐完整小竹扫帚，保人和扫帚，不旧巫脸。\n第17格(行3列5，enter资源24)：朱砂金云小喜车，中央帘窗、左右完整两大轮和弯轴，青玉花结，不额外马匹。\n第18格(行3列6，enter资源25)：青玉圆行星带细金环，左下完整象牙彗尾向右上冲，保球尾对角关系，透明无宇宙底。\n第19格(行4列1，enter资源26)：圆小玉芽星灵、两枚高耳芽和大黑亮眼，站在米白金边小飞碟光束下，保飞碟与完整小脚。\n第20格(行4列2，enter资源27)：三匹枣棕Q小马错落向左跑，左右各一朱金云旗，完整马腿、尾与旗杆，不旧军徽。\n第21格(行4列3，enter资源28)：一只完整暖金元宝，中央玉叶珠与双翘金端，上方3小金点，透明去大黄底。\n第22格(行4列4，enter资源29)：两盏并列青金周年灯柱，顶端各一金莲，前方2颗玉珠和彩绢，去QQ及原周年字。\n第23格(行4列5，enter资源30)：原创桃绒小猪正面短身，两小圆耳、青玉叶围兜与完整双蹄，保大圆鼻，去旧猪脸线。\n第24格(行4列6，enter资源33)：一枚栗金多面灵石向左下坠，右上完整三股橙金火尾，保单石长尾、透明。\n",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\references\\image\\current-20261127\\01-mail-event.png",
+      "E:\\work\\qqtang-daoist-remake\\references\\image\\current-20261127\\team-ui-v2.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cladorn-extra-v1\\references\\character-calligrapher-style.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\entrance-trail-extra-v1\\job-source-contacts\\enter-01.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\entrance-trail-extra-v1\\references\\own-identity-board.png"
+    ],
+    "transparent_background": true
+  },
+  "transparentBackground": true,
+  "minimumTransparentMarginPx": 24,
+  "visibleAlphaGateThreshold": 8,
+  "worldAnimationIncluded": false,
+  "sourceOnly": true,
+  "modelInvokedByThisScript": false,
+  "outerCanvasExceptionsAllowed": false
+}

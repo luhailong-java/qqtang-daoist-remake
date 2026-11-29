@@ -1,0 +1,2350 @@
+{
+  "schemaVersion": 1,
+  "method": "Direct fixed-ZIP index/native frame decode plus actual109INI fields; no original code execution, no assumptions about missing aliases",
+  "sourceEvidence109Ini": {
+    "file": "assets/native-client-characters/player-pilot-v1/source-evidence.json",
+    "sha256": "ebaa6f19676960a1ca9b9c5924bc37faa598d4abd72b2fe2d0603adf6c8d88bf"
+  },
+  "projectMapping": {
+    "file": "assets/characters/motion-generated/roster-skin-mapping-20261028.json",
+    "sha256": "a2b7d28f77e677fa6207228585f35cc2f5b08f7b80ea72de290c1e308e62a53c"
+  },
+  "candidates": [
+    {
+      "sourceRoleId": 15,
+      "sourceGroup": "purple_diamond",
+      "identity": {
+        "identityId": "paper-kite-wanderer",
+        "displayName": "纸鸢",
+        "master": "assets/characters/motion-generated/roster-expansion/paper-kite-wanderer/master.png",
+        "sourceRecord": "assets/characters/motion-generated/roster-expansion/paper-kite-wanderer/master.png.generation.json",
+        "recordedSourceSha256": "c948ea39a2d3aff75157046e298b963a318bbfddc47366aa0742b86d1edb84ff",
+        "isNewGeneration": true,
+        "status": "new_original_master_visually_checked_pending_alpha_client",
+        "visualObservation": "新作实看：青黑低双辫、暖榛眼、宽圆竹笠、青米短袍，右线拐左折纸鸢；脸形仍偏幼圆，宽帽剪影明显，无飞行技能",
+        "visualCheck": {
+          "performed": true,
+          "date": "2026-10-28",
+          "method": "Visually inspected builtin image_gen result; native1254x1254; no alpha/pixel/client QA"
+        },
+        "runtimeEnabled": false,
+        "clientApproved": false
+      },
+      "actualIni": {
+        "roleId": 15,
+        "archiveMember": "QQTang-Local/runtime/client-patched/object/player/player15.ini",
+        "sha256": "6d9478a68a04751d15b7fe71111708618be5e76e243f3449c960f41a92b3ae9c",
+        "encoding": "utf-8-sig",
+        "sections": {
+          "walk": {
+            "hair": "11501",
+            "face": "11501",
+            "cloth": "11501",
+            "leg": "11501",
+            "head": "1",
+            "body": "1",
+            "foot": "2",
+            "mouth": "11501"
+          },
+          "stand": {
+            "hair": "11501",
+            "face": "11501",
+            "cloth": "11501",
+            "leg": "11501",
+            "head": "1",
+            "body": "1",
+            "foot": "2",
+            "mouth": "11501"
+          },
+          "trigger": {
+            "cloth": "11501"
+          },
+          "die": {
+            "cloth": "11501"
+          },
+          "win": {
+            "cloth": "11501"
+          },
+          "cry": {
+            "cloth": "11501"
+          },
+          "lose": {
+            "cloth": "11501"
+          },
+          "wait": {
+            "cloth": "11501"
+          }
+        }
+      },
+      "master": {
+        "file": "assets/characters/motion-generated/roster-expansion/paper-kite-wanderer/master.png",
+        "sha256": "c948ea39a2d3aff75157046e298b963a318bbfddc47366aa0742b86d1edb84ff"
+      },
+      "allDeclaredBindings": 22,
+      "exactNamedBindingsFound": 22,
+      "missingExactNamedBindings": [],
+      "uniqueNativeFiles": 38,
+      "declaredPositions": 437,
+      "nonemptyPositions": 437,
+      "independentLayerRgbaClasses": 286,
+      "standWalkWholeActorPhaseSignatures": [
+        {
+          "action": "stand",
+          "positions": 4,
+          "distinctCompleteLayerSignatures": 4,
+          "sourceDefinition": "Exact full set of INI-declared layers including own mouth/cap, with per-frame size/offset/completeRGBA; not leg-only or total layer-raster count"
+        },
+        {
+          "action": "walk",
+          "positions": 24,
+          "distinctCompleteLayerSignatures": 22,
+          "sourceDefinition": "Exact full set of INI-declared layers including own mouth/cap, with per-frame size/offset/completeRGBA; not leg-only or total layer-raster count"
+        }
+      ],
+      "sharedResources": [
+        {
+          "nativePath": "object/body/body1_stand.img",
+          "sourceSha256": "166679892262168ddf622e6f9a53b20bbe04e91fe655f5c7de53625f8e73bc18",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        {
+          "nativePath": "object/body/body1_walk.img",
+          "sourceSha256": "dc08bafa610678c36d9f6302d25491d8cb9b43140a6ae8a8034d72d637a2b8e9",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        {
+          "nativePath": "object/foot/foot2_stand.img",
+          "sourceSha256": "1984bd7f75731d281700b4e0e1fb60bcda8881734402ba8565c42879a8040037",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            3,
+            4,
+            5,
+            7,
+            14,
+            15,
+            16,
+            18,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            3,
+            4,
+            5,
+            7,
+            14,
+            15,
+            16,
+            18,
+            22
+          ]
+        },
+        {
+          "nativePath": "object/foot/foot2_walk.img",
+          "sourceSha256": "40489344fe9096c74744aea767a0003098ce3f6f1355be0dab399c8ecae8a8db",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            3,
+            4,
+            5,
+            7,
+            14,
+            15,
+            16,
+            18,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            3,
+            4,
+            5,
+            7,
+            14,
+            15,
+            16,
+            18,
+            22
+          ]
+        },
+        {
+          "nativePath": "object/head/head1_stand.img",
+          "sourceSha256": "fc33bd16ecf1ab825a1aa42b78fb8977f0e2569ead8c85cc938890a6a6808cf9",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        {
+          "nativePath": "object/head/head1_walk.img",
+          "sourceSha256": "f01a06f5b2f22c9124b690461ccdb8c0c61157473b40eb8ccb258c01c68971c8",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "nativePath": "object/body/body1_stand.img",
+          "sourceSha256": "166679892262168ddf622e6f9a53b20bbe04e91fe655f5c7de53625f8e73bc18",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        {
+          "nativePath": "object/body/body1_walk.img",
+          "sourceSha256": "dc08bafa610678c36d9f6302d25491d8cb9b43140a6ae8a8034d72d637a2b8e9",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11501_cry.img",
+          "sourceSha256": "9ec5c22b340ab9439356ee14393253589950f031b8f34a387d19a7d929ccac50",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            15
+          ],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11501_cry_m.img",
+          "sourceSha256": "cb2d843ffb5ea358dfa40ed8b42155aa0f6fb53043f31394b6343cfbdfbb5ff6",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11501_die.img",
+          "sourceSha256": "9ec5c22b340ab9439356ee14393253589950f031b8f34a387d19a7d929ccac50",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            15
+          ],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11501_die_m.img",
+          "sourceSha256": "cb2d843ffb5ea358dfa40ed8b42155aa0f6fb53043f31394b6343cfbdfbb5ff6",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11501_faint.img",
+          "sourceSha256": "fdf5f0be809de5a21b03cd14d8d274b3b677779766d3e0d7f1664db6802f7863",
+          "declared": 2,
+          "nonempty": 2,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11501_faint_m.img",
+          "sourceSha256": "a0e9cd7a90d3dc33d2c882aa38e1addea45df3b5b927e3e3487335b4005466be",
+          "declared": 2,
+          "nonempty": 2,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11501_lose.img",
+          "sourceSha256": "9ec5c22b340ab9439356ee14393253589950f031b8f34a387d19a7d929ccac50",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            15
+          ],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11501_lose_m.img",
+          "sourceSha256": "cb2d843ffb5ea358dfa40ed8b42155aa0f6fb53043f31394b6343cfbdfbb5ff6",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11501_sit.img",
+          "sourceSha256": "aafc7c6a56823aa836763cc0dabd7f75e0a7215eab5b6b6852b694641edde08c",
+          "declared": 1,
+          "nonempty": 1,
+          "directions": 1,
+          "canvas": [
+            44,
+            71
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11501_slow.img",
+          "sourceSha256": "1c65d9694e6af812c7002e43293cce3fa0d5da71477126883f939e9e0c194466",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11501_stand.img",
+          "sourceSha256": "35ef4eb1a4d32d637a040241751be638d795618535a1daedc2e4ec7d9b9078b6",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            15
+          ],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11501_stand_m.img",
+          "sourceSha256": "070a502395ccf87c60b27f85e43198e0b69ece95c687825cc799e8fdb8952713",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11501_trigger.img",
+          "sourceSha256": "ba6b93db37da08f607fe6ca39425341b0d7116bc044d6df41ac90354efacfc57",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            15
+          ],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11501_trigger_m.img",
+          "sourceSha256": "be7d35eb48838ec5253eab7f176649929b2cc310f4665396e78cc7aae031f376",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11501_wait.img",
+          "sourceSha256": "c0cd31c8a13775f1fb5e3d3fc16f8a881e882348d42410dd0eed92b6a32da411",
+          "declared": 18,
+          "nonempty": 18,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            15
+          ],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11501_wait_m.img",
+          "sourceSha256": "ac4dfccdfc1da063f29fe0f13e95f165eaa399243431c23b0d9a97744a58baf4",
+          "declared": 18,
+          "nonempty": 18,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11501_walk.img",
+          "sourceSha256": "3b643a69f24c6b1f058ac4f0cf79603160ef3ad1813d0d24767a0cb2a34124aa",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            15
+          ],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11501_walk_m.img",
+          "sourceSha256": "4421383cead05b33040adf8fa1fbaef61329ff9d5a8dfff2b33f9dce5801cbe6",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11501_win.img",
+          "sourceSha256": "c2188e296f4a4e95b852ff7635272da654903ce4befbe91249ee3f5429a9797e",
+          "declared": 6,
+          "nonempty": 6,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            15
+          ],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11501_win_m.img",
+          "sourceSha256": "a6405007cbd00b89a15d97963ee4bc8e8e529bdbcf384cab4ca4bcab0a2d93e9",
+          "declared": 6,
+          "nonempty": 6,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/face/face11501_stand.img",
+          "sourceSha256": "6ad1c730e8be3a98f289531a885f2a34f0168bf08aef433de971863aee9c6b04",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            15
+          ],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/face/face11501_walk.img",
+          "sourceSha256": "38be5729daf23b7204ba249592244c3f817960a200b4975a3d61b7c177e9f055",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            15
+          ],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/foot/foot2_stand.img",
+          "sourceSha256": "1984bd7f75731d281700b4e0e1fb60bcda8881734402ba8565c42879a8040037",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            3,
+            4,
+            5,
+            7,
+            14,
+            15,
+            16,
+            18,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            3,
+            4,
+            5,
+            7,
+            14,
+            15,
+            16,
+            18,
+            22
+          ]
+        },
+        {
+          "nativePath": "object/foot/foot2_walk.img",
+          "sourceSha256": "40489344fe9096c74744aea767a0003098ce3f6f1355be0dab399c8ecae8a8db",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            3,
+            4,
+            5,
+            7,
+            14,
+            15,
+            16,
+            18,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            3,
+            4,
+            5,
+            7,
+            14,
+            15,
+            16,
+            18,
+            22
+          ]
+        },
+        {
+          "nativePath": "object/hair/hair11501_stand.img",
+          "sourceSha256": "b4e319c645126aeff3ecdbad20e55a4276d88cee7546e95e2b93b91e2f394841",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            15
+          ],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/hair/hair11501_stand_m.img",
+          "sourceSha256": "1e54c6cc77125f78abb0aad55fbbc10d6657337b146e215689ec7f6556d69e52",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/hair/hair11501_walk.img",
+          "sourceSha256": "76567227f3f2e58983d9a7c3251ef7f57af456c7f2818c39f3efba161a0e5557",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            15
+          ],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/hair/hair11501_walk_m.img",
+          "sourceSha256": "4ca9b186eff898061574fd5ddb1f8cae8a5037d29e4172138b259c6ddae708b4",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/head/head1_stand.img",
+          "sourceSha256": "fc33bd16ecf1ab825a1aa42b78fb8977f0e2569ead8c85cc938890a6a6808cf9",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        {
+          "nativePath": "object/head/head1_walk.img",
+          "sourceSha256": "f01a06f5b2f22c9124b690461ccdb8c0c61157473b40eb8ccb258c01c68971c8",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        {
+          "nativePath": "object/leg/leg11501_stand.img",
+          "sourceSha256": "bde7dcb355b45a288fb1c085b183655fe13eed0d7ee427bcf4ee0f031484822f",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            15
+          ],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/leg/leg11501_stand_m.img",
+          "sourceSha256": "7f1983ee7e8c8261d270359bb9db9822a51f5984ae28d2c72bb2308939bc0113",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/leg/leg11501_walk.img",
+          "sourceSha256": "d947e691c7b3b3589ea937de29fb97bdebf92a9630b551020cdb3e283b409e89",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            15
+          ],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/leg/leg11501_walk_m.img",
+          "sourceSha256": "53ee926828277de0bfe7fae53947ac164e7a96ef4e0cd48ab1feff871759e10b",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/mouth/mouth11501_stand.img",
+          "sourceSha256": "87275af92d763156b071678caddacd2d3259f215acb05dc90d246cc88ed2a03f",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            15
+          ],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        },
+        {
+          "nativePath": "object/mouth/mouth11501_walk.img",
+          "sourceSha256": "8a30d35f586a7e48f3c51ed9b9176caa8e526ec58cec55c3e282dee9c74c639c",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            15
+          ],
+          "possibleSameStemConsumers": [
+            15
+          ]
+        }
+      ],
+      "nativeRootVerified": false,
+      "timingVerified": false,
+      "mSemanticsVerified": false
+    },
+    {
+      "sourceRoleId": 16,
+      "sourceGroup": "purple_diamond",
+      "identity": {
+        "identityId": "cinnabar-seal-keeper",
+        "displayName": "赤砂",
+        "master": "assets/characters/motion-generated/roster-expansion/cinnabar-seal-keeper/master.png",
+        "sourceRecord": "assets/characters/motion-generated/roster-expansion/cinnabar-seal-keeper/master.png.generation.json",
+        "recordedSourceSha256": "9fe13dad822fb70bbdb891e327b1f7df7e5d09ed09bef59bacbf1d2f70338fba",
+        "isNewGeneration": true,
+        "status": "new_original_master_visually_checked_pending_alpha_client",
+        "visualObservation": "新作实看：成年感细长铜眼/雀斑、赤褐短卷发/玉发带、赤砂围腰/米白玉绿衣，右方印左云印样纸；顶发余量待alpha核验",
+        "visualCheck": {
+          "performed": true,
+          "date": "2026-10-28",
+          "method": "Visually inspected builtin image_gen result; native1254x1254; no alpha/pixel/client QA"
+        },
+        "runtimeEnabled": false,
+        "clientApproved": false
+      },
+      "actualIni": {
+        "roleId": 16,
+        "archiveMember": "QQTang-Local/runtime/client-patched/object/player/player16.ini",
+        "sha256": "8a848299afe79639edbaff5ff7d46db57af4a3b93fbe4f20c47df7cb175a1e2a",
+        "encoding": "utf-8-sig",
+        "sections": {
+          "walk": {
+            "hair": "11601",
+            "face": "11601",
+            "cloth": "11601",
+            "leg": "11601",
+            "cap": "11601",
+            "head": "1",
+            "body": "1",
+            "foot": "2"
+          },
+          "stand": {
+            "hair": "11601",
+            "face": "11601",
+            "cloth": "11601",
+            "leg": "11601",
+            "cap": "11601",
+            "head": "1",
+            "body": "1",
+            "foot": "2"
+          },
+          "trigger": {
+            "cloth": "11601"
+          },
+          "die": {
+            "cloth": "11601"
+          },
+          "win": {
+            "cloth": "11601"
+          },
+          "cry": {
+            "cloth": "11601"
+          },
+          "lose": {
+            "cloth": "11601"
+          },
+          "wait": {
+            "cloth": "11601"
+          }
+        }
+      },
+      "master": {
+        "file": "assets/characters/motion-generated/roster-expansion/cinnabar-seal-keeper/master.png",
+        "sha256": "9fe13dad822fb70bbdb891e327b1f7df7e5d09ed09bef59bacbf1d2f70338fba"
+      },
+      "allDeclaredBindings": 22,
+      "exactNamedBindingsFound": 22,
+      "missingExactNamedBindings": [],
+      "uniqueNativeFiles": 38,
+      "declaredPositions": 411,
+      "nonemptyPositions": 411,
+      "independentLayerRgbaClasses": 283,
+      "standWalkWholeActorPhaseSignatures": [
+        {
+          "action": "stand",
+          "positions": 4,
+          "distinctCompleteLayerSignatures": 4,
+          "sourceDefinition": "Exact full set of INI-declared layers including own mouth/cap, with per-frame size/offset/completeRGBA; not leg-only or total layer-raster count"
+        },
+        {
+          "action": "walk",
+          "positions": 24,
+          "distinctCompleteLayerSignatures": 24,
+          "sourceDefinition": "Exact full set of INI-declared layers including own mouth/cap, with per-frame size/offset/completeRGBA; not leg-only or total layer-raster count"
+        }
+      ],
+      "sharedResources": [
+        {
+          "nativePath": "object/body/body1_stand.img",
+          "sourceSha256": "166679892262168ddf622e6f9a53b20bbe04e91fe655f5c7de53625f8e73bc18",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        {
+          "nativePath": "object/body/body1_walk.img",
+          "sourceSha256": "dc08bafa610678c36d9f6302d25491d8cb9b43140a6ae8a8034d72d637a2b8e9",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        {
+          "nativePath": "object/foot/foot2_stand.img",
+          "sourceSha256": "1984bd7f75731d281700b4e0e1fb60bcda8881734402ba8565c42879a8040037",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            3,
+            4,
+            5,
+            7,
+            14,
+            15,
+            16,
+            18,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            3,
+            4,
+            5,
+            7,
+            14,
+            15,
+            16,
+            18,
+            22
+          ]
+        },
+        {
+          "nativePath": "object/foot/foot2_walk.img",
+          "sourceSha256": "40489344fe9096c74744aea767a0003098ce3f6f1355be0dab399c8ecae8a8db",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            3,
+            4,
+            5,
+            7,
+            14,
+            15,
+            16,
+            18,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            3,
+            4,
+            5,
+            7,
+            14,
+            15,
+            16,
+            18,
+            22
+          ]
+        },
+        {
+          "nativePath": "object/head/head1_stand.img",
+          "sourceSha256": "fc33bd16ecf1ab825a1aa42b78fb8977f0e2569ead8c85cc938890a6a6808cf9",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        {
+          "nativePath": "object/head/head1_walk.img",
+          "sourceSha256": "f01a06f5b2f22c9124b690461ccdb8c0c61157473b40eb8ccb258c01c68971c8",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        }
+      ],
+      "resources": [
+        {
+          "nativePath": "object/body/body1_stand.img",
+          "sourceSha256": "166679892262168ddf622e6f9a53b20bbe04e91fe655f5c7de53625f8e73bc18",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        {
+          "nativePath": "object/body/body1_walk.img",
+          "sourceSha256": "dc08bafa610678c36d9f6302d25491d8cb9b43140a6ae8a8034d72d637a2b8e9",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        {
+          "nativePath": "object/cap/cap11601_stand.img",
+          "sourceSha256": "b6a3b57af762dd3bb20769ca3fa5fbc2c286c1dfecfe2ecac4902d37ee0e0ec0",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            16
+          ],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cap/cap11601_stand_m.img",
+          "sourceSha256": "5d677c86d0e4e90d4b3c867cdf759be72cbbb36c35e7afe3ff51ce3ee2da8687",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cap/cap11601_walk.img",
+          "sourceSha256": "c58a6b5e1563ca276ca68aba432a3d6cde4227a569ce108638a4c14cde23f3f5",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            16
+          ],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cap/cap11601_walk_m.img",
+          "sourceSha256": "c4d440967bafeebe9fcf4267fa85ce6974afe578f18dc4547eda2c30c3574c7d",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11601_cry.img",
+          "sourceSha256": "eab65ab817cd7654997c7c91045d6a0b934a3b11761b0ea7927ba6b4e20bc1b9",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            16
+          ],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11601_cry_m.img",
+          "sourceSha256": "1e3a6d63dc106c89aab2b768c5b640a9ba7a3dde9d2b7f492edb1d82d8bdbfa5",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11601_die.img",
+          "sourceSha256": "eab65ab817cd7654997c7c91045d6a0b934a3b11761b0ea7927ba6b4e20bc1b9",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            16
+          ],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11601_die_m.img",
+          "sourceSha256": "1e3a6d63dc106c89aab2b768c5b640a9ba7a3dde9d2b7f492edb1d82d8bdbfa5",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11601_faint.img",
+          "sourceSha256": "69cce51c3859512869948e5a60d3d90f96c2c51db526971a4945e416fea0ee0f",
+          "declared": 2,
+          "nonempty": 2,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11601_faint_m.img",
+          "sourceSha256": "f79df5e0e8785f7d30f9003981d71b171fb512ade9f1a418eb42affd8900bf63",
+          "declared": 2,
+          "nonempty": 2,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11601_lose.img",
+          "sourceSha256": "eab65ab817cd7654997c7c91045d6a0b934a3b11761b0ea7927ba6b4e20bc1b9",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            16
+          ],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11601_lose_m.img",
+          "sourceSha256": "1e3a6d63dc106c89aab2b768c5b640a9ba7a3dde9d2b7f492edb1d82d8bdbfa5",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11601_sit.img",
+          "sourceSha256": "234c5a1b038b87f204ebc4cb73f755c97f46be9d2ef9417d3de2694de6962b2d",
+          "declared": 1,
+          "nonempty": 1,
+          "directions": 1,
+          "canvas": [
+            54,
+            74
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11601_slow.img",
+          "sourceSha256": "eaaffca94e6708f8491130b36a5e2cff1c15d49e1007792433797460403ee4b0",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11601_stand.img",
+          "sourceSha256": "b598baaa76e2a68c891052ca1f74133d15f706b25799b9b3bcbe28b17ba40b27",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            16
+          ],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11601_stand_m.img",
+          "sourceSha256": "222ae10412aebf4f64a3ff1d68f079f08485b95d82909a8852d7e4d193e96e19",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11601_trigger.img",
+          "sourceSha256": "b08c1e924dded9f54c9027d1a3c1a7ec5b9b4d3e98e86a74849be7bac32de43c",
+          "declared": 23,
+          "nonempty": 23,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            16
+          ],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11601_trigger_m.img",
+          "sourceSha256": "e51b1ead77f739b873e436b363616a5d18209370c3169135e09233f5e013111d",
+          "declared": 23,
+          "nonempty": 23,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11601_wait.img",
+          "sourceSha256": "6661307677cb0738539bb16399676d3c001d8b368db522c16a9b5ffaa8fabd67",
+          "declared": 8,
+          "nonempty": 8,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            16
+          ],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11601_wait_m.img",
+          "sourceSha256": "eeace86b5961026852d4a834085fc82347b559d663893043a48b8c28fd7fb5c0",
+          "declared": 8,
+          "nonempty": 8,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11601_walk.img",
+          "sourceSha256": "b1274446036816e0db3d500c745d2fa00b58cfe2f5b9ac9aa2cd00758045a2ef",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            16
+          ],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11601_walk_m.img",
+          "sourceSha256": "eb89f930a4a28b8311ed218508904902e9bf5b7b3353c83f4077715f31023e11",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11601_win.img",
+          "sourceSha256": "f5d6c02e8578cc4676735b4078f0179fe0beb7742aad1b767dfc4e90eda25456",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            16
+          ],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/cloth/cloth11601_win_m.img",
+          "sourceSha256": "7a77ef0c1ffb990a223b027918a393a75745a466600dd6fb039d1d2d8949643a",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 1,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/face/face11601_stand.img",
+          "sourceSha256": "cda445ceb7f23134476d192d988500f78724048c84a3c4fd0a9bff692ef3b3fe",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            16
+          ],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/face/face11601_walk.img",
+          "sourceSha256": "58abebd67e2aff53c5c9d117bd7bdfd02ed3db8246f17cddabdaca6b4cd16a98",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            16
+          ],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/foot/foot2_stand.img",
+          "sourceSha256": "1984bd7f75731d281700b4e0e1fb60bcda8881734402ba8565c42879a8040037",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            3,
+            4,
+            5,
+            7,
+            14,
+            15,
+            16,
+            18,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            3,
+            4,
+            5,
+            7,
+            14,
+            15,
+            16,
+            18,
+            22
+          ]
+        },
+        {
+          "nativePath": "object/foot/foot2_walk.img",
+          "sourceSha256": "40489344fe9096c74744aea767a0003098ce3f6f1355be0dab399c8ecae8a8db",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            3,
+            4,
+            5,
+            7,
+            14,
+            15,
+            16,
+            18,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            3,
+            4,
+            5,
+            7,
+            14,
+            15,
+            16,
+            18,
+            22
+          ]
+        },
+        {
+          "nativePath": "object/hair/hair11601_stand.img",
+          "sourceSha256": "c052124899e13258d64ea8d38a2dc43e9d41eb58f84a0df76b375c7a849d2c61",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            16
+          ],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/hair/hair11601_stand_m.img",
+          "sourceSha256": "4cefaed104e28106920dd2112da2416685344846e9097447ba8b811e62bd71fc",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/hair/hair11601_walk.img",
+          "sourceSha256": "2b890f791545ef203d0a91ae67e80d589ce2906e3084092f7b2f33c1e0667d11",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            16
+          ],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/hair/hair11601_walk_m.img",
+          "sourceSha256": "76dc62a961c6f9264965a18fe0ed976edb87d6239e5e9479acb932a2d36835ef",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/head/head1_stand.img",
+          "sourceSha256": "fc33bd16ecf1ab825a1aa42b78fb8977f0e2569ead8c85cc938890a6a6808cf9",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        {
+          "nativePath": "object/head/head1_walk.img",
+          "sourceSha256": "f01a06f5b2f22c9124b690461ccdb8c0c61157473b40eb8ccb258c01c68971c8",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "possibleSameStemConsumers": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            12,
+            13,
+            14,
+            15,
+            16,
+            18,
+            19,
+            20,
+            21,
+            22
+          ]
+        },
+        {
+          "nativePath": "object/leg/leg11601_stand.img",
+          "sourceSha256": "957619ccf9ef80d1aa7673a94cc91ec59c083e4c3ad8dc3105deb2c66dbfc2b6",
+          "declared": 4,
+          "nonempty": 4,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            16
+          ],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        },
+        {
+          "nativePath": "object/leg/leg11601_walk.img",
+          "sourceSha256": "1f8b08317cacf83473693c8ae5793c06f5c3b0b706627600f6769430f80d0324",
+          "declared": 24,
+          "nonempty": 24,
+          "directions": 4,
+          "canvas": [
+            100,
+            100
+          ],
+          "exactIniConsumerRoleIds": [
+            16
+          ],
+          "possibleSameStemConsumers": [
+            16
+          ]
+        }
+      ],
+      "nativeRootVerified": false,
+      "timingVerified": false,
+      "mSemanticsVerified": false
+    }
+  ],
+  "generationPerformed": false,
+  "providedClientMutated": false
+}

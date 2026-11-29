@@ -54,7 +54,7 @@ def verify(client, manifest_paths, verified_on=None):
             for frame in metadata['frames']:
                 if frame['empty']:
                     continue
-                image = installer.codec.decode_native_frame(expected,frame)
+                image = installer.decode_replacement_frame(expected,frame)
                 preview = previews[frame['index']]
                 preview_path = ROOT/preview['file']
                 if record(preview_path) != {'file':preview['file'],'sha256':preview['sha256']}:

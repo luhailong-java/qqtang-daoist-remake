@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-11-29T15:29:00.835368+00:00",
+  "movieManifest": {
+    "file": "assets/native-client-ui/loading-movie-v1/movie-manifest.json",
+    "sha256": "ac5853082e5fb2c3cde14f83bf95f530a7afc7aa0421a480e84dbe5b40e1e2c3"
+  },
+  "exitCode": 0,
+  "checks": [
+    {
+      "command": [
+        "C:\\Users\\luyua\\.codex\\runtimes\\agent-sprite-forge\\Scripts\\python.exe",
+        "-B",
+        "scripts/inspect-loading-swf.py",
+        "--check"
+      ],
+      "exitCode": 0,
+      "stdout": "{\"rectTwips\": [0, 8000, 0, 7000], \"fpsRaw8_8\": 1536, \"fps\": 6.0, \"frameCount\": 15, \"shapeCount\": 20, \"shapeFillTypeCounts\": {\"18\": 34, \"0\": 654, \"16\": 20}, \"displayObjectNamesPresent\": false, \"diagnosticUnclosedContourCounts\": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "C:\\Users\\luyua\\.codex\\runtimes\\agent-sprite-forge\\Scripts\\python.exe",
+        "-B",
+        "scripts/build-loading-movie.py",
+        "--check"
+      ],
+      "exitCode": 0,
+      "stdout": "{\"manifest\": {\"file\": \"assets/native-client-ui/loading-movie-v1/movie-manifest.json\", \"sha256\": \"ac5853082e5fb2c3cde14f83bf95f530a7afc7aa0421a480e84dbe5b40e1e2c3\"}, \"ownSwf\": {\"file\": \"assets/native-client-ui/loading-movie-v1/patch/Loading.swf\", \"sha256\": \"6834a387754187bb35b2f0e8e1f651a04c6b2ab215fa7a8cbf856374ed2ed1f6\"}, \"compressedBytes\": 487031, \"rect\": [0, 8000, 0, 7000], \"fps\": 6.0, \"frames\": 15, \"newModelGenerations\": 0, \"runtimeVerified\": false}\n",
+      "stderr": ""
+    }
+  ],
+  "beforeAndAfterBytesSizesAndMtimesEqual": true,
+  "filesChanged": [],
+  "filesCreated": [],
+  "filesDeleted": [],
+  "comparedFileCount": 47,
+  "durationSeconds": 67.313,
+  "scope": "Entire own loading directory, exact3 scripts and dated docs; receipt written after snapshots",
+  "originalProgramsExecuted": false,
+  "guiOrBrowserUsed": false,
+  "nativeRuntimeVerified": false
+}

@@ -15,6 +15,9 @@ ROOT = Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('native_ui_format', ROOT/'scripts/native-ui-format.py')
 codec = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(codec)
+ico_spec = importlib.util.spec_from_file_location('native_exact_single64_ico', ROOT/'scripts/native-ico-format.py')
+ico = importlib.util.module_from_spec(ico_spec)
+ico_spec.loader.exec_module(ico)
 BACKUP = ROOT/'.artifacts/native-client-ui-backup/review-v1'
 MANIFEST_PATH = ROOT/'assets/native-client-bundle/review-v1/manifest.json'
 
@@ -71,7 +74,23 @@ def child(root, relative):
 
 
 def inspect_replacement(item, source, replacement):
-    """Inspect declared pixels while preserving one exact, uninterpreted source suffix."""
+    """Inspect supported pixels under their exact source envelope contracts."""
+    if item['nativePath'] == 'icon/jade.ico':
+        source_sha = '1e1e145591bef479002988d349457c1cd7150d4ecfa7e90f29d133cf8e25857a'
+        original = source.get('metadata', {})
+        if (source.get('nativePath') != 'icon/jade.ico'
+                or source.get('sourceSha256') != source_sha or item.get('sourceSha256') != source_sha
+                or original.get('sha256') != source_sha or original.get('format') != 'ICO'
+                or original.get('byteLength') != ico.TOTAL_BYTES
+                or original.get('nonPixelPrefixSha256') != ico.PREFIX_SHA256
+                or item.get('containerNormalization')):
+            raise ValueError('ICO replacement does not match the exact source64 contract')
+        metadata, _ = ico.inspect_ico(replacement, metadata_only=True)
+        keys = ('byteLength', 'declaredCanvas', 'frameCount', 'directions',
+                'nonPixelPrefixHex', 'icoProperties', 'frames')
+        if any(metadata.get(key) != original.get(key) for key in keys):
+            raise ValueError('ICO original header, geometry or transparency envelope changed')
+        return metadata, None
     native_path = 'res/uiRes/icon/cladorn/cladorn568.img'
     if item['nativePath'] != native_path:
         return codec.inspect_native(replacement, metadata_only=True)
@@ -105,12 +124,24 @@ def inspect_replacement(item, source, replacement):
     return metadata, None
 
 
+def decode_replacement_frame(data, frame):
+    if data[:4] == b'\0\0\1\0':
+        return ico.decode_ico(data, frame)
+    return codec.decode_native_frame(data, frame)
+
+
 def native_replacement(item, source):
     replacement = (ROOT/item['file']).read_bytes()
     if digest(replacement) != item['sha256']:
         raise ValueError('Native patch image differs')
     inspected, _ = inspect_replacement(item, source, replacement)
     original = source['metadata']
+    if original.get('format') == 'ICO':
+        keys = ('byteLength', 'declaredCanvas', 'frameCount', 'directions',
+                'nonPixelPrefixHex', 'icoProperties', 'frames')
+        if inspected.get('format') != 'ICO' or any(inspected.get(key) != original.get(key) for key in keys):
+            raise ValueError('ICO original header, geometry or transparency envelope changed')
+        return replacement
     if original.get('format') == 'TGA':
         if (inspected.get('format') != 'TGA' or any(inspected.get(k) != original.get(k)
                 for k in ('nonPixelPrefixHex','nonPixelSuffixHex'))):

@@ -1,6 +1,6 @@
 # 当前验证记录
 
-本轮接续已恢复实际制作及静态检查：本机 Node 89/89、原生格式19/19和精确保留后缀5/5测试通过。当前实际目录4,267资源／6,628非空帧位的逐文件解码回读，以及隔离副本的安装／重复安装／双回读／完整恢复均通过。[实际目录](native-client-installation-20261129-expanded.json) · [隔离检查](native-ui-install-fixture-20261129-expanded.json) · [当前覆盖账](native-art-coverage-20261129.md)
+本轮接续已恢复实际制作及静态检查：本机 Node 89/89；ICO接入后原生格式19/19、精确保留后缀5/5及单64图标8/8测试通过。当前实际目录4,604资源／6,965非空帧位的逐文件解码回读，以及隔离副本的安装／重复安装／双回读／3497文件完整恢复均通过。[实际目录](native-client-installation-20261129-inventory.json) · [隔离检查](native-ui-install-fixture-20261129-inventory.json) · [当前覆盖账](native-art-coverage-20261129.md)
 
 当前正常构建通过，dist目标事先核对为本项目内无reparse的固定绝对路径；包内10264份自有原生图像、非空解码帧及清单逐SHA与源相同。[构建字节回执](ART_BUILD_VERIFY_20261129.json)。这不替代原生运行或用户画面验收。
 

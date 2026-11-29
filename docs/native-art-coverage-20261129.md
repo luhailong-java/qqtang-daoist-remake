@@ -2,9 +2,9 @@
 
 按固定源归档路径、当前候选字节和所给静态安装回执核对。此脚本未读取实际客户端目录、未运行原程序，报告不是运行时或用户视觉验收。
 
-清单：`assets/native-client-bundle/review-v1/manifest.json`，SHA `e89fa56bb53c967be2cbf32a1ada4d753732722822ee70a1d6e4f66f8203259d`。
+清单：`assets/native-client-bundle/review-v1/manifest.json`，SHA `c3cf58ba9a73f3854e2acd82fca7fdef09859459fff72c62494cbb4b7f01b9c8`。
 
-回执：`docs/native-client-installation-20261129-expanded.json`，SHA `54c9ab4907f5e108f619629cdf41c464cca4a15a4bfa7da63d88bcf0c85e0e9a`，捕获日期2026-11-29。
+回执：`docs/native-client-installation-20261129-inventory.json`，SHA `dd9d7e5c1989b11260b7d61151269ba29c687594493c7c6c5693b6440c1fb028`，捕获日期2026-11-29。
 
 当前清单的完整路径／源SHA／安装SHA及可用帧计数与所给回执绑定。下列已装数仅证明该回执捕获时的快照。
 
@@ -14,8 +14,8 @@
 | --- | ---: | ---: | ---: | ---: | ---: |
 | audio | 89 | 0 | 0 | 0 | 89 |
 | font-atlas | 1 | 0 | 0 | 0 | 1 |
-| inventory-icons | 3205 | 2869 | 2869 | 2869 | 336 |
-| launcher-standalone-images | 1 | 0 | 0 | 0 | 1 |
+| inventory-icons | 3205 | 3205 | 3205 | 3205 | 0 |
+| launcher-standalone-images | 1 | 1 | 1 | 1 | 0 |
 | maps-and-map-previews | 1760 | 320 | 320 | 320 | 994 |
 | opaque-nonmedia | 1 | 0 | 0 | 0 | 1 |
 | startup-and-presentation-media | 5 | 0 | 0 | 0 | 5 |

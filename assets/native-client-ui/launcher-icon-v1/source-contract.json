@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "sourceArchiveSha256": "fd9d80320605bebbe6c5d42fa182dfbe74486405fa3718093513b10969fabec7",
+  "reader": {
+    "file": "scripts/native-ico-format.py",
+    "sha256": "95994675e736c4175e0764bfa13e725b06eaf9efa57812e9bf3c1f0a944d6732"
+  },
+  "scope": "Exact single64 icon/jade.ico; PE-embedded icons and launcher executable are outside this batch",
+  "items": [
+    {
+      "nativePath": "icon/jade.ico",
+      "sourceSha256": "1e1e145591bef479002988d349457c1cd7150d4ecfa7e90f29d133cf8e25857a",
+      "sourcePacked": false,
+      "sourceLoose": true,
+      "archiveMember": "QQTang-Local/runtime/client-patched/icon/jade.ico",
+      "metadata": {
+        "format": "ICO",
+        "sha256": "1e1e145591bef479002988d349457c1cd7150d4ecfa7e90f29d133cf8e25857a",
+        "byteLength": 16958,
+        "parsedByteLength": 16958,
+        "trailingByteLength": 0,
+        "declaredCanvas": [
+          64,
+          64
+        ],
+        "frameCount": 1,
+        "directions": 1,
+        "frames": [
+          {
+            "index": 0,
+            "width": 64,
+            "height": 64,
+            "frameOffset": [
+              0,
+              0
+            ],
+            "pixelMode": 8,
+            "empty": false,
+            "rawMarker": null,
+            "unknownImageHeaderWord": null,
+            "pixelDataOffset": 62,
+            "pixelByteLength": 16384,
+            "andMaskOffset": 16446,
+            "andMaskByteLength": 512,
+            "rowOrder": "bottom-up",
+            "storageChannels": "BGRA"
+          }
+        ],
+        "nonPixelPrefixHex": "0000010001004040000001002000284200001600000028000000400000008000000001002000000000000042000000000000000000000000000000000000",
+        "nonPixelPrefixSha256": "114d992a597643d78d0026d47fb379d106cc833ccfab69d3a68d6c538e7dbdab",
+        "icoProperties": {
+          "type": 1,
+          "imageCount": 1,
+          "directorySize": [
+            64,
+            64
+          ],
+          "planes": 1,
+          "bitCount": 32,
+          "imagePayloadOffset": 22,
+          "dibWidth": 64,
+          "dibDoubledHeight": 128,
+          "compression": 0,
+          "xorBytes": 16384,
+          "andMaskBytes": 512
+        },
+        "strictDeclaredStructureAccepted": true,
+        "strictCompleteContainerAccepted": true,
+        "runtimeUsable": false,
+        "inspectionScope": "Static exact single64 ICO framing and pixels; no native runtime tested"
+      },
+      "decodedReference": {
+        "file": "assets/native-client-ui/launcher-icon-v1/source-icon-64.png",
+        "sha256": "d982795d069ef77774325ef2be195257160e9b73f4fb6f119355c91bad930007"
+      }
+    }
+  ]
+}

@@ -177,7 +177,7 @@ def discover_manifests(selected_path, extra_paths):
 def collect_candidates(snapshot, source_by_path, selected_path, extra_paths):
     inspector = load_native_inspector()
     for dependency in ('scripts/install-native-ui.py', 'scripts/native-ui-format.py',
-                       'scripts/inspect-reference-dimg.py'):
+                       'scripts/inspect-reference-dimg.py', 'scripts/native-ico-format.py'):
         snapshot.record(dependency)
     files = discover_manifests(selected_path, extra_paths)
     variants, manifests, errors, skipped = defaultdict(dict), [], [], []

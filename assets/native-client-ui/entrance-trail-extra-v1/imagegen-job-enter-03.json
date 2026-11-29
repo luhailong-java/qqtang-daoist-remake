@@ -1,0 +1,878 @@
+{
+  "schemaVersion": 1,
+  "jobId": "enter-03",
+  "category": "enter",
+  "grid": {
+    "columns": 7,
+    "rows": 3,
+    "cellCount": 21,
+    "order": "row-major"
+  },
+  "motherOutput": "assets/native-client-ui/entrance-trail-extra-v1/mother-enter-03-v1.png",
+  "generationRecordOutput": "assets/native-client-ui/entrance-trail-extra-v1/mother-enter-03-v1.png.generation.json",
+  "prompt": {
+    "file": "assets/native-client-ui/entrance-trail-extra-v1/prompts/enter-03.txt",
+    "sha256": "d0c2d4770a7a227db43b77c4a6f24f9252ab3a24554d4b5e224af046ce1d7501"
+  },
+  "referencesInActualAttachmentOrder": [
+    {
+      "file": "references/image/current-20261127/01-mail-event.png",
+      "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413"
+    },
+    {
+      "file": "references/image/current-20261127/team-ui-v2.png",
+      "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94"
+    },
+    {
+      "file": "assets/native-client-ui/cladorn-extra-v1/references/character-calligrapher-style.png",
+      "sha256": "34d13fe2558dee7ab8403180a7cd4c26e95b0b9795181053057b5759c69a5614"
+    },
+    {
+      "file": "assets/native-client-ui/entrance-trail-extra-v1/job-source-contacts/enter-03.png",
+      "sha256": "b77f327a64ac6667c6a784624dcc68da6c12428c5e20266d7eef5b0b16b29cb5"
+    },
+    {
+      "file": "assets/native-client-ui/entrance-trail-extra-v1/references/own-identity-board.png",
+      "sha256": "2756ede5e0744cf6c73c3349904b541fee85c66f8b5f73c49be9e819bd827bc3"
+    }
+  ],
+  "styleSnapshotSources": [
+    {
+      "snapshot": {
+        "file": "references/image/current-20261127/01-mail-event.png",
+        "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413"
+      },
+      "sourceRecord": {
+        "file": "references/image/current-20261127/01-mail-event.png.source.json",
+        "sha256": "ab32f65b474bb948310acfec9ac607143b94af1cb4fa04b4519e6633613b7ea9"
+      },
+      "sourceAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+      "purpose": "界面颜色和金玉手绘材质"
+    },
+    {
+      "snapshot": {
+        "file": "references/image/current-20261127/team-ui-v2.png",
+        "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94"
+      },
+      "sourceRecord": {
+        "file": "references/image/current-20261127/team-ui-v2.png.source.json",
+        "sha256": "a0e9e0679f6a1e6c92e2312f77e617fb7af5c682c9ded60d7aa72fb480e27654"
+      },
+      "sourceAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+      "purpose": "界面面板控件及同套图标画法"
+    },
+    {
+      "snapshot": {
+        "file": "assets/native-client-ui/cladorn-extra-v1/references/character-calligrapher-style.png",
+        "sha256": "34d13fe2558dee7ab8403180a7cd4c26e95b0b9795181053057b5759c69a5614"
+      },
+      "sourceRecord": {
+        "file": "assets/native-client-ui/cladorn-extra-v1/references/character-calligrapher-style.png.source.json",
+        "sha256": "396b7de024d86b26000cb0b29563b61bc920cd6d7e531abeafb82979e2c01e03"
+      },
+      "sourceAbsolutePath": "E:\\work\\image\\Forge_道家卡牌美术_20261029_021828\\references\\art\\character-calligrapher-style.png",
+      "purpose": "用户指定Q版人物比例、短身体服装、宽袖与绢料/玉金材质的实际图像输入；不复制参考人物身份或法器"
+    }
+  ],
+  "sourceSemanticPage": {
+    "file": "assets/native-client-ui/entrance-trail-extra-v1/semantic-parts/enter-03.json",
+    "sha256": "804667bb4126385ddf0761d7ef94e716e55c8baf810cd683f424e7d43206beb0"
+  },
+  "cells": [
+    {
+      "slot": 0,
+      "classIndex": 49,
+      "nativePath": "res/uiRes/icon/enter/enter64.img",
+      "itemId": 2660,
+      "category": "enter",
+      "resourceNumber": 64,
+      "sourceName": "魔二通关",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "ad6700662ed0b58969d584e8637bcd8989ea6f98ec5e071089d57cf95e09743e",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter64.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 49
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter64.img",
+          "itemId": 2660,
+          "category": "enter",
+          "resourceNumber": 64,
+          "sourceName": "魔二通关"
+        }
+      ],
+      "sourceVisualObservation": "蓝色魔影通关画",
+      "ownArtworkRequest": "青蓝双层云门，中央三枚小玉珠与冰蓝弧光，保完整门形不用原怪脸或字。"
+    },
+    {
+      "slot": 1,
+      "classIndex": 50,
+      "nativePath": "res/uiRes/icon/enter/enter65.img",
+      "itemId": 2661,
+      "category": "enter",
+      "resourceNumber": 65,
+      "sourceName": "机械通关",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "3010fb887f088df5ca518fdeca85849249904548b107cd9c731499cc88f656d1",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter65.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 50
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter65.img",
+          "itemId": 2661,
+          "category": "enter",
+          "resourceNumber": 65,
+          "sourceName": "机械通关"
+        }
+      ],
+      "sourceVisualObservation": "金橙机械通关十字",
+      "ownArtworkRequest": "暖金机关云锁，四枚宽叶护片围青玉轮心，完整上下左右片，去原十字字形。"
+    },
+    {
+      "slot": 2,
+      "classIndex": 51,
+      "nativePath": "res/uiRes/icon/enter/enter66.img",
+      "itemId": 2662,
+      "category": "enter",
+      "resourceNumber": 66,
+      "sourceName": "探险高手",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "18b2848971e1db7c5dc0dd305aeac0a39f9830ac9086f1dcfe69724d2fa41e4b",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter66.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 51
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter66.img",
+          "itemId": 2662,
+          "category": "enter",
+          "resourceNumber": 66,
+          "sourceName": "探险高手"
+        }
+      ],
+      "sourceVisualObservation": "棕铜甲面特写",
+      "ownArtworkRequest": "原创棕铜圆叶护面，双浅玉眼孔与铜角小旋纹，保持棕铜阶色，无旧机甲脸。"
+    },
+    {
+      "slot": 3,
+      "classIndex": 52,
+      "nativePath": "res/uiRes/icon/enter/enter67.img",
+      "itemId": 2663,
+      "category": "enter",
+      "resourceNumber": 67,
+      "sourceName": "探险达人",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "a626fe659289252a3531c10612d7119b755d26361f000326500137b3c753edda",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter67.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 52
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter67.img",
+          "itemId": 2663,
+          "category": "enter",
+          "resourceNumber": 67,
+          "sourceName": "探险达人"
+        }
+      ],
+      "sourceVisualObservation": "灰银甲面特写",
+      "ownArtworkRequest": "原创月银圆叶护面，双蓝玉眼孔与完整银绢双侧片，保银阶色，不复用棕面像素。"
+    },
+    {
+      "slot": 4,
+      "classIndex": 53,
+      "nativePath": "res/uiRes/icon/enter/enter68.img",
+      "itemId": 2664,
+      "category": "enter",
+      "resourceNumber": 68,
+      "sourceName": "探险狂人",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "9f5768cb332fd23812d1eee18ac12ac13467278cdfceea7ca4f137e56421c8c7",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter68.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 53
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter68.img",
+          "itemId": 2664,
+          "category": "enter",
+          "resourceNumber": 68,
+          "sourceName": "探险狂人"
+        }
+      ],
+      "sourceVisualObservation": "金色甲面特写",
+      "ownArtworkRequest": "原创暖金双莲护面，中央白玉眉珠与金叶鼻梁，完整对称外片，无旧面具徽。"
+    },
+    {
+      "slot": 5,
+      "classIndex": 54,
+      "nativePath": "res/uiRes/icon/enter/enter69.img",
+      "itemId": 2665,
+      "category": "enter",
+      "resourceNumber": 69,
+      "sourceName": "探险超人",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "191725dcabd9eed52fb70df4b8ffd7455228051bc91ffe914fa447d4a66e4c43",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter69.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 54
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter69.img",
+          "itemId": 2665,
+          "category": "enter",
+          "resourceNumber": 69,
+          "sourceName": "探险超人"
+        }
+      ],
+      "sourceVisualObservation": "红青甲面特写",
+      "ownArtworkRequest": "原创朱青叶甲护面，青玉额片、朱砂双侧叶与米银眉，保红青双色独立结构。"
+    },
+    {
+      "slot": 6,
+      "classIndex": 55,
+      "nativePath": "res/uiRes/icon/enter/enter70.img",
+      "itemId": 2666,
+      "category": "enter",
+      "resourceNumber": 70,
+      "sourceName": "探险魔人",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "830701b6f220c7dc609f336c0dda7812033c569304096c43a4e3ac8ee1580e48",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter70.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 55
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter70.img",
+          "itemId": 2666,
+          "category": "enter",
+          "resourceNumber": 70,
+          "sourceName": "探险魔人"
+        }
+      ],
+      "sourceVisualObservation": "紫青甲面特写",
+      "ownArtworkRequest": "原创紫玉双云护面，青玉眼圈与桃金侧饰，双圆角完整，区别红青阶无旧脸。"
+    },
+    {
+      "slot": 7,
+      "classIndex": 56,
+      "nativePath": "res/uiRes/icon/enter/enter71.img",
+      "itemId": 3785,
+      "category": "enter",
+      "resourceNumber": 71,
+      "sourceName": "火炬手",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "77eaffbc1397ea29706826915dbba152e991923bbd86107edd598cf42ca170ef",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter71.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 56
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter71.img",
+          "itemId": 3785,
+          "category": "enter",
+          "resourceNumber": 71,
+          "sourceName": "火炬手"
+        }
+      ],
+      "sourceVisualObservation": "侧面少年高举火炬",
+      "ownArtworkRequest": "既有道童金发带棕刺发，向左行进高举一支完整金莲火炬，朱绢柄与橙焰，身体双脚完整。"
+    },
+    {
+      "slot": 8,
+      "classIndex": 57,
+      "nativePath": "res/uiRes/icon/enter/enter72.img",
+      "itemId": 3786,
+      "category": "enter",
+      "resourceNumber": 72,
+      "sourceName": "08纪念·自行车",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "1dda03fa85d09a7949bb5e33514448717229c58cf6c841c923abd7ce8336c225",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter72.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 57
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter72.img",
+          "itemId": 3786,
+          "category": "enter",
+          "resourceNumber": 72,
+          "sourceName": "08纪念·自行车"
+        }
+      ],
+      "sourceVisualObservation": "两名运动员骑自行车",
+      "ownArtworkRequest": "既有道童与月影并排骑两辆青金小自行车向右，轮/车架/手脚完整，去08及旧比赛标。"
+    },
+    {
+      "slot": 9,
+      "classIndex": 58,
+      "nativePath": "res/uiRes/icon/enter/enter73.img",
+      "itemId": 3909,
+      "category": "enter",
+      "resourceNumber": 73,
+      "sourceName": "捣药小玉兔",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "d65039c740ddc4e0552dc51ed59ba2a50faf010682a2725814c9e31ad314b760",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter73.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 58
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter73.img",
+          "itemId": 3909,
+          "category": "enter",
+          "resourceNumber": 73,
+          "sourceName": "捣药小玉兔"
+        }
+      ],
+      "sourceVisualObservation": "两只白兔围月宫物",
+      "ownArtworkRequest": "两只象牙玉兔相对捣一只青玉药臼，双杵完整，后方小金月与桂叶，不画旧玉兔头像。"
+    },
+    {
+      "slot": 10,
+      "classIndex": 59,
+      "nativePath": "res/uiRes/icon/enter/enter74.img",
+      "itemId": 3974,
+      "category": "enter",
+      "resourceNumber": 74,
+      "sourceName": "你是我的奴隶",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "14495511fe1ec1c6187329e1db4bb26f7f38a7a6964d74b277cc31035118bdc5",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter74.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 59
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter74.img",
+          "itemId": 3974,
+          "category": "enter",
+          "resourceNumber": 74,
+          "sourceName": "你是我的奴隶"
+        }
+      ],
+      "sourceVisualObservation": "粉色线描小猪",
+      "ownArtworkRequest": "原创桃绒小猪侧头举一根青玉小铃绳，耳鼻短蹄完整，微俏皮表情，去原线稿及语义羞辱字。"
+    },
+    {
+      "slot": 11,
+      "classIndex": 60,
+      "nativePath": "res/uiRes/icon/enter/enter75.img",
+      "itemId": 4131,
+      "category": "enter",
+      "resourceNumber": 75,
+      "sourceName": "钞票散花",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "a65d99a8745915ba52afded9371ab19073604f3b852b27210bc754462264154f",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter75.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 60
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter75.img",
+          "itemId": 4131,
+          "category": "enter",
+          "resourceNumber": 75,
+          "sourceName": "钞票散花"
+        }
+      ],
+      "sourceVisualObservation": "多张绿色钞票飞散",
+      "ownArtworkRequest": "5张米金竹纸灵券错落飘散，玉叶圆印替代货币面值，完整纸角与翻折。"
+    },
+    {
+      "slot": 12,
+      "classIndex": 61,
+      "nativePath": "res/uiRes/icon/enter/enter76.img",
+      "itemId": 4132,
+      "category": "enter",
+      "resourceNumber": 76,
+      "sourceName": "警告",
+      "sourceSize": [
+        47,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "71e685fca4f4c73771a1b7288668139a61508b332d95c41fb09d8c2b6c334afb",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter76.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            5,
+            0
+          ],
+          "classIndex": 61
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter76.img",
+          "itemId": 4132,
+          "category": "enter",
+          "resourceNumber": 76,
+          "sourceName": "警告"
+        }
+      ],
+      "sourceVisualObservation": "红色感叹号圆警告章",
+      "ownArtworkRequest": "朱砂圆形云警牌，内立一枚象牙小铃与短金撞针，双层圆圈完整，无旧警告汉字。"
+    },
+    {
+      "slot": 13,
+      "classIndex": 62,
+      "nativePath": "res/uiRes/icon/enter/enter77.img",
+      "itemId": 4133,
+      "category": "enter",
+      "resourceNumber": 77,
+      "sourceName": "剪刀石头布",
+      "sourceSize": [
+        56,
+        51
+      ],
+      "sourceDecodedRgbaSha256": "6b9d58ba3855f335f9a0bf3011172bdeccb61d534ef15cfd6abfc4d9061a98bf",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter77.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            1
+          ],
+          "classIndex": 62
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter77.img",
+          "itemId": 4133,
+          "category": "enter",
+          "resourceNumber": 77,
+          "sourceName": "剪刀石头布"
+        }
+      ],
+      "sourceVisualObservation": "剪刀石头布三只小机器人",
+      "ownArtworkRequest": "三只原创金玉小机关手分别张剪/握拳/伸掌，朱蓝金各一，完整手势与短机关座，不旧机器人脸。"
+    },
+    {
+      "slot": 14,
+      "classIndex": 63,
+      "nativePath": "res/uiRes/icon/enter/enter78.img",
+      "itemId": 4178,
+      "category": "enter",
+      "resourceNumber": 78,
+      "sourceName": "best",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "140cbce06af320f81a14fbab8a708865bc8df26c0895472c5c45ba36a1b902ba",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter78.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 63
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter78.img",
+          "itemId": 4178,
+          "category": "enter",
+          "resourceNumber": 78,
+          "sourceName": "best"
+        }
+      ],
+      "sourceVisualObservation": "金冠配BEST字",
+      "ownArtworkRequest": "一顶暖金三叶小冠，中央青玉葫芦珠与3小星，下方米金绢卷，无BEST或旧字。"
+    },
+    {
+      "slot": 15,
+      "classIndex": 64,
+      "nativePath": "res/uiRes/icon/enter/enter79.img",
+      "itemId": 4179,
+      "category": "enter",
+      "resourceNumber": 79,
+      "sourceName": "龙腾入场",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "ff6de58477a21cc8b7a7182939734956892dc1b5de1bd563fbfe0c702dcfd894",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter79.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 64
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter79.img",
+          "itemId": 4179,
+          "category": "enter",
+          "resourceNumber": 79,
+          "sourceName": "龙腾入场"
+        }
+      ],
+      "sourceVisualObservation": "金龙腾起大弯身",
+      "ownArtworkRequest": "原创金鳞小蛟向右抬首、完整S长身与双须四小爪，玉绿背鳍，透明无黄幕。"
+    },
+    {
+      "slot": 16,
+      "classIndex": 65,
+      "nativePath": "res/uiRes/icon/enter/enter80.img",
+      "itemId": 4265,
+      "category": "enter",
+      "resourceNumber": 80,
+      "sourceName": "happy彩条爆球",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "a1c14f4d4fca4dddd326dee7bf2b15117da50192df611c9f4181e29a8a7d8be2",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter80.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 65
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter80.img",
+          "itemId": 4265,
+          "category": "enter",
+          "resourceNumber": 80,
+          "sourceName": "happy彩条爆球"
+        }
+      ],
+      "sourceVisualObservation": "彩带气球与happy字",
+      "ownArtworkRequest": "3只玉粉金小气球上升，系完整朱青弯绢带，散4片彩纸，去happy文字。"
+    },
+    {
+      "slot": 17,
+      "classIndex": 66,
+      "nativePath": "res/uiRes/icon/enter/enter81.img",
+      "itemId": 4380,
+      "category": "enter",
+      "resourceNumber": 81,
+      "sourceName": "鹿过",
+      "sourceSize": [
+        56,
+        49
+      ],
+      "sourceDecodedRgbaSha256": "6b3a584d0501190ff503756267578566ec8ba73cda70f5f22f819c91f0d86629",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter81.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            4
+          ],
+          "classIndex": 66
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter81.img",
+          "itemId": 4380,
+          "category": "enter",
+          "resourceNumber": 81,
+          "sourceName": "鹿过"
+        }
+      ],
+      "sourceVisualObservation": "两只长颈鹿相向",
+      "ownArtworkRequest": "两只完整栗金梅花鹿相向探头，短分枝角、青玉叶项结与双前足可见，不做旧长颈鹿脸拼贴。"
+    },
+    {
+      "slot": 18,
+      "classIndex": 67,
+      "nativePath": "res/uiRes/icon/enter/enter82.img",
+      "itemId": 4381,
+      "category": "enter",
+      "resourceNumber": 82,
+      "sourceName": "欢乐筒",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "77af4804ff9f5dc74e91a3745eb3dab08cb6cdc3a5287ba7389d964e0a04e0ec",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter82.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 67
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter82.img",
+          "itemId": 4381,
+          "category": "enter",
+          "resourceNumber": 82,
+          "sourceName": "欢乐筒"
+        }
+      ],
+      "sourceVisualObservation": "两只红橙欢庆筒",
+      "ownArtworkRequest": "朱砂与铜金两只完整彩绢礼筒斜放，筒口向右上散3条青粉绢带，无旧标。"
+    },
+    {
+      "slot": 19,
+      "classIndex": 68,
+      "nativePath": "res/uiRes/icon/enter/enter83.img",
+      "itemId": 4477,
+      "category": "enter",
+      "resourceNumber": 83,
+      "sourceName": "征女友专用章",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "b9b3acea1ac02c9012e8add54170dd8d00c81494929f814054d1e1775ddbf8ab",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter83.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 68
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter83.img",
+          "itemId": 4477,
+          "category": "enter",
+          "resourceNumber": 83,
+          "sourceName": "征女友专用章"
+        }
+      ],
+      "sourceVisualObservation": "红色征女友圆印字",
+      "ownArtworkRequest": "朱砂圆缘寻伴签，中央莲花既有棕髻莲饰侧面小像与一朵桃花，保圆印用途不用原征友字。"
+    },
+    {
+      "slot": 20,
+      "classIndex": 69,
+      "nativePath": "res/uiRes/icon/enter/enter84.img",
+      "itemId": 4478,
+      "category": "enter",
+      "resourceNumber": 84,
+      "sourceName": "征男友专用章",
+      "sourceSize": [
+        58,
+        55
+      ],
+      "sourceDecodedRgbaSha256": "63989bafb3b774d02dba0b5227cb53e01966049b308973971142bc7eac3bfae1",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter84.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 69
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/enter/enter84.img",
+          "itemId": 4478,
+          "category": "enter",
+          "resourceNumber": 84,
+          "sourceName": "征男友专用章"
+        }
+      ],
+      "sourceVisualObservation": "绿色粉色征男友图",
+      "ownArtworkRequest": "青玉圆缘寻伴签，中央道童既有金带棕发小像与一枚金叶结，完整双侧彩绢，无原征友字。"
+    }
+  ],
+  "input": {
+    "prompt": "Use case: stylized-concept. 为原创游戏《灵葫大作战》绘制道家Q版高清手绘入场/幻影库存静图母图，精确7列×3行，恰好21件完整独立图标，横向逐行，没有空格占位。每格是一个原生库存图标的完整组合，并非世界动画帧。附件1邮件/2组队锁精致圆润手绘、玉绿象牙白暖金、朱砂桃粉点缀、绢料/金玉/木器细腻材质；附件3是Q版人物服装画法和短身比例参考，不能用附件3人物替换本项目已有角色。附件4本页原件仅核类型、朝向、数量、完整组件关系；绝不抄旧IP人物、旧徽标、旧文字、蓝框、投影或像素线。所有主体重新原创，逐格保持其独立用途和不同形状，不用通用葫芦/太极牌填满。原图有幕布/天幕/方底时仅保具体灯束、物件和局部绢云，不把整个格子画成有色矩形。所有格真正RGBA透明，主体外Alpha0；不画纸/白/灰/彩雾/棋盘底，不画编号、标签、字母、商标、水印或网格。每件居中适度缩小、完整落本格，四边至少24px真透明、件间尽量48px；长尾、翅、灯穗、绢带、弓枪、衣袖、轮子、分离粒子都不得截断或跨格。附件5是本项目既有身份板：左上道童=棕刺发金带玉绿白衣葫芦；右上月影=银短发紫眼深蓝围巾；左下莲花=棕髻长发莲饰粉白衣莲灯药瓶；右下山岳=棕髻玉带木珠金玉甲环杖圆盾。条目指定的角色严格沿用其脸、发型、发饰、衣料和服装主色，只改变本条要求的姿态或手持用途。同类幻影中的道童必须每格同一身份，侧面统一朝左，身后效果在右。身份板只锁我们自己的静态示范身份，不代表原头像的roleID或世界挂点已查明。\n\n第1格(行1列1，enter资源64)：青蓝双层云门，中央三枚小玉珠与冰蓝弧光，保完整门形不用原怪脸或字。\n第2格(行1列2，enter资源65)：暖金机关云锁，四枚宽叶护片围青玉轮心，完整上下左右片，去原十字字形。\n第3格(行1列3，enter资源66)：原创棕铜圆叶护面，双浅玉眼孔与铜角小旋纹，保持棕铜阶色，无旧机甲脸。\n第4格(行1列4，enter资源67)：原创月银圆叶护面，双蓝玉眼孔与完整银绢双侧片，保银阶色，不复用棕面像素。\n第5格(行1列5，enter资源68)：原创暖金双莲护面，中央白玉眉珠与金叶鼻梁，完整对称外片，无旧面具徽。\n第6格(行1列6，enter资源69)：原创朱青叶甲护面，青玉额片、朱砂双侧叶与米银眉，保红青双色独立结构。\n第7格(行1列7，enter资源70)：原创紫玉双云护面，青玉眼圈与桃金侧饰，双圆角完整，区别红青阶无旧脸。\n第8格(行2列1，enter资源71)：既有道童金发带棕刺发，向左行进高举一支完整金莲火炬，朱绢柄与橙焰，身体双脚完整。\n第9格(行2列2，enter资源72)：既有道童与月影并排骑两辆青金小自行车向右，轮/车架/手脚完整，去08及旧比赛标。\n第10格(行2列3，enter资源73)：两只象牙玉兔相对捣一只青玉药臼，双杵完整，后方小金月与桂叶，不画旧玉兔头像。\n第11格(行2列4，enter资源74)：原创桃绒小猪侧头举一根青玉小铃绳，耳鼻短蹄完整，微俏皮表情，去原线稿及语义羞辱字。\n第12格(行2列5，enter资源75)：5张米金竹纸灵券错落飘散，玉叶圆印替代货币面值，完整纸角与翻折。\n第13格(行2列6，enter资源76)：朱砂圆形云警牌，内立一枚象牙小铃与短金撞针，双层圆圈完整，无旧警告汉字。\n第14格(行2列7，enter资源77)：三只原创金玉小机关手分别张剪/握拳/伸掌，朱蓝金各一，完整手势与短机关座，不旧机器人脸。\n第15格(行3列1，enter资源78)：一顶暖金三叶小冠，中央青玉葫芦珠与3小星，下方米金绢卷，无BEST或旧字。\n第16格(行3列2，enter资源79)：原创金鳞小蛟向右抬首、完整S长身与双须四小爪，玉绿背鳍，透明无黄幕。\n第17格(行3列3，enter资源80)：3只玉粉金小气球上升，系完整朱青弯绢带，散4片彩纸，去happy文字。\n第18格(行3列4，enter资源81)：两只完整栗金梅花鹿相向探头，短分枝角、青玉叶项结与双前足可见，不做旧长颈鹿脸拼贴。\n第19格(行3列5，enter资源82)：朱砂与铜金两只完整彩绢礼筒斜放，筒口向右上散3条青粉绢带，无旧标。\n第20格(行3列6，enter资源83)：朱砂圆缘寻伴签，中央莲花既有棕髻莲饰侧面小像与一朵桃花，保圆印用途不用原征友字。\n第21格(行3列7，enter资源84)：青玉圆缘寻伴签，中央道童既有金带棕发小像与一枚金叶结，完整双侧彩绢，无原征友字。\n",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\references\\image\\current-20261127\\01-mail-event.png",
+      "E:\\work\\qqtang-daoist-remake\\references\\image\\current-20261127\\team-ui-v2.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cladorn-extra-v1\\references\\character-calligrapher-style.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\entrance-trail-extra-v1\\job-source-contacts\\enter-03.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\entrance-trail-extra-v1\\references\\own-identity-board.png"
+    ],
+    "transparent_background": true
+  },
+  "transparentBackground": true,
+  "minimumTransparentMarginPx": 24,
+  "visibleAlphaGateThreshold": 8,
+  "worldAnimationIncluded": false,
+  "sourceOnly": true,
+  "modelInvokedByThisScript": false,
+  "outerCanvasExceptionsAllowed": false
+}

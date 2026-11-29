@@ -1,0 +1,989 @@
+{
+  "schemaVersion": 1,
+  "jobId": "huanying-01",
+  "category": "huanying",
+  "grid": {
+    "columns": 6,
+    "rows": 4,
+    "cellCount": 24,
+    "order": "row-major"
+  },
+  "motherOutput": "assets/native-client-ui/entrance-trail-extra-v1/mother-huanying-01-v1.png",
+  "generationRecordOutput": "assets/native-client-ui/entrance-trail-extra-v1/mother-huanying-01-v1.png.generation.json",
+  "prompt": {
+    "file": "assets/native-client-ui/entrance-trail-extra-v1/prompts/huanying-01.txt",
+    "sha256": "254bae0cc1eebf33c15cce753d658ada34c7db98c04830689369ea9572e10689"
+  },
+  "referencesInActualAttachmentOrder": [
+    {
+      "file": "references/image/current-20261127/01-mail-event.png",
+      "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413"
+    },
+    {
+      "file": "references/image/current-20261127/team-ui-v2.png",
+      "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94"
+    },
+    {
+      "file": "assets/native-client-ui/cladorn-extra-v1/references/character-calligrapher-style.png",
+      "sha256": "34d13fe2558dee7ab8403180a7cd4c26e95b0b9795181053057b5759c69a5614"
+    },
+    {
+      "file": "assets/native-client-ui/entrance-trail-extra-v1/job-source-contacts/huanying-01.png",
+      "sha256": "aa13f7e5471f4d4c27c7f80f88056bf351fa538656c446f778adf80eb36eba59"
+    },
+    {
+      "file": "assets/native-client-ui/entrance-trail-extra-v1/references/own-identity-board.png",
+      "sha256": "2756ede5e0744cf6c73c3349904b541fee85c66f8b5f73c49be9e819bd827bc3"
+    }
+  ],
+  "styleSnapshotSources": [
+    {
+      "snapshot": {
+        "file": "references/image/current-20261127/01-mail-event.png",
+        "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413"
+      },
+      "sourceRecord": {
+        "file": "references/image/current-20261127/01-mail-event.png.source.json",
+        "sha256": "ab32f65b474bb948310acfec9ac607143b94af1cb4fa04b4519e6633613b7ea9"
+      },
+      "sourceAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+      "purpose": "界面颜色和金玉手绘材质"
+    },
+    {
+      "snapshot": {
+        "file": "references/image/current-20261127/team-ui-v2.png",
+        "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94"
+      },
+      "sourceRecord": {
+        "file": "references/image/current-20261127/team-ui-v2.png.source.json",
+        "sha256": "a0e9e0679f6a1e6c92e2312f77e617fb7af5c682c9ded60d7aa72fb480e27654"
+      },
+      "sourceAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+      "purpose": "界面面板控件及同套图标画法"
+    },
+    {
+      "snapshot": {
+        "file": "assets/native-client-ui/cladorn-extra-v1/references/character-calligrapher-style.png",
+        "sha256": "34d13fe2558dee7ab8403180a7cd4c26e95b0b9795181053057b5759c69a5614"
+      },
+      "sourceRecord": {
+        "file": "assets/native-client-ui/cladorn-extra-v1/references/character-calligrapher-style.png.source.json",
+        "sha256": "396b7de024d86b26000cb0b29563b61bc920cd6d7e531abeafb82979e2c01e03"
+      },
+      "sourceAbsolutePath": "E:\\work\\image\\Forge_道家卡牌美术_20261029_021828\\references\\art\\character-calligrapher-style.png",
+      "purpose": "用户指定Q版人物比例、短身体服装、宽袖与绢料/玉金材质的实际图像输入；不复制参考人物身份或法器"
+    }
+  ],
+  "sourceSemanticPage": {
+    "file": "assets/native-client-ui/entrance-trail-extra-v1/semantic-parts/huanying-01.json",
+    "sha256": "8152e27eaf7def7349719459507f17268e13c2380e1ab0c1082b31cad7a979c7"
+  },
+  "cells": [
+    {
+      "slot": 0,
+      "classIndex": 70,
+      "nativePath": "res/uiRes/icon/huanying/huanying1.img",
+      "itemId": 120,
+      "category": "huanying",
+      "resourceNumber": 1,
+      "sourceName": "幻影",
+      "sourceSize": [
+        63,
+        48
+      ],
+      "sourceDecodedRgbaSha256": "10d647415baf30bb40735aee4be13ee99773626825705cd32a239c4850801a56",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying1.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            3,
+            9
+          ],
+          "classIndex": 70
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying1.img",
+          "itemId": 120,
+          "category": "huanying",
+          "resourceNumber": 1,
+          "sourceName": "幻影"
+        }
+      ],
+      "sourceVisualObservation": "金卷发女孩向左带后影",
+      "ownArtworkRequest": "沿用既有莲花棕髻莲饰粉白衣，完整小身朝左行，右侧两枚渐淡粉金全身后影，非新角色。"
+    },
+    {
+      "slot": 1,
+      "classIndex": 71,
+      "nativePath": "res/uiRes/icon/huanying/huanying2.img",
+      "itemId": 231,
+      "category": "huanying",
+      "resourceNumber": 2,
+      "sourceName": "星光幻影",
+      "sourceSize": [
+        46,
+        60
+      ],
+      "sourceDecodedRgbaSha256": "f9514721f801ef13feb8415afbd4542be516616c1e28e07cbee9e1550926eb82",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying2.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            12,
+            3
+          ],
+          "classIndex": 71
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying2.img",
+          "itemId": 231,
+          "category": "huanying",
+          "resourceNumber": 2,
+          "sourceName": "星光幻影"
+        }
+      ],
+      "sourceVisualObservation": "红装人物朝左带金星弧",
+      "ownArtworkRequest": "既有道童金发带玉绿衣完整朝左小步，右后一道金星弧与3颗星，去红装旧人物与蓝底框。"
+    },
+    {
+      "slot": 2,
+      "classIndex": 72,
+      "nativePath": "res/uiRes/icon/huanying/huanying3.img",
+      "itemId": 329,
+      "category": "huanying",
+      "resourceNumber": 3,
+      "sourceName": "雪花幻影",
+      "sourceSize": [
+        46,
+        60
+      ],
+      "sourceDecodedRgbaSha256": "7d4baeaf18c9aa80959f61233c57e74b2a2584e5d3b4656fa395df87ea6c98b2",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying3.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            12,
+            3
+          ],
+          "classIndex": 72
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying3.img",
+          "itemId": 329,
+          "category": "huanying",
+          "resourceNumber": 3,
+          "sourceName": "雪花幻影"
+        }
+      ],
+      "sourceVisualObservation": "同一红装人物与冰雪粒",
+      "ownArtworkRequest": "同一既有道童同向朝左，右后3朵完整冰玉六瓣雪花，不画蓝底。"
+    },
+    {
+      "slot": 3,
+      "classIndex": 73,
+      "nativePath": "res/uiRes/icon/huanying/huanying4.img",
+      "itemId": 330,
+      "category": "huanying",
+      "resourceNumber": 4,
+      "sourceName": "火焰幻影",
+      "sourceSize": [
+        46,
+        60
+      ],
+      "sourceDecodedRgbaSha256": "ce69a96dea6af47694f7b450ef3f1d7ec0ee15bd79200236ebb3b90a1e8891ca",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying4.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            12,
+            3
+          ],
+          "classIndex": 73
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying4.img",
+          "itemId": 330,
+          "category": "huanying",
+          "resourceNumber": 4,
+          "sourceName": "火焰幻影"
+        }
+      ],
+      "sourceVisualObservation": "同一红装人物与大火焰",
+      "ownArtworkRequest": "同一道童朝左，右侧完整橙金叶焰大尾与2小火点，主体不烧穿。"
+    },
+    {
+      "slot": 4,
+      "classIndex": 74,
+      "nativePath": "res/uiRes/icon/huanying/huanying6.img",
+      "itemId": 1006,
+      "category": "huanying",
+      "resourceNumber": 6,
+      "sourceName": "鞭炮幻影",
+      "sourceSize": [
+        46,
+        60
+      ],
+      "sourceDecodedRgbaSha256": "83cfee649df20cbf82231e9451b9afa98ad92a02afda9456d07723394d5b179c",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying6.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            12,
+            3
+          ],
+          "classIndex": 74
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying6.img",
+          "itemId": 1006,
+          "category": "huanying",
+          "resourceNumber": 6,
+          "sourceName": "鞭炮幻影"
+        }
+      ],
+      "sourceVisualObservation": "同一红装人物与鞭炮",
+      "ownArtworkRequest": "同一道童朝左，右后两只朱金小鞭炮和一短金火花，完整炮绳。"
+    },
+    {
+      "slot": 5,
+      "classIndex": 75,
+      "nativePath": "res/uiRes/icon/huanying/huanying7.img",
+      "itemId": 1045,
+      "category": "huanying",
+      "resourceNumber": 7,
+      "sourceName": "玫瑰幻影",
+      "sourceSize": [
+        46,
+        60
+      ],
+      "sourceDecodedRgbaSha256": "97a5f228d0e4d67a577baf2bcaadecfa19828163b2ce9b51702b2274ef0ee15a",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying7.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            12,
+            3
+          ],
+          "classIndex": 75
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying7.img",
+          "itemId": 1045,
+          "category": "huanying",
+          "resourceNumber": 7,
+          "sourceName": "玫瑰幻影"
+        }
+      ],
+      "sourceVisualObservation": "同一红装人物与玫瑰瓣",
+      "ownArtworkRequest": "同一道童朝左，右后三片朱粉玫瑰花瓣，3片均完整。"
+    },
+    {
+      "slot": 6,
+      "classIndex": 76,
+      "nativePath": "res/uiRes/icon/huanying/huanying8.img",
+      "itemId": 1051,
+      "category": "huanying",
+      "resourceNumber": 8,
+      "sourceName": "爱心幻影",
+      "sourceSize": [
+        46,
+        60
+      ],
+      "sourceDecodedRgbaSha256": "be4e4d1e9ab0c365b092721050f22d56ac380e8078814273e5a154f6bd4f79a7",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying8.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            12,
+            3
+          ],
+          "classIndex": 76
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying8.img",
+          "itemId": 1051,
+          "category": "huanying",
+          "resourceNumber": 8,
+          "sourceName": "爱心幻影"
+        }
+      ],
+      "sourceVisualObservation": "同一红装人物与粉红心",
+      "ownArtworkRequest": "同一道童朝左，右后三枚桃粉软玉心，大小递减不填背景。"
+    },
+    {
+      "slot": 7,
+      "classIndex": 77,
+      "nativePath": "res/uiRes/icon/huanying/huanying9.img",
+      "itemId": 1117,
+      "category": "huanying",
+      "resourceNumber": 9,
+      "sourceName": "骷髅幻影",
+      "sourceSize": [
+        47,
+        61
+      ],
+      "sourceDecodedRgbaSha256": "8a24975d6f3f0fef9c5ae8753503f6ee868bf658d11f25dc8466dfa52b871757",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying9.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            11,
+            2
+          ],
+          "classIndex": 77
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying9.img",
+          "itemId": 1117,
+          "category": "huanying",
+          "resourceNumber": 9,
+          "sourceName": "骷髅幻影"
+        }
+      ],
+      "sourceVisualObservation": "同一红装人物与双骷髅",
+      "ownArtworkRequest": "同一道童朝左，右后两枚米玉圆颅小面牌，空眼叶鼻完整无血。"
+    },
+    {
+      "slot": 8,
+      "classIndex": 78,
+      "nativePath": "res/uiRes/icon/huanying/huanying10.img",
+      "itemId": 1119,
+      "category": "huanying",
+      "resourceNumber": 10,
+      "sourceName": "闪电幻影",
+      "sourceSize": [
+        47,
+        61
+      ],
+      "sourceDecodedRgbaSha256": "93b9ad3768d97344c5bd5782ef9f1652829ab30659fb6636c7989450b6bbd452",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying10.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            11,
+            2
+          ],
+          "classIndex": 78
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying10.img",
+          "itemId": 1119,
+          "category": "huanying",
+          "resourceNumber": 10,
+          "sourceName": "闪电幻影"
+        }
+      ],
+      "sourceVisualObservation": "同一红装人物与竖电光",
+      "ownArtworkRequest": "同一道童朝左，右后一束完整冰玉分叉电光、两颗金点。"
+    },
+    {
+      "slot": 9,
+      "classIndex": 79,
+      "nativePath": "res/uiRes/icon/huanying/huanying11.img",
+      "itemId": 1091,
+      "category": "huanying",
+      "resourceNumber": 11,
+      "sourceName": "气泡幻影",
+      "sourceSize": [
+        46,
+        60
+      ],
+      "sourceDecodedRgbaSha256": "481a8cb833fd9b5b6e12c9abd274e9f52e59d97622d033f6835cc932bc1283b0",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying11.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            12,
+            3
+          ],
+          "classIndex": 79
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying11.img",
+          "itemId": 1091,
+          "category": "huanying",
+          "resourceNumber": 11,
+          "sourceName": "气泡幻影"
+        }
+      ],
+      "sourceVisualObservation": "同一红装人物与蓝气泡",
+      "ownArtworkRequest": "同一道童朝左，右后4枚青蓝透明气泡，保持大小高低。"
+    },
+    {
+      "slot": 10,
+      "classIndex": 80,
+      "nativePath": "res/uiRes/icon/huanying/huanying12.img",
+      "itemId": 1212,
+      "category": "huanying",
+      "resourceNumber": 12,
+      "sourceName": "彩虹幻影",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "a6fa91392fc9612acd029943d591ba186f67db4716ed2dd33d7364559cb91e0e",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying12.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 80
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying12.img",
+          "itemId": 1212,
+          "category": "huanying",
+          "resourceNumber": 12,
+          "sourceName": "彩虹幻影"
+        }
+      ],
+      "sourceVisualObservation": "彩虹柱中重叠竖影",
+      "ownArtworkRequest": "5道并排半透明彩绢波纹向上弯，中央暖金青玉双叶光芯，非人物，不画蓝框。"
+    },
+    {
+      "slot": 11,
+      "classIndex": 81,
+      "nativePath": "res/uiRes/icon/huanying/huanying13.img",
+      "itemId": 1213,
+      "category": "huanying",
+      "resourceNumber": 13,
+      "sourceName": "刀光剑影幻影",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "49c582d02cbd1d53c80d49165a04a21165598cf1214a4769063851192cd2a4a5",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying13.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 81
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying13.img",
+          "itemId": 1213,
+          "category": "huanying",
+          "resourceNumber": 13,
+          "sourceName": "刀光剑影幻影"
+        }
+      ],
+      "sourceVisualObservation": "两束白蓝交叉刀光",
+      "ownArtworkRequest": "两道完整冰玉弯刀光交叉，细金柄芒与亮刃缘，中央相交开隙，不添人物。"
+    },
+    {
+      "slot": 12,
+      "classIndex": 82,
+      "nativePath": "res/uiRes/icon/huanying/huanying14.img",
+      "itemId": 1265,
+      "category": "huanying",
+      "resourceNumber": 14,
+      "sourceName": "狂欢烟花幻影",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "afbee4e792a3ebb3a00aa186eb29380750ecc8fd5ae4b2dde6f5191d88875f62",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying14.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 82
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying14.img",
+          "itemId": 1265,
+          "category": "huanying",
+          "resourceNumber": 14,
+          "sourceName": "狂欢烟花幻影"
+        }
+      ],
+      "sourceVisualObservation": "紫色烟花小粒竖落",
+      "ownArtworkRequest": "一束紫桃金细烟花向上散开，5枚小叶火花与稀疏点，非纸底。"
+    },
+    {
+      "slot": 13,
+      "classIndex": 83,
+      "nativePath": "res/uiRes/icon/huanying/huanying15.img",
+      "itemId": 1266,
+      "category": "huanying",
+      "resourceNumber": 15,
+      "sourceName": "夏夜鬼魅幻影",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "f97654aca0ab33d274e0879c45b9cd81ab36e2970b11640954f52c5675c65b4b",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying15.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 83
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying15.img",
+          "itemId": 1266,
+          "category": "huanying",
+          "resourceNumber": 15,
+          "sourceName": "夏夜鬼魅幻影"
+        }
+      ],
+      "sourceVisualObservation": "蓝白鬼火内黑面点",
+      "ownArtworkRequest": "一朵完整冰蓝玉焰小灵火，内部两枚暖金叶眼与圆口，柔和非恐怖。"
+    },
+    {
+      "slot": 14,
+      "classIndex": 84,
+      "nativePath": "res/uiRes/icon/huanying/huanying16.img",
+      "itemId": 1294,
+      "category": "huanying",
+      "resourceNumber": 16,
+      "sourceName": "流星幻影",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "3b7a56e233047d1980be5a939d2ab7900fed3ca2654eb1d87591f588a452cb90",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying16.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 84
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying16.img",
+          "itemId": 1294,
+          "category": "huanying",
+          "resourceNumber": 16,
+          "sourceName": "流星幻影"
+        }
+      ],
+      "sourceVisualObservation": "两枚青蓝斜流星",
+      "ownArtworkRequest": "两枚大小青玉流星从右上落左下，完整细金渐尾，无光幕。"
+    },
+    {
+      "slot": 15,
+      "classIndex": 85,
+      "nativePath": "res/uiRes/icon/huanying/huanying18.img",
+      "itemId": 1435,
+      "category": "huanying",
+      "resourceNumber": 18,
+      "sourceName": "菊花幻影",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "10b9a9ca53a5567bb6a784594d165de38587cb0d69429ec0aab04bea97794939",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying18.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 85
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying18.img",
+          "itemId": 1435,
+          "category": "huanying",
+          "resourceNumber": 18,
+          "sourceName": "菊花幻影"
+        }
+      ],
+      "sourceVisualObservation": "三朵黄白菊花",
+      "ownArtworkRequest": "3朵大小象牙瓣金芯菊花沿斜列，完整多瓣与小青叶，不加盆或人物。"
+    },
+    {
+      "slot": 16,
+      "classIndex": 86,
+      "nativePath": "res/uiRes/icon/huanying/huanying19.img",
+      "itemId": 1436,
+      "category": "huanying",
+      "resourceNumber": 19,
+      "sourceName": "金光幻影",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "6a7101d5609b4e4434a61e5c3a366c3af1c6e9d5d55ec42f143c66af3bd20e53",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying19.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 86
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying19.img",
+          "itemId": 1436,
+          "category": "huanying",
+          "resourceNumber": 19,
+          "sourceName": "金光幻影"
+        }
+      ],
+      "sourceVisualObservation": "金色散落亮星片",
+      "ownArtworkRequest": "7枚大小金叶星芒沿竖S疏散，中间一颗青玉点，不画方底。"
+    },
+    {
+      "slot": 17,
+      "classIndex": 87,
+      "nativePath": "res/uiRes/icon/huanying/huanying20.img",
+      "itemId": 1560,
+      "category": "huanying",
+      "resourceNumber": 20,
+      "sourceName": "望尘莫及",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "0d1730e353e1700010025a4aa922de5c297da6572321efb2d2d792c864cfc7d6",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying20.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 87
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying20.img",
+          "itemId": 1560,
+          "category": "huanying",
+          "resourceNumber": 20,
+          "sourceName": "望尘莫及"
+        }
+      ],
+      "sourceVisualObservation": "一枚灰圆尘球",
+      "ownArtworkRequest": "一枚象牙云尘圆团、外沿3片青灰小尘叶，保圆尘轮廓不用球面符号。"
+    },
+    {
+      "slot": 18,
+      "classIndex": 88,
+      "nativePath": "res/uiRes/icon/huanying/huanying21.img",
+      "itemId": 1666,
+      "category": "huanying",
+      "resourceNumber": 21,
+      "sourceName": "龙卷风",
+      "sourceSize": [
+        47,
+        51
+      ],
+      "sourceDecodedRgbaSha256": "684e651a9218f995cfad28f6dd41af861947a1ec77fb619552d59f437b158bd8",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying21.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            6,
+            1
+          ],
+          "classIndex": 88
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying21.img",
+          "itemId": 1666,
+          "category": "huanying",
+          "resourceNumber": 21,
+          "sourceName": "龙卷风"
+        }
+      ],
+      "sourceVisualObservation": "完整青蓝龙卷风",
+      "ownArtworkRequest": "一股完整青玉细金风旋，上窄中宽下收尖，3道薄绢风带，底部不加投影。"
+    },
+    {
+      "slot": 19,
+      "classIndex": 89,
+      "nativePath": "res/uiRes/icon/huanying/huanying23.img",
+      "itemId": 1908,
+      "category": "huanying",
+      "resourceNumber": 23,
+      "sourceName": "群星幻影",
+      "sourceSize": [
+        22,
+        35
+      ],
+      "sourceDecodedRgbaSha256": "e3d7dc4f2a2cb0caed67982e7d1f963bec387002172948ed35c78048ff17e614",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying23.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            17,
+            9
+          ],
+          "classIndex": 89
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying23.img",
+          "itemId": 1908,
+          "category": "huanying",
+          "resourceNumber": 23,
+          "sourceName": "群星幻影"
+        }
+      ],
+      "sourceVisualObservation": "竖列彩色小星点",
+      "ownArtworkRequest": "5颗粉蓝金青紫小玉星上下错落，留完整疏隙不画背景。"
+    },
+    {
+      "slot": 20,
+      "classIndex": 90,
+      "nativePath": "res/uiRes/icon/huanying/huanying24.img",
+      "itemId": 1910,
+      "category": "huanying",
+      "resourceNumber": 24,
+      "sourceName": "星座梦幻幻影2",
+      "sourceSize": [
+        40,
+        52
+      ],
+      "sourceDecodedRgbaSha256": "635c8e75ade602e45a5d7206eeefb7190b7fc36abc711779089b21a1a7aee7b5",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying24.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            9,
+            1
+          ],
+          "classIndex": 90
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying24.img",
+          "itemId": 1910,
+          "category": "huanying",
+          "resourceNumber": 24,
+          "sourceName": "星座梦幻幻影2"
+        }
+      ],
+      "sourceVisualObservation": "多枚星座彩色圆符",
+      "ownArtworkRequest": "6枚不同色小玉圆珠错落环绕，内刻原创叶/月/云/水/花/山纹，不用星座符号。"
+    },
+    {
+      "slot": 21,
+      "classIndex": 91,
+      "nativePath": "res/uiRes/icon/huanying/huanying25.img",
+      "itemId": 1909,
+      "category": "huanying",
+      "resourceNumber": 25,
+      "sourceName": "星座梦幻幻影1",
+      "sourceSize": [
+        37,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "9e968cf9f2fb8a51df3b20b7109c88e0a7c1b5dba7588584ac649dbf218088ed",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying25.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            10,
+            0
+          ],
+          "classIndex": 91
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying25.img",
+          "itemId": 1909,
+          "category": "huanying",
+          "resourceNumber": 25,
+          "sourceName": "星座梦幻幻影1"
+        }
+      ],
+      "sourceVisualObservation": "另一组彩色星座圆符",
+      "ownArtworkRequest": "6枚桃紫青金蓝橙小绢圆牌纵向交错，刻原创花/叶/风/雨/雪/月纹，区别上格色序形材。"
+    },
+    {
+      "slot": 22,
+      "classIndex": 92,
+      "nativePath": "res/uiRes/icon/huanying/huanying26.img",
+      "itemId": 1911,
+      "category": "huanying",
+      "resourceNumber": 26,
+      "sourceName": "蜘蛛幻影",
+      "sourceSize": [
+        35,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "4deb33fda150214ddc1efa3331c76445a7f6dbf6ce58ab9e79ee2a8171e56905",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying26.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            10,
+            0
+          ],
+          "classIndex": 92
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying26.img",
+          "itemId": 1911,
+          "category": "huanying",
+          "resourceNumber": 26,
+          "sourceName": "蜘蛛幻影"
+        }
+      ],
+      "sourceVisualObservation": "多枚黑蜘蛛彩色圆底",
+      "ownArtworkRequest": "4只小墨玉圆蛛，各8条短圆腿，衬4枚不同色薄玉环，完整成竖群不画人。"
+    },
+    {
+      "slot": 23,
+      "classIndex": 93,
+      "nativePath": "res/uiRes/icon/huanying/huanying27.img",
+      "itemId": 1844,
+      "category": "huanying",
+      "resourceNumber": 27,
+      "sourceName": "魔法士幻影",
+      "sourceSize": [
+        46,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "3ea7433aa8990f185a8cd36976da4e72fe684f8f53e0e83e6558aa424843ef51",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying27.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            7,
+            0
+          ],
+          "classIndex": 93
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/huanying/huanying27.img",
+          "itemId": 1844,
+          "category": "huanying",
+          "resourceNumber": 27,
+          "sourceName": "魔法士幻影"
+        }
+      ],
+      "sourceVisualObservation": "红装人物后方金杖星",
+      "ownArtworkRequest": "同一道童朝左，右后完整栗木短星杖与3金星，锁人物身份，不旧红武士。"
+    }
+  ],
+  "input": {
+    "prompt": "Use case: stylized-concept. 为原创游戏《灵葫大作战》绘制道家Q版高清手绘入场/幻影库存静图母图，精确6列×4行，恰好24件完整独立图标，横向逐行，没有空格占位。每格是一个原生库存图标的完整组合，并非世界动画帧。附件1邮件/2组队锁精致圆润手绘、玉绿象牙白暖金、朱砂桃粉点缀、绢料/金玉/木器细腻材质；附件3是Q版人物服装画法和短身比例参考，不能用附件3人物替换本项目已有角色。附件4本页原件仅核类型、朝向、数量、完整组件关系；绝不抄旧IP人物、旧徽标、旧文字、蓝框、投影或像素线。所有主体重新原创，逐格保持其独立用途和不同形状，不用通用葫芦/太极牌填满。原图有幕布/天幕/方底时仅保具体灯束、物件和局部绢云，不把整个格子画成有色矩形。所有格真正RGBA透明，主体外Alpha0；不画纸/白/灰/彩雾/棋盘底，不画编号、标签、字母、商标、水印或网格。每件居中适度缩小、完整落本格，四边至少24px真透明、件间尽量48px；长尾、翅、灯穗、绢带、弓枪、衣袖、轮子、分离粒子都不得截断或跨格。附件5是本项目既有身份板：左上道童=棕刺发金带玉绿白衣葫芦；右上月影=银短发紫眼深蓝围巾；左下莲花=棕髻长发莲饰粉白衣莲灯药瓶；右下山岳=棕髻玉带木珠金玉甲环杖圆盾。条目指定的角色严格沿用其脸、发型、发饰、衣料和服装主色，只改变本条要求的姿态或手持用途。同类幻影中的道童必须每格同一身份，侧面统一朝左，身后效果在右。身份板只锁我们自己的静态示范身份，不代表原头像的roleID或世界挂点已查明。\n\n第1格(行1列1，huanying资源1)：沿用既有莲花棕髻莲饰粉白衣，完整小身朝左行，右侧两枚渐淡粉金全身后影，非新角色。\n第2格(行1列2，huanying资源2)：既有道童金发带玉绿衣完整朝左小步，右后一道金星弧与3颗星，去红装旧人物与蓝底框。\n第3格(行1列3，huanying资源3)：同一既有道童同向朝左，右后3朵完整冰玉六瓣雪花，不画蓝底。\n第4格(行1列4，huanying资源4)：同一道童朝左，右侧完整橙金叶焰大尾与2小火点，主体不烧穿。\n第5格(行1列5，huanying资源6)：同一道童朝左，右后两只朱金小鞭炮和一短金火花，完整炮绳。\n第6格(行1列6，huanying资源7)：同一道童朝左，右后三片朱粉玫瑰花瓣，3片均完整。\n第7格(行2列1，huanying资源8)：同一道童朝左，右后三枚桃粉软玉心，大小递减不填背景。\n第8格(行2列2，huanying资源9)：同一道童朝左，右后两枚米玉圆颅小面牌，空眼叶鼻完整无血。\n第9格(行2列3，huanying资源10)：同一道童朝左，右后一束完整冰玉分叉电光、两颗金点。\n第10格(行2列4，huanying资源11)：同一道童朝左，右后4枚青蓝透明气泡，保持大小高低。\n第11格(行2列5，huanying资源12)：5道并排半透明彩绢波纹向上弯，中央暖金青玉双叶光芯，非人物，不画蓝框。\n第12格(行2列6，huanying资源13)：两道完整冰玉弯刀光交叉，细金柄芒与亮刃缘，中央相交开隙，不添人物。\n第13格(行3列1，huanying资源14)：一束紫桃金细烟花向上散开，5枚小叶火花与稀疏点，非纸底。\n第14格(行3列2，huanying资源15)：一朵完整冰蓝玉焰小灵火，内部两枚暖金叶眼与圆口，柔和非恐怖。\n第15格(行3列3，huanying资源16)：两枚大小青玉流星从右上落左下，完整细金渐尾，无光幕。\n第16格(行3列4，huanying资源18)：3朵大小象牙瓣金芯菊花沿斜列，完整多瓣与小青叶，不加盆或人物。\n第17格(行3列5，huanying资源19)：7枚大小金叶星芒沿竖S疏散，中间一颗青玉点，不画方底。\n第18格(行3列6，huanying资源20)：一枚象牙云尘圆团、外沿3片青灰小尘叶，保圆尘轮廓不用球面符号。\n第19格(行4列1，huanying资源21)：一股完整青玉细金风旋，上窄中宽下收尖，3道薄绢风带，底部不加投影。\n第20格(行4列2，huanying资源23)：5颗粉蓝金青紫小玉星上下错落，留完整疏隙不画背景。\n第21格(行4列3，huanying资源24)：6枚不同色小玉圆珠错落环绕，内刻原创叶/月/云/水/花/山纹，不用星座符号。\n第22格(行4列4，huanying资源25)：6枚桃紫青金蓝橙小绢圆牌纵向交错，刻原创花/叶/风/雨/雪/月纹，区别上格色序形材。\n第23格(行4列5，huanying资源26)：4只小墨玉圆蛛，各8条短圆腿，衬4枚不同色薄玉环，完整成竖群不画人。\n第24格(行4列6，huanying资源27)：同一道童朝左，右后完整栗木短星杖与3金星，锁人物身份，不旧红武士。\n",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\references\\image\\current-20261127\\01-mail-event.png",
+      "E:\\work\\qqtang-daoist-remake\\references\\image\\current-20261127\\team-ui-v2.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cladorn-extra-v1\\references\\character-calligrapher-style.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\entrance-trail-extra-v1\\job-source-contacts\\huanying-01.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\entrance-trail-extra-v1\\references\\own-identity-board.png"
+    ],
+    "transparent_background": true
+  },
+  "transparentBackground": true,
+  "minimumTransparentMarginPx": 24,
+  "visibleAlphaGateThreshold": 8,
+  "worldAnimationIncluded": false,
+  "sourceOnly": true,
+  "modelInvokedByThisScript": false,
+  "outerCanvasExceptionsAllowed": false
+}

@@ -168,7 +168,7 @@ def readback(client, manifest, contract, expected_files, original_files):
         for frame in metadata['frames']:
             if frame['empty']:
                 continue
-            picture = installer.codec.decode_native_frame(actual, frame)
+            picture = installer.decode_replacement_frame(actual, frame)
             preview = checked(previews[frame['index']])
             with Image.open(preview) as png:
                 if (png.mode, png.size, png.tobytes()) != (picture.mode, picture.size, picture.tobytes()):

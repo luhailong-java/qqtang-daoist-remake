@@ -1,0 +1,1407 @@
+{
+  "schemaVersion": 1,
+  "verifiedOn": "2026-11-29",
+  "scope": "Isolated nonexecuting fixture install/repeat/readback/restore",
+  "fixtureRoot": ".artifacts/native-ui-install-smoke/runtime/client-patched",
+  "manifest": {
+    "file": "assets/native-client-bundle/review-v1/manifest.json",
+    "sha256": "c3cf58ba9a73f3854e2acd82fca7fdef09859459fff72c62494cbb4b7f01b9c8"
+  },
+  "sourceContract": {
+    "file": "assets/native-client-bundle/review-v1/source-contract.json",
+    "sha256": "1d7fe38a4e3695315cc401b8646ebfc79434eb95cc9faadbcf85003b122795b1"
+  },
+  "sourceInputs": [
+    {
+      "file": ".artifacts/reference-inputs/object.pkg",
+      "sha256": "3f5a8dfe0f629bd8bbd02ea81226f69be968e1e4c5d737ac78439a7221c1188a"
+    },
+    {
+      "file": ".artifacts/reference-inputs/object.idx",
+      "sha256": "7f26487ceef121ab4352fab8d26051ddb88c8db8fc591c4ac4f267ac5c6e355e"
+    },
+    {
+      "file": ".artifacts/reference-inputs/QQTang-Local-v1.3.4.zip",
+      "sha256": "fd9d80320605bebbe6c5d42fa182dfbe74486405fa3718093513b10969fabec7"
+    }
+  ],
+  "hydratedMissingLooseSources": [
+    {
+      "nativePath": "res/uiRes/icon/chatBg/chat0.img",
+      "sha256": "333b6a2ce9b83d1f30fd99cfe54ee23ac87b9613ec06b68a032026ee92fa892e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/chatBg/chat1.img",
+      "sha256": "c4312f01a37e2d32e92603149ab8249e5f8a91dcca0925dabc549399bcd6b257"
+    },
+    {
+      "nativePath": "res/uiRes/icon/chatBg/chat2.img",
+      "sha256": "2e00b048194c38264a638392790584fcf583e02d9f76b3958ae5d5c2c3ae709b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/chatBg/chat3.img",
+      "sha256": "d525b30d0e4a22fa4f4b72e75a21129b5a9b322f95038b8ad76aca5e7a08cc62"
+    },
+    {
+      "nativePath": "res/uiRes/icon/chatBg/chat4.img",
+      "sha256": "f6750c3bb43e58a777ae3d54447f764a9020c716c2ff4d6ba563cc9718d33211"
+    },
+    {
+      "nativePath": "res/uiRes/icon/chatBg/chat5.img",
+      "sha256": "535feff93e51b0ed6ecf6bec8971c7f475a3839c3c531745c75b682f7b0e0b05"
+    },
+    {
+      "nativePath": "res/uiRes/icon/chatBg/chat6.img",
+      "sha256": "e25565082de9b6c3337e0789ec6b59afc9edcd8a51476d2ef3fa56ac126bc0ff"
+    },
+    {
+      "nativePath": "res/uiRes/icon/chatBg/chat7.img",
+      "sha256": "b330d4519f0cdfd569376317025ef93a2247d59785348f8ffe3abc9e253203a5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/chatBg/chat8.img",
+      "sha256": "b096075e1610a79252cd65e998810d45c6bbc53bbdef7508ec635b3363b0d379"
+    },
+    {
+      "nativePath": "res/uiRes/icon/chatBg/chat9.img",
+      "sha256": "ef0409705624a42c2e14ace45bca6be8ecd4bde3e0a90e0e7c579e215e6c4f15"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter1.img",
+      "sha256": "2cbfeaa2e65db5f8038dc6bb304b053fcf6d200bf973d05758cb71a31338600a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter10.img",
+      "sha256": "57ddbad420ba44c271b1654104bcc9b88221f99336fcca73df73798b755fc560"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter11.img",
+      "sha256": "80a4298e3b61061331541ad3ea514001f0bcca276f08b3345125307f72cca158"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter12.img",
+      "sha256": "f3533fad16b2a48e56d184e675c57ef25315417685e560f304b2530bb187649b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter14.img",
+      "sha256": "0922d7231aaf858c07ca4fe3b10ec34a077cc3633f99cbaedc881c3a6ad5b4ba"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter17.img",
+      "sha256": "d843087979f1e081660c69dcc2926afb0f9f663c5cbb763d5d54cbf9e8e8437f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter18.img",
+      "sha256": "2248bed206f0bd641282a8e18f4962e65f7a7962b746467170d415b92c446f62"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter19.img",
+      "sha256": "d900244181bddf1c3acac63d78b83d1b452962adaac359e4c56e1424246216dd"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter2.img",
+      "sha256": "365cd49f0fd482043def72492799e7bffd3d74712fad731cc926480d8b06870f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter20.img",
+      "sha256": "248b77239518b50cbbb36c92f811f5860ebe463952a14671373b960d085624d0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter22.img",
+      "sha256": "7a2e2c06e4d46926dcf3cf88865b0db5e787f2a406bc47ca7b20ab90f4604424"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter24.img",
+      "sha256": "720068cf6b435e4890af514850a69e1a043aca7be02d9056754690ad4ae4c627"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter25.img",
+      "sha256": "1bbcacb66b67014cbc77e0f8c3579c53b758156d791181eaec06cd8171478160"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter26.img",
+      "sha256": "808aca84d4e54733cc66210c93387e904aab84db1d09a834761039f5b7c20274"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter27.img",
+      "sha256": "4e3a93687bbb14d1e3769cc5fcbc8a247460ccbfcd03a404539753b349a62a2e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter28.img",
+      "sha256": "d2918ab6e11628e7d9c7589c403a68a457b18d09a2bfb14aedee5f0f6253ff43"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter29.img",
+      "sha256": "95ed6759d1d28cc5cdd84c22512e97a3910e78fe95dbba9890ee273fc690f244"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter3.img",
+      "sha256": "bbeab225034eca73d5b56aa5fa4bb820cda745d6a51b93e6497207f32665f7d0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter30.img",
+      "sha256": "338d021135bfd1011d5a08c1539a937f18a625afbf72d716fb4d237b3d97ed19"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter33.img",
+      "sha256": "50f0512ef20825079b589ab0e8d1aeecb2967d9c8b2b58656b5d0f82c880128e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter35.img",
+      "sha256": "fa4a1b1299f6dd87d9a0dffdc9e36bb55ed7c9ec0054e7062d681dd26c1602b0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter36.img",
+      "sha256": "e7a0873b04309cd13511d241177ae32ac6bd53fcc45a23bec2bb75fe5ff969a1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter37.img",
+      "sha256": "768bb0e93c8f1a60b68a9c841518bc5007a262cf5ad61e853b0e3996e4f95968"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter38.img",
+      "sha256": "7e3949ae280b914d1446e73ca09f8663bbb117c4fda13ae44540c52e38ab00d6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter39.img",
+      "sha256": "9b125698471fe651ea1ec7ab9a16f6bc2ab028dc36f650f28a1c198231c0e99e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter4.img",
+      "sha256": "950123c8069bf01e4b7d001a24672c5a91a509f7fd5d77536f48fc6fb5b14f8b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter40.img",
+      "sha256": "242811476d6d6449da35b8dafb41c39bc00acf597bd3e4c5c9bbddf4895e8b9e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter42.img",
+      "sha256": "14b6ed3b1ddc4972447d638b6c028e6fcff7a7297ace73a82eaf66cfb7efafeb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter43.img",
+      "sha256": "a35367a6dc0958311ae9208ad290e6c7c74607b160fb34e34ea3f24623d99148"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter44.img",
+      "sha256": "e57ae9043e9083ba5cae7b5dfd5fed875d1642cfc0fad7e0941f304628287a44"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter45.img",
+      "sha256": "5701a0cfca5f43905106c6f86c9f064d75f3e19fda5f28c06d5cbcfd7f5d852c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter46.img",
+      "sha256": "bc1d93a10815a9f0e8f9a2f33981cf453e039584ebba19afc10e77233eee4fdc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter47.img",
+      "sha256": "bc7aaedb0f27a3f791865e7ec68abc48f7f046661d71bbd08581c020bd777a10"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter48.img",
+      "sha256": "f8e2452fdbb2addcbdd441f72af54c0c942364eb462af025a97bb84f8adfe328"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter49.img",
+      "sha256": "3a56f4cf3bb20265a86d45db75b5a8e39c40c4dcb58e96b2919bfedeb3596199"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter50.img",
+      "sha256": "dd3dd750f8a0f37262fa6ded3abd48cb725a9d7eecd3ea24c88afc2fb27a4858"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter51.img",
+      "sha256": "7d1abdb7a9d385f2d35e1bed3da88071652a2222729cef5e54432482ad63ca27"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter52.img",
+      "sha256": "c4cd0e227e915217715e63893486e8d0556b587611a0e7434d49742435accb19"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter53.img",
+      "sha256": "878d1b6eeb33cc340296fbcd1dc5ff7ebfbada5f3e31672632ba7e41078ef4c8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter54.img",
+      "sha256": "5b32c42b87f4ab32913661e48d3502a125cf49c815fd9f87a37cf2b6b098f001"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter55.img",
+      "sha256": "00dec2c6d5d67ae49847ef1e29317e402be7c282533214279a8d0617f5e68d95"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter56.img",
+      "sha256": "41197e7449a4955a3ff2c0ed2f1183bc82f0ee2d633ce0e2108160293f6d6769"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter57.img",
+      "sha256": "d0629110193933465526d7537cb2829d56a26ddbd924799bb58a1d98b01fbd86"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter58.img",
+      "sha256": "47ad78230cae5087db148b190fab9a43f88c8c7715a39caf2da30d9fb400a748"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter59.img",
+      "sha256": "a6735df82a70132603a5aedcbc3f0b9cd4ad2f45794c6c6ccdaf5684997d7f70"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter6.img",
+      "sha256": "f6e348f9c0f4423219ed65d29719caba2feb44c78f43460721e1e18bd32e173a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter63.img",
+      "sha256": "fc58d4450ecd4c22d7cb4b39dd581a737fe90cadd279cc8fd71b8c6a49585f57"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter64.img",
+      "sha256": "19d3ff8c58a46c4c8ca15e1b64b8734a431afc0016893847ea0d44e5cf9ae8c2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter65.img",
+      "sha256": "23b022970ce24a2537a33103abaa0f19a057f235761477d4839baa4e833f78a4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter66.img",
+      "sha256": "66938bf20b804da90ef2c9ed0e5747e71d8898273e85c3b7cb1ac1f4327d3caa"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter67.img",
+      "sha256": "61a0f50ad39d88ce47c64d9878c61d1d08e93bc1d5505dc53dd38225ae05a0ba"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter68.img",
+      "sha256": "d42b86a20e494f1ce8d693f71cf8431ad9eb40eee983b0347ab10de422b92c63"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter69.img",
+      "sha256": "b5353a8721d058e3f3888a3d0510f0428651d448812bcba6d183b266adba28ae"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter7.img",
+      "sha256": "a6f99c177505440bf7eed6b6cf5331145ae9f480e8ffcac4f117c663a60de2e3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter70.img",
+      "sha256": "6fe29c16b95b7856f0e66a4ee27b21c5a244b790b5ea592dbbe8bf7bac02478c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter71.img",
+      "sha256": "cd1ad44150a60ff43b08099f81f2a89fa863ea7b1be6ab4c9084b916bf1b7b7d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter72.img",
+      "sha256": "e27de68bdafa9cbff514bd923fda107a7c52d1aee75f31574932c90f9c07b4be"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter73.img",
+      "sha256": "62d684dd86f35796454b73d0ce21fd00e27504bb5ba87c2994e849ff7abc1640"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter74.img",
+      "sha256": "3541a8ffbc56670fa1ff88b3f79e8ba379919ef22d7a4c229398b4b7cefee647"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter75.img",
+      "sha256": "248cf33533111b39234509284102b346532e3dfdbb4e549f87820a04f440f280"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter76.img",
+      "sha256": "18d0be915d86f764240de4aaec77f4aace19047e1007dd6acec4f98eddeae8f7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter77.img",
+      "sha256": "754fab2486c1690adad3e40bccc2440e4d0ae94dd388f3a127aec2f5c7a47f65"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter78.img",
+      "sha256": "b5e539aa46d4131b2c773ede25946716a372987c3fdf5f191573dcf5184cc758"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter79.img",
+      "sha256": "251977864178c6da8df8dd9a44f3c497ba2f73e685012f23f93f79af56383ac0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter8.img",
+      "sha256": "03f0764f3953e5675300da91f4a4749378ed77d7a98cc8c98bdd27833c11db22"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter80.img",
+      "sha256": "c6cb83f83cc8869f25de742c92fa034741a6249d837b7513a01ad34fd970a533"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter81.img",
+      "sha256": "dbc8e5706fcb09da27c6a8c578aa1ae55fb0fed4d0b7d40507573882c2a53042"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter82.img",
+      "sha256": "561ff9b0f313861c2440b88d73795b1c4bb21beaa0d3ef8e3802cd36e8bf636f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter83.img",
+      "sha256": "abc32eda26522b37964c628a2fb5d5cb4064cc059113123d4a98735c8e3e924d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/enter/enter84.img",
+      "sha256": "6703c3662223c5ded2e462f802c752decbcea669a8f5338634b29b7a85d1a51f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying1.img",
+      "sha256": "78e8d348ba092631ba2da05502c047748cc43f6111f16a2f2e22588c62b13df4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying10.img",
+      "sha256": "0cbe538a63f96dd942d855daff6a7ffdaaa4aff08df4d0d0f75f07fa87b40a69"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying100.img",
+      "sha256": "97247659bdf60592761c743a2c6387c321b9d523fabede294321d7aa9606c485"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying101.img",
+      "sha256": "b61acf5a92ef1af657690a8261668599351e5fcd4d9efe86d503eb0a10464833"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying102.img",
+      "sha256": "072fae16574f2c53802d55552d55ad19d42433849e87d3468d86ebfafba0e500"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying103.img",
+      "sha256": "4e26e601f27f7e4cb1a8cb0403c69a5644473a26c932252bfc9a68cc356b5158"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying104.img",
+      "sha256": "568ca64e624a86c4680d1e0113f3e506ad560cf8d6d3ca016910d8bad4a30978"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying105.img",
+      "sha256": "65edf6d5d2f15a251c251a20add54a70460e1626c7549ffaa8d4127857df3fdd"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying106.img",
+      "sha256": "d3a24247d826d3dc8006c7cde6026e6a71027720f128e6d7b85397cb65e4e00e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying107.img",
+      "sha256": "74a901310517ae88359e19b7c0d782c19748d605203df60d05099e39ceb2bcc8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying108.img",
+      "sha256": "911cc8c107cbbb2825bf3f7be4ed9acf2e27a2720d7435ca125cf559ea6e6e03"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying109.img",
+      "sha256": "9bf6a983dfc41814507ed41711bc52493ce9bbb9e87847e6f179ff5114dfba5d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying11.img",
+      "sha256": "df95ac520a888da56793d896daf60482bc4486653e1d985ded0fa98480993b3d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying110.img",
+      "sha256": "306cb49befe8bc9ac16ba92d78aef3e70283c53714a41feb62e7de78526884af"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying111.img",
+      "sha256": "642a2d262afd464a405390d6464a3c55a4fb5ab154f5cceb91da469e284fee7f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying112.img",
+      "sha256": "112f399bec775d0b6805d66b7cfc17ceea4e1222a47dc3c4ab213799672ccb39"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying12.img",
+      "sha256": "af9b22e5345d7fcde9ba77bd349aacbefe320b4ea63c40b5d4373a9efab65d64"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying13.img",
+      "sha256": "db0e683ac38806851c23eefaed9332547f02afbd552eaa3dc75f1a177373c62f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying14.img",
+      "sha256": "48953f43c303bce4d95fc66bbaaa9627f1564c4b407e9bb115205f5a0ae4f6c7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying15.img",
+      "sha256": "3910ece3b1af9ffb22fbd522a1ddfd39e53cb214c3cd686a049ab2805cc1f7d4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying16.img",
+      "sha256": "196e0ae8495691da89afc411e1b6218ea8ffe6afbfa3c71cfe422286ff974fb5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying18.img",
+      "sha256": "ce8f77469af3b5362d293957309f946d04043f73605398a20fccb72b7dae2065"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying19.img",
+      "sha256": "6d01912358cd00643925ff6a7d6103476bd2e47e5c5aed5c788ac7f90c398e35"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying2.img",
+      "sha256": "4bb28bc88c2efaf8df05b95d46779f3b1755ef60791ce311e51b62dfa4ffc3aa"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying20.img",
+      "sha256": "a2ede9f28b6f8b585f9fc489fa124d53a39eb987a8564f73f51eada3c5ad221e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying21.img",
+      "sha256": "46762fe1e3ae4fdd8302fcbeb88ed8a3156e806d517acf5310369cbff00c18f4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying23.img",
+      "sha256": "18375de10e995ad12267d2db349724a75da15a9be3b9acd3379d26d3bfb50d3c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying24.img",
+      "sha256": "45acc644edbb11a45476c0c063a2e5f46850cbfd88da0baf2921a1de5aac63a9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying25.img",
+      "sha256": "52cf24c666444e6dbb293d10168fd0515783884fb2fbbd1bf19029a0dc515786"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying26.img",
+      "sha256": "ccc6c425bed7e7a9cbcb36fe13053867ded8a734fdb6769c0e77f130d1b81871"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying27.img",
+      "sha256": "9dc498f0e86e880172e19e3c5229be5671b914ced0ed5bb1d5b65121df722eb4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying28.img",
+      "sha256": "fba78084ddc84b851d0c23cf63b2806fe9ad9f25c21e169df2eb6c9a5c4e6532"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying29.img",
+      "sha256": "b4f22c46e5e934223b8624bb3f2d647a7c4d3ad123b58fcec8195796fd29cbff"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying3.img",
+      "sha256": "a1ca3ec76f84e09210713b7f4bde8f40424fa3acd7df606e5b1db4a0a482bb0f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying30.img",
+      "sha256": "5ec9f333fadf507336b72a0f02632aab69f5ef0771ff78114a140bf9a46a36fc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying31.img",
+      "sha256": "36e754cfa08a3179fb6ed415b523abbf1b1f0b527841d6211e0a27c67e3553ca"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying32.img",
+      "sha256": "b7bed30270afb1e1fa18de47b33d75f522e51cb487f5ebcd3cecc69c1a983b7e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying33.img",
+      "sha256": "e2bcf6c360133779fd64a229dbecb388d1e8d0e6b500700ea2e67d7a3d2a532f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying34.img",
+      "sha256": "d72e90e6ee6cb00cae3a9b1abf0a0b65d9537b1c5cf4946f731ce5c6e9afc123"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying35.img",
+      "sha256": "3ebe98c5a020d729039d48a2785559965cf2d8d3fec12f8e3ab5eb538ad4cffa"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying36.img",
+      "sha256": "25ac21c5b2c01521062b46c8aec85a53768e95b309b922b370573bd8a3ed2145"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying37.img",
+      "sha256": "cc018f130cc432de1aa526d5409912a9394861256c3c12a1720bea703e5c7f71"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying38.img",
+      "sha256": "69819c84874864947a4a06c2c75136c8f363d9929d2e3dfa219fcfb02a48dc67"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying39.img",
+      "sha256": "d8785f5cc669e727cde8c14458d15a0c25707b942a3f3e8f671cbd6f35cac24c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying4.img",
+      "sha256": "daaa8f4190cfd3ebf58a4aedd91f1df78b4f8da2692d3b4b51092c163966cd89"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying40.img",
+      "sha256": "910f44a650f15118156a5043248441c67be60517612cd070467d1c33dd07fb17"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying41.img",
+      "sha256": "9b40f8d342f2a33d285d1ccfd4514e5ea9378b5bbedc8530a1fad144812f40db"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying42.img",
+      "sha256": "f93e0b1fa214eaf0ceb18ab7c48f6a387991e5db79b54b9253f7f2a7efee6038"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying43.img",
+      "sha256": "d0bdd420b2a14ded34dc54a6479ec6631e92f71e411c6d10d785a5d8767c647c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying44.img",
+      "sha256": "792724a041f516be8174fe71caf31f026ff439bc045f2075a552f2ba55324cd5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying45.img",
+      "sha256": "a3fedda41023793e85041ec6b3681aac270bab76d4eb06fcf56fc3125df8b92e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying46.img",
+      "sha256": "ef265698fda17cad2ddf51dc36d5781b973346ca47c4f7d8bba6a6a31834044e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying47.img",
+      "sha256": "fb1aa10f19106957a083cc31165933ae5dfffa8463a7b86d79dfaccb7da1e6ff"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying48.img",
+      "sha256": "64014b61753a5f433e09534ed7553e6bb7003880677e5838d693735792720486"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying49.img",
+      "sha256": "1add5779f52506f2ad416f947d5de4b91130d0a580725a36416684559a65e93c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying51.img",
+      "sha256": "ba03067558d21621ef5a82de8da0637a688368888935030f11aa11decd16094a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying55.img",
+      "sha256": "49e02c7fa80a91e7375c3df8c2f87382da70f0ca6ce4a3595e0b4fb0452c0772"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying56.img",
+      "sha256": "a2d596b73f47ca834e29030d453ad310670773f925224ddec7f32c071f68aba7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying57.img",
+      "sha256": "ce4a54773a6bb4a198b1594dbe12e0ea54cda355f1ae8796782c6e8b3e1d8b4d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying58.img",
+      "sha256": "f3c198db908ceaf163da01b6b6f4adea25bf55aab4080a5255f75481dac16e9c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying6.img",
+      "sha256": "0df252c1c9ec6ba11c28608dab56aefa194dd343b30e2d659c88c65a2941341b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying60.img",
+      "sha256": "40e29504f878bc68e9dccea0b73c21ea9bfa6479ba6abd1301d4b9d3428e714c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying61.img",
+      "sha256": "328ef34a1d265dfe6a026a8378cb90f8bf67a14789ecab686d14eacd92180d00"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying62.img",
+      "sha256": "5104d7dc76083cd9cb0993e9f933555d4972a6381bfe0f4f01a944cd8b900531"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying63.img",
+      "sha256": "c38c95ad37b0b433f1389e164b8c263b89610f2e5a977ab4a0265a810a63b3f0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying64.img",
+      "sha256": "aa9d4ab238b5e99643195a6f92197f01b45247b77073d66d0c592c8bd56d36c3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying65.img",
+      "sha256": "d9a257537d728f7f0e6a10f97ffcb64159db2c05cb5a83436b3f37da6ed7456b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying66.img",
+      "sha256": "4553aad4387604acf778738fad5d3ff5bce626e5bb453f9117283e24506e9dc9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying67.img",
+      "sha256": "df8ae431378dbcac5218136d11462c045a302299b645b2242feb8cfb58c4dae7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying69.img",
+      "sha256": "d40561ddf972456d1393d8a92fb59f435e102471b5dd3a73a3956aee7b224e55"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying7.img",
+      "sha256": "a83dd364bd09fae7bfc27502c8bb676b51d0eac4047ab281b9abe25a188b9b03"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying70.img",
+      "sha256": "4e4a1a47150e00715ee7ee005aa8e71442443dbc8586845bdb639f91760919bd"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying71.img",
+      "sha256": "3bedbe4d81e26c7a0f7495b6dc5753f0480d115ab21414099e5e7f175a95845a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying72.img",
+      "sha256": "e3452bf4f5bdc6e296fe04076914a00acc474cd25536a16313e9b0012b42430b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying73.img",
+      "sha256": "54c18bde47ec4f4fe9989091c4f060ba94f680cfe2de130dd7f2a259edf45310"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying74.img",
+      "sha256": "6b8e27ed6965dfc8bd75111cd3fb7c791a9b7a87466cda45c0fc8dfff9cb0531"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying75.img",
+      "sha256": "4b2a81ac26075cf8394fbc8e247e2b30d2f46b2ce1ab4692c63a4a64d776faa4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying76.img",
+      "sha256": "5d1a5df7303e626f800d4a37886e9dbe0c82166ba3aab75cc44a874744bacd8b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying77.img",
+      "sha256": "77cc1cfb1f7bd1c9d3e5a2dce693777a2eb0f48ee77238b6f4d987df40159834"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying78.img",
+      "sha256": "5e7f8f49e14d7bfd7b7960e1c8803b09c85c04414fbafd5f71f5c629cca86f15"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying79.img",
+      "sha256": "2b459beb85ae410f5499f962a91d66508dc77e1c360f94642426346974a6f164"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying8.img",
+      "sha256": "1939879d633f4402c27efd46f54671a36e3fa19039183e86a8c20cff1884e8b7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying80.img",
+      "sha256": "01f3d52f019bb7feca01bcf96e4f7fc55430b0ad69fa97a7050af72fb13dad73"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying81.img",
+      "sha256": "07bccc6bfb59ce71304f2f1853e5c9c36a41d9b8e458e3fa6784782dda593d9b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying82.img",
+      "sha256": "ef9c400d073b35aac4cfb05db6f7829fc9da0c1939d61ffb733bdc4ae4993619"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying83.img",
+      "sha256": "7c6d767a78c53e94c6a5be8c35b5cb68411dfcef32c6a5ae5c6a8947107d5229"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying84.img",
+      "sha256": "cf8beaf17f2f4acb54c347c27449a58bf7262a661a1bf59c91b051e496cf0236"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying85.img",
+      "sha256": "9bffe1655efdc520b9edda12cd81b808ef1d88bb80a27ecf97c4c32e03e46465"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying86.img",
+      "sha256": "7575220177ad8fa9e2ffdb287b4591fe8231bd207087d6fed5473083201145e9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying87.img",
+      "sha256": "a7e4dc3482b08fd8349aa313c89abef04051c755cb8ece2c188d09910ae7dc79"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying88.img",
+      "sha256": "756a32b9b27508623d4e7010b292ac9de4f99639893084effc557783ed493964"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying89.img",
+      "sha256": "c5c4070355a7bfe244dcf67a88e303e0980031b22ad5128f28d3128e1bbab291"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying9.img",
+      "sha256": "870c44cf37bb183cdcf66da1a288bea9359e10d17becc6f22cd408cc4b569e92"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying90.img",
+      "sha256": "2fe04f28d391591452352bc7bf1541bc2e31585064c5ed7b025c94e169c48de3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying91.img",
+      "sha256": "aa9573f182138c247a0516f3cec9f4d928ec71ad4f92f715698767b544409afc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying92.img",
+      "sha256": "c83226fc780adc6eaf6c20b623182d3aa185934e445681938268558f048b644d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying93.img",
+      "sha256": "fa18053b7b5348660a0e42c0b0a8ec257a52b5a2751454783b6de9831c72a950"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying94.img",
+      "sha256": "d1b6d15b955ffd053b3f6b998f97a34a74ffc287918a0af07381304e4026a7e5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying95.img",
+      "sha256": "acb32b9557549de97710495bf945fb8c873f56140eac438e29b6edcd6cedd0bf"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying96.img",
+      "sha256": "0a7efa25f765494baa3766cbb9f535afda42579fba3043ec87a94f6780e8aa7a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying97.img",
+      "sha256": "1e093ae8469ab3247c5f6a37fb46f9b355a8cbf2b61510c77f54a02e56ae7bf2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying98.img",
+      "sha256": "0508366646e6a7da1d03c78c0a817f7937e4f6f72a51f77e1a437874733390f5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/huanying/huanying99.img",
+      "sha256": "31a9297d35b7b0bd36944ae05b57d6e08400d08e7b793512c64b4b81cf0b0e24"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard1.img",
+      "sha256": "17bd651821f987d4bbf56f0fbf849a569bbb6e609e4e51c1ba352a6479d49f81"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard10.img",
+      "sha256": "55da7033a08c03922a4ed4ce784d9a6e8726b996b235fe1b58ddde0bd2d45db2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard100.img",
+      "sha256": "40f4d3194d94019e185dd563b727e8fe6d01f8c20baf71f72a6e5a6a04afbab5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard101.img",
+      "sha256": "a3cb5ddc60d91b6d6b208804ff10d46593dc000171f454283a1611073083943e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard102.img",
+      "sha256": "72df16c3bec2f8a03b105e00a2b4f168033066c6884bbcc12f988763d08b6e9e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard103.img",
+      "sha256": "a9e235f417577c7f9bb5250547a254bc5df4177adfa1c1541a037488c4a91aaf"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard105.img",
+      "sha256": "f6346c53b9de7300a43dbf5ee62f476b0626c93a786dd3e793db9e01f81118ee"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard106.img",
+      "sha256": "411cc5b9407ff5c7a9f1abfe1f1fcad1d35b71f85dd4212376b753797e0bd9bf"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard107.img",
+      "sha256": "392423c212d5f67770ad72dca2561978dc43a8fbc00403431a31cb2b42d33719"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard11.img",
+      "sha256": "c5e0646132e9e6c53afebb15313d3ac61b4609dc22bd0e2b5d0e3a3a54d1ac5a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard110.img",
+      "sha256": "0362d9fba2f1be039257d440bf8260f659377c7151ab9bb3010e07fa11bf7e27"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard111.img",
+      "sha256": "16f4f429b9f1d04475abc30e5eac8a10ff04a409609563da1f07f0be84fddd05"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard113.img",
+      "sha256": "8239642fde5725a4217a5f61848c55ebb36b09cf2840d33febbfe902ab0b120b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard114.img",
+      "sha256": "93a5338b98642b334b574d62762430befe81a085787380f0fec9908ad5d17ead"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard115.img",
+      "sha256": "2263c71848a91bfe34ccad3c07e36212ae38092204756a84e81cad32b3687b30"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard116.img",
+      "sha256": "1ae7daf89a2941877e0b5cfb8f7793236722414e02bcf67579872bb3fbbfaac9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard117.img",
+      "sha256": "69d214cc45fcdfbb8b1c2eb16f8313a9dd4e9fcb72cb5ee0c6a7bd5799428934"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard118.img",
+      "sha256": "b4d50a4eb610184e153f5b8433a80529a31abcf1a57e90f6f94faa4a5106d9e8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard119.img",
+      "sha256": "2085a833917bf8efe7e04943847393a2daa269cce858ab9d315cf024ce78440e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard12.img",
+      "sha256": "80f50248e28558f78574ff61fa442944cf7cc6f9415df7b1df87fe0bb5eff8d2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard121.img",
+      "sha256": "fa6eb72cb602d53e533f699c1ebebe04b2c8c69bffd048bf3bb6f7257d053fb5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard122.img",
+      "sha256": "d387fbe0286512c3e126a4c91c22bf4819ad55de595df0a7a111a140bab935a4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard123.img",
+      "sha256": "493ef7c24e75ce475e531a29ef1df162cecd7acc1c0495b710dbc907e44fd0e8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard124.img",
+      "sha256": "53183a09dae2350e57b76250fa41656d06a4eaf0e5beb6bbb5ed05e39d7e5462"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard125.img",
+      "sha256": "7d557b31585b85682f1cb1bb958b1d873599c3d53f3be293e77862b2be29758f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard126.img",
+      "sha256": "311fa521f2ed7073b04d0ba6f1e18c89d5598ab3597ce906985d2ff5fd6b4ba4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard127.img",
+      "sha256": "fb17a239a0c41eb0998af4d336a06ad7bfda6ff0dccdd2067bb4a87695b5e654"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard128.img",
+      "sha256": "de40586217357cb3bf9709f642b3f8ebde7c51691d02a23475ec9d09e8a699a0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard129.img",
+      "sha256": "a4a26bc6767f764095d71ad3a41c0d3c45a4af057b51859c26939bf0871617a6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard130.img",
+      "sha256": "1a79cc8ccd1f1fb40f514ee56600e620530d433740128eaa75d8d2ca5f253308"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard131.img",
+      "sha256": "015cdeba51e476109b283dbf08544ad4084ce751d56ed70c267b081bae8d6829"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard132.img",
+      "sha256": "ab77ef2bb19f1775e5eea4b8766d2eb787c6c24db484f309b214ce13970120fa"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard133.img",
+      "sha256": "b55de3de10a4e963347360e7ac0d60d37a308bb0ab2de37497c4a2248b517a34"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard134.img",
+      "sha256": "a2d614af772ce2026174e9958034d1d53ed4e453462cc7db2e14476844ec4861"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard135.img",
+      "sha256": "f654bce8e0c720ee965f0224a3ff6d40597d3515c0a91dac9736b3464a0f685b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard136.img",
+      "sha256": "750515ac6a85d6b12da7fe62a66cf54466f7bd12827bb93cbe6a163d8d3ce461"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard137.img",
+      "sha256": "159d9d365d069662bbabb1d96e840cc09784ee201ad9bf0d8b9951ccfe65f342"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard138.img",
+      "sha256": "3f4fa1f369234ed143fe55d15c2835e39327f6d044c83aa13687faf9687c6570"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard139.img",
+      "sha256": "30cbd719bfbbb04c6f1f2aad1a46826995def3f89b5d642e852ff87c464cee50"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard14.img",
+      "sha256": "f4e4ddbe6cf46564d14cbaff5775789bb1793cff95f6df46fd35d469ddb8ef6a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard140.img",
+      "sha256": "7da8a3658095e140a20bcf5be3ea9e9745656b64debe301e418b7eefb2b56557"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard141.img",
+      "sha256": "82b57b53db315c9b84d74ba5fab77dfa0c3de98cde98467f3625ad88d84e7ddd"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard142.img",
+      "sha256": "ae3e9093403c81ca7f1efde4a917bb44058e76a7d0ab1257d49632b5276d1367"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard143.img",
+      "sha256": "c50dbc217134de376f85e92b91b22c02e10fcee04efe357c8d4295fe1948da83"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard144.img",
+      "sha256": "f50812bb7f664373029f68d61c2a15746f9a41c82f80c26c746d8b4a86af2b2f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard145.img",
+      "sha256": "6c5403c35091c765c7ca919b00b02c55ba849befa930a543fb47b5b7c1d86e7b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard146.img",
+      "sha256": "fb1d77bbc36f6af406454fe1d5292c9bb4c19537330b098e7c79c675f1318c3e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard147.img",
+      "sha256": "56eed36ba799cdf43b03a571a331bb15e404761cb21ac66b4d028f5db1bc6c77"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard148.img",
+      "sha256": "187c579f2d5dcd72c2b4d9f983155ebe6dbb8c4bb4414878efd84f674255903b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard149.img",
+      "sha256": "633811d0192a29bad23cadfcc8242da9368e2d2a81a43e6ac4cd3c94473cca65"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard15.img",
+      "sha256": "c75c6cb94aaad1507654116adf44a46213263ba696a8e6c695c18f6f4999d875"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard150.img",
+      "sha256": "0252d529c9bc6f7579a863df31057d5cb527eeac2d4662f2db897e5b00f59905"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard151.img",
+      "sha256": "e209d6cdf86a35b4679327c4f925c5dbf27c6e26a7d335b61d5c67a9457f9293"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard152.img",
+      "sha256": "6553ebae718b25b9857c2da5a778c8cf5d68e83f3d747914090ed04de6bb668e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard153.img",
+      "sha256": "bf3129d2e409179cab8f29d30d093d652770f03edd6f69f1e09d9c3289254be7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard154.img",
+      "sha256": "d97038c0845f9cdf6fcb334d0f5d43264ed4a838de4076c926af4351affe2c4a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard155.img",
+      "sha256": "30a7a258d0797a217d531f5a3a1840d3dcd29059c6e5870f13ce8b93faf138c3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard156.img",
+      "sha256": "f1c8a54de9e4b92879c1c1272461bdb4f318d9b59d9e1e42277eee8d2cfbb6b0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard157.img",
+      "sha256": "1663d34e2e9879908d72b344e92cb4f17d27dd9dfc40d0d4b13ba9873582a998"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard158.img",
+      "sha256": "714bca282cbc6709310ab55f65799eac448b32d323859ed3f4ea2425ff9bd292"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard159.img",
+      "sha256": "aa72399aa16e68d952b1ee76554370b1fa65878858c6968e7b7d749bfd2c0a29"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard16.img",
+      "sha256": "e38e10115f91dfee9511a1585e9c41c4af2faaecbbcb3f0c0ad88acffe78b231"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard160.img",
+      "sha256": "2d435d07fab314584af427c61eec308ca3dab4323b9b63d320eafbb4a4e82153"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard161.img",
+      "sha256": "9eb3d9595b51f2a6349a7701f7fd17ce8d12d79b81e152a5cbf45972061d719a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard162.img",
+      "sha256": "7050630a1700faf3b34542d7749b74b357605f6a7eb76e2227efab301559a5e5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard17.img",
+      "sha256": "7936a224d66cb6f40fe5afad90c9559d63c601e99ec2167e58632199b62e01e4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard18.img",
+      "sha256": "1d08495fc77753d0da34f265a363ad8f339a0d0525f2255494a77bb83fc50ed6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard19.img",
+      "sha256": "a6b63c9c155d45d66137cafc7b47dcb56414a0d9c13041d4d8d4ab74fb0b6624"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard2.img",
+      "sha256": "bce38f02238a771ed57a8b90b623ce3bb56f063e55d69d83a3ef90dcb7bd3acf"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard20.img",
+      "sha256": "e134036758bc56355f82d56a0d519f60b92084c987aa7e0f9ebe041200c0a59b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard22.img",
+      "sha256": "5308289209a2f70bf80c602eaf0cc833c6a5aedd53f0209913205a6286dd6104"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard23.img",
+      "sha256": "7260b6689a4600eccc4a694121a954c649e198349bab7fb756a434def099ef57"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard24.img",
+      "sha256": "86fd78347e2b2cdb0fcaff446b7f9e8ad284335150e5eed817a05f4b467ffc94"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard25.img",
+      "sha256": "eb522b556ac127d6a01e9f8e33a8a147d1d92659d9a98f33b971eef4b8d700dc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard26.img",
+      "sha256": "cacf9b87767a62f5f4dbb4d03802fa0dccff80d78ee48c467bb5c54f76cce28d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard27.img",
+      "sha256": "6f5f9720acd140be1dc8de6178d68eca77714f3568be9e4cf79a56b0aabaec78"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard28.img",
+      "sha256": "18ee76478a92e77884e7c6f84a0fc66768abf1a5bdbd9e0917d139d074e5cc61"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard29.img",
+      "sha256": "103c2cbeea0bcaffcf6e562e49027c98cfbb6a4ed3e92bb9ba2e8ac009f73652"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard3.img",
+      "sha256": "723e3c3950dd864f554648555af01eb29627b39a043f083430cb2cfed2841236"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard30.img",
+      "sha256": "6372ec6bfa3fd722f692187da10ecb73db94b221c060c5467e76423143aa3d37"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard31.img",
+      "sha256": "2c58c06e412d1a6e94c94354a6b854339297c7fc4a3ecb9f545c35e3c907b839"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard32.img",
+      "sha256": "daf2c4a4c6839dcf74801fe644a88cd873cc2ad5a37b656797e7ed60a83ac29e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard33.img",
+      "sha256": "cdda40ec5ebf0ab01ebb5931fb93cbeec55cd4ca27d44f36ab96b8333d6b21f4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard34.img",
+      "sha256": "c7d53d4ef6c86764df19fc39fc787ac1fdc1226e28a8ab324f0ff74894673513"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard35.img",
+      "sha256": "c522daf01e9815baade14f257e53ed030c37a5532feaf085afa1f266a0d6e850"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard36.img",
+      "sha256": "ad9f89be51882f46989ab635a276a182d62986215dffb864d9d8ecec687f42a8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard37.img",
+      "sha256": "ee8cdb87e703f90e52639bdc0e57d18e99ded9487586c81b22d040880fa5dedc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard38.img",
+      "sha256": "0c984a3b58daf1f2a2d5922f53c8af47be711d1538dc4cc7332b8a211db45902"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard39.img",
+      "sha256": "ea429369bc96deb262bb5d9244168ee9d9e4a0117cf80c3feb12c7f428b7ad53"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard4.img",
+      "sha256": "c3625808e0a3dec3aab9965dffee53650238062691dd412eadc1e029926eb3a3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard40.img",
+      "sha256": "f636951f28f78e61bdf0f8adae4c256d84cbb75bf7f4592a9381db30a923b101"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard41.img",
+      "sha256": "1a6488d56f9d00c180a959a443002fa9be6ffa40981b88f2ea664100c6e0342b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard42.img",
+      "sha256": "23e1d774f1b7ec44abed970fe25dd79859af811cb80a2949109ee282dc4507fb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard43.img",
+      "sha256": "7b9974acfca73d731c703c5948411f7b2a560ec43032d965d0bf32e0d4b58ca6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard44.img",
+      "sha256": "5284f8dde36ca207d56633348697c75b31898529e9c1774d74fcc43475dc0317"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard45.img",
+      "sha256": "f85ff562d3783685befba9936621964c528758a36bef50834d1de2db57851530"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard46.img",
+      "sha256": "1a3ad7cdd56430511a4dbf9ffe390508c8c19e3f0e2d0fb42a3cac612f5e4c35"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard47.img",
+      "sha256": "973047381572dbf3cdbcab80db5569092a073fd98dca8ba65561ef780071cb4b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard48.img",
+      "sha256": "75fa5bbe03831e643e3a91ff4730c1e18032700671858fef6d7ba1192a809136"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard49.img",
+      "sha256": "76a9fd65cd655bbe051f6b29ee8d3b010bb9c1f2011c2c420e61f65feaadfd47"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard50.img",
+      "sha256": "fa4ef52a419a39cd9f674c04b7660ced1887c0b98096d2895f84a557d682e64a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard51.img",
+      "sha256": "424ba1c00f7547ff3cb22a28d2fe686635a1b7dae68641f3d988f576b23ca654"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard52.img",
+      "sha256": "099ce5554b7107503636c937f47c874591c0c6d47e830e0896a6139b91517af7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard53.img",
+      "sha256": "94fbda1088cfcfa0889fc4355f48cbbfac4de80613a08b605a32c4e95a2f0a43"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard54.img",
+      "sha256": "23d788fb5f0f711a33658cf18ef8f206d31de227fc7fe8b08a4c09af6ca33157"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard55.img",
+      "sha256": "7342235aa04eb06588b2002f26c22364ac48ebaefaad97eb89a5c4bd701f0e6a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard56.img",
+      "sha256": "f5d53ea1c0497124e485fdba59ef2ff25c5cf664709be189d296266c6c79ff7e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard57.img",
+      "sha256": "5d83a84b8f5fe39a90492ab766a5b5313c60679ed6b714f9491c7f7ebe6d91d7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard58.img",
+      "sha256": "7de6b07ff09a79ddbcd30190a3f70522cea0a110b3d4bb05b87efee1592f30f7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard59.img",
+      "sha256": "87777b1380b24ba53575aa182cc0bfdf7084357b3ad21be9c3ffedfb144e84c6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard6.img",
+      "sha256": "3cf42d4fcf741d27a57912fef9342b37dea599f1c0abdaef016722455f69f39c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard60.img",
+      "sha256": "b50eaa1f5adffe88ba63c30f77100c4c0b9905e5650f428eb5375af33b2a3c46"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard61.img",
+      "sha256": "c248dc195c18289e0ffd88052eb2ee865e6f99c663199f8be36727c8f9017682"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard62.img",
+      "sha256": "4b835889d16dee0dc76195de5c630ab3da0d413230062329f077865e28986aef"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard63.img",
+      "sha256": "339a38a5a782b73046b36d372ea25cb7e9b12ac8d8c7b74e11bc1e5396a2be22"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard64.img",
+      "sha256": "f429aa39371a0e3bbed120e6f22fd2dfd59e6b76e3729fa884e8004ecf73487f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard65.img",
+      "sha256": "469a532a4d35352944eb19991475a547a83cde22fc06a841cfb1cfd19147ddc4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard66.img",
+      "sha256": "2d7487d7569df27e24d9baf864198dfc3fccc3de743c0a65fde94ec15f89ff32"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard67.img",
+      "sha256": "14ab0f48cf61504f61342a7df4dea0108013ecce60536f3478be0f091572e141"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard68.img",
+      "sha256": "c0fd51c5eeccb1ab1bd83262b44b8c6154043aee5c88cc4d0fa2f8417f9d9a22"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard69.img",
+      "sha256": "3291dbc6773e8be5f9d3f32e7d8b1f7e5b1005b887b182a7a11f6fa28366c235"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard7.img",
+      "sha256": "e50aeb7f0cee36a6a955999a2da85db3e94593769ea3c92b8e1e7613b8338ff7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard70.img",
+      "sha256": "dfcc8b0f298bc84c391e188a74b433392ff6f9e7ee12721d12a0bf656607662d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard71.img",
+      "sha256": "f0d2364039268882d44a20401446b4e5c068a0b9a883f3f6cb8f71f829c61fb0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard72.img",
+      "sha256": "2667323f55dca95ae889bbd35ff544b7d081f85b18fca1132a929baf4275d361"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard73.img",
+      "sha256": "ce85611183ab706e06cfd841afe99a2921f75fda8c548219b67f19f3a85b772c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard74.img",
+      "sha256": "9bcfcb43b3c3af59cd390f5d436e828be0665c43e5be062f7b12cdba0c892526"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard75.img",
+      "sha256": "b1a275747b6caf0c77f5100957d74732ab5b6aeacc4a6e0e684ea4632efb89f4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard76.img",
+      "sha256": "d0d3c4c95ea2058da406dbc6ef81a2682921be515cccf098c2c73437b3c88e06"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard77.img",
+      "sha256": "f9dd400d975a4b84c8afa703657cca18aa209593803b66280c52d686292bf96a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard78.img",
+      "sha256": "4ee802c0aa6cba232dfc2dbf6faa97b1124215e00d86f9370149653a50aec35f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard79.img",
+      "sha256": "34c6e5b3c59e06a3eed4f2db772728d9f9ff2600e342799092fe00607c1a8381"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard8.img",
+      "sha256": "c82f0cb5767bbad3ee03f202b445818b2788e6814b8c636d0900813cebb213e3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard80.img",
+      "sha256": "083862ecb3cbcc2c4582d4818438b7fafc06a9d03b9ec6a4211d5964889bb343"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard81.img",
+      "sha256": "8840a37e7f80813646d0f4add5e5137792adb120bb4b8f46feb7a92af68c5dc3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard9.img",
+      "sha256": "88d3072a3d7154ed63514780a9fe173f04232939a7439e583f3f8d958773bda1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard90.img",
+      "sha256": "e1550e01e0f58f1927cecee2d92830ca143bad2849908ff836931d9fab609cb0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard91.img",
+      "sha256": "a8cac528a5d29128aae318acf20992e7c333af5a569655654c17f4df3294fc48"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard92.img",
+      "sha256": "235089fbbef051667842ea229c4726ce414c3f01fdb5ab04e87ecd820b6fcddd"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard93.img",
+      "sha256": "1275fe83891ee429b8df630afa56519085ba0017b3996d6cffb6a412a4dc3896"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard94.img",
+      "sha256": "e7ce1e510bd56089f05d111c30b20daa5c7ea494ed08900df61477a4161c8376"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard95.img",
+      "sha256": "06fd653ca0cc9d271481c254eef2fff5b90ce7deab83598d052e654fd2844276"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard96.img",
+      "sha256": "a92eced371f014a978456edb5abb35dcfc92ad37812e743d08b412916924b822"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard97.img",
+      "sha256": "fa3c979b76f3d009aa1c9ebecbb59570be72dce6b8512a618eedac03a9f39727"
+    },
+    {
+      "nativePath": "res/uiRes/icon/namecard/namecard98.img",
+      "sha256": "e4eb7b76a45ef8141989d563d5baaaad61a3dc14894eb32c073c2d46cfa6c2ba"
+    },
+    {
+      "nativePath": "res/uiRes/icon/platform/platform10.img",
+      "sha256": "919e8aff8e5d3b60730188f35cc4935821cd5960b9dddc809e0659ccc90106e1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/platform/platform14.img",
+      "sha256": "6790186873f26e6ea0d67eaf90253c0adb08d001a9c8cc10ad8e24751e110527"
+    },
+    {
+      "nativePath": "res/uiRes/icon/platform/platform9021.img",
+      "sha256": "a3fd5261253dabefe5156dfe0ff5910dbadb527f56a80dba40123f8849dfae3a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/platform/platform9022.img",
+      "sha256": "c0903cdf832b7fc847229163447994446310b2292c75964a41746a15a9bf41ed"
+    },
+    {
+      "nativePath": "res/uiRes/icon/platform/platform9023.img",
+      "sha256": "9884c6214da1f809cdc1c42081bfcc23b20410bf6e833d30f83df59fd79e3d6e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/platform/platform9024.img",
+      "sha256": "d90d894229a3bde0f4d13a8f86490cda23d47fd6b1849191524cf7e86b0fe81e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/platform/platform9025.img",
+      "sha256": "640f31c56ad65e4f175540e65482b25bc5e0b80a3b1fb6236ba386f5aedbca9d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/platform/platform9026.img",
+      "sha256": "cbafa3c9109a14272ca5fb16fc7f9c5fba8d82a5a668cb42259bd0e7ec4c25d5"
+    }
+  ],
+  "pillowVersion": "13.0.0",
+  "verifier": {
+    "file": "scripts/verify-native-install-fixture.py",
+    "sha256": "9df7f14ff8eb62eaa61ef7da47c5af5261e568fa0d2fd317548c8d39911410c2"
+  },
+  "installer": {
+    "file": "scripts/install-native-ui.py",
+    "sha256": "bb2bbb459f91d96feb43bfa0c613c6af26caf34efd643ebad56ede9796b72112"
+  },
+  "codec": {
+    "file": "scripts/native-ui-format.py",
+    "sha256": "44c2643eb25b28daaaa4c0f914072bf249b8bf22c4161a5ee4e4c1d46d138508"
+  },
+  "nativeResourcesReadBack": 4604,
+  "nonemptyPositionsReadBack": 6965,
+  "packedReplacements": 1109,
+  "looseReplacements": 3495,
+  "unchangedPackedEntries": 2373,
+  "unconvertedEmotionFilesStillSource": 0,
+  "originalPackagePrefixPreserved": true,
+  "unrelatedFixtureFilesUnchanged": true,
+  "installedPackageSha256": "0a6538c54b11182355710ecae69ddb0987a71266989b28fa96db028fe87d4244",
+  "installedIndexSha256": "bb2adac56275a40d60354dca9532a1ae8788279040b62d039e5b97b98f5c5d2d",
+  "repeatApplyAlreadyInstalled": true,
+  "fullDecodedReadbacks": 2,
+  "fixtureClientExeBytes": 35,
+  "fixtureClientExeSha256": "a0133388881d054aee5b3853eaf40cc92a897a5e1c214c65f74724da87aead5b",
+  "fixtureExeIsNonexecutingStub": true,
+  "sourceProgramsExecuted": false,
+  "sourceInputsUnchanged": true,
+  "nativeRuntimeVerified": false,
+  "restoreVerified": true,
+  "restoredFiles": 3497
+}
