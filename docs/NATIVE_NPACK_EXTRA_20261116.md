@@ -1,0 +1,13 @@
+# npack余量库存原生候选
+
+固定源197条npack库存路径中，旧inventory-v1已接入11条（19–23、82、94–96、107、224），本批仅余186条。186资源、186完整非空单帧、186类独立源RGBA与186类独立自有原生RGBA，没有真别名可少画。每个itemId/category/resourceNumber与installed_files均从ZIP实际patch index核验，不按文件数字猜商品ID。
+
+八个真实image_gen任务为7×24+18件，八页源联系图逐项静态查看后写独立新道家设计。旧蓝边框、旧人物装备示意与旧IP面部没有作为新库存画面；每件商品本体保留类型、完整组件和朝向关系，改为自有道家Q版原画。母图、真实prompt/提交/返回、三张实际附件PNG的哈希可追溯，未披露的实际型号/质量保持未知。
+
+只在真实Alpha≥8至少3像素空走廊内决定整格归属，优先采用请求的48像素走廊；raw每侧24像素未实现时保留WARN。母图并非全背景Alpha0，部分有大量Alpha1–7残色；mother-alpha-distribution记录完整分布，未抬阈值、未抠色，mode3和mode8的最终原生Alpha小值也逐帧统计。完整ownership格含全部低Alpha原RGBA，用无mask paste四边外加24像素透明canvas，裁回逐字节等于原格；全部格拼回逐字节等于整母图，不抠色、不删组件、不抬阈值。最终静态图标fit根据自有可见主体bbox，padding不会缩小主体。
+
+05页资源190右母图边缘有8个Alpha8–9样本，实体Alpha≥128仍内缩6像素；07页资源274底边有4个Alpha8样本，其主体仍内缩12像素。仅这类低透明原PNG外边接触允许完整格原样扩canvas并保留WARN，不声称原raw外侧有空白或画外光晕完整。例外严格绑定这两张原PNG的SHA与每个边缘坐标/Alpha值，原严格边界FAIL证据保留；不是任何Alpha8/9外边都允许。Alpha128只作实体bbox诊断，ownership阈值始终8；内部所有切界仍严格3像素真空，任何未知边缘接触会拦截要求真实修图。
+
+原DIMG全部位置、mode、尺寸、raw offset与非像素字节保留，原生重新解码后保持186种独立画面。这些仅为库存图标；本批没有导出任何world stand/walk，也不把静态icon计作世界披挂动画完成。source/own浅底/own深底静态对照与逐项raw边距在八页native-contacts和gutter审计，视觉与运行仍未通过。
+
+source-selection/source-records保存197路径census和11排除理由。运行脚本--check重放源、实际母图、完整格、原生编码和清单字节，不写文件。本批未改冻结旧批、统一包、实际客户端、地图碰撞、原程序或Git，整款仍未完成。

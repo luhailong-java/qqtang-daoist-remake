@@ -1,0 +1,780 @@
+{
+  "schemaVersion": 1,
+  "jobId": "cap-09-refrev-20261127-fix-01",
+  "category": "cap",
+  "grid": {
+    "columns": 6,
+    "rows": 4,
+    "cellCount": 24,
+    "order": "row-major"
+  },
+  "motherOutput": "assets/native-client-ui/cap-extra-v1/mother-cap-09-refrev-20261127-fix-01-v1.png",
+  "generationRecordOutput": "assets/native-client-ui/cap-extra-v1/mother-cap-09-refrev-20261127-fix-01-v1.png.generation.json",
+  "prompt": {
+    "file": "assets/native-client-ui/cap-extra-v1/prompts/cap-09-refrev-20261127-semantic-fix-01.txt",
+    "sha256": "c002356a6ac80713c48afcea514242460c3f78598af28ea6224944a33b76cf00"
+  },
+  "referencesInActualAttachmentOrder": [
+    {
+      "file": "assets/native-client-ui/cap-extra-v1/mother-cap-09-refrev-20261127-v1.png",
+      "sha256": "5eb66e7e09a554d6626f80f0d3b0735e8db5885e2cc02fdb09d600ef5f85dc5a"
+    },
+    {
+      "file": "references/image/current-20261127/01-mail-event.png",
+      "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413"
+    },
+    {
+      "file": "references/image/current-20261127/team-ui-v2.png",
+      "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94"
+    },
+    {
+      "file": "assets/native-client-ui/cap-extra-v1/job-source-contacts/cap-09.png",
+      "sha256": "61d2a4348e2eb44ce8a56c75be7d3d61c067a653c4bd99956ab4af8a1cfe4ede"
+    }
+  ],
+  "sourceSemanticPage": {
+    "file": "assets/native-client-ui/cap-extra-v1/semantic-parts/cap-09.json",
+    "sha256": "0060f44df73695e3121db887503b22271698c72d7fb23542d86833b6e595d161"
+  },
+  "cells": [
+    {
+      "slot": 0,
+      "classIndex": 192,
+      "nativePath": "res/uiRes/icon/cap/cap372.img",
+      "itemId": 2348,
+      "category": "cap",
+      "resourceNumber": 372,
+      "sourceName": "超级玛利头套",
+      "sourceSize": [
+        46,
+        32
+      ],
+      "sourceDecodedRgbaSha256": "d51bb08e34d89d7dbd58874850e76fd993ec7dfeb541d1861882619472186a9d",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap372.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            6,
+            11
+          ],
+          "classIndex": 192
+        }
+      ],
+      "sourceVisualObservation": "红色低圆顶有檐帽，前额一枚白色圆章内有红色字母样图案，暗红下缘与左右鼓起帽肩，正面展示。",
+      "ownArtworkRequest": "原创朱绢跑堂软帽，朱砂红饱满低圆顶与短弧檐，前额白玉圆章内改绘暖金小葫芦和玉绿叶，帽边米白细线。保留红色有檐帽类型，全新分片与无字徽章，不沿用既有游戏角色标志。"
+    },
+    {
+      "slot": 1,
+      "classIndex": 193,
+      "nativePath": "res/uiRes/icon/cap/cap375.img",
+      "itemId": 2351,
+      "category": "cap",
+      "resourceNumber": 375,
+      "sourceName": "迷彩军沿帽",
+      "sourceSize": [
+        56,
+        30
+      ],
+      "sourceDecodedRgbaSha256": "09154bfa41c6bfad436c0550e0de0b26647f9dd2f5ea7046ed8e5e5a6bcff171",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap375.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            12
+          ],
+          "classIndex": 193
+        }
+      ],
+      "sourceVisualObservation": "橄榄棕迷彩军沿帽，帽顶扁方分片，灰绿棕斑块布满表面，长帽檐向右伸，左侧帽身较高。",
+      "ownArtworkRequest": "原创山林迷彩巡行帽，橄榄玉绿、浅米褐和墨棕原创布斑，低方顶与向右长弧檐，清晰缝线、暖金侧扣和米白小云布章。保留军沿布帽的扁顶和朝向，完整帽檐无文字。"
+    },
+    {
+      "slot": 2,
+      "classIndex": 194,
+      "nativePath": "res/uiRes/icon/cap/cap376.img",
+      "itemId": 2471,
+      "category": "cap",
+      "resourceNumber": 376,
+      "sourceName": "金刚头套",
+      "sourceSize": [
+        44,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "945f59f65567f01ee236560c5553c25c6180b156bfd6e82f4e2d4998e2e39677",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap376.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            6,
+            0
+          ],
+          "classIndex": 194
+        }
+      ],
+      "sourceVisualObservation": "棕色猩猩头面具，顶部尖拱毛顶，额面浅米色连眼区，黑眉下窄眼，宽大浅橙横嘴凸出，两侧耳朵小。",
+      "ownArtworkRequest": "原创山栗灵猿头套，栗棕软毛圆尖顶、米白眼眶与口鼻，原创大圆眉棕眼呈倔强表情，宽暖桃嘴部微笑，双小耳完整；侧边玉绿细结和暖金小珠。保留猩猩头面具类型，脸型比例与毛束全新，不复刻既有巨猿IP。"
+    },
+    {
+      "slot": 3,
+      "classIndex": 195,
+      "nativePath": "res/uiRes/icon/cap/cap377.img",
+      "itemId": 2472,
+      "category": "cap",
+      "resourceNumber": 377,
+      "sourceName": "长江2号",
+      "sourceSize": [
+        46,
+        52
+      ],
+      "sourceDecodedRgbaSha256": "b7d74b67941598656a2052b5964aa56a83f46383b0da4b07e3b6e6193dc82448",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap377.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            5,
+            1
+          ],
+          "classIndex": 195
+        }
+      ],
+      "sourceVisualObservation": "米灰毛绒生物头像，头顶尖收并长出一根细柄，柄端绿色小圆叶，脸上两枚很大的灰黑圆眼、黑色小扁嘴，下巴圆收。",
+      "ownArtworkRequest": "原创芽团山灵头偶，米白浅棕绒毛包成圆水滴头，顶部细玉绿枝托两片小芽，原创大栗色杏圆眼、短扁鼻和小弯嘴，暖桃柔颊；枝根暖金细环。保留毛绒芽顶生物头像与完整细柄，全新幻想物种而非旧电影角色。"
+    },
+    {
+      "slot": 4,
+      "classIndex": 196,
+      "nativePath": "res/uiRes/icon/cap/cap378.img",
+      "itemId": 2473,
+      "category": "cap",
+      "resourceNumber": 378,
+      "sourceName": "真魔国君主冠",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "b30399d6753edcb76ee805ddb505c16706f907fdb19e4c069de97c0830fbff08",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap378.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 196
+        }
+      ],
+      "sourceVisualObservation": "黑色短发套上偏戴大金红王冠，冠体红绒圆鼓，金色尖冠枝和宽金带，中心红宝石，整体向右下斜。",
+      "ownArtworkRequest": "原创玄发赤玉王冠发套，墨棕碎短刘海包围空面口，偏斜朱砂绒冠由暖金云枝环抱，中央红玉与玉绿小珠，米白细玉边。保留黑短发和红金冠一体、原斜戴方向，冠枝纹样完全原创。"
+    },
+    {
+      "slot": 5,
+      "classIndex": 197,
+      "nativePath": "res/uiRes/icon/cap/cap379.img",
+      "itemId": 2474,
+      "category": "cap",
+      "resourceNumber": 379,
+      "sourceName": "银时发式",
+      "sourceSize": [
+        48,
+        50
+      ],
+      "sourceDecodedRgbaSha256": "f0b4356877768f595a49d2be593b25c402e3cfd0d57190f27ef39fedf0495cc9",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap379.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            5,
+            2
+          ],
+          "classIndex": 197
+        }
+      ],
+      "sourceVisualObservation": "银蓝短刺假发，头顶多束不规则尖发向上外展，额前长短错落碎刘海，左右鬓发较厚，中央脸口开放。",
+      "ownArtworkRequest": "原创霜竹少年短发套，米白银蓝细发组成原创疏密发束，头顶偏左蓬起圆钝短尖，前额交错细刘海与厚短鬓，右侧小玉绿竹扣、暖金绑线。保留银色刺短发类型与空脸，重新排布发束不沿用动漫角色。"
+    },
+    {
+      "slot": 6,
+      "classIndex": 198,
+      "nativePath": "res/uiRes/icon/cap/cap381.img",
+      "itemId": 2476,
+      "category": "cap",
+      "resourceNumber": 381,
+      "sourceName": "卡卡西发式",
+      "sourceSize": [
+        56,
+        45
+      ],
+      "sourceDecodedRgbaSha256": "351155636f49816d22da50b6addd50c948dbcae627b2cceb7fef6452e292312c",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap381.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            5
+          ],
+          "classIndex": 198
+        }
+      ],
+      "sourceVisualObservation": "银白巨大侧扬刺发，发束向右外方展开，额前横一条深蓝黑头带，正中灰色金属牌有深色小纹，左下细带尾垂落。",
+      "ownArtworkRequest": "原创雪岚守夜假发，米白青灰粗细发束从左额向右上外扬，墨玉蓝宽头带镶暖金边米白银牌，牌上只绘原创玉绿云榫几何纹，左下短系尾完整。保留刺发加额牌类型和右扬方向，全新轮廓细节，不使用忍者IP徽记。"
+    },
+    {
+      "slot": 7,
+      "classIndex": 199,
+      "nativePath": "res/uiRes/icon/cap/cap382.img",
+      "itemId": 2477,
+      "category": "cap",
+      "resourceNumber": 382,
+      "sourceName": "kitty猫头饰",
+      "sourceSize": [
+        54,
+        45
+      ],
+      "sourceDecodedRgbaSha256": "42cb3c7be9f84a989aafa8ccf2937e3567780b241cbb7af440922eb6e6e15e6a",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap382.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            2,
+            5
+          ],
+          "classIndex": 199
+        }
+      ],
+      "sourceVisualObservation": "白粉猫形开脸帽，双短尖耳，上右一枚粉红大蝴蝶结，黑色小圆眼在额前，左右三根细须，底部大圆脸口。",
+      "ownArtworkRequest": "原创桃雪小猫绒帽，米白浅桃圆帽、双短钝耳、原创小棕杏眼和短鼻线，右耳根桃粉绢蝶结以玉绿扣和暖金细线收束，双侧细绒须完整。保留猫帽、右结和空脸口，重设耳脸比例与表情，避开既有卡通猫品牌。"
+    },
+    {
+      "slot": 8,
+      "classIndex": 200,
+      "nativePath": "res/uiRes/icon/cap/cap383.img",
+      "itemId": 2478,
+      "category": "cap",
+      "resourceNumber": 383,
+      "sourceName": "鼠宝宝帽",
+      "sourceSize": [
+        56,
+        50
+      ],
+      "sourceDecodedRgbaSha256": "f08f035d99b3fe3d6c8d041be6c9fcca38c6e42481a70bd52fdc8b45336d1e7f",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap383.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            2
+          ],
+          "classIndex": 200
+        }
+      ],
+      "sourceVisualObservation": "蓝色老鼠头罩，双大圆耳内粉色，前额两枚黑圆眼，左右细灰胡须，中央大圆开口，帽面青蓝渐变。",
+      "ownArtworkRequest": "原创玉蓝小鼠罩，青蓝圆绒顶与双完整大圆耳，内耳米白桃粉，原创黑玉豆眼、左右三根柔灰短须，脸口边浅玉绿包线，耳根暖金小珠。保留蓝鼠帽原轮廓与开脸口，不补人物。"
+    },
+    {
+      "slot": 9,
+      "classIndex": 201,
+      "nativePath": "res/uiRes/icon/cap/cap384.img",
+      "itemId": 2479,
+      "category": "cap",
+      "resourceNumber": 384,
+      "sourceName": "霍达克头部",
+      "sourceSize": [
+        46,
+        52
+      ],
+      "sourceDecodedRgbaSha256": "001bc7bf5a4c6dd52cceb4ab7c85a98c03371d6c6616defa697ef2bc9a75739c",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap384.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            6,
+            1
+          ],
+          "classIndex": 201
+        }
+      ],
+      "sourceVisualObservation": "银灰机器人骷髅面盔，额中央一道竖蓝线，两眼红橙窄窗，鼻口银白分块，黑色颌缝与小齿，两侧青灰尖护片。",
+      "ownArtworkRequest": "原创寒铁机巧骷髅盔，银灰锻甲圆头与原创云棱额脊，玉蓝中线、朱砂窄目窗、米白多片鼻口护甲，圆钝小齿和青玉侧护片全部完整；暖金细铆缝。保持机械骷髅全脸面盔，重新设计结构不复现旧机甲IP。"
+    },
+    {
+      "slot": 10,
+      "classIndex": 202,
+      "nativePath": "res/uiRes/icon/cap/cap385.img",
+      "itemId": 2480,
+      "category": "cap",
+      "resourceNumber": 385,
+      "sourceName": "神龙斗士·冠",
+      "sourceSize": [
+        55,
+        48
+      ],
+      "sourceDecodedRgbaSha256": "09f0c82bc3c4681cf4d6cb9e7932665053e5b7a8e7fed9d1778a1a32c2869f7c",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap385.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            1,
+            3
+          ],
+          "classIndex": 202
+        }
+      ],
+      "sourceVisualObservation": "深藏蓝蓬松长刺发套，顶上短翘毛，左右外伸金色尖角，额中央大金色V形冠，双侧长弯鬓发围空口。",
+      "ownArtworkRequest": "原创玄羽龙卫发冠，深靛蓝厚发束向双侧蓬散并下垂两缕弯鬓，中央暖金V形额冠嵌玉绿小珠，左右双短金翎向外上举，朱砂细绳固定。保留蓝发加金角额冠的组合，全新发束与纹样，完整空脸口。"
+    },
+    {
+      "slot": 11,
+      "classIndex": 203,
+      "nativePath": "res/uiRes/icon/cap/cap386.img",
+      "itemId": 2481,
+      "category": "cap",
+      "resourceNumber": 386,
+      "sourceName": "1945-飞行员帽",
+      "sourceSize": [
+        40,
+        42
+      ],
+      "sourceDecodedRgbaSha256": "d909cd4950ee724bec3d463c8adc9c6a0ca7dd7fe358c16942ca4812fbf35427",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap386.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            9,
+            6
+          ],
+          "classIndex": 203
+        }
+      ],
+      "sourceVisualObservation": "棕色皮革飞行员帽，顶部一副双圆棕镜片护目镜，帽顶灰白分片，两侧下垂细棕带，末端浅蓝小圆环。",
+      "ownArtworkRequest": "原创古铜飞行护耳帽，暖棕软皮与米灰布顶，双圆茶色镜片以暖金金属框包围，侧面长皮系带末端挂玉蓝圆环和米白珠。保留皮帽、镜框、双系带全部部件，内部空白无脸。"
+    },
+    {
+      "slot": 12,
+      "classIndex": 204,
+      "nativePath": "res/uiRes/icon/cap/cap388.img",
+      "itemId": 2483,
+      "category": "cap",
+      "resourceNumber": 388,
+      "sourceName": "皮卡丘头部",
+      "sourceSize": [
+        56,
+        50
+      ],
+      "sourceDecodedRgbaSha256": "39ace690538063009dc3550b81144cb9479088ec609d975d06b118ece922247d",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap388.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            2
+          ],
+          "classIndex": 204
+        }
+      ],
+      "sourceVisualObservation": "黄色长耳生物头罩，两根长尖耳向上外斜且耳端黑色，额面圆黑眼、左右红圆颊，下方大圆脸口，整体横宽。",
+      "ownArtworkRequest": "原创杏阳长耳山灵罩，暖杏黄绒壳、双长圆钝耳向外上斜，耳端改为墨玉绿布与米白内耳，原创小棕杏眼和浅桃椭圆颊纹；脸口暖金细边、侧边玉绿绳结。保留长耳动物帽类型，重新设计耳端和五官，不能复刻电气鼠动漫形象。"
+    },
+    {
+      "slot": 13,
+      "classIndex": 205,
+      "nativePath": "res/uiRes/icon/cap/cap389.img",
+      "itemId": 2484,
+      "category": "cap",
+      "resourceNumber": 389,
+      "sourceName": "乱马1/2",
+      "sourceSize": [
+        56,
+        47
+      ],
+      "sourceDecodedRgbaSha256": "9dadb6e58a7cf65288e7a4f4c768583b24603e3a74a043ffa4cdabf2ce4a4882",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap389.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            4
+          ],
+          "classIndex": 205
+        }
+      ],
+      "sourceVisualObservation": "红橙短发套，前额大块厚刘海从左上铺向右下，左鬓尖长，右侧一根短辫向外弯起且末端有红结，顶发蓬。",
+      "ownArtworkRequest": "原创丹霞短辫少女假发，栗朱红厚刘海向右斜铺，顶上柔蓬弧束，左侧长短碎鬓，右边一根短辫外弯，末端朱砂小结缀玉绿珠与暖金线。保留单右辫、红发及空脸口，原创刘海和辫结不照搬动漫人物。"
+    },
+    {
+      "slot": 14,
+      "classIndex": 206,
+      "nativePath": "res/uiRes/icon/cap/cap390.img",
+      "itemId": 2485,
+      "category": "cap",
+      "resourceNumber": 390,
+      "sourceName": "佐罗帽子",
+      "sourceSize": [
+        56,
+        45
+      ],
+      "sourceDecodedRgbaSha256": "352d315081fd8693669d76862d72738e9c7e65a906f99a0288271515fde026e2",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap390.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            5
+          ],
+          "classIndex": 206
+        }
+      ],
+      "sourceVisualObservation": "银白宽檐礼帽，帽顶侧倾、内部浅灰，黑色帽带，右后上插一根大黑羽，羽根有金色小扣，长檐向左下伸。",
+      "ownArtworkRequest": "原创白绢夜游宽檐帽，米白银灰侧倾低顶、长檐向左下，墨黑绢带与完整右后黑羽，暖金扣托玉绿圆石，羽毛用青灰细纹分层。保留白帽黑羽的方向和全部帽檐，不使用旧英雄字母标识。"
+    },
+    {
+      "slot": 15,
+      "classIndex": 207,
+      "nativePath": "res/uiRes/icon/cap/cap392.img",
+      "itemId": 2487,
+      "category": "cap",
+      "resourceNumber": 392,
+      "sourceName": "黑蔓藤面甲",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "648af731c0805d6aa67c832c98737b235deafef40203120f30dde6d9fee81e0d",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap392.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 207
+        }
+      ],
+      "sourceVisualObservation": "黑灰刺藤状整脸甲，左右分出多枚宽尖角，顶中竖一块长锥甲，中央浅棕三角鼻脊，下方白灰横带和暗绿黑厚颌。",
+      "ownArtworkRequest": "原创墨藤守门兽面甲，深墨青圆钝藤叶甲向左右分四角，额顶竖起一片长叶脊，中央暖米铜鼻护、米白窄眼缘与墨玉下颌，暖金细蔓纹、玉绿钉。保留藤刺面甲的宽尖层次，全新兽面构造而非人脸。"
+    },
+    {
+      "slot": 16,
+      "classIndex": 208,
+      "nativePath": "res/uiRes/icon/cap/cap393.img",
+      "itemId": 2488,
+      "category": "cap",
+      "resourceNumber": 393,
+      "sourceName": "草莓棉花糖",
+      "sourceSize": [
+        47,
+        36
+      ],
+      "sourceDecodedRgbaSha256": "dd22dfe92b10219805fc6df5a15109c4f299aa7b80e4c0903d0be957160fd308",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap393.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            5,
+            9
+          ],
+          "classIndex": 208
+        }
+      ],
+      "sourceVisualObservation": "浅粉斜戴小宽檐帽，帽顶圆滑，右边帽檐长且深紫红内面，左后帽边一枚红色小花夹，左下薄檐下垂。",
+      "ownArtworkRequest": "原创草莓绢棉小礼帽，浅桃粉低圆顶、右伸长檐内衬深玫紫，左后缝朱砂小草莓花与玉绿叶、暖金针脚，左下薄檐柔垂。保持粉帽的原不对称檐形与侧花，完整独立无脸。"
+    },
+    {
+      "slot": 17,
+      "classIndex": 209,
+      "nativePath": "res/uiRes/icon/cap/cap394.img",
+      "itemId": 2489,
+      "category": "cap",
+      "resourceNumber": 394,
+      "sourceName": "自来也头盔",
+      "sourceSize": [
+        56,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "8cdef1e06726c437114b294296793c3c5cbc593eafa46a3e108f197660287fa5",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap394.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 209
+        }
+      ],
+      "sourceVisualObservation": "白灰长刺假发，顶上尖束放射展开，双侧长直发落下；额前灰色金属牌头带，两侧有细红条向下垂，中央脸口空。",
+      "ownArtworkRequest": "原创霜岩长发术士头饰，米白与青灰粗束长发向顶侧蓬开，双侧长直发完整垂落，额前米白银牌用原创无字云石纹、暖金铆钉，朱砂细绳在两侧下垂。保留银长刺发加额牌类型，重设发束与纹章，不用旧忍者角色符号。"
+    },
+    {
+      "slot": 18,
+      "classIndex": 210,
+      "nativePath": "res/uiRes/icon/cap/cap395.img",
+      "itemId": 2490,
+      "category": "cap",
+      "resourceNumber": 395,
+      "sourceName": "中国娃娃头饰",
+      "sourceSize": [
+        56,
+        45
+      ],
+      "sourceDecodedRgbaSha256": "c3a2d5cfe2dc54a497480f4f85e714521a900199a7c6e2a030c0be23a68dca9f",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap395.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            6
+          ],
+          "classIndex": 210
+        }
+      ],
+      "sourceVisualObservation": "黑发双大发髻的女娃头像，两侧圆髻高举并有红色绑带，额发弧形包脸，圆脸闭眼、红颊和小笑嘴。",
+      "ownArtworkRequest": "原创福绫道童女娃头偶，墨棕双圆髻高束、朱砂绳圈配玉绿小珠，弧形短刘海包住米白圆脸，原创弯眼、小梨涡与桃粉颊点、安静微笑。保留双髻娃娃头像和完整两侧发髻，五官全新，无身体。"
+    },
+    {
+      "slot": 19,
+      "classIndex": 211,
+      "nativePath": "res/uiRes/icon/cap/cap396.img",
+      "itemId": 2491,
+      "category": "cap",
+      "resourceNumber": 396,
+      "sourceName": "娃娃头发",
+      "sourceSize": [
+        45,
+        43
+      ],
+      "sourceDecodedRgbaSha256": "e57732a2fce19e9e3cfb8b8d923b1e95403114db1b14fa4b33180c3c3edcf07a",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap396.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            6,
+            6
+          ],
+          "classIndex": 211
+        }
+      ],
+      "sourceVisualObservation": "亮粉色直短波波假发，顶部圆弧有横向高光，平齐厚刘海，左右发片直垂到颌边，右上粉色大蝴蝶结。",
+      "ownArtworkRequest": "原创桃绸娃娃波波发套，玫桃圆润直短发与平齐柔束刘海，双侧发片齐颌轻内扣，右上浅桃绢结用玉绿扣和米白小珠固定。保留短直波波、右结与空面部，完整发梢无旧面孔。"
+    },
+    {
+      "slot": 20,
+      "classIndex": 212,
+      "nativePath": "res/uiRes/icon/cap/cap398.img",
+      "itemId": 2575,
+      "category": "cap",
+      "resourceNumber": 398,
+      "sourceName": "我爱罗头饰",
+      "sourceSize": [
+        45,
+        41
+      ],
+      "sourceDecodedRgbaSha256": "f49a66d154885aba472f8df90c9cd9c361d60b0b9726cbd62e161bdd6be2be52",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap398.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            21,
+            10
+          ],
+          "classIndex": 212
+        }
+      ],
+      "sourceVisualObservation": "鲜红尖短发套，顶部几束长尖朝左右外挑，前额斜碎刘海，右额附近黑色小字形纹，两侧有两根细红长条垂下。",
+      "ownArtworkRequest": "原创赤榴风行假发，暖朱红不规则短刺向两侧舒展，前额改为原创疏密斜刘海，右额以小玉绿叶夹替代文字，两缕细长红鬓完整垂下、根部暖金线。保持红刺发和空脸口，不复刻旧动漫人物发型符号。"
+    },
+    {
+      "slot": 21,
+      "classIndex": 213,
+      "nativePath": "res/uiRes/icon/cap/cap399.img",
+      "itemId": 3994,
+      "category": "cap",
+      "resourceNumber": 399,
+      "sourceName": "武尊头饰",
+      "sourceSize": [
+        56,
+        45
+      ],
+      "sourceDecodedRgbaSha256": "7158bd9b2f631bb0e5dbe59063a52b5058a1609f02f4219e5b302f80f3d6389d",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap399.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            8
+          ],
+          "classIndex": 213
+        }
+      ],
+      "sourceVisualObservation": "金黄色低宽仪冠，中间圆拱大额板有红色方字，左右密集金珠卷纹和卷筒侧饰，各有细金横杆外伸，底沿弧形。",
+      "ownArtworkRequest": "原创金岳礼仪头冠，暖金低宽拱额板改雕无字如意云花，中心朱砂小玉与米白月片，双侧珠链卷筒和完整细横杆，间缀玉绿小珠。保留低宽厚金冠、侧筒与横杆全部结构，去除旧文字。"
+    },
+    {
+      "slot": 22,
+      "classIndex": 214,
+      "nativePath": "res/uiRes/icon/cap/cap400.img",
+      "itemId": 2600,
+      "category": "cap",
+      "resourceNumber": 400,
+      "sourceName": "东方不败之冠",
+      "sourceSize": [
+        55,
+        53
+      ],
+      "sourceDecodedRgbaSha256": "e111622e23d41299c4ce6237b00d4d332bc1b6080d4d4c480a7a6786480248dd",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap400.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            1,
+            0
+          ],
+          "classIndex": 214
+        }
+      ],
+      "sourceVisualObservation": "黑色圆鼓高帽，上部中央紫金小宝珠，横穿一根紫色细杆两端有小球，下方垂大紫红尖三角面纱或护片，两侧黑色长羽鬓展开。",
+      "ownArtworkRequest": "原创玄绛仪典高帽，墨黑绢面圆鼓顶托一粒紫玉与暖金座，横贯玉紫细簪杆两端米白珠，前中绛粉绢面纱尖垂；双侧墨羽长护片完整外展下落，点玉绿细结。保留黑高帽、横簪、尖纱和侧羽，不绘人物脸。"
+    },
+    {
+      "slot": 23,
+      "classIndex": 215,
+      "nativePath": "res/uiRes/icon/cap/cap401.img",
+      "itemId": 2601,
+      "category": "cap",
+      "resourceNumber": 401,
+      "sourceName": "庄主头饰",
+      "sourceSize": [
+        52,
+        33
+      ],
+      "sourceDecodedRgbaSha256": "e217a1041ad8abbcbe4d9b55de250f36c7a275afcc69259ef5b639932d631cd0",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cap/cap401.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            3,
+            11
+          ],
+          "classIndex": 215
+        }
+      ],
+      "sourceVisualObservation": "棕色角兽骨额饰，中央有黑色深凹鼻孔和长棕鼻脊，左右粗灰白弯角向外下弯，角末橙棕，两侧颊骨短小，横宽。",
+      "ownArtworkRequest": "原创山麓角兽骨额饰，暖棕木骨质中央额鼻片与原创圆钝深孔，左右米白灰纹大弯角向外下卷、蜜棕角尖完整，暖金细环固定角根并嵌玉绿珠。保留横宽牛角骨饰的材质与方向，不加完整角色或背景。"
+    }
+  ],
+  "input": {
+    "prompt": "编辑附件1这张已经绘好的原创道家Q版头饰母图。精确保持6列×4行、24件和横向逐行顺序。附件2和3是当前已验收的道家Q手绘材质参考，附件4只核原物品类型和格序。只重绘第三行第一格，也就是第13格、cap388；其余23件的身份、造型、颜色、配件、位置和完整外轮廓全部保留，不重排、不复制一顶冠。第13格现在仍像电气鼠：黄色头罩、尖长耳的深色耳端与两块橙圆颊构成原角色组合，不能只换耳尖颜色或加玉结。把这一格重设计为完全原创“杏绒叶耳山灵开脸罩”：保留长耳动物头套类型、双耳朝外上方和下方真实空脸口；帽壳暖杏/浅麦色，中央从额至短圆口鼻改成明显的大块象牙白毛区，外轮廓略窄的柔圆梨形。双耳画成宽厚勺叶形的长圆耳，根部较窄、中段宽、尖端完全圆钝略弯，有清楚米白内耳；不画电气鼠式细尖直耳或深色耳尖帽套，墨玉绿布只作耳外侧一条细长叶脉绣条。新小棕杏眼、栗色短圆鼻和短弧微笑口；两颊改成浅桃色细叶形绣纹，绝不能出现红/橙圆形颊斑，也不能再套原电气鼠五官或轮廓。侧面一枚玉绿绳结和两粒小暖金珠点缀即可。不要加闪电、旧动漫标志、人物脸、身体、手脚或底座。新耳、绳、珠完整留在本格，四边至少24px真Alpha0留白，不跨格。整图仍真正RGBA透明，所有主体外Alpha0，没有画入的彩底、灰雾、棋盘、连接格子的背景带、网格、标签、字或水印。这是一次真实图像编辑，不能程序抠色或裁掉部件代替。除第13格外不重新设计其它23件。\n",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cap-extra-v1\\mother-cap-09-refrev-20261127-v1.png",
+      "E:\\work\\qqtang-daoist-remake\\references\\image\\current-20261127\\01-mail-event.png",
+      "E:\\work\\qqtang-daoist-remake\\references\\image\\current-20261127\\team-ui-v2.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cap-extra-v1\\job-source-contacts\\cap-09.png"
+    ],
+    "transparent_background": true
+  },
+  "transparentBackground": true,
+  "minimumTransparentMarginPx": 24,
+  "visibleAlphaGateThreshold": 8,
+  "worldAnimationIncluded": false,
+  "sourceOnly": false,
+  "modelInvokedByThisScript": false,
+  "npackOuterCanvasExceptionsDoNotApply": true,
+  "originalJobId": "cap-09",
+  "repairsJobId": "cap-09-refrev-20261127",
+  "originalFailedMother": {
+    "file": "assets/native-client-ui/cap-extra-v1/mother-cap-09-refrev-20261127-v1.png",
+    "sha256": "5eb66e7e09a554d6626f80f0d3b0735e8db5885e2cc02fdb09d600ef5f85dc5a"
+  },
+  "originalGenerationRecord": {
+    "file": "assets/native-client-ui/cap-extra-v1/mother-cap-09-refrev-20261127-v1.png.generation.json",
+    "sha256": "e743d755d38f42a454fd7ef15b2f5bfc78ad2a4d225f17d14d3a2f1f6517d631"
+  },
+  "measuredInitialFailure": "实际母图第13格仍有暖黄罩、尖长耳的色块耳端与两块橙圆颊，电气鼠组合仍明显；仅更换绿耳尖和配饰不足以落实原创物种要求。",
+  "rootVisualReviewRequired": true,
+  "semanticCorrections": [
+    {
+      "slot": 13,
+      "classIndex": 204,
+      "nativePath": "res/uiRes/icon/cap/cap388.img",
+      "finding": "实际母图第13格仍有暖黄罩、尖长耳的色块耳端与两块橙圆颊，电气鼠组合仍明显；仅更换绿耳尖和配饰不足以落实原创物种要求。"
+    }
+  ],
+  "repairsPaintRequest": {
+    "file": "assets/native-client-ui/cap-extra-v1/imagegen-job-cap-09-refrev-20261127.json",
+    "sha256": "7089abc25d1b5a83bb932502e5343216082260ee37434499feea72dc10cea128"
+  },
+  "inheritedStyleSnapshotSources": [
+    {
+      "snapshot": {
+        "file": "references/image/current-20261127/01-mail-event.png",
+        "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413"
+      },
+      "sourceRecord": {
+        "file": "references/image/current-20261127/01-mail-event.png.source.json",
+        "sha256": "ab32f65b474bb948310acfec9ac607143b94af1cb4fa04b4519e6633613b7ea9"
+      },
+      "sourceAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+      "purpose": "界面颜色和金玉手绘材质"
+    },
+    {
+      "snapshot": {
+        "file": "references/image/current-20261127/team-ui-v2.png",
+        "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94"
+      },
+      "sourceRecord": {
+        "file": "references/image/current-20261127/team-ui-v2.png.source.json",
+        "sha256": "a0e9e0679f6a1e6c92e2312f77e617fb7af5c682c9ded60d7aa72fb480e27654"
+      },
+      "sourceAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+      "purpose": "界面面板控件及同套图标画法"
+    }
+  ]
+}

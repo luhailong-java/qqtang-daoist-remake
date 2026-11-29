@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "fpack155-156-alpha-fix",
+  "motherFile": "assets/native-client-ui/fpack-extra-v1/mother-fpack155-156-v1.png",
+  "grid": {
+    "columns": 2,
+    "rows": 1,
+    "order": "row-major"
+  },
+  "subjectCount": 2,
+  "overridesOnlySourceClasses": [
+    110,
+    111
+  ],
+  "preserveOtherOriginalClasses": 138,
+  "cells": [
+    {
+      "cellIndex": 14,
+      "row": 2,
+      "column": 2,
+      "classIndex": 110,
+      "resourceNumber": 155,
+      "nativePath": "res/uiRes/icon/fpack/fpack155.img",
+      "sourceFrameIndex": 0,
+      "observedOwnDesign": "云之双翼，左右两片浅玉蓝横向云卷翼，外侧层层小白云弧、内侧细金旋纹，短而轻盈，不画真实背景云团。",
+      "catalogEvidence": [
+        {
+          "catalogId": 4218,
+          "table": "itemList",
+          "rowIndex": 2104,
+          "name": "云之翼",
+          "description": "在云端起舞，让你的身后跃动着云彩，以云为翼，自由自在。",
+          "sourceArchiveMember": "QQTang-Local/runtime/client-patched/object/itemCFG.py",
+          "sourceSha256": "7ed2f6e1a325aa1a147ed32e19fd7e7ea04d4cc835866024f2ba5aa9947cbcf0",
+          "literalVersion": 848,
+          "resourceCategoryField0": "fpack",
+          "resourceNumberField1": 155,
+          "mapping": "Explicit category+resource number tuple, not merchandise-ID filename inference"
+        },
+        {
+          "catalogId": 4218,
+          "table": "commodityList",
+          "rowIndex": 482,
+          "name": "云之翼",
+          "description": "在云端起舞，让你的身后跃动着云彩，以云为翼，自由自在。",
+          "sourceArchiveMember": "QQTang-Local/runtime/client-patched/object/commodityCFG.py",
+          "sourceSha256": "a52135fb928c4015f118cd2928e9843108b817e2063b62f244617fd00ac6774b",
+          "literalVersion": 848,
+          "resourceCategoryField0": "fpack",
+          "resourceNumberField1": 155,
+          "mapping": "Explicit category+resource number tuple, not merchandise-ID filename inference"
+        }
+      ]
+    },
+    {
+      "cellIndex": 15,
+      "row": 2,
+      "column": 3,
+      "classIndex": 111,
+      "resourceNumber": 156,
+      "nativePath": "res/uiRes/icon/fpack/fpack156.img",
+      "sourceFrameIndex": 0,
+      "observedOwnDesign": "粉凤羽双翼，两片桃粉大羽扇由内浅外深分束展开，长羽末端三条下垂羽尖，细金根扣和小朱红玉珠，完整对称。",
+      "catalogEvidence": [
+        {
+          "catalogId": 4241,
+          "table": "itemList",
+          "rowIndex": 2127,
+          "name": "粉色凤羽[声望",
+          "description": "粉色的凤凰羽翼是来自神域的吉祥物，在扑动时，让色彩真实绚烂。[携带此道具，所获声望增加3%。",
+          "sourceArchiveMember": "QQTang-Local/runtime/client-patched/object/itemCFG.py",
+          "sourceSha256": "7ed2f6e1a325aa1a147ed32e19fd7e7ea04d4cc835866024f2ba5aa9947cbcf0",
+          "literalVersion": 848,
+          "resourceCategoryField0": "fpack",
+          "resourceNumberField1": 156,
+          "mapping": "Explicit category+resource number tuple, not merchandise-ID filename inference"
+        },
+        {
+          "catalogId": 4241,
+          "table": "commodityList",
+          "rowIndex": 431,
+          "name": "粉色凤羽[声望",
+          "description": "粉色的凤凰羽翼是来自神域的吉祥物，在扑动时，让色彩真实绚烂。[携带此道具，所获声望增加3%。",
+          "sourceArchiveMember": "QQTang-Local/runtime/client-patched/object/commodityCFG.py",
+          "sourceSha256": "a52135fb928c4015f118cd2928e9843108b817e2063b62f244617fd00ac6774b",
+          "literalVersion": 848,
+          "resourceCategoryField0": "fpack",
+          "resourceNumberField1": 156,
+          "mapping": "Explicit category+resource number tuple, not merchandise-ID filename inference"
+        }
+      ]
+    }
+  ],
+  "sourceProvenance": {
+    "file": "assets/native-client-ui/fpack-extra-v1/fpack155-156-original-linked-crop.png.provenance.json",
+    "sha256": "cdc432b39a7cb553831e06b2e01e03fda42ac0bb98f4fd0715fd297e51f1f58a"
+  },
+  "sourceStructureReference": {
+    "file": "assets/native-client-ui/fpack-extra-v1/source-contact-fpack155-156.png.source.json",
+    "sha256": "f7b46a85fced7ef5f758631c8515fc59665dc36c0462f50256b099db6a532de2"
+  },
+  "blocker": {
+    "file": "assets/native-client-ui/fpack-extra-v1/fpack05-real-alpha-blocker.json",
+    "sha256": "be6a5ac3fb35904f3e280f9d9a0fb06597eeaf18f79a6acd5fb7a06f40b9c8c6"
+  },
+  "input": {
+    "prompt": "精确修复第一张参考里的两件已有原创道家Q背饰，输出严格2列1行、仅2件完整独立道具，左155云之双翼、右156粉凤羽双翼，各在半幅中心。第一张是完整原RGBA裁片，当前两件之间有真实粉金半透明雾；第二张只作原物结构参照，不能复制旧像素或旧Alpha。左件保持左右两片浅玉蓝横向云卷翼、层层小白云弧、内侧细金旋纹，短而轻盈；右件保持左右两片桃粉大羽扇、内浅外深分束、长羽末端三条下垂羽尖、细金根扣和小朱红玉珠。两件自身所有羽毛、卷云、金扣、珠子、流苏、独立附件都完整保留，不改变左右翼数量、不画人物、不加其他22件。只清除物件外侧及两件之间的背景雾、棕色底、光晕与零散噪点；背景必须真正Alpha=0，不能用白色黑色或棋盘盖底。每件四周至少48像素真正透明留白，中间至少48像素连续全高透明走廊。允许各自等比缩小约10%留边，不改变原造型、配色或姿态。整体保持温暖象牙白、玉绿、朱红、细暖金线的圆润手绘游戏道具风格；无框线、文字、编号、地面、投影、泛光。",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\fpack-extra-v1\\fpack155-156-original-linked-crop.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\fpack-extra-v1\\source-contact-fpack155-156.png"
+    ],
+    "transparent_background": true
+  },
+  "generationPerformed": false,
+  "originalMotherUnmodified": true
+}

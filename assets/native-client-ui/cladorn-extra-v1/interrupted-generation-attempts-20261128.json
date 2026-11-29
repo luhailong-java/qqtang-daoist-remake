@@ -1,0 +1,11 @@
+{
+  "scope": "Unreturned tool invocations after code-mode host generation changed",
+  "observedOn": "2026-11-28",
+  "priorCell": "g125:80",
+  "priorCellReadback": "cell belongs to a stale code-mode host generation",
+  "jobsWithAdoptedResults": ["cladorn-05", "cladorn-06"],
+  "jobsWithNoReturnedResultOrAdoptedImage": ["cladorn-07", "cladorn-08"],
+  "modelGenerationCountForUnreturnedInvocations": null,
+  "reason": "No model-side result or generation accounting was returned; absence of an adopted file does not prove no model execution.",
+  "nextAction": "Reopen every selected reference and resubmit the unchanged immutable requests for 07 and 08 with separately named result records."
+}

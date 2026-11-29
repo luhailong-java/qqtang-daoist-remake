@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "selectedOn": "2026-11-27",
+  "selectionAuthority": "Explicit root instruction selecting current style snapshots before any fix01 generation",
+  "overrides": {
+    "cap-03": {
+      "fixJobId": "cap-03-fix-02",
+      "request": {
+        "file": "assets/native-client-ui/cap-extra-v1/imagegen-job-cap-03-fix-02.json",
+        "sha256": "11ddec75a0178005c3240ad276d45e788c6d8f7e98211ff07883cee9079572f2"
+      },
+      "replacesUnsubmittedRequest": {
+        "file": "assets/native-client-ui/cap-extra-v1/imagegen-job-cap-03-fix-01.json",
+        "sha256": "da6fe7b67d4b89c23e30d2b6601ddff68db353259326b033d5285ebcc9255668"
+      }
+    },
+    "cap-05": {
+      "fixJobId": "cap-05-fix-02",
+      "request": {
+        "file": "assets/native-client-ui/cap-extra-v1/imagegen-job-cap-05-fix-02.json",
+        "sha256": "52c8280ff0dfdff4790acd64cfcb187e018b131432d2de2b2959b7067e82b7b5"
+      },
+      "replacesUnsubmittedRequest": {
+        "file": "assets/native-client-ui/cap-extra-v1/imagegen-job-cap-05-fix-01.json",
+        "sha256": "8e26396646cad845963a0ecbbe5be8d30522ff4e5018f90661cb13b0c33dc2fd"
+      }
+    }
+  },
+  "earlierFix01RequestsRetainedUnchanged": true,
+  "imageModelInvokedByConverter": false
+}

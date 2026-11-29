@@ -1,0 +1,410 @@
+{
+  "schemaVersion": 1,
+  "masters": {
+    "frame-02": {
+      "master": {
+        "file": "assets/native-client-ui/frame-extra-v1/mother-frame-02-revision-01.png",
+        "sha256": "2c80555ec074e206af09895fc8f8e6a7a185ba56753df56312030ab31ff034ff"
+      },
+      "actualSize": [
+        1536,
+        1024
+      ],
+      "sourceGrid": {
+        "columns": 6,
+        "rows": 4,
+        "order": "row-major"
+      },
+      "cutsX": [
+        0,
+        256,
+        512,
+        768,
+        1024,
+        1280,
+        1536
+      ],
+      "cutsY": [
+        0,
+        256,
+        512,
+        768,
+        1024
+      ],
+      "rowCutsX": [
+        [
+          0,
+          256,
+          512,
+          768,
+          1024,
+          1280,
+          1536
+        ],
+        [
+          0,
+          256,
+          512,
+          768,
+          1024,
+          1280,
+          1536
+        ],
+        [
+          0,
+          256,
+          512,
+          768,
+          1024,
+          1280,
+          1536
+        ],
+        [
+          0,
+          256,
+          512,
+          768,
+          1024,
+          1275,
+          1536
+        ]
+      ],
+      "reason": "Actual view of complete raw boundary confirms frame65 left leaf crosses nominal x1280; row4 boundary x1275 is the nearest full-height3px band with zero Alpha>=8, assigning the full leaf to frame65. No RGBA pixels are edited.",
+      "actualSelected3pxBand": {
+        "rectLTRB": [
+          1274,
+          768,
+          1277,
+          1024
+        ],
+        "maximumAlpha": 4,
+        "alpha8PixelCount": 0,
+        "lowAlpha1To7PixelCount": 538
+      },
+      "originalNominal3pxBandRetained": {
+        "rectLTRB": [
+          1279,
+          768,
+          1282,
+          1024
+        ],
+        "maximumAlpha": 246,
+        "alpha8PixelCount": 67
+      },
+      "rawPixelsModified": false,
+      "worldAttachmentOffset": false
+    },
+    "frame-04": {
+      "master": {
+        "file": "assets/native-client-ui/frame-extra-v1/mother-frame-04-v1.png",
+        "sha256": "7172f78b2ff1fb11cb38722755f7fc35769516c6fd3e2668ed68e47ac9f31044"
+      },
+      "actualSize": [
+        1536,
+        1024
+      ],
+      "sourceGrid": {
+        "columns": 6,
+        "rows": 4,
+        "order": "row-major"
+      },
+      "cutsX": [
+        0,
+        256,
+        512,
+        768,
+        1024,
+        1280,
+        1536
+      ],
+      "cutsY": [
+        0,
+        256,
+        512,
+        768,
+        1024
+      ],
+      "rowCutsX": [
+        [
+          0,
+          256,
+          512,
+          768,
+          1024,
+          1280,
+          1536
+        ],
+        [
+          0,
+          256,
+          512,
+          768,
+          1024,
+          1280,
+          1536
+        ],
+        [
+          0,
+          256,
+          512,
+          768,
+          1024,
+          1280,
+          1536
+        ],
+        [
+          0,
+          256,
+          512,
+          768,
+          1024,
+          1274,
+          1536
+        ]
+      ],
+      "reason": "Actual boundary view confirms the left leaf of the right stone-face cluster crosses nominal x1280. The nearest complete3px corridor is x1274; all right-item leaves remain owned by the right cell. No rawRGBA edits.",
+      "actualSelected3pxBand": {
+        "rectLTRB": [
+          1273,
+          768,
+          1276,
+          1024
+        ],
+        "maximumAlpha": 3,
+        "alpha8PixelCount": 0,
+        "lowAlpha1To7PixelCount": 603
+      },
+      "originalNominal3pxBandRetained": {
+        "rectLTRB": [
+          1279,
+          768,
+          1282,
+          1024
+        ],
+        "maximumAlpha": 229,
+        "alpha8PixelCount": 20
+      },
+      "rawPixelsModified": false,
+      "worldAttachmentOffset": false
+    },
+    "frame-05": {
+      "master": {
+        "file": "assets/native-client-ui/frame-extra-v1/mother-frame-05-v1.png",
+        "sha256": "97304740734c58331b740ec7f1a5e17003a2663cdececb7280af2f7eaa5104c0"
+      },
+      "actualSize": [
+        1536,
+        1024
+      ],
+      "sourceGrid": {
+        "columns": 6,
+        "rows": 4,
+        "order": "row-major"
+      },
+      "cutsX": [
+        0,
+        256,
+        512,
+        768,
+        1024,
+        1280,
+        1536
+      ],
+      "cutsY": [
+        0,
+        256,
+        512,
+        768,
+        1024
+      ],
+      "rowCutsX": [
+        [
+          0,
+          256,
+          512,
+          768,
+          1021,
+          1279,
+          1536
+        ],
+        [
+          0,
+          256,
+          512,
+          768,
+          1024,
+          1280,
+          1536
+        ],
+        [
+          0,
+          256,
+          512,
+          768,
+          1024,
+          1280,
+          1536
+        ],
+        [
+          0,
+          256,
+          512,
+          768,
+          1024,
+          1280,
+          1536
+        ]
+      ],
+      "reason": "Actual original boundary crops were opened. Small right-item edge details enter the nominal divider; the nearest complete3px band with zero Alpha>=8 assigns all visible paint to the correct right item. Only rectangular ownership changes; all rawRGBA pixels remain unchanged.",
+      "actualSelected3pxBands": [
+        {
+          "rectLTRB": [
+            1020,
+            0,
+            1023,
+            256
+          ],
+          "maximumAlpha": 5,
+          "alpha8PixelCount": 0,
+          "lowAlpha1To7PixelCount": 597
+        },
+        {
+          "rectLTRB": [
+            1278,
+            0,
+            1281,
+            256
+          ],
+          "maximumAlpha": 5,
+          "alpha8PixelCount": 0,
+          "lowAlpha1To7PixelCount": 513
+        }
+      ],
+      "originalNominal3pxBandsRetained": [
+        {
+          "rectLTRB": [
+            1023,
+            0,
+            1026,
+            256
+          ],
+          "maximumAlpha": 247,
+          "alpha8PixelCount": 22
+        },
+        {
+          "rectLTRB": [
+            1279,
+            0,
+            1282,
+            256
+          ],
+          "maximumAlpha": 76,
+          "alpha8PixelCount": 8
+        }
+      ],
+      "rawPixelsModified": false,
+      "worldAttachmentOffset": false
+    },
+    "frame-06": {
+      "master": {
+        "file": "assets/native-client-ui/frame-extra-v1/mother-frame-06-v1.png",
+        "sha256": "863139d00b1df4a71202c9095b8a78105c06674b11089c8eabafc3b3564f6ace"
+      },
+      "actualSize": [
+        1536,
+        1024
+      ],
+      "sourceGrid": {
+        "columns": 6,
+        "rows": 4,
+        "order": "row-major"
+      },
+      "cutsX": [
+        0,
+        256,
+        512,
+        768,
+        1024,
+        1280,
+        1536
+      ],
+      "cutsY": [
+        0,
+        256,
+        512,
+        768,
+        1024
+      ],
+      "rowCutsX": [
+        [
+          0,
+          256,
+          512,
+          768,
+          1024,
+          1280,
+          1536
+        ],
+        [
+          0,
+          256,
+          512,
+          768,
+          1024,
+          1280,
+          1536
+        ],
+        [
+          0,
+          256,
+          512,
+          768,
+          1024,
+          1280,
+          1536
+        ],
+        [
+          0,
+          256,
+          512,
+          768,
+          1024,
+          1279,
+          1536
+        ]
+      ],
+      "reason": "Actual original boundary crops were opened. Small right-item edge details enter the nominal divider; the nearest complete3px band with zero Alpha>=8 assigns all visible paint to the correct right item. Only rectangular ownership changes; all rawRGBA pixels remain unchanged.",
+      "actualSelected3pxBands": [
+        {
+          "rectLTRB": [
+            1278,
+            768,
+            1281,
+            1024
+          ],
+          "maximumAlpha": 7,
+          "alpha8PixelCount": 0,
+          "lowAlpha1To7PixelCount": 748
+        }
+      ],
+      "originalNominal3pxBandsRetained": [
+        {
+          "rectLTRB": [
+            1279,
+            768,
+            1282,
+            1024
+          ],
+          "maximumAlpha": 109,
+          "alpha8PixelCount": 5
+        }
+      ],
+      "rawPixelsModified": false,
+      "worldAttachmentOffset": false
+    }
+  },
+  "threshold": 8,
+  "criterion": "Complete rawRGBA rectangular partition; visible ownership3px corridor must have no Alpha>=8; low Alpha1..7 is retained and is not called Alpha0",
+  "rawPixelsModified": false,
+  "notWorldAttachmentOffsets": true
+}

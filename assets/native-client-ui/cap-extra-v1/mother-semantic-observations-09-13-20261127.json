@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 1,
+  "capturedOn": "2026-11-27",
+  "scope": "Initial cap09–13 current-reference source-to-own semantic spot-checks",
+  "sourceChecklist": {
+    "file": "assets/native-client-ui/cap-extra-v1/semantic-review-checklist-20261127.json",
+    "sha256": "9bba2d2f86c2011f0146afe3c222877f15d164ded9be901d279eee123c4a8522"
+  },
+  "currentStyleSnapshotSources": [
+    {
+      "snapshot": {
+        "file": "references/image/current-20261127/01-mail-event.png",
+        "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413"
+      },
+      "sourceRecord": {
+        "file": "references/image/current-20261127/01-mail-event.png.source.json",
+        "sha256": "ab32f65b474bb948310acfec9ac607143b94af1cb4fa04b4519e6633613b7ea9"
+      },
+      "sourceAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+      "purpose": "界面颜色和金玉手绘材质"
+    },
+    {
+      "snapshot": {
+        "file": "references/image/current-20261127/team-ui-v2.png",
+        "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94"
+      },
+      "sourceRecord": {
+        "file": "references/image/current-20261127/team-ui-v2.png.source.json",
+        "sha256": "a0e9e0679f6a1e6c92e2312f77e617fb7af5c682c9ded60d7aa72fb480e27654"
+      },
+      "sourceAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+      "purpose": "界面面板控件及同套图标画法"
+    }
+  ],
+  "items": [
+    {
+      "jobId": "cap-09-refrev-20261127",
+      "sourceJobId": "cap-09",
+      "immutableJob": {
+        "file": "assets/native-client-ui/cap-extra-v1/imagegen-job-cap-09-refrev-20261127.json",
+        "sha256": "7089abc25d1b5a83bb932502e5343216082260ee37434499feea72dc10cea128"
+      },
+      "reviewPhase": "initial current-reference return before repair",
+      "actualOpenedMother": {
+        "file": "assets/native-client-ui/cap-extra-v1/mother-cap-09-refrev-20261127-v1.png",
+        "sha256": "5eb66e7e09a554d6626f80f0d3b0735e8db5885e2cc02fdb09d600ef5f85dc5a",
+        "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cap-extra-v1\\mother-cap-09-refrev-20261127-v1.png"
+      },
+      "actualOpenedSourceContact": {
+        "file": "assets/native-client-ui/cap-extra-v1/job-source-contacts/cap-09.png",
+        "sha256": "61d2a4348e2eb44ce8a56c75be7d3d61c067a653c4bd99956ab4af8a1cfe4ede",
+        "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cap-extra-v1\\job-source-contacts\\cap-09.png"
+      },
+      "generationRecord": {
+        "file": "assets/native-client-ui/cap-extra-v1/mother-cap-09-refrev-20261127-v1.png.generation.json",
+        "sha256": "e743d755d38f42a454fd7ef15b2f5bfc78ad2a4d225f17d14d3a2f1f6517d631"
+      },
+      "comparisonPerformed": true,
+      "reviewMethod": "Actual source contact and returned mother opened through host view_image; item-type/direction/IP-transformation spot-check",
+      "observations": [
+        "s1/r372旧帽字章已改葫芦叶章；s4/r377芽顶毛绒头实际改圆绒团、双新芽和新口鼻；s8/r382白猫帽有新棕眼、鼻口与绒耳，仍保右结和空脸孔。",
+        "s7/r381与s18/r394额牌换原创云榫/云石纹，未留旧忍者符号；s21/r398额字换叶夹，发束与鬓尾完整。",
+        "明确语义阻塞s13/r388：仍为黄罩、尖长耳色块耳端及两块橙圆颊，整体仍明显接近源电气鼠组合。已实际发出并显式选择仅重绘该格的语义修稿，其余23件保持。"
+      ],
+      "confirmedSemanticBlockersIdentified": [
+        {
+          "slot": 13,
+          "resourceNumber": 388,
+          "classIndex": 204,
+          "finding": "电气鼠的黄罩、尖耳端和双圆颊组合仍明显",
+          "selectedRepairRequest": {
+            "file": "assets/native-client-ui/cap-extra-v1/imagegen-job-cap-09-refrev-20261127-fix-01.json",
+            "sha256": "f44de1ae236d79d64ac9b433ec7e1a426ceeabb9ad89922326640ff33ae77bac"
+          }
+        }
+      ],
+      "technicalGateStateAtThisReview": "technical-gate-passed",
+      "technicalGateFailureAtThisReview": null,
+      "alpha0PixelsAtReview": 420721,
+      "alpha1To7PixelsAtReview": 474471,
+      "notACompletePerPixelOrNativeScaleVisualAcceptance": true,
+      "visualAccepted": false,
+      "nativeRuntimeVerified": false
+    },
+    {
+      "jobId": "cap-10-refrev-20261127",
+      "sourceJobId": "cap-10",
+      "immutableJob": {
+        "file": "assets/native-client-ui/cap-extra-v1/imagegen-job-cap-10-refrev-20261127.json",
+        "sha256": "d591579e444f2da41233b372a54348c957c4a4b6df540a99be707d2c60365e74"
+      },
+      "reviewPhase": "initial current-reference return before repair",
+      "actualOpenedMother": {
+        "file": "assets/native-client-ui/cap-extra-v1/mother-cap-10-refrev-20261127-v1.png",
+        "sha256": "e38ef2c72e964cf6a08fa3d2f6b5f46fe98d541978cee486a540e7a78dd20a09",
+        "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cap-extra-v1\\mother-cap-10-refrev-20261127-v1.png"
+      },
+      "actualOpenedSourceContact": {
+        "file": "assets/native-client-ui/cap-extra-v1/job-source-contacts/cap-10.png",
+        "sha256": "c2ba8dd361770f344cbb2ceb35ae080114994f019d7b5688fca29eaa807401be",
+        "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cap-extra-v1\\job-source-contacts\\cap-10.png"
+      },
+      "generationRecord": {
+        "file": "assets/native-client-ui/cap-extra-v1/mother-cap-10-refrev-20261127-v1.png.generation.json",
+        "sha256": "96cf2701cc58b89f46db0483e4c9b4d9f6b520b5a4f4925f06442beb9c9ca109"
+      },
+      "comparisonPerformed": true,
+      "reviewMethod": "Actual source contact and returned mother opened through host view_image; item-type/direction/IP-transformation spot-check",
+      "observations": [
+        "s3/r411保留花朵玩偶的原创花脸、枝臂和绿叶；s6/r414仍是两件独立星饰；s9/r419仍为鞋尖朝右的单只运动鞋，未因cap分类改画帽或人。",
+        "s10/r420蓝帽+金发+小冠组合与s11/r421纯蓝帽有区别；莫西干发、猪形开脸套、黑鸭全头套、菌帽、生物帽、仙人掌脸组合及银短/长发均保持类型。",
+        "旧字符纹换原创无字花云纹。技术x近1024无3px走廊，已发真实透明/几何修图，不能以本语义观察替代技术通过。"
+      ],
+      "confirmedSemanticBlockersIdentified": [],
+      "technicalGateStateAtThisReview": "requires-real-host-image-edit",
+      "technicalGateFailureAtThisReview": "No three-pixel alpha>=8 empty x ownership corridor near 1024",
+      "alpha0PixelsAtReview": 767870,
+      "alpha1To7PixelsAtReview": 175619,
+      "notACompletePerPixelOrNativeScaleVisualAcceptance": true,
+      "visualAccepted": false,
+      "nativeRuntimeVerified": false
+    },
+    {
+      "jobId": "cap-11-refrev-20261127",
+      "sourceJobId": "cap-11",
+      "immutableJob": {
+        "file": "assets/native-client-ui/cap-extra-v1/imagegen-job-cap-11-refrev-20261127.json",
+        "sha256": "c9e4db8c1ee67a740dd3fd79b973c034fcdf5e282307ef091abca5ca2c942681"
+      },
+      "reviewPhase": "initial current-reference return before repair",
+      "actualOpenedMother": {
+        "file": "assets/native-client-ui/cap-extra-v1/mother-cap-11-refrev-20261127-v1.png",
+        "sha256": "315bbaaf143d507372f9d06989f00a2ed812905996f93cc88ab33b79f6a4dc1b",
+        "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cap-extra-v1\\mother-cap-11-refrev-20261127-v1.png"
+      },
+      "actualOpenedSourceContact": {
+        "file": "assets/native-client-ui/cap-extra-v1/job-source-contacts/cap-11.png",
+        "sha256": "75ec71bba2ba47b3a8d1ab30e7e7395d89ac04524f0e0ce03c786f80a2e27886",
+        "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cap-extra-v1\\job-source-contacts\\cap-11.png"
+      },
+      "generationRecord": {
+        "file": "assets/native-client-ui/cap-extra-v1/mother-cap-11-refrev-20261127-v1.png.generation.json",
+        "sha256": "91c894a7baf5e73b73eb239993f2929d374b4370605b9b9e03465441487b3e1a"
+      },
+      "comparisonPerformed": true,
+      "reviewMethod": "Actual source contact and returned mother opened through host view_image; item-type/direction/IP-transformation spot-check",
+      "observations": [
+        "s2/r447为全新Q少年脸和重排发束、头带；s5/r452猴脸、s12/r463法师脸、s13/r464长须脸、s14/r465猪脸均重新绘制，未沿源影视/游戏脸描像素。",
+        "s10/r458实际改为大弯金角、玉额饰与新鼻口/獠牙的红黑傩面，不再是源细小多角的人形旧脸。",
+        "脑罩保留玻璃壳、内部云脑团与底环；两款发型仍空脸；r467纸上旧字换无字几何云纹；糖纸帽、男女方盒头套、香蕉罩及叶环各自完整。"
+      ],
+      "confirmedSemanticBlockersIdentified": [],
+      "technicalGateStateAtThisReview": "technical-gate-passed",
+      "technicalGateFailureAtThisReview": null,
+      "alpha0PixelsAtReview": 735458,
+      "alpha1To7PixelsAtReview": 152379,
+      "notACompletePerPixelOrNativeScaleVisualAcceptance": true,
+      "visualAccepted": false,
+      "nativeRuntimeVerified": false
+    },
+    {
+      "jobId": "cap-12-refrev-20261127",
+      "sourceJobId": "cap-12",
+      "immutableJob": {
+        "file": "assets/native-client-ui/cap-extra-v1/imagegen-job-cap-12-refrev-20261127.json",
+        "sha256": "f88f6e846a034244972b7f34650ff6bb1e8d125d4befc2fe766bf83c2fc2e96c"
+      },
+      "reviewPhase": "initial current-reference return before repair",
+      "actualOpenedMother": {
+        "file": "assets/native-client-ui/cap-extra-v1/mother-cap-12-refrev-20261127-v1.png",
+        "sha256": "21cf278b9bfb40894ced23338a4838f0d12bf0004d4b13e3166e069160ea61ea",
+        "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cap-extra-v1\\mother-cap-12-refrev-20261127-v1.png"
+      },
+      "actualOpenedSourceContact": {
+        "file": "assets/native-client-ui/cap-extra-v1/job-source-contacts/cap-12.png",
+        "sha256": "2b8064f2e0a376994d49abd30823accdd574b72e735d356ffe07a0ff19563c75",
+        "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cap-extra-v1\\job-source-contacts\\cap-12.png"
+      },
+      "generationRecord": {
+        "file": "assets/native-client-ui/cap-extra-v1/mother-cap-12-refrev-20261127-v1.png.generation.json",
+        "sha256": "768d1e0dd3d9d6969326c6c427d73f8d94002bed27a213b21c57b100c23388b7"
+      },
+      "comparisonPerformed": true,
+      "reviewMethod": "Actual source contact and returned mother opened through host view_image; item-type/direction/IP-transformation spot-check",
+      "observations": [
+        "s14/r495仍为空玻璃球罩，无ET脸；s16/r497月饼旧字改无字云花纹和新Q眼嘴，厚花边饼壳保留。",
+        "白紫长发+发箍/结、帽与双侧长发、宫髻珠链长带均完整；绵羊罩仍开脸，带怪表情高帽的表情仍属于帽身，绷带全脸面具另保类型。",
+        "旧帽字/侧标/纪念图已改原创花云叶纹；技术y近256无3px走廊，已发真实透明/几何修图。"
+      ],
+      "confirmedSemanticBlockersIdentified": [],
+      "technicalGateStateAtThisReview": "requires-real-host-image-edit",
+      "technicalGateFailureAtThisReview": "No three-pixel alpha>=8 empty y ownership corridor near 256",
+      "alpha0PixelsAtReview": 24291,
+      "alpha1To7PixelsAtReview": 834240,
+      "notACompletePerPixelOrNativeScaleVisualAcceptance": true,
+      "visualAccepted": false,
+      "nativeRuntimeVerified": false
+    },
+    {
+      "jobId": "cap-13-refrev-20261127",
+      "sourceJobId": "cap-13",
+      "immutableJob": {
+        "file": "assets/native-client-ui/cap-extra-v1/imagegen-job-cap-13-refrev-20261127.json",
+        "sha256": "1ab42bdd3a121ec8de4f1da2bdf48c34c8a6864e61c24970298216ed865708ac"
+      },
+      "reviewPhase": "initial current-reference return before repair",
+      "actualOpenedMother": {
+        "file": "assets/native-client-ui/cap-extra-v1/mother-cap-13-refrev-20261127-v1.png",
+        "sha256": "34329bb2e129b23a7119db2831ac86c996e7fb257b9cfa34b6896f7e91f0a5d7",
+        "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cap-extra-v1\\mother-cap-13-refrev-20261127-v1.png"
+      },
+      "actualOpenedSourceContact": {
+        "file": "assets/native-client-ui/cap-extra-v1/job-source-contacts/cap-13.png",
+        "sha256": "4482be05c4aaaacbdb1e5137622e18bd330d0c154210f2ad7077b3926a10593b",
+        "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cap-extra-v1\\job-source-contacts\\cap-13.png"
+      },
+      "generationRecord": {
+        "file": "assets/native-client-ui/cap-extra-v1/mother-cap-13-refrev-20261127-v1.png.generation.json",
+        "sha256": "25b4148f70650b82ad8fb1aed5ec053591de2b0502373697414a5cf1b0b90925"
+      },
+      "comparisonPerformed": true,
+      "reviewMethod": "Actual source contact and returned mother opened through host view_image; item-type/direction/IP-transformation spot-check",
+      "observations": [
+        "s5/r512是完整熊猫脸，s8/r517虎罩与s13/r522狼罩则保空脸口；未混为一类。",
+        "s14/r523实际仍为独立三角内裤趣帽，旧英雄标已换葫芦，未画人物身体。s16/r526纸袋保持纸口、纸齿和袋上原创简笔表情，未生成真人脸。",
+        "s23/r533保持两只分离猫耳，不加整顶帽或人头；粉长螺旋卷发、蜜蜂罩触角、宇航盔、南瓜脸与小帽、银发和红发/蓝结等组件完整。",
+        "技术x近768无3px走廊，已发真实透明/几何修图。"
+      ],
+      "confirmedSemanticBlockersIdentified": [],
+      "technicalGateStateAtThisReview": "requires-real-host-image-edit",
+      "technicalGateFailureAtThisReview": "No three-pixel alpha>=8 empty x ownership corridor near 768",
+      "alpha0PixelsAtReview": 670914,
+      "alpha1To7PixelsAtReview": 241339,
+      "notACompletePerPixelOrNativeScaleVisualAcceptance": true,
+      "visualAccepted": false,
+      "nativeRuntimeVerified": false
+    }
+  ],
+  "alphaProofComesFromMeasuredRgbaNotDisplayedRgbBackground": true,
+  "newImageGenerationOrEditingPerformed": false,
+  "visualAccepted": false,
+  "nativeRuntimeVerified": false,
+  "fullGameArtComplete": false
+}

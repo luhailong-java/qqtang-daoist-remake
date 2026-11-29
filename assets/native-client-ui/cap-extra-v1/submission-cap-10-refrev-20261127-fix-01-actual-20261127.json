@@ -1,0 +1,13 @@
+{
+  "tool": "image_gen.imagegen",
+  "input": {
+    "prompt": "编辑附件1这张已经绘好的原创道家Q版头饰库存母图。必须保留各格独立设计、商品类型、朝向、发型/帽子/面罩/头套的区别、完整附属组件与原来的横向逐行顺序。严格6列×4行、恰好24件，没有多余空格、标签、文字或网格线。附件2与3参考已验收的道家Q版画法，附件4只核对商品类型、格序与朝向。将每件完整头饰连同长耳、发丝、冠尖、角、羽毛、结带和小配件适当等比缩小并完整置于本格内，四边至少24px实际Alpha0透明留白，格间至少48px实际透明沟槽；外母图边缘也不能碰到任何可见主体。真正RGBA透明背景，主体外Alpha0，移除连接格子的米白底、彩色雾和背景残带；白毛、白绢和高光仍是主体。这是一次真实图像编辑，不能以抠色、删除小组件、抬高Alpha阈值或裁掉边缘代替。本张实测技术问题：No three-pixel alpha>=8 empty x ownership corridor near 1024。\n",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cap-extra-v1\\mother-cap-10-refrev-20261127-v1.png",
+      "E:\\work\\qqtang-daoist-remake\\references\\image\\current-20261127\\01-mail-event.png",
+      "E:\\work\\qqtang-daoist-remake\\references\\image\\current-20261127\\team-ui-v2.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cap-extra-v1\\job-source-contacts\\cap-10.png"
+    ],
+    "transparent_background": true
+  }
+}

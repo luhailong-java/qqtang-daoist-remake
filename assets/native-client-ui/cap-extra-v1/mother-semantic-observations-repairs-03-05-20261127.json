@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "capturedOn": "2026-11-27",
+  "scope": "Two actual selected geometry repairs: opened before/after semantic spot-checks",
+  "items": [
+    {
+      "jobId": "cap-03-fix-02",
+      "sourceJobId": "cap-03",
+      "immutableJob": {
+        "file": "assets/native-client-ui/cap-extra-v1/imagegen-job-cap-03-fix-02.json",
+        "sha256": "11ddec75a0178005c3240ad276d45e788c6d8f7e98211ff07883cee9079572f2"
+      },
+      "actualOpenedBeforeMother": {
+        "file": "assets/native-client-ui/cap-extra-v1/mother-cap-03-v1.png",
+        "sha256": "2379c26510d5a75d171257110491fb45bb40436a015cddf84d7d9971aea08e1e"
+      },
+      "beforeMotherAbsolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cap-extra-v1\\mother-cap-03-v1.png",
+      "actualOpenedAfterMother": {
+        "file": "assets/native-client-ui/cap-extra-v1/mother-cap-03-fix-02-v1.png",
+        "sha256": "9df04aa6ab895840c74a1a967669f117183035c111dab3d03678b10f195c651b"
+      },
+      "afterMotherAbsolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cap-extra-v1\\mother-cap-03-fix-02-v1.png",
+      "generationRecord": {
+        "file": "assets/native-client-ui/cap-extra-v1/mother-cap-03-fix-02-v1.png.generation.json",
+        "sha256": "4ffb05c63778d6d3b333ca2a9a7c728016e84f57bac639b6e0506e716ebe74e9"
+      },
+      "comparisonPerformed": true,
+      "reviewMethod": "Actual original own mother and returned fix02 opened through host view_image; complete-type/component/order spot-check",
+      "observations": [
+        "24件原有独立类型、格序与主体朝向仍保留；双髻发型、泡盔Q脸、狼罩、各开脸盔、面具、玄鸦、鹿骨面具和狮头等未合并成通用冠。",
+        "实际整体缩入各自格后，兔耳、角、桂穗、发辫、坠珠与外部小组件均仍可见；玄鸦未回退为企鹅，紫盔原猪标也未回退。",
+        "原始Alpha1..7=930418，大量低Alpha背景样本仍存在；本次只确认Alpha8完整切界通过，未声称整底Alpha0。"
+      ],
+      "confirmedNewSemanticBlockersIdentified": [],
+      "technicalGateStateAtReview": "technical-gate-passed",
+      "alpha0Pixels": 156258,
+      "alpha1To7Pixels": 930418,
+      "minimumRawVisibleMarginPx": 12,
+      "minimumTrueEmptyCorridorPx": 44,
+      "visualAccepted": false,
+      "nativeRuntimeVerified": false
+    },
+    {
+      "jobId": "cap-05-fix-02",
+      "sourceJobId": "cap-05",
+      "immutableJob": {
+        "file": "assets/native-client-ui/cap-extra-v1/imagegen-job-cap-05-fix-02.json",
+        "sha256": "52c8280ff0dfdff4790acd64cfcb187e018b131432d2de2b2959b7067e82b7b5"
+      },
+      "actualOpenedBeforeMother": {
+        "file": "assets/native-client-ui/cap-extra-v1/mother-cap-05-v1.png",
+        "sha256": "2b2f5c3d2fb1511b8b7afeab9dea30583b720890d6749f8f42d44d19d2031401"
+      },
+      "beforeMotherAbsolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cap-extra-v1\\mother-cap-05-v1.png",
+      "actualOpenedAfterMother": {
+        "file": "assets/native-client-ui/cap-extra-v1/mother-cap-05-fix-02-v1.png",
+        "sha256": "066a9085938f4649f76d76018946a8b7d8906b24567a0b9a5645a01305255561"
+      },
+      "afterMotherAbsolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cap-extra-v1\\mother-cap-05-fix-02-v1.png",
+      "generationRecord": {
+        "file": "assets/native-client-ui/cap-extra-v1/mother-cap-05-fix-02-v1.png.generation.json",
+        "sha256": "bff92b6e238a8dcc394ed40c97e766c3a6e0774aaffdc302cd3858f56bee1990"
+      },
+      "comparisonPerformed": true,
+      "reviewMethod": "Actual original own mother and returned fix02 opened through host view_image; complete-type/component/order spot-check",
+      "observations": [
+        "24件原有独立类型和格序保留：左向弓箭、左右双头像、左向鱼头、水壶面饰、星套、叶纹全脸罩与各冠/帽/发型均仍完整。",
+        "弓尖、完整弓臂、箭尾和下垂小结仍在本格，粗辫末梢、各动物角耳及附属挂件未丢；s15/r251未回退成旧蛛网面罩。",
+        "主体缩小后保持既有Q手绘材质和独立身份，额外透明分离用于技术切格，不能据此宣称完整生产视觉接受。"
+      ],
+      "confirmedNewSemanticBlockersIdentified": [],
+      "technicalGateStateAtReview": "technical-gate-passed",
+      "alpha0Pixels": 979164,
+      "alpha1To7Pixels": 122650,
+      "minimumRawVisibleMarginPx": 8,
+      "minimumTrueEmptyCorridorPx": 37,
+      "visualAccepted": false,
+      "nativeRuntimeVerified": false
+    }
+  ],
+  "newImageEditingPerformedByThisReview": false,
+  "visualAccepted": false,
+  "nativeRuntimeVerified": false,
+  "fullGameArtComplete": false
+}

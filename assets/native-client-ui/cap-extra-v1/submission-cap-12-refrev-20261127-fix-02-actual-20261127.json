@@ -1,0 +1,13 @@
+{
+  "tool": "image_gen.imagegen",
+  "input": {
+    "prompt": "编辑附件1这张已绘好的24件原创道家Q头饰母图。附件2与3只参考当前已验收的金玉手绘质感，附件4只核原类型/顺序。保持附件1的1536×1024画布、严格6列×4行、24件横向逐行顺序与各自身份，不增加空格、标签、字、线、水印或人体。这次必须真的删除背景层：附件1现在在第一二行之间仍有低透明彩雾，y=256一行有176个Alpha≥8样本、最大Alpha24，因此不能完整分格；视觉很淡也不是空白。不能只把彩色渐变调淡，也不能保留Alpha1–7残底。把全部24件各自连同每一个耳、角、长发、缎带、穗、珠、羽和小附属件等比缩小到当前约65%，整件最大宽和最大高都控制在160px以内，完整居中在各自256×256格内。不能裁切主体、不能丢小配件、不能只缩一部分。六列中心x依次128/384/640/896/1152/1408，四行中心y依次128/384/640/896；每件全部组件都放在中心向外80px以内，主体与本格四边至少48px真正Alpha0。所有格间必须有48px绝对空白Alpha0走廊，尤其横向y=232至279、488至535、744至791三条带贯穿整个宽度，不允许发梢、光晕、纸影、雾或背景颗粒进入。各列之间和整张最外侧也留完全透明带。不要绘出这些坐标、带或网格，它们只是构图要求。保留24件现有画法、颜色、类型、全部组件和方向：长发仍是长发，开脸罩仍空脸，透明玻璃球仍无人物，月饼脸保新无字纹，高礼帽怪脸属于帽身，绷带仍完整。所有内部手绘明暗和白毛/白绢/高光都保留，外侧不加投影、泛光、空气雾或彩底。输出真正RGBA透明PNG，主体外每一处Alpha0，不能灰底、米白底、黑底、棋盘或柔焦渐变。这是一次真实图像编辑，不能程序抠色或抬高Alpha阈值代替。\n",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cap-extra-v1\\mother-cap-12-refrev-20261127-fix-01-v1.png",
+      "E:\\work\\qqtang-daoist-remake\\references\\image\\current-20261127\\01-mail-event.png",
+      "E:\\work\\qqtang-daoist-remake\\references\\image\\current-20261127\\team-ui-v2.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cap-extra-v1\\job-source-contacts\\cap-12.png"
+    ],
+    "transparent_background": true
+  }
+}

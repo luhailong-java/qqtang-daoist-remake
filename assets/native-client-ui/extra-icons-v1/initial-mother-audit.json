@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "jobId": "extra-light",
+      "mother": {
+        "file": "assets/native-client-ui/extra-icons-v1/mother-light-v1.png",
+        "sha256": "b4635f1bd535161af223d86b30b5b3d1faa77771e1c3b5a2c944169ebfa13763"
+      },
+      "generationRecord": {
+        "file": "assets/native-client-ui/extra-icons-v1/mother-light-v1.png.generation.json",
+        "sha256": "efe88a7dc261c5b5c3546f70f327bdec49bac5a7a7e96f7f558d7dbbf59e5fdb"
+      },
+      "initialGatePassed": true,
+      "cells": [
+        {
+          "classIndex": 0,
+          "slot": 0,
+          "sourceCellRectLTRB": [
+            0,
+            0,
+            709,
+            739
+          ],
+          "alpha8BBox": [
+            52,
+            40,
+            620,
+            613
+          ],
+          "visibleTransparentMarginsPx": [
+            52,
+            40,
+            89,
+            126
+          ],
+          "lowAlphaTailCropPixels": 6964,
+          "passed": true
+        },
+        {
+          "classIndex": 1,
+          "slot": 1,
+          "sourceCellRectLTRB": [
+            709,
+            0,
+            1418,
+            739
+          ],
+          "alpha8BBox": [
+            60,
+            41,
+            632,
+            613
+          ],
+          "visibleTransparentMarginsPx": [
+            60,
+            41,
+            77,
+            126
+          ],
+          "lowAlphaTailCropPixels": 11209,
+          "passed": true
+        },
+        {
+          "classIndex": 2,
+          "slot": 2,
+          "sourceCellRectLTRB": [
+            1418,
+            0,
+            2127,
+            739
+          ],
+          "alpha8BBox": [
+            79,
+            41,
+            650,
+            613
+          ],
+          "visibleTransparentMarginsPx": [
+            79,
+            41,
+            59,
+            126
+          ],
+          "lowAlphaTailCropPixels": 4857,
+          "passed": true
+        }
+      ]
+    },
+    {
+      "jobId": "extra-npcIcon",
+      "mother": {
+        "file": "assets/native-client-ui/extra-icons-v1/mother-npcIcon-v1.png",
+        "sha256": "19d53a2567322a95939f8f6ee83108e9b77d29c494b353c8a8d8242fda511163"
+      },
+      "generationRecord": {
+        "file": "assets/native-client-ui/extra-icons-v1/mother-npcIcon-v1.png.generation.json",
+        "sha256": "0dd6d067fef575479e0ab54d6f5fcbb7f3dbd5263e67044798fce3fe8d074689"
+      },
+      "initialGatePassed": false,
+      "initialGateFailure": "Painted class 3 has alpha>=8 margins [0, 177, 0, 194], requires >=24px"
+    },
+    {
+      "jobId": "extra-pet",
+      "mother": {
+        "file": "assets/native-client-ui/extra-icons-v1/mother-pet-v1.png",
+        "sha256": "49e469b62048bfcd1d53c63601f107b1149084f4180eacceee2faaf7123e1df8"
+      },
+      "generationRecord": {
+        "file": "assets/native-client-ui/extra-icons-v1/mother-pet-v1.png.generation.json",
+        "sha256": "2763e84a95e8cba75351926fea8812d7436143aa861596797d08e8d9d215fdf3"
+      },
+      "initialGatePassed": false,
+      "initialGateFailure": "Mother lacks real transparent/visible alpha: (17, 255)"
+    },
+    {
+      "jobId": "extra-petItem",
+      "mother": {
+        "file": "assets/native-client-ui/extra-icons-v1/mother-petItem-v1.png",
+        "sha256": "556803e2f513912b9370cfba3210e92aba861012e719672eb6012670dcc39057"
+      },
+      "generationRecord": {
+        "file": "assets/native-client-ui/extra-icons-v1/mother-petItem-v1.png.generation.json",
+        "sha256": "220bf49d46d119f750691a7b441a130114ba381547736d5c4e4acd7d22f72a89"
+      },
+      "initialGatePassed": false,
+      "initialGateFailure": "Painted class 33 has alpha>=8 margins [52, 66, 23, 73], requires >=24px"
+    }
+  ],
+  "sourceOfObservations": "Actual source and returned mother images inspected; actual raw alpha measured",
+  "knownSemanticFailures": [
+    "pet row2 col4 and col5 remained penguin-shaped despite crane names"
+  ],
+  "pixelCodeBackgroundKeyingPermitted": false,
+  "failedRawMothersPreserved": true
+}

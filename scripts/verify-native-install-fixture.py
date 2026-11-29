@@ -158,7 +158,7 @@ def readback(client, manifest, contract, expected_files, original_files):
             raise ValueError('An unexpected loose image shadows packed fixture art')
         if actual != expected:
             raise ValueError('Installed fixture resource differs')
-        metadata, _ = installer.codec.inspect_native(actual, metadata_only=True)
+        metadata, _ = installer.inspect_replacement(item, sources[item['nativePath']], actual)
         previews = {frame['index']: frame for frame in item['frames']}
         if len(previews) != len(item['frames']):
             raise ValueError('Duplicate fixture decoded frame index')

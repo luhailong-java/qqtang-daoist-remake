@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "id": "frame-01-frame3-four-leaves-fix-01",
+  "minimalRealImageRepair": true,
+  "grid": {
+    "columns": 1,
+    "rows": 1,
+    "order": "row-major"
+  },
+  "subjectCount": 1,
+  "cells": [
+    {
+      "cellIndex": 0,
+      "row": 0,
+      "column": 0,
+      "classIndex": 1,
+      "resourceNumber": 3,
+      "nativePath": "res/uiRes/icon/frame/frame3.img",
+      "sourceFrameIndex": 0,
+      "observedOwnDesign": "四片独立秋叶：保留原三片完整红金枫叶，新增第四片小暖金枫叶于左上空白，四片都清楚分离，保留玉绿叶柄和少量细金卷风。",
+      "sourceFullyOpaque": false,
+      "catalogEvidence": [
+        {
+          "catalogId": 31,
+          "table": "itemList",
+          "rowIndex": 24,
+          "name": "落叶片片",
+          "description": "秋天的落叶，落叶和秋天的背景配套。可以装饰自己的背景。",
+          "sourceArchiveMember": "QQTang-Local/runtime/client-patched/object/itemCFG.pyc",
+          "sourceSha256": "5929a11cf7a5e5b81d1b144573e52ca761ca90c50dbbcd3550d6bb89b92826de",
+          "literalVersion": 163,
+          "resourceCategoryField0": "frame",
+          "resourceNumberField1": 3,
+          "mapping": "Explicit category+resource number tuple; not item-ID filename inference"
+        },
+        {
+          "catalogId": 31,
+          "table": "itemList",
+          "rowIndex": 25,
+          "name": "落叶片片",
+          "description": "秋天的落叶，落叶和秋天的背景配套。可以装饰自己的背景。",
+          "sourceArchiveMember": "QQTang-Local/runtime/client-patched/object/itemCFG.py",
+          "sourceSha256": "7ed2f6e1a325aa1a147ed32e19fd7e7ea04d4cc835866024f2ba5aa9947cbcf0",
+          "literalVersion": 848,
+          "resourceCategoryField0": "frame",
+          "resourceNumberField1": 3,
+          "mapping": "Explicit category+resource number tuple; not item-ID filename inference"
+        },
+        {
+          "catalogId": 31,
+          "table": "commodityList",
+          "rowIndex": 23,
+          "name": "落叶片片",
+          "description": "秋天的落叶，落叶和秋天的背景配套。可以装饰自己的背景。",
+          "sourceArchiveMember": "QQTang-Local/runtime/client-patched/object/commodityCFG.pyc",
+          "sourceSha256": "054783c33a40a563df5790d280ae3c20c7cd30396f37042e8d6cb9375ceb333d",
+          "literalVersion": 163,
+          "resourceCategoryField0": "frame",
+          "resourceNumberField1": 3,
+          "mapping": "Explicit category+resource number tuple; not item-ID filename inference"
+        },
+        {
+          "catalogId": 31,
+          "table": "commodityList",
+          "rowIndex": 2995,
+          "name": "落叶片片[1月",
+          "description": "秋天的落叶，落叶和秋天的背景配套。可以装饰自己的背景。",
+          "sourceArchiveMember": "QQTang-Local/runtime/client-patched/object/commodityCFG.py",
+          "sourceSha256": "a52135fb928c4015f118cd2928e9843108b817e2063b62f244617fd00ac6774b",
+          "literalVersion": 848,
+          "resourceCategoryField0": "frame",
+          "resourceNumberField1": 3,
+          "mapping": "Explicit category+resource number tuple; not item-ID filename inference"
+        }
+      ],
+      "sourceObservationNote": null
+    }
+  ],
+  "motherFile": "assets/native-client-ui/frame-extra-v1/mother-frame-01-frame3-four-leaves-fix-01.png",
+  "sourceRecords": {
+    "file": "assets/native-client-ui/frame-extra-v1/source-records.json",
+    "sha256": "f70b01a12f0e2385c08f0bd493b081ce33279e27a183dd0697ae38b03a8b5275"
+  },
+  "sourceContract": {
+    "file": "assets/native-client-ui/frame-extra-v1/source-contract.json",
+    "sha256": "d2c61545bd625f0147d1ba18440ed970ef81cb6231acca5fe0278ce16792f74a"
+  },
+  "sourceProvenance": {
+    "file": "assets/native-client-ui/frame-extra-v1/frame3-three-leaves-complete-raw-cell.png.provenance.json",
+    "sha256": "5c9d25324b602a91e51d9ec24365195dcf829b4170d38730d0a8d27126b04ab2"
+  },
+  "overridesOnlySourceClasses": [
+    1
+  ],
+  "overridesOnlyResourceNumbers": [
+    3
+  ],
+  "preserveOtherOriginalClasses": 153,
+  "reason": "Actual original mother visually has three leaves; immutable request explicitly requires four. Technical ownership gate passed; this is a semantic cardinality correction only.",
+  "references": [
+    {
+      "file": "assets/native-client-ui/frame-extra-v1/frame3-three-leaves-complete-raw-cell.png",
+      "sha256": "95e233aa33391ced7a6b37285d7c4fde54a8e3e3951a7e0ab9e48cac96cacd88",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\frame-extra-v1\\frame3-three-leaves-complete-raw-cell.png",
+      "purpose": "已有原创frame3完整原RGBA格，修稿基底；保留现有三叶与细节"
+    },
+    {
+      "file": "references/image/current-20261127/01-mail-event.png",
+      "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\references\\image\\current-20261127\\01-mail-event.png",
+      "purpose": "用户当前邮件图的颜色与暖金手绘材质",
+      "snapshotSourceRecord": {
+        "file": "references/image/current-20261127/01-mail-event.png.source.json",
+        "sha256": "ab32f65b474bb948310acfec9ac607143b94af1cb4fa04b4519e6633613b7ea9"
+      },
+      "sourceAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png"
+    },
+    {
+      "file": "references/image/current-20261127/team-ui-v2.png",
+      "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\references\\image\\current-20261127\\team-ui-v2.png",
+      "purpose": "用户当前组队图的玉绿暖金象牙白与控件质感",
+      "snapshotSourceRecord": {
+        "file": "references/image/current-20261127/team-ui-v2.png.source.json",
+        "sha256": "a0e9e0679f6a1e6c92e2312f77e617fb7af5c682c9ded60d7aa72fb480e27654"
+      },
+      "sourceAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png"
+    },
+    {
+      "file": "assets/native-client-ui/frame-extra-v1/source-decoded/class-001.png",
+      "sha256": "b460cc02a77901d13fcacac22a6d252c3a365f6ee5b3d49a311cf1f8cd2f7038",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\frame-extra-v1\\source-decoded\\class-001.png",
+      "purpose": "原物四叶数量及形态语义，不复制原像素/Alpha/蓝色框"
+    }
+  ],
+  "input": {
+    "prompt": "精确编辑第一张参考的单件原创道家Q秋叶装饰，输出1格仅这一件完整组合。已有画面只有三片枫叶，请保留现有三片的造型、颜色、位置关系与玉绿叶柄，在左上空白新增第四片小暖金枫叶，四片叶各自清楚完整，不用金色卷风线冒充叶子，不加第五片。保留原温暖象牙白、朱红、暖金细线和玉绿叶柄的圆润手绘风格；第二三张仅取当前项目邮件与组队的配色材质，第四张仅取原四叶装饰的数量和物件语义。只画四叶与原少量金点和细卷风，不画人物、牌框或其他23件。物件组整体宽高各占画布约55%，四周至少48像素真正Alpha0透明留白；背景雾、棕色底、泛光、棋盘、文字、数字、边框全部不要，所有叶片叶柄与金线完整不剪断。",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\frame-extra-v1\\frame3-three-leaves-complete-raw-cell.png",
+      "E:\\work\\qqtang-daoist-remake\\references\\image\\current-20261127\\01-mail-event.png",
+      "E:\\work\\qqtang-daoist-remake\\references\\image\\current-20261127\\team-ui-v2.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\frame-extra-v1\\source-decoded\\class-001.png"
+    ],
+    "transparent_background": true
+  },
+  "generationPerformed": false,
+  "visualAccepted": false,
+  "nativeRuntimeVerified": false,
+  "worldArtOrAttachmentCompleted": false
+}

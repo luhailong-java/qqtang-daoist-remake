@@ -1,0 +1,985 @@
+{
+  "schemaVersion": 1,
+  "jobId": "cladorn-04",
+  "category": "cladorn",
+  "grid": {
+    "columns": 6,
+    "rows": 4,
+    "cellCount": 24,
+    "order": "row-major"
+  },
+  "motherOutput": "assets/native-client-ui/cladorn-extra-v1/mother-cladorn-04-v1.png",
+  "generationRecordOutput": "assets/native-client-ui/cladorn-extra-v1/mother-cladorn-04-v1.png.generation.json",
+  "prompt": {
+    "file": "assets/native-client-ui/cladorn-extra-v1/prompts/cladorn-04.txt",
+    "sha256": "e49ee9d2e2974fbf055bf47cb778dfbd25789a41b7181d09d9dff469f9a67c3b"
+  },
+  "referencesInActualAttachmentOrder": [
+    {
+      "file": "references/image/current-20261127/01-mail-event.png",
+      "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413"
+    },
+    {
+      "file": "references/image/current-20261127/team-ui-v2.png",
+      "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94"
+    },
+    {
+      "file": "assets/native-client-ui/cladorn-extra-v1/references/character-calligrapher-style.png",
+      "sha256": "34d13fe2558dee7ab8403180a7cd4c26e95b0b9795181053057b5759c69a5614"
+    },
+    {
+      "file": "assets/native-client-ui/cladorn-extra-v1/job-source-contacts/cladorn-04.png",
+      "sha256": "64a67bdc78bb3a1a64b5a5abbee05b32a3b9291274aac532816c00d8ab807c7f"
+    }
+  ],
+  "styleSnapshotSources": [
+    {
+      "snapshot": {
+        "file": "references/image/current-20261127/01-mail-event.png",
+        "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413"
+      },
+      "sourceRecord": {
+        "file": "references/image/current-20261127/01-mail-event.png.source.json",
+        "sha256": "ab32f65b474bb948310acfec9ac607143b94af1cb4fa04b4519e6633613b7ea9"
+      },
+      "sourceAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+      "purpose": "界面颜色和金玉手绘材质"
+    },
+    {
+      "snapshot": {
+        "file": "references/image/current-20261127/team-ui-v2.png",
+        "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94"
+      },
+      "sourceRecord": {
+        "file": "references/image/current-20261127/team-ui-v2.png.source.json",
+        "sha256": "a0e9e0679f6a1e6c92e2312f77e617fb7af5c682c9ded60d7aa72fb480e27654"
+      },
+      "sourceAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+      "purpose": "界面面板控件及同套图标画法"
+    },
+    {
+      "snapshot": {
+        "file": "assets/native-client-ui/cladorn-extra-v1/references/character-calligrapher-style.png",
+        "sha256": "34d13fe2558dee7ab8403180a7cd4c26e95b0b9795181053057b5759c69a5614"
+      },
+      "sourceRecord": {
+        "file": "assets/native-client-ui/cladorn-extra-v1/references/character-calligrapher-style.png.source.json",
+        "sha256": "396b7de024d86b26000cb0b29563b61bc920cd6d7e531abeafb82979e2c01e03"
+      },
+      "sourceAbsolutePath": "E:\\work\\image\\Forge_道家卡牌美术_20261029_021828\\references\\art\\character-calligrapher-style.png",
+      "purpose": "用户指定Q版人物比例、短身体服装、宽袖与绢料/玉金材质的实际图像输入；不复制参考人物身份或法器"
+    }
+  ],
+  "sourceSemanticPage": {
+    "file": "assets/native-client-ui/cladorn-extra-v1/semantic-parts/cladorn-04.json",
+    "sha256": "899eb2953123dc169ffe805acb956deaebfff04d3d6c163492aa4624a66a437e"
+  },
+  "cells": [
+    {
+      "slot": 0,
+      "classIndex": 72,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn131.img",
+      "itemId": 1760,
+      "category": "cladorn",
+      "resourceNumber": 131,
+      "sourceName": "正义蜘蛛侠衣服",
+      "sourceSize": [
+        50,
+        38
+      ],
+      "sourceDecodedRgbaSha256": "e2883ea525a50f4a57faf35230d45cd46c1d54d2c6c78be49c679d883b3fe55a",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn131.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            3,
+            10
+          ],
+          "classIndex": 72
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn131.img",
+          "itemId": 1760,
+          "category": "cladorn",
+          "resourceNumber": 131,
+          "sourceName": "正义蜘蛛侠衣服"
+        }
+      ],
+      "sourceVisualObservation": "红色长袖紧身上装配蓝裤、红靴，胸有黑网/蛛形旧纹；双臂垂长。",
+      "ownArtworkRequest": "原创赤云巡灯紧身衣装，朱砂长袖与双手套、青蓝双裤腿及红短靴，胸前不对称米金云襟和玉叶小扣；彻底去蛛网、蛛形胸标及旧英雄肌肉分块。保留完整无头身体、双长臂双腿，不加面罩。"
+    },
+    {
+      "slot": 1,
+      "classIndex": 73,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn132.img",
+      "itemId": 1761,
+      "category": "cladorn",
+      "resourceNumber": 132,
+      "sourceName": "黑暗蜘蛛侠衣服",
+      "sourceSize": [
+        50,
+        38
+      ],
+      "sourceDecodedRgbaSha256": "0502fb5277a5098b7e730ac1a8eb7e9044d7fbcf66a97ebcd77fc983940f354c",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn132.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            3,
+            10
+          ],
+          "classIndex": 73
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn132.img",
+          "itemId": 1761,
+          "category": "cladorn",
+          "resourceNumber": 132,
+          "sourceName": "黑暗蜘蛛侠衣服"
+        }
+      ],
+      "sourceVisualObservation": "黑灰长袖紧身身体，胸腹有灰白网/蛛形纹，完整双长臂双腿。",
+      "ownArtworkRequest": "原创玄月轻甲衣身，炭黑双长袖与完整双裤腿、灰银袖缘和布靴，胸腹改月叶交叠护片配细玉绿绳；不用蛛网、白蜘蛛或旧超级英雄轮廓刻线，无头无面具。"
+    },
+    {
+      "slot": 2,
+      "classIndex": 74,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn135.img",
+      "itemId": 1826,
+      "category": "cladorn",
+      "resourceNumber": 135,
+      "sourceName": "羽林禁卫衣",
+      "sourceSize": [
+        28,
+        16
+      ],
+      "sourceDecodedRgbaSha256": "379e33b5154af1bd7f6686a848e63d7631cb2c0412261e24733dd11d29f889d4",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn135.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            15,
+            19
+          ],
+          "classIndex": 74
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn135.img",
+          "itemId": 1826,
+          "category": "cladorn",
+          "resourceNumber": 135,
+          "sourceName": "羽林禁卫衣"
+        }
+      ],
+      "sourceVisualObservation": "蓝色短身交叉衣，左右上挑宽袖片，中央收腰、下方深色结。",
+      "ownArtworkRequest": "原创青羽交襟短卫衣，水蓝双折袖向左右斜展，米白小内领、墨蓝束腰结和暖金叶扣；保持短衣与对称折袖片，无头、不改成帽或翅形冠。"
+    },
+    {
+      "slot": 3,
+      "classIndex": 75,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn136.img",
+      "itemId": 1827,
+      "category": "cladorn",
+      "resourceNumber": 136,
+      "sourceName": "骁骑督卫服",
+      "sourceSize": [
+        32,
+        16
+      ],
+      "sourceDecodedRgbaSha256": "1db3d8470e31e8c3b464447f6a1fdab5762de970ed104b4e7eede435c736a2c8",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn136.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            13,
+            19
+          ],
+          "classIndex": 75
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn136.img",
+          "itemId": 1827,
+          "category": "cladorn",
+          "resourceNumber": 136,
+          "sourceName": "骁骑督卫服"
+        }
+      ],
+      "sourceVisualObservation": "橙金短甲身，左右圆肩甲，胸腹菱形层片，短底边。",
+      "ownArtworkRequest": "原创暖金骁卫胴甲，橘金双圆肩与叠叶胸腹片，深赭束腰和小青玉云扣；整副短身体铠甲无头无盔，肩甲两侧完整。"
+    },
+    {
+      "slot": 4,
+      "classIndex": 76,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn137.img",
+      "itemId": 1828,
+      "category": "cladorn",
+      "resourceNumber": 137,
+      "sourceName": "冥袭浸血铠",
+      "sourceSize": [
+        42,
+        21
+      ],
+      "sourceDecodedRgbaSha256": "66d948862f02543c9a9aa55c559a7f774b2db238ae31af86ce6fb830ea97c15c",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn137.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            8,
+            17
+          ],
+          "classIndex": 76
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn137.img",
+          "itemId": 1828,
+          "category": "cladorn",
+          "resourceNumber": 137,
+          "sourceName": "冥袭浸血铠"
+        }
+      ],
+      "sourceVisualObservation": "紫红重甲身体，左右高尖肩片上扬，中央深紫V形胸腹和粉色宝石。",
+      "ownArtworkRequest": "原创紫晶归岚胸铠，紫红短胴甲、深紫叠瓣护腹和粉玉叶形腰芯，两侧完整上挑月叶肩甲；不加面孔或冠，重设旧尖角纹为圆润金线叶脉。"
+    },
+    {
+      "slot": 5,
+      "classIndex": 77,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn138.img",
+      "itemId": 1829,
+      "category": "cladorn",
+      "resourceNumber": 138,
+      "sourceName": "影羽虎贲甲",
+      "sourceSize": [
+        38,
+        18
+      ],
+      "sourceDecodedRgbaSha256": "6eb87162be627100f79827ceacd53767a5c9f7ceab16bcc6ea030527f208c798",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn138.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            10,
+            18
+          ],
+          "classIndex": 77
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn138.img",
+          "itemId": 1829,
+          "category": "cladorn",
+          "resourceNumber": 138,
+          "sourceName": "影羽虎贲甲"
+        }
+      ],
+      "sourceVisualObservation": "绿色宽肩短甲，左右外伸肩片及浅金边，中央圆腹护片。",
+      "ownArtworkRequest": "原创苍玉虎卫身甲，青绿双叠叶肩甲与墨绿圆短胸身，暖金卷边、米白护腹和玉云圆扣；保宽肩身体件，无头无虎脸，不把胸甲画成帽。"
+    },
+    {
+      "slot": 6,
+      "classIndex": 78,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn139.img",
+      "itemId": 1830,
+      "category": "cladorn",
+      "resourceNumber": 139,
+      "sourceName": "太御龙鳞袍",
+      "sourceSize": [
+        42,
+        23
+      ],
+      "sourceDecodedRgbaSha256": "4249eda182f5f14dcd240302edb7892997eb4ab5401ffaa446ba4dd6cf52b6a7",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn139.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            8,
+            16
+          ],
+          "classIndex": 78
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn139.img",
+          "itemId": 1830,
+          "category": "cladorn",
+          "resourceNumber": 139,
+          "sourceName": "太御龙鳞袍"
+        }
+      ],
+      "sourceVisualObservation": "金橙衣身，左右极宽长袖向下垂，蓝色肩襻，中间红金束带。",
+      "ownArtworkRequest": "原创赤金御云大袖袍身，橙金短胸襟接完整双宽垂袖，肩侧青蓝绢襻、朱砂细腰带和玉叶扣；袖口暖金如意卷边，不加头或帝王脸，保开阔双袖及短下摆。"
+    },
+    {
+      "slot": 7,
+      "classIndex": 79,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn140.img",
+      "itemId": 1847,
+      "category": "cladorn",
+      "resourceNumber": 140,
+      "sourceName": "结婚专用男礼服",
+      "sourceSize": [
+        26,
+        17
+      ],
+      "sourceDecodedRgbaSha256": "f9cdcfc90e5ebac973063fd936adab6e1403d7e79f829d51cb74df416414fd98",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn140.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            20,
+            30
+          ],
+          "classIndex": 79
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn140.img",
+          "itemId": 1847,
+          "category": "cladorn",
+          "resourceNumber": 140,
+          "sourceName": "结婚专用男礼服"
+        }
+      ],
+      "sourceVisualObservation": "黑色短袖配红色中身，前胸红色花/喜纹，短下摆。",
+      "ownArtworkRequest": "原创朱墨喜宴男礼衣，黑短外袖与朱红前襟，胸前金绣双叶花结替代旧喜字，米白小领、玉扣腰带和完整短衣下摆；无人物头。"
+    },
+    {
+      "slot": 8,
+      "classIndex": 80,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn141.img",
+      "itemId": 1848,
+      "category": "cladorn",
+      "resourceNumber": 141,
+      "sourceName": "结婚专用女礼服",
+      "sourceSize": [
+        24,
+        18
+      ],
+      "sourceDecodedRgbaSha256": "f0afe8ed61fd6db3187877615a79db54adb919d2ce13356733f337fcda35be21",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn141.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            20,
+            26
+          ],
+          "classIndex": 80
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn141.img",
+          "itemId": 1848,
+          "category": "cladorn",
+          "resourceNumber": 141,
+          "sourceName": "结婚专用女礼服"
+        }
+      ],
+      "sourceVisualObservation": "红色方短女礼服，肩袖外展，金黄滚边，中央旧金字纹。",
+      "ownArtworkRequest": "原创绯霞小嫁衣，朱红短裙衣、完整双宽袖、暖金花瓣襟边与小玉珠流苏，中央金叶花绣不用文字；不加新娘头或盖头。"
+    },
+    {
+      "slot": 9,
+      "classIndex": 81,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn143.img",
+      "itemId": 1891,
+      "category": "cladorn",
+      "resourceNumber": 143,
+      "sourceName": "HIPHOP时尚装",
+      "sourceSize": [
+        23,
+        43
+      ],
+      "sourceDecodedRgbaSha256": "bba6c3cc9b3823acf01f0e9fc629b516a505023b55a3ed45cf0bd68512a60287",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn143.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            17,
+            10
+          ],
+          "classIndex": 81
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn143.img",
+          "itemId": 1891,
+          "category": "cladorn",
+          "resourceNumber": 143,
+          "sourceName": "HIPHOP时尚装"
+        }
+      ],
+      "sourceVisualObservation": "蓝色高瘦衣裤形装扮，顶端V折层片，下端棕色双大鞋。",
+      "ownArtworkRequest": "原创湖蓝街舞衣裤身，上部保宽V折层与松绫褶片、下接宽短裤和完整双棕布靴，腰口一圈米金绳结和玉叶牌；无头无帽，维持高瘦身体件而非头饰。"
+    },
+    {
+      "slot": 10,
+      "classIndex": 82,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn144.img",
+      "itemId": 13013,
+      "category": "cladorn",
+      "resourceNumber": 144,
+      "sourceName": "HIPHOP变幻装",
+      "sourceSize": [
+        49,
+        49
+      ],
+      "sourceDecodedRgbaSha256": "36f2e9eae0d9b6b1fb7a7271d5e29ec855ce712c08819a3752d98376a04859a7",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn144.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            4,
+            4
+          ],
+          "classIndex": 82
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn144.img",
+          "itemId": 13013,
+          "category": "cladorn",
+          "resourceNumber": 144,
+          "sourceName": "HIPHOP变幻装"
+        }
+      ],
+      "sourceVisualObservation": "左右两片金顶红内长襟如翼，中央大开口，尖长下端，整体高宽。",
+      "ownArtworkRequest": "原创丹金双襟披衣，左右两片完整金叶肩披向外上挑、朱红内襟斜垂到尖尾，中央开胸留空；用绢褶和细玉绿绳连接，保双片结构，不画鸟头、飞鸟身体或头冠。"
+    },
+    {
+      "slot": 11,
+      "classIndex": 83,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn145.img",
+      "itemId": 1892,
+      "category": "cladorn",
+      "resourceNumber": 145,
+      "sourceName": "条文吊带裙",
+      "sourceSize": [
+        27,
+        15
+      ],
+      "sourceDecodedRgbaSha256": "18dd1a08229b1027e3790ad274d0649282fe5c3824fe568bf11e0183ab93a302",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn145.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            15,
+            20
+          ],
+          "classIndex": 83
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn145.img",
+          "itemId": 1892,
+          "category": "cladorn",
+          "resourceNumber": 145,
+          "sourceName": "条文吊带裙"
+        }
+      ],
+      "sourceVisualObservation": "黑白横条吊带短裙，小双肩带，下摆向两侧扩。",
+      "ownArtworkRequest": "原创墨白竹节吊带短裙，完整双细肩带、米白与墨灰细横织带和微展开裙摆，侧腰小玉叶扣；保短裙无头无人体，不加字母。"
+    },
+    {
+      "slot": 12,
+      "classIndex": 84,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn146.img",
+      "itemId": 1893,
+      "category": "cladorn",
+      "resourceNumber": 146,
+      "sourceName": "朋克女装",
+      "sourceSize": [
+        26,
+        16
+      ],
+      "sourceDecodedRgbaSha256": "2584bc05377cbfece5f434ffd8bc6246125c38bc5d8bfdc6fc94c4d5e7e21200",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn146.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            16,
+            20
+          ],
+          "classIndex": 84
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn146.img",
+          "itemId": 1893,
+          "category": "cladorn",
+          "resourceNumber": 146,
+          "sourceName": "朋克女装"
+        }
+      ],
+      "sourceVisualObservation": "银灰白紧身背心上衣，双细肩带，黑紫短裙边，胸有铆钉点。",
+      "ownArtworkRequest": "原创月银朋克短装，米银束身背心、完整双肩带及墨紫褶短裙，胸前暖金小铆钉与青玉叶链；保持衣裙本体，不画头或通用道袍。"
+    },
+    {
+      "slot": 13,
+      "classIndex": 85,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn147.img",
+      "itemId": 1894,
+      "category": "cladorn",
+      "resourceNumber": 147,
+      "sourceName": "带领带的毛衣",
+      "sourceSize": [
+        28,
+        15
+      ],
+      "sourceDecodedRgbaSha256": "7da563d5babea4812b725c69569da54d7ca21c998951af2fc5253216131ee108",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn147.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            15,
+            20
+          ],
+          "classIndex": 85
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn147.img",
+          "itemId": 1894,
+          "category": "cladorn",
+          "resourceNumber": 147,
+          "sourceName": "带领带的毛衣"
+        }
+      ],
+      "sourceVisualObservation": "黑色宽袖毛衣，V形白领与中央斜领带细条，底边短。",
+      "ownArtworkRequest": "原创墨绒领带毛衣身，完整黑软袖与短身，象牙V领叠赭金细领带、小玉叶领夹，米白细针脚；保衣装无头、不增加帽或人物。"
+    },
+    {
+      "slot": 14,
+      "classIndex": 86,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn148.img",
+      "itemId": 1895,
+      "category": "cladorn",
+      "resourceNumber": 148,
+      "sourceName": "嘻哈街舞装",
+      "sourceSize": [
+        28,
+        17
+      ],
+      "sourceDecodedRgbaSha256": "3d3d00f0e9f992b705d4fb7bcc84c26e0b1821025f60b26769aca26ae84ab3fe",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn148.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            15,
+            19
+          ],
+          "classIndex": 86
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn148.img",
+          "itemId": 1895,
+          "category": "cladorn",
+          "resourceNumber": 148,
+          "sourceName": "嘻哈街舞装"
+        }
+      ],
+      "sourceVisualObservation": "黄色开襟短外套，灰内衫，蓝裤，肩袖两侧外展。",
+      "ownArtworkRequest": "原创杏黄街旅夹克身，黄棉开襟双袖、石灰内衫、青蓝双裤腿，玉绿束腰绳与金叶衣扣；完整衣裤不加头，去旧街舞标识。"
+    },
+    {
+      "slot": 15,
+      "classIndex": 87,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn149.img",
+      "itemId": 1938,
+      "category": "cladorn",
+      "resourceNumber": 149,
+      "sourceName": "牧师服",
+      "sourceSize": [
+        44,
+        31
+      ],
+      "sourceDecodedRgbaSha256": "81be2a650be5f84b0c45ec5ed242e37c9c67cdc68de2fe27d51e756234f5edd1",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn149.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            7,
+            12
+          ],
+          "classIndex": 87
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn149.img",
+          "itemId": 1938,
+          "category": "cladorn",
+          "resourceNumber": 149,
+          "sourceName": "牧师服"
+        }
+      ],
+      "sourceVisualObservation": "黑色宽肩牧师袍，胸前大白V领，银链和红色垂坠，中下宽摆。",
+      "ownArtworkRequest": "原创墨绢祈愿礼袍身，黑色宽肩短袍与象牙叠领，银绳挂原创玉叶圆坠和朱砂结，宽短下摆完整；不画人头、不用旧角色项链标识。"
+    },
+    {
+      "slot": 16,
+      "classIndex": 88,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn150.img",
+      "itemId": 1939,
+      "category": "cladorn",
+      "resourceNumber": 150,
+      "sourceName": "爱心天使装",
+      "sourceSize": [
+        56,
+        37
+      ],
+      "sourceDecodedRgbaSha256": "4d3640aa113383f88986435a27c1491260a0ec6b3cb450df99c476a749de2881",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn150.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            12
+          ],
+          "classIndex": 88
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn150.img",
+          "itemId": 1939,
+          "category": "cladorn",
+          "resourceNumber": 150,
+          "sourceName": "爱心天使装"
+        }
+      ],
+      "sourceVisualObservation": "大红心形衣体，左右上端各一片白蓝小翼，主体圆尖下收。",
+      "ownArtworkRequest": "原创绯心护愿趣装，红绢饱满心形身体外壳，双侧完整米白云叶小翼、细金缝边和小青玉结；保单独心形身体装扮，不画人脸、头、天使全身或地面影。"
+    },
+    {
+      "slot": 17,
+      "classIndex": 89,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn152.img",
+      "itemId": 1941,
+      "category": "cladorn",
+      "resourceNumber": 152,
+      "sourceName": "青春女生时装",
+      "sourceSize": [
+        30,
+        33
+      ],
+      "sourceDecodedRgbaSha256": "dea3be9539c5ef1eb439c23485e6b47ba24d1b3d303de6f8b5554157d492a8fd",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn152.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            13,
+            20
+          ],
+          "classIndex": 89
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn152.img",
+          "itemId": 1941,
+          "category": "cladorn",
+          "resourceNumber": 152,
+          "sourceName": "青春女生时装"
+        }
+      ],
+      "sourceVisualObservation": "桃粉女时装，长衣身与短裙摆，白蓝中心襟，双肩粉色外翘。",
+      "ownArtworkRequest": "原创桃绫青春短裙衣，桃粉短袖和完整两侧翘肩襟，象牙内衫嵌水蓝玉叶饰，花瓣褶裙下摆；无头无角色，保粉白蓝衣装分层。"
+    },
+    {
+      "slot": 18,
+      "classIndex": 90,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn156.img",
+      "itemId": 1945,
+      "category": "cladorn",
+      "resourceNumber": 156,
+      "sourceName": "西式结婚礼服-女",
+      "sourceSize": [
+        38,
+        37
+      ],
+      "sourceDecodedRgbaSha256": "a3b2b1eb468a6b4458412ad1b45644c7601fff8df908a4276b618bf07c24205a",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn156.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            10,
+            16
+          ],
+          "classIndex": 90
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn156.img",
+          "itemId": 1945,
+          "category": "cladorn",
+          "resourceNumber": 156,
+          "sourceName": "西式结婚礼服-女"
+        }
+      ],
+      "sourceVisualObservation": "浅蓝白婚纱，短泡袖、细腰、向下宽展多层褶裙，整体大裙形。",
+      "ownArtworkRequest": "原创象牙月纱礼裙，完整双泡袖与细束腰、多层柔圆花瓣纱裙，浅冰蓝绢边和少量玉绿小珠；纯礼服无新娘头或面纱头饰，宽裙摆完整。"
+    },
+    {
+      "slot": 19,
+      "classIndex": 91,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn157.img",
+      "itemId": 1946,
+      "category": "cladorn",
+      "resourceNumber": 157,
+      "sourceName": "西式结婚礼服-男",
+      "sourceSize": [
+        28,
+        37
+      ],
+      "sourceDecodedRgbaSha256": "9ce5219dcf728d2ca82e1b1e58861996d3c3bc68ecb1356011bdea5a71a24311",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn157.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            14,
+            16
+          ],
+          "classIndex": 91
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn157.img",
+          "itemId": 1946,
+          "category": "cladorn",
+          "resourceNumber": 157,
+          "sourceName": "西式结婚礼服-男"
+        }
+      ],
+      "sourceVisualObservation": "灰蓝西式男礼服衣裤，白衬领，胸前双扣，双袖和双裤腿。",
+      "ownArtworkRequest": "原创霜蓝绅士礼服身，灰蓝双襟短外套、象牙衬衣及细墨领结，完整双长袖、双裤腿和布鞋，小玉叶领夹；不加人物头、旧品牌或字母。"
+    },
+    {
+      "slot": 20,
+      "classIndex": 92,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn158.img",
+      "itemId": 1947,
+      "category": "cladorn",
+      "resourceNumber": 158,
+      "sourceName": "玉女服",
+      "sourceSize": [
+        30,
+        31
+      ],
+      "sourceDecodedRgbaSha256": "c5032a64f0f7ad5270f3f814674b0a30e64faffb8a804e007977866d15c2c6cd",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn158.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            13,
+            22
+          ],
+          "classIndex": 92
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn158.img",
+          "itemId": 1947,
+          "category": "cladorn",
+          "resourceNumber": 158,
+          "sourceName": "玉女服"
+        }
+      ],
+      "sourceVisualObservation": "红色中长女衣配粉色双袖，金色肩扣/领边，短粉裙口。",
+      "ownArtworkRequest": "原创朱桃宫灯裙衣，朱红窄前襟和桃粉完整宽袖、双层花瓣裙口，暖金叶肩扣与青玉腰环；保长短层次，无头无冠，不用旧专属花纹。"
+    },
+    {
+      "slot": 21,
+      "classIndex": 93,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn159.img",
+      "itemId": 1948,
+      "category": "cladorn",
+      "resourceNumber": 159,
+      "sourceName": "金童服",
+      "sourceSize": [
+        30,
+        33
+      ],
+      "sourceDecodedRgbaSha256": "c906b957db77a1223e6e61af406a521831dc2d2ddfb145c0d4625385f6ec85e4",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn159.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            13,
+            20
+          ],
+          "classIndex": 93
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn159.img",
+          "itemId": 1948,
+          "category": "cladorn",
+          "resourceNumber": 159,
+          "sourceName": "金童服"
+        }
+      ],
+      "sourceVisualObservation": "金黄前襟与蓝色双袖上身，下半橙红裤裙，金边腰带。",
+      "ownArtworkRequest": "原创彩锦礼童袍身，天蓝完整双袖配暖金交襟短衣、橙红下摆双裤口，玉叶腰扣和细朱砂穗；保蓝金红配色身体件，不画金童人头。"
+    },
+    {
+      "slot": 22,
+      "classIndex": 94,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn160.img",
+      "itemId": 1949,
+      "category": "cladorn",
+      "resourceNumber": 160,
+      "sourceName": "日式情侣装-男",
+      "sourceSize": [
+        30,
+        18
+      ],
+      "sourceDecodedRgbaSha256": "0f2bc09b7e982c326b2d2377c9732bdfc9c95ea70153d289fb835e24ef714769",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn160.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            14,
+            18
+          ],
+          "classIndex": 94
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn160.img",
+          "itemId": 1949,
+          "category": "cladorn",
+          "resourceNumber": 160,
+          "sourceName": "日式情侣装-男"
+        }
+      ],
+      "sourceVisualObservation": "湖蓝开襟外衫，黑边与红内襟，中央黄褐裤身，双袖外垂。",
+      "ownArtworkRequest": "原创湖蓝水行羽织衣身，完整浅蓝宽袖与墨边开襟、朱砂小里襟、米金双裤腿，青玉细腰结；保原短身衣裤结构，不加头或旧人物。"
+    },
+    {
+      "slot": 23,
+      "classIndex": 95,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn161.img",
+      "itemId": 1950,
+      "category": "cladorn",
+      "resourceNumber": 161,
+      "sourceName": "日式情侣装-女",
+      "sourceSize": [
+        32,
+        22
+      ],
+      "sourceDecodedRgbaSha256": "6c17d9b57c36af1c092df63387f88a15e59b66d2f40bcdf5600d6e2bbe60e4e1",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn161.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            12,
+            17
+          ],
+          "classIndex": 95
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn161.img",
+          "itemId": 1950,
+          "category": "cladorn",
+          "resourceNumber": 161,
+          "sourceName": "日式情侣装-女"
+        }
+      ],
+      "sourceVisualObservation": "桃粉宽袖和风女衣，红色短裙身，中央金绿腰结。",
+      "ownArtworkRequest": "原创樱绫交襟短裙衣，桃粉完整双宽袖、象牙小内领、朱红褶裙，暖金束带嵌青玉花扣；衣装独立无头，不改成发饰或面具。"
+    }
+  ],
+  "input": {
+    "prompt": "为原创游戏《灵葫大作战》画道家Q版高清手绘身体装扮库存母图，精确6列×4行，恰好24件完整独立服饰，横向逐行顺序，无空位或占位图。这是身体衣装/盔甲/袍裙/玩偶服/围巾等库存，不是帽子或头饰；不能把衣服画成道冠或面具。每格只画所指定的衣装本体与完整袖、领、下摆、鞋脚、尾、披风及配套组件；只有条目明确指定才用全新Q版无身份示范小身体，不复制原角色脸或原IP，不自行增加人头、头饰、场景或武器。附件1邮件与附件2组队图参考玉绿象牙白暖金、朱砂桃粉点缀的精细圆润道家Q手绘，绢、棉绒、皮革、玉、金属按物件分别表现，不把不同服饰统一成同款白绿袍。附件3只参考原创Q人物大头短身比例、宽松衣料和细腻手绘完成度，不复制参考人物身份或整张图。附件4是本页实际原件类型/方向/组合参照，旧蓝框、影子、商标、旧IP及像素线条不照搬，不复制源RGB/Alpha。全部重新原创设计，每个编号保持自己的服装种类、主色关系和功能，不用一件通用道袍填满不同格。真正RGBA透明PNG，主体外Alpha0；不画纸底、白底、灰底、彩雾、棋盘、光晕、格线、标签、数字、字母、水印。每件完整居中缩入本格，四边尽量至少24px真透明，相邻件尽量48px真透明走廊；长袖、裙摆、肩甲、裙边、手足、垂带、尾巴、翅与分离小件不能跨格或截断。不画世界动作连续帧。\n\n第1格（行1列1，cladorn资源131）：原创赤云巡灯紧身衣装，朱砂长袖与双手套、青蓝双裤腿及红短靴，胸前不对称米金云襟和玉叶小扣；彻底去蛛网、蛛形胸标及旧英雄肌肉分块。保留完整无头身体、双长臂双腿，不加面罩。\n第2格（行1列2，cladorn资源132）：原创玄月轻甲衣身，炭黑双长袖与完整双裤腿、灰银袖缘和布靴，胸腹改月叶交叠护片配细玉绿绳；不用蛛网、白蜘蛛或旧超级英雄轮廓刻线，无头无面具。\n第3格（行1列3，cladorn资源135）：原创青羽交襟短卫衣，水蓝双折袖向左右斜展，米白小内领、墨蓝束腰结和暖金叶扣；保持短衣与对称折袖片，无头、不改成帽或翅形冠。\n第4格（行1列4，cladorn资源136）：原创暖金骁卫胴甲，橘金双圆肩与叠叶胸腹片，深赭束腰和小青玉云扣；整副短身体铠甲无头无盔，肩甲两侧完整。\n第5格（行1列5，cladorn资源137）：原创紫晶归岚胸铠，紫红短胴甲、深紫叠瓣护腹和粉玉叶形腰芯，两侧完整上挑月叶肩甲；不加面孔或冠，重设旧尖角纹为圆润金线叶脉。\n第6格（行1列6，cladorn资源138）：原创苍玉虎卫身甲，青绿双叠叶肩甲与墨绿圆短胸身，暖金卷边、米白护腹和玉云圆扣；保宽肩身体件，无头无虎脸，不把胸甲画成帽。\n第7格（行2列1，cladorn资源139）：原创赤金御云大袖袍身，橙金短胸襟接完整双宽垂袖，肩侧青蓝绢襻、朱砂细腰带和玉叶扣；袖口暖金如意卷边，不加头或帝王脸，保开阔双袖及短下摆。\n第8格（行2列2，cladorn资源140）：原创朱墨喜宴男礼衣，黑短外袖与朱红前襟，胸前金绣双叶花结替代旧喜字，米白小领、玉扣腰带和完整短衣下摆；无人物头。\n第9格（行2列3，cladorn资源141）：原创绯霞小嫁衣，朱红短裙衣、完整双宽袖、暖金花瓣襟边与小玉珠流苏，中央金叶花绣不用文字；不加新娘头或盖头。\n第10格（行2列4，cladorn资源143）：原创湖蓝街舞衣裤身，上部保宽V折层与松绫褶片、下接宽短裤和完整双棕布靴，腰口一圈米金绳结和玉叶牌；无头无帽，维持高瘦身体件而非头饰。\n第11格（行2列5，cladorn资源144）：原创丹金双襟披衣，左右两片完整金叶肩披向外上挑、朱红内襟斜垂到尖尾，中央开胸留空；用绢褶和细玉绿绳连接，保双片结构，不画鸟头、飞鸟身体或头冠。\n第12格（行2列6，cladorn资源145）：原创墨白竹节吊带短裙，完整双细肩带、米白与墨灰细横织带和微展开裙摆，侧腰小玉叶扣；保短裙无头无人体，不加字母。\n第13格（行3列1，cladorn资源146）：原创月银朋克短装，米银束身背心、完整双肩带及墨紫褶短裙，胸前暖金小铆钉与青玉叶链；保持衣裙本体，不画头或通用道袍。\n第14格（行3列2，cladorn资源147）：原创墨绒领带毛衣身，完整黑软袖与短身，象牙V领叠赭金细领带、小玉叶领夹，米白细针脚；保衣装无头、不增加帽或人物。\n第15格（行3列3，cladorn资源148）：原创杏黄街旅夹克身，黄棉开襟双袖、石灰内衫、青蓝双裤腿，玉绿束腰绳与金叶衣扣；完整衣裤不加头，去旧街舞标识。\n第16格（行3列4，cladorn资源149）：原创墨绢祈愿礼袍身，黑色宽肩短袍与象牙叠领，银绳挂原创玉叶圆坠和朱砂结，宽短下摆完整；不画人头、不用旧角色项链标识。\n第17格（行3列5，cladorn资源150）：原创绯心护愿趣装，红绢饱满心形身体外壳，双侧完整米白云叶小翼、细金缝边和小青玉结；保单独心形身体装扮，不画人脸、头、天使全身或地面影。\n第18格（行3列6，cladorn资源152）：原创桃绫青春短裙衣，桃粉短袖和完整两侧翘肩襟，象牙内衫嵌水蓝玉叶饰，花瓣褶裙下摆；无头无角色，保粉白蓝衣装分层。\n第19格（行4列1，cladorn资源156）：原创象牙月纱礼裙，完整双泡袖与细束腰、多层柔圆花瓣纱裙，浅冰蓝绢边和少量玉绿小珠；纯礼服无新娘头或面纱头饰，宽裙摆完整。\n第20格（行4列2，cladorn资源157）：原创霜蓝绅士礼服身，灰蓝双襟短外套、象牙衬衣及细墨领结，完整双长袖、双裤腿和布鞋，小玉叶领夹；不加人物头、旧品牌或字母。\n第21格（行4列3，cladorn资源158）：原创朱桃宫灯裙衣，朱红窄前襟和桃粉完整宽袖、双层花瓣裙口，暖金叶肩扣与青玉腰环；保长短层次，无头无冠，不用旧专属花纹。\n第22格（行4列4，cladorn资源159）：原创彩锦礼童袍身，天蓝完整双袖配暖金交襟短衣、橙红下摆双裤口，玉叶腰扣和细朱砂穗；保蓝金红配色身体件，不画金童人头。\n第23格（行4列5，cladorn资源160）：原创湖蓝水行羽织衣身，完整浅蓝宽袖与墨边开襟、朱砂小里襟、米金双裤腿，青玉细腰结；保原短身衣裤结构，不加头或旧人物。\n第24格（行4列6，cladorn资源161）：原创樱绫交襟短裙衣，桃粉完整双宽袖、象牙小内领、朱红褶裙，暖金束带嵌青玉花扣；衣装独立无头，不改成发饰或面具。\n",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\references\\image\\current-20261127\\01-mail-event.png",
+      "E:\\work\\qqtang-daoist-remake\\references\\image\\current-20261127\\team-ui-v2.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cladorn-extra-v1\\references\\character-calligrapher-style.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cladorn-extra-v1\\job-source-contacts\\cladorn-04.png"
+    ],
+    "transparent_background": true
+  },
+  "transparentBackground": true,
+  "minimumTransparentMarginPx": 24,
+  "visibleAlphaGateThreshold": 8,
+  "worldAnimationIncluded": false,
+  "sourceOnly": true,
+  "modelInvokedByThisScript": false,
+  "crossCategoryCapArtworkReuseAllowed": false,
+  "outerCanvasExceptionsAllowed": false
+}

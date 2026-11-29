@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "space": "unresampled actual generated master cells; native39x39 test remains unpassed",
+  "master": {
+    "file": "assets/native-client-effects/flames-own-v1/mother-flames-own-b-repair-v2.png",
+    "sha256": "77298e15f9850596e8de9ad11f8f7b832c64f3ea4e5bbc6b86125e57a7af3748"
+  },
+  "generationRecord": {
+    "file": "assets/native-client-effects/flames-own-v1/mother-flames-own-b-repair-v2.png.generation.json",
+    "sha256": "2ee76fe9921c6802fb84ca3b334b7b8925b5731f9425d8cbcefffc2cb3f2c3b6"
+  },
+  "rawPhaseCellStructureAudit": {
+    "status": "failed",
+    "items": [
+      {
+        "phaseId": "F039",
+        "nativeSize": [
+          313,
+          314
+        ],
+        "visibleAlphaThreshold": 8,
+        "componentConnectivity": 4,
+        "componentCount": 371,
+        "expectedComponentCount": 400,
+        "largestComponentPixelCount": 55,
+        "distinctComponentCenterColumns": 70,
+        "distinctComponentCenterRows": 74,
+        "complete20x20CartesianPointGrid": false,
+        "alphaExtrema": [
+          0,
+          162
+        ],
+        "sumNativeAlpha": 713284,
+        "decodedRgbaSha256": "d370808ef39a64a6a680c72881523eb2a1c83697004a9e4ef0f4360557dec5ac"
+      },
+      {
+        "phaseId": "F040",
+        "nativeSize": [
+          314,
+          314
+        ],
+        "visibleAlphaThreshold": 8,
+        "componentConnectivity": 4,
+        "componentCount": 498,
+        "expectedComponentCount": 400,
+        "largestComponentPixelCount": 109,
+        "distinctComponentCenterColumns": 101,
+        "distinctComponentCenterRows": 93,
+        "complete20x20CartesianPointGrid": false,
+        "alphaExtrema": [
+          0,
+          191
+        ],
+        "sumNativeAlpha": 894755,
+        "decodedRgbaSha256": "69340268a3915580cf09208e80a4b3c5a64c76bfbf723517fc25ccb044fa0b5e"
+      }
+    ],
+    "brightToWeakSumAlphaRatio": 1.254416193269441,
+    "brightnessRatioProductionMinimum": 1.5,
+    "brightnessRatioCriterionOrigin": "Production semantic check for clearly weaker/brighter pulse; source exactAlpha48/128 is evidence, never an output mask.",
+    "brightPulseOrderPassed": false,
+    "allComponentsRetained": true,
+    "componentCleanupOrAlphaThresholdIncreasePerformed": false,
+    "visualAccepted": false
+  },
+  "visibleReview": "Both cells form connected mesh panels rather than400 separate little square points",
+  "nativeExported": false,
+  "visualAccepted": false
+}

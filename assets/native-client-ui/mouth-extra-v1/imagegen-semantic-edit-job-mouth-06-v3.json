@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "mouth-06-half-fix",
+  "originalJobId": "mouth-06",
+  "motherFile": "assets/native-client-ui/mouth-extra-v1/mother-mouth-06-v3.png",
+  "editSource": {
+    "file": "assets/native-client-ui/mouth-extra-v1/mother-mouth-06-v2.png",
+    "sha256": "68313f41309c5d3b61ccf2cab2ab7a597f519571f325c29eebd5788a9bcf587e"
+  },
+  "structuralReference": {
+    "file": "assets/native-client-ui/mouth-extra-v1/mother-mouth-06-v1.png",
+    "sha256": "b81dd342d057246bdd553b47aae4cfa019f586eeca89439940f912fab3a1d4f9"
+  },
+  "input": {
+    "prompt": "精确编辑第1张已有道家Q版库存图集，严格保持5列×4行、19个主体及末格空白透明。只改第1行第1格和第1行第2格，其他17件的造型、颜色、大小、位置和附件一律保持不变。第2张图仅作这两个半件的正确旧版结构参考，不是另一个要编辑的目标。当前第1张这两个位置误画成了各自一枚双翼完整红心，必须恢复为左右分开的半件：第1行第1格只画单独的左件——一条象牙粉螺云弯翼向画面左上伸展，右端仅有朱红心形的左半边，红心的直切边朝右，不能有第二条翼，不能形成完整心；第1行第2格只画单独的右件——一条象牙粉螺云弯翼向画面右上伸展，左端仅有朱红心形的右半边，红心的直切边朝左，不能有第二条翼，不能形成完整心。两件必须在相遇拼合后才成为一颗完整红心，不能把同一个完整徽章画两次。保留原有金玉细边和手绘质感，两件仍分别位于对应格正中心，保持现在的小尺寸，每格全部可见部件离四边至少40像素。背景真正Alpha=0透明，去掉背景雾和零散彩噪，不画黑色/棕色底、不画网格/文字/编号/框线。第4行第5格必须完全空白透明。",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\mouth-extra-v1\\mother-mouth-06-v2.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\mouth-extra-v1\\mother-mouth-06-v1.png"
+    ],
+    "transparent_background": true
+  },
+  "reason": "V2 semantic regression:211/212 became duplicate complete two-wing hearts; must remain distinct left/right half ornaments",
+  "onlySlotsToChange": [
+    0,
+    1
+  ],
+  "other17SubjectsMustRemain": true,
+  "generationPerformed": false
+}

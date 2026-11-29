@@ -1,0 +1,3488 @@
+{
+  "schemaVersion": 1,
+  "strategy": "Independent single-phase image edits, no atlas layout requested; same fixed40canvas/density and native crop after true image edit",
+  "pilotPhaseIds": [
+    "F001",
+    "F021",
+    "F029",
+    "F035"
+  ],
+  "pilotJobs": [
+    {
+      "jobId": "flames-single-f001-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F001"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F001",
+          "representativeNativePath": "object/flame/flame1_stand.img",
+          "representativeFrameIndex": 0,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame1_stand/000.png",
+            "sha256": "c88d945a0c43dce8d02bdf96eb4cbd6259d59eefe42d5d29e31a9bf331cc993a"
+          },
+          "width": 40,
+          "height": 40,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            0
+          ],
+          "sourceRgbaSha256": "bd8d8cfd04d56d613fb2bb5e89c61d2885ef0f9b457e5d8d7a1903bb37dda3ce",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame1_stand.img",
+              "frameIndex": 0,
+              "frameOffset": [
+                0,
+                0
+              ]
+            },
+            {
+              "nativePath": "object/flame/flame1_stand.img",
+              "frameIndex": 2,
+              "frameOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "中心方形爆发首相：充满同一40×40工作区的暖金云火，中央有较集中的旋卷，象牙亮纹穿插。不要画独立圆形徽章。",
+          "visibleRole": "root-burst",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F001.txt",
+        "sha256": "380a0e06cd194aabbc630123eedf703b8a8a2e83ea6dce3eef5f1d9826ad5c9b"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F001.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F001.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F001.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F001.png",
+          "sha256": "f2119e68ae1b4927a31a9d768c1dc0707e7077a317f0c757841c1d4ffdb2d9f7"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F001.png",
+          "sha256": "35632a6bdf9040e261fce4f47e963dbe2c3b91ed9778df4497ff8abda4dc019c"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F001.png",
+          "sha256": "a7fd387779c25c668cf46d57de4782abd48e858046b2bc0fb3e46d8813bd801a"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F001.png.provenance.json",
+        "sha256": "b47688dcc295b99f40db171a01565e68b024d477fa919b79379e05e1f6e5c780"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F001-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F001-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f021-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F021"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F021",
+          "representativeNativePath": "object/flame/flame5_stand.img",
+          "representativeFrameIndex": 0,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame5_stand/000.png",
+            "sha256": "27874cdfb9dd4f1dc54b93a7d2fedbdf2cc10cfddcb7387dd26faa2cae81f105"
+          },
+          "width": 40,
+          "height": 40,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            0
+          ],
+          "sourceRgbaSha256": "a4cef4a1c0849f41e91306ce72dba85b630e17d45e93384a2cdc867f5be3e052",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame5_stand.img",
+              "frameIndex": 0,
+              "frameOffset": [
+                0,
+                0
+              ]
+            },
+            {
+              "nativePath": "object/flame/flame5_stand.img",
+              "frameIndex": 2,
+              "frameOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "另一竖向束体首相：横排云火带的弯向与前一竖束相反；顶部／底部开放，同40×40工作区，独立重画。",
+          "visibleRole": "vertical-body-opposite-curl",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F021.txt",
+        "sha256": "06d78fe7c04630190a841347d7b60a2d6f9662c11ce9f969af0ac4875beac878"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F021.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F021.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F021.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F021.png",
+          "sha256": "277837c1843048b2dda3dd1fe37ffecb90f55da7079c56697cc11c83fc51da2c"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F021.png",
+          "sha256": "643262e030fd4d01b7416d283af701d934a3629ad93557a6407233716bbbc512"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F021.png",
+          "sha256": "a1cbe2d8d98d94c93bcb43e2923e35ffc502b558164800727e6e9afdc1637d58"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F021.png.provenance.json",
+        "sha256": "999fc9106f179a33e95bfddbc9f288fab0c71eb96c144e26a4f61b531d0217db"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F021-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F021-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f029-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F029"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F029",
+          "representativeNativePath": "object/flame/flame6_stand.img",
+          "representativeFrameIndex": 3,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame6_stand/003.png",
+            "sha256": "ef19957947e9af14ae527421265d3d3660f4d460142e1343da8ca12c8b407b1a"
+          },
+          "width": 31,
+          "height": 40,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            0
+          ],
+          "sourceRgbaSha256": "f9da01e8d5ea10c7370ea792c7abbb7ae6b516ec6d892ec34c63acb1e540f5ac",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            0,
+            31,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            31,
+            40
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame6_stand.img",
+              "frameIndex": 3,
+              "frameOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "右端较后相：连续端帽大部退去，较瘦金火脊与若干断弧留下，靠左的束纹仍见；原31×40窗口[0,0,31,40]，右侧9/40空透。",
+          "visibleRole": "right-closed-endpoint",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F029.txt",
+        "sha256": "03b97c3882725b903abb91ddd27aa29ce0cae131ddabd603eb49cc73b62d74fd"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F029.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F029.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F029.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F029.png",
+          "sha256": "c7fdb0020dbee0498833f4291820cdcbbbc610c478dfbc8137ff6d32b67a5dfe"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F029.png",
+          "sha256": "56ea2dd7d473b7c74b92afae5c6f45245e834019e56bc2bc4519dd336dc72ef9"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F029.png",
+          "sha256": "e65e912f07d2701217de86e2768a225384286e07418fe5e0a6eaac16a742aeaf"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F029.png.provenance.json",
+        "sha256": "7d72c7c9b0c5bef9a8b8da075a267bbf5492b08d2239fb6989ca434906f3e08d"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F029-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F029-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f035-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F035"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F035",
+          "representativeNativePath": "object/flame/flame8_stand.img",
+          "representativeFrameIndex": 3,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame8_stand/003.png",
+            "sha256": "7b2b8c3a80d209fc0638edc871557deb2f4e5e4463c225d05a79394b500626ef"
+          },
+          "width": 31,
+          "height": 40,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            9,
+            0
+          ],
+          "sourceRgbaSha256": "4116d424b275fa2571d44228714878e066904620f0742f8f107d0bd2efbf34cb",
+          "rawOffsetRegisteredWindowLTRB": [
+            9,
+            0,
+            40,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            31,
+            40
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame8_stand.img",
+              "frameIndex": 3,
+              "frameOffset": [
+                9,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "左端较后相：封口多已消散，只剩瘦脊和断开的火钩，右半还见束纹；原31×40窗口[9,0,40,40]，左侧9/40透明。",
+          "visibleRole": "left-closed-endpoint",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F035.txt",
+        "sha256": "e32040e3f7e29a7d3225121ca963424734afc92257bd1ac567f9708b1d80a6d9"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F035.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F035.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F035.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F035.png",
+          "sha256": "03166aa240aba3c23f60c6a838ee164307d4ac3b02f692377977187970a9f40a"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F035.png",
+          "sha256": "4472de6e0e632b2d8a024f9a60bab7fa87190a2f84a8ea4c06dd882b7f200149"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F035.png",
+          "sha256": "83b6888cd9182ceb431fac01b57de37d05c232e40e4087d721fd5ce10d5fe9e4"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F035.png.provenance.json",
+        "sha256": "1542bf03029691ab710a6beada6db219ccbfb2d7303296c3253cd3e6190e8daf"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F035-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F035-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    }
+  ],
+  "jobs": [
+    {
+      "jobId": "flames-single-f001-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F001"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F001",
+          "representativeNativePath": "object/flame/flame1_stand.img",
+          "representativeFrameIndex": 0,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame1_stand/000.png",
+            "sha256": "c88d945a0c43dce8d02bdf96eb4cbd6259d59eefe42d5d29e31a9bf331cc993a"
+          },
+          "width": 40,
+          "height": 40,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            0
+          ],
+          "sourceRgbaSha256": "bd8d8cfd04d56d613fb2bb5e89c61d2885ef0f9b457e5d8d7a1903bb37dda3ce",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame1_stand.img",
+              "frameIndex": 0,
+              "frameOffset": [
+                0,
+                0
+              ]
+            },
+            {
+              "nativePath": "object/flame/flame1_stand.img",
+              "frameIndex": 2,
+              "frameOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "中心方形爆发首相：充满同一40×40工作区的暖金云火，中央有较集中的旋卷，象牙亮纹穿插。不要画独立圆形徽章。",
+          "visibleRole": "root-burst",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F001.txt",
+        "sha256": "380a0e06cd194aabbc630123eedf703b8a8a2e83ea6dce3eef5f1d9826ad5c9b"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F001.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F001.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F001.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F001.png",
+          "sha256": "f2119e68ae1b4927a31a9d768c1dc0707e7077a317f0c757841c1d4ffdb2d9f7"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F001.png",
+          "sha256": "35632a6bdf9040e261fce4f47e963dbe2c3b91ed9778df4497ff8abda4dc019c"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F001.png",
+          "sha256": "a7fd387779c25c668cf46d57de4782abd48e858046b2bc0fb3e46d8813bd801a"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F001.png.provenance.json",
+        "sha256": "b47688dcc295b99f40db171a01565e68b024d477fa919b79379e05e1f6e5c780"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F001-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F001-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f002-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F002"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F002",
+          "representativeNativePath": "object/flame/flame1_stand.img",
+          "representativeFrameIndex": 1,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame1_stand/001.png",
+            "sha256": "1a60739e1b880c28c6a581157206d35ee9aefb54420fc3d0f1fc0cbed26a6695"
+          },
+          "width": 40,
+          "height": 40,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            0
+          ],
+          "sourceRgbaSha256": "ff884c92d6392ea19f94f4b2d65c2ec2eb6ed964f63a2a4720b7d9cd0f52d79f",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame1_stand.img",
+              "frameIndex": 1,
+              "frameOffset": [
+                0,
+                0
+              ]
+            },
+            {
+              "nativePath": "object/flame/flame1_stand.img",
+              "frameIndex": 3,
+              "frameOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "中心方形爆发第二相：同尺寸，亮白旋纹和金色云团的位置重新翻涌，与首相不同；仍是中心爆发，不新增方向端帽。",
+          "visibleRole": "root-burst",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F002.txt",
+        "sha256": "4f7ca370a005cbb9bbf9f04699a74b2191f39249994880bdac0d4097a72b01e2"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F002.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F002.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F002.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F002.png",
+          "sha256": "4e09495c5ce4aa67e922b0d2eb9bb00df44d28077275329921819405ce35d7fd"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F002.png",
+          "sha256": "ae46e73248b6c45301c7146c7a5aa875ad52fb8d65bc191f9d72b9b6101b7dd5"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F002.png",
+          "sha256": "188fc85dd1552ba0868912c217bee4daa865520c37ec3cb25f1afbcc9e1e1b32"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F002.png.provenance.json",
+        "sha256": "9cdec6cffbd8fcb18c0e1d884a375c2125e87128c5264b1c24132d6b3f79b127"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F002-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F002-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f003-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F003"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F003",
+          "representativeNativePath": "object/flame/flame2_stand.img",
+          "representativeFrameIndex": 0,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame2_stand/000.png",
+            "sha256": "6399f3246bd775a16622750e582a04129957c1c7c411dd2c38a55eb4c6fa8bc2"
+          },
+          "width": 40,
+          "height": 40,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            0
+          ],
+          "sourceRgbaSha256": "e87feb81a4f0b5f86b03f1cdf613367fd20e3ffb0da669eb67c23c139f915ad1",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame2_stand.img",
+              "frameIndex": 0,
+              "frameOffset": [
+                0,
+                0
+              ]
+            },
+            {
+              "nativePath": "object/flame/flame2_stand.img",
+              "frameIndex": 2,
+              "frameOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "横向束体中段首相：数道竖向排列、向画面右鼓的金玉火纹，在同一正方工作区连续流动；左右为可衔接的开放边，无圆珠封口。",
+          "visibleRole": "horizontal-body-right-curl",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F003.txt",
+        "sha256": "478f2cd30d51a5b06b4812496f139cfbc06ebd0ca1d9dda509afdfad7cd020f1"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F003.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F003.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F003.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F003.png",
+          "sha256": "ae685c96dbf7a9ad88ed1204202c549f6d0458440cb87afd9886e9379292fb62"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F003.png",
+          "sha256": "5ef72a2eb1b83850be08f32c96789c4777240bb05545b7b0c1643ceecb1a02b6"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F003.png",
+          "sha256": "c03105801da0a8d5513b1ce282921ff10bb6952d07b29ae86d09fb092d24264b"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F003.png.provenance.json",
+        "sha256": "b3e63abb887305b33f75f43842bc137a8ea610cd9a45b847f62638f010217c7f"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F003-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F003-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f004-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F004"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F004",
+          "representativeNativePath": "object/flame/flame2_stand.img",
+          "representativeFrameIndex": 1,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame2_stand/001.png",
+            "sha256": "5196dea997d7ce10b66da93e0c8573fbcc1ae89f0eb418cb9176c768c53b830d"
+          },
+          "width": 40,
+          "height": 40,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            0
+          ],
+          "sourceRgbaSha256": "e490c47256c24185e9d4f916db59a448a2dfb394d714ada5e34d73e0029e1430",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame2_stand.img",
+              "frameIndex": 1,
+              "frameOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "同一横向中段第二相：右鼓竖排火纹推进，象牙高光和深金槽线换位；体积与工作区固定，不复制上一格。",
+          "visibleRole": "horizontal-body-right-curl",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F004.txt",
+        "sha256": "f218d088a54152337756e9974a6396dc42831c8d802363ff1287e9d01849792c"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F004.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F004.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F004.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F004.png",
+          "sha256": "1f98d00b2e96473018c468f2451bc38130ad48c7a6f771788120f7faf9b75feb"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F004.png",
+          "sha256": "669373bc5601ccd50cff9f0c98c27da63e57c07e6232dbaf77a4f15e3762bfae"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F004.png",
+          "sha256": "5164ee56651b7fc73dd689c471532f5e215317ffebb06e5899deba47a3f00a1d"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F004.png.provenance.json",
+        "sha256": "4de381234935a807ebf08f4e98c540b6fc44c0fac5a639905efa05b51fc7db6a"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F004-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F004-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f005-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F005"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F005",
+          "representativeNativePath": "object/flame/flame2_stand.img",
+          "representativeFrameIndex": 3,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame2_stand/003.png",
+            "sha256": "c62e59198c33aad8faa823d8060646420d2a36d1257cc7ec927f7662a0668ad8"
+          },
+          "width": 40,
+          "height": 40,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            0
+          ],
+          "sourceRgbaSha256": "a7fe88049190df374c5622541c34e8ef49f80097c3e765fc5e956416350d6fc6",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame2_stand.img",
+              "frameIndex": 3,
+              "frameOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "同一横向中段较后相：连续火纹开始变细，白亮裂隙增大，仍覆盖同一40×40区；不可直接改成一小团火。",
+          "visibleRole": "horizontal-body-right-curl",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F005.txt",
+        "sha256": "42773414fe1817e130641affc534a2c914a5d6643b1f5d9afd6b8e7dcbe86207"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F005.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F005.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F005.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F005.png",
+          "sha256": "b8f0490299a9b467d2a21387f09ee310fbaaa919f014de6153000c19ab3cae48"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F005.png",
+          "sha256": "9861bf04fefe40c98febe44fcd5217004030fd6916f86764bbf697401a9f4882"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F005.png",
+          "sha256": "7aeb3a1e12e2fe70bd39d5be9daf863d9d664b56b356e5e241171bc93b557c48"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F005.png.provenance.json",
+        "sha256": "cea65b8a8b8215e0d4d35f0e9f64a0a6709951dbdb79ffcd18730b134b642960"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F005-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F005-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f006-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F006"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F006",
+          "representativeNativePath": "object/flame/flame2_stand.img",
+          "representativeFrameIndex": 4,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame2_stand/004.png",
+            "sha256": "f40be21beb50e03012eb3230d01cb5bcb59dd20d72283b2ab3a75b5b9ddbcae4"
+          },
+          "width": 39,
+          "height": 39,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            1
+          ],
+          "sourceRgbaSha256": "879ce17294a21e842b34b9450d629b6fde19864858d7134fba3f516b366d210d",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            1,
+            39,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            39,
+            39
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame2_stand.img",
+              "frameIndex": 4,
+              "frameOffset": [
+                0,
+                1
+              ]
+            },
+            {
+              "nativePath": "object/flame/flame6_stand.img",
+              "frameIndex": 4,
+              "frameOffset": [
+                0,
+                1
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "竖排火纹衰减相：连续面退为数道彼此分离、向右鼓的纵向金火弯条，夹少量亮点；原窗口39×39位于40格的[0,1,39,40]。",
+          "visibleRole": "vertical-curl-decay",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F006.txt",
+        "sha256": "aa0a2a1d290b0be30e81aab2cbe778d93c1cd4f8e687fefa693c1c07511e6eb7"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F006.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F006.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F006.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F006.png",
+          "sha256": "8a46087ff926f6681c68ee27ee12f606e99d87309eeeb97db571d83a37584701"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F006.png",
+          "sha256": "1741a7f48cf613d1e9ac419d42492f0961e309ccf2d4f8768511a19cd51b136f"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F006.png",
+          "sha256": "0749e02d4247307fdcb0b5113b4ba9ddcc8cf0b72a8d8b1bc35f37c0b1815a1c"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F006.png.provenance.json",
+        "sha256": "766d8c7f6378b38beb6fb9ee8c641c5283efde5b0e05d173205ddaad32700336"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F006-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F006-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f007-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F007"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F007",
+          "representativeNativePath": "object/flame/flame2_stand.img",
+          "representativeFrameIndex": 5,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame2_stand/005.png",
+            "sha256": "3a677f80496a2d8f3e12254389982f53d4659f70010668a7e8bd03c5eb5ac3ad"
+          },
+          "width": 40,
+          "height": 39,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            0
+          ],
+          "sourceRgbaSha256": "b085555bc141941bcc691760935a85fac12d4493b606bd330016483aa0f36186",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            0,
+            40,
+            39
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            40,
+            39
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame2_stand.img",
+              "frameIndex": 5,
+              "frameOffset": [
+                0,
+                0
+              ]
+            },
+            {
+              "nativePath": "object/flame/flame6_stand.img",
+              "frameIndex": 5,
+              "frameOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "该束体更晚相：只剩分布在上沿与下沿附近的零散金玉弯钩和短屑，中心很空；原窗口40×39在[0,0,40,39]，不画完整束体。",
+          "visibleRole": "corner-fragment-decay",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F007.txt",
+        "sha256": "223705dd702f084167f5396c579dcbfee20c8b65a7deedd6f7b1977ac2249b5f"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F007.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F007.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F007.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F007.png",
+          "sha256": "992129cabeb2163442d1cabf4f6eca399001124f10cae2792f68715f65b80f9d"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F007.png",
+          "sha256": "78d8f9d42f8bffeff53312dfccc63910a11e766cae88242ac102b29438fda654"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F007.png",
+          "sha256": "3ec069b09eb0b865a35e93de819042dfd7d3c3efbfa9196c33951641130a79a5"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F007.png.provenance.json",
+        "sha256": "d2a988766705a0366e86772b0abf09d74533f403cf4dd2570be85c3a00a6eeae"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F007-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F007-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f008-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F008"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F008",
+          "representativeNativePath": "object/flame/flame2_stand.img",
+          "representativeFrameIndex": 6,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame2_stand/006.png",
+            "sha256": "68c7921ed5d7d4c44a503368a30a984f4cc02a13d82322864585d40844969bf3"
+          },
+          "width": 40,
+          "height": 39,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            1
+          ],
+          "sourceRgbaSha256": "a54d17183945a65e14ebe4bd06dcb2b0db0885abafadaa1e0a93ae474d67f01d",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            1,
+            40,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            40,
+            39
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame2_stand.img",
+              "frameIndex": 6,
+              "frameOffset": [
+                0,
+                1
+              ]
+            },
+            {
+              "nativePath": "object/flame/flame6_stand.img",
+              "frameIndex": 6,
+              "frameOffset": [
+                0,
+                1
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "该束体末相：同一40格范围只留几处稀薄的淡金火屑与小弧，仍有可见核心点；原窗口40×39在[0,1,40,40]，不能全透明。",
+          "visibleRole": "sparse-final-embers",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F008.txt",
+        "sha256": "68f7d6beb0f9b6248b662017738f9ae6a3d832fd1cfa8bd6cef575fa34943ebf"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F008.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F008.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F008.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F008.png",
+          "sha256": "3ce96f804454c9d286e25239f3a398122d54d3cbc499e84603d4517293d68d0b"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F008.png",
+          "sha256": "84b579132b17698043cce1aa23805f2ed58c8d49086d7bdb537b34ac01a6fc29"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F008.png",
+          "sha256": "90d0d859788968af36760677c33ad5565cee0cf8efd1c2320c93d13e7ad07d8c"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F008.png.provenance.json",
+        "sha256": "57bb099f1da74ea380d3a790332adb0dc7517f4f7ebea53933594b6f4d5cfd75"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F008-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F008-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f010-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F010"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F010",
+          "representativeNativePath": "object/flame/flame3_stand.img",
+          "representativeFrameIndex": 1,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame3_stand/001.png",
+            "sha256": "56ff3f764e3437a66e752fc267fe1cbeb74185e1da1f50212b18e5a5e8bfcbc9"
+          },
+          "width": 40,
+          "height": 40,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            0
+          ],
+          "sourceRgbaSha256": "f7a9f0bea6a3f155db84c4060c598774c2778cffc5bd2737a3ef9ce092d6f7bd",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame3_stand.img",
+              "frameIndex": 1,
+              "frameOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "同一竖向中段第二相：横排云火带推进、中央亮纹改变，束体外廓和40工作区不变；不是旋转其他格取得。",
+          "visibleRole": "vertical-body-first-curl",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F010.txt",
+        "sha256": "bed42e7b20f8563745b085aaed2ec444171099ba55688922ab81dd56460695bf"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F010.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F010.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F010.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F010.png",
+          "sha256": "982f63f04b8bee584126dc1d8966a82b58c026be8d5854bc1c881a895225ab51"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F010.png",
+          "sha256": "428136ef55c2da88283f70fd037f4279d702a9cb6b5440aa4208aa3b9a417bed"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F010.png",
+          "sha256": "517820a60dff755bb63f6495b549f50676c2248da4b07298bf9d180deb49b80c"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F010.png.provenance.json",
+        "sha256": "44a82cab7ef3606f6f5805041ab720cb5d6fcb82017d34bac3b0e8b1b4769d92"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F010-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F010-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f011-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F011"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F011",
+          "representativeNativePath": "object/flame/flame3_stand.img",
+          "representativeFrameIndex": 3,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame3_stand/003.png",
+            "sha256": "07e3692c4665a4699d4bf601e1e5fb2c9da20aa43f4529a48ac8cbab881bd889"
+          },
+          "width": 40,
+          "height": 40,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            0
+          ],
+          "sourceRgbaSha256": "4411c5a1052b6170dae2a5b0a06741a1ba8cfa55d63ae99084498ba4bcaa8539",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame3_stand.img",
+              "frameIndex": 3,
+              "frameOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "同一竖向中段较后相：横排弯曲云火带变细、透明缝更大；仍分布在整格，保持竖轴连接关系。",
+          "visibleRole": "vertical-body-first-curl",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F011.txt",
+        "sha256": "9ec96622ced8de0e7c14638d6194ead30c17cd263cb6982afba626bb1cb2cb74"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F011.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F011.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F011.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F011.png",
+          "sha256": "321843e834aaab3d16586f22cbf3a7f9863349273c7a09003b0987305b3bd742"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F011.png",
+          "sha256": "0b8c46cef91fa86f61c83b967bebe09a93c40086bf7f78c67059e599d7d6104b"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F011.png",
+          "sha256": "cce1013b02e1bc0fd5eb9ae4d21f1e72b521900fdb43d586aaec1464a36860f9"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F011.png.provenance.json",
+        "sha256": "20dc729b012b2d5140cf04b56decc37f619ead96e56738924e7ebbd9879ee763"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F011-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F011-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f012-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F012"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F012",
+          "representativeNativePath": "object/flame/flame3_stand.img",
+          "representativeFrameIndex": 4,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame3_stand/004.png",
+            "sha256": "d0e8f8b41a0edeb508204894b5fdd8f9f63164923139b12747656f6e9864b2ce"
+          },
+          "width": 39,
+          "height": 39,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            1,
+            1
+          ],
+          "sourceRgbaSha256": "f271c4750a9e5a77a62218eb024ddd80905d9ef5dee0ff5b7c322c9b7e2a621d",
+          "rawOffsetRegisteredWindowLTRB": [
+            1,
+            1,
+            40,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            39,
+            39
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame3_stand.img",
+              "frameIndex": 4,
+              "frameOffset": [
+                1,
+                1
+              ]
+            },
+            {
+              "nativePath": "object/flame/flame7_stand.img",
+              "frameIndex": 4,
+              "frameOffset": [
+                1,
+                1
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "竖向中段衰减：剩三道左右延展的独立横向波浪火条和少量点，条间空透；原39×39窗口[1,1,40,40]。",
+          "visibleRole": "horizontal-curl-decay",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F012.txt",
+        "sha256": "0e3a4a3fb70a4bb2ea44a3fa70e4ffa613e7875f214b22c6acbb59533914eafa"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F012.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F012.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F012.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F012.png",
+          "sha256": "29d16fb1a89ca6bd9c3661d715dc890ee2f4d39582061115deb3e9bb94e1c313"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F012.png",
+          "sha256": "4dfc848b89e8a1c46100777a203deb2730789c1a33075832e84a44236cbeafb8"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F012.png",
+          "sha256": "f26870fbc53d9c7a54c8a4fff0e993f6e809a94955faede3133b6e5c9368ace9"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F012.png.provenance.json",
+        "sha256": "a4f734428b365d2af30f4e91aa3100c953f644b318212786486454dceedfe0d0"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F012-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F012-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f013-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F013"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F013",
+          "representativeNativePath": "object/flame/flame3_stand.img",
+          "representativeFrameIndex": 5,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame3_stand/005.png",
+            "sha256": "8f5bc53947ce51bfeebf3410202ea31268ef2bed3f58f2aa8181358f88fad35c"
+          },
+          "width": 39,
+          "height": 40,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            0
+          ],
+          "sourceRgbaSha256": "0d0b4d05d349ab013981164b1c42dee62a3ebe255f405f0463510e0271360cfc",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            0,
+            39,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            39,
+            40
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame3_stand.img",
+              "frameIndex": 5,
+              "frameOffset": [
+                0,
+                0
+              ]
+            },
+            {
+              "nativePath": "object/flame/flame7_stand.img",
+              "frameIndex": 5,
+              "frameOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "同一竖束更晚相：只保留几处上下角附近的短横向金钩／弧段，中央明显空透；原39×40窗口[0,0,39,40]。",
+          "visibleRole": "corner-fragment-decay",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F013.txt",
+        "sha256": "a549c258988e0f1fc6a21ce36e675d82794db9864f3cfab62c359b012bc38e67"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F013.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F013.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F013.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F013.png",
+          "sha256": "53d5ac3799a371686111527639edbc3e4f0adb329a8c20f7b0171985e95f4e1d"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F013.png",
+          "sha256": "9cbf623867322d7778616563d39ba1834d0410a7e03f7d8042efd05d8e90aed9"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F013.png",
+          "sha256": "c69b0a0e401dd4f3ea1b0676648fc1cf6fe74fe0fcf0bbbe83cf92a0f0910bc1"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F013.png.provenance.json",
+        "sha256": "102830ef6a02e09ef87d31e88694e18c3463b4c2d280e16b784b711abe68ff0b"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F013-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F013-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f014-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F014"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F014",
+          "representativeNativePath": "object/flame/flame3_stand.img",
+          "representativeFrameIndex": 6,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame3_stand/006.png",
+            "sha256": "68f6ce8c7300f7a7663ce49da0200f17664ca8ba1f617433ade66eaec23edf6c"
+          },
+          "width": 39,
+          "height": 40,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            1,
+            0
+          ],
+          "sourceRgbaSha256": "9c916f66ff713b78e28310dae8fea1fce74900cf301a500b8318e973930c5fb0",
+          "rawOffsetRegisteredWindowLTRB": [
+            1,
+            0,
+            40,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            39,
+            40
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame3_stand.img",
+              "frameIndex": 6,
+              "frameOffset": [
+                1,
+                0
+              ]
+            },
+            {
+              "nativePath": "object/flame/flame7_stand.img",
+              "frameIndex": 6,
+              "frameOffset": [
+                1,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "同一竖束末相：仅少量极细淡金短弧／亮点，分散在原工作区周边；原39×40窗口[1,0,40,40]，不可整格填满或完全透明。",
+          "visibleRole": "sparse-final-embers",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F014.txt",
+        "sha256": "3fff88e61c4697e4feef35584479680604034967e2085d1f99da8a67886cd887"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F014.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F014.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F014.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F014.png",
+          "sha256": "a69d91796c29dfb621f016c90b0fa7eff95792e87e9ab664db0b432de74adfdb"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F014.png",
+          "sha256": "79e498a44c72808166db78b09c62232bdc190549b630b016b08f574b39db8750"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F014.png",
+          "sha256": "6ef931bff427228f0edebf271d6fe2f66c4844ca84fef368051115b021149549"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F014.png.provenance.json",
+        "sha256": "bd6007dc271fb4b97a7eb97e11598c60c5aad2cb6d0cb4ef96c26e2e2ea37163"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F014-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F014-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f015-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F015"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F015",
+          "representativeNativePath": "object/flame/flame4_stand.img",
+          "representativeFrameIndex": 0,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame4_stand/000.png",
+            "sha256": "533fe8f5d45ed67167e285a2b3f8286c1fd891a8800d034b4c63144d33cb1fb2"
+          },
+          "width": 40,
+          "height": 40,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            0
+          ],
+          "sourceRgbaSha256": "e776122a77463588efcf1af807a8121c015dc189ba652cef3abc280bb8e42784",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame4_stand.img",
+              "frameIndex": 0,
+              "frameOffset": [
+                0,
+                0
+              ]
+            },
+            {
+              "nativePath": "object/flame/flame4_stand.img",
+              "frameIndex": 2,
+              "frameOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "另一横向束体首相：数道竖排火纹向画面左鼓，卷向与前一横束相反；左右开放，无端帽。必须独立画，不镜像已有格。",
+          "visibleRole": "horizontal-body-left-curl",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F015.txt",
+        "sha256": "addb130212e7cf5dc6566341dde69e46712e62769fb8d7912f9b6aed728a27ae"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F015.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F015.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F015.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F015.png",
+          "sha256": "952c4a399f7306f11b6a093b90893c3bc1459821f1953da19b458754105e3886"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F015.png",
+          "sha256": "738c772543a288dda5ac22ac854aa9e3fdba568fe3bb044f7c2cc6dbfd777530"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F015.png",
+          "sha256": "996fa7840f53dcfc939c7e9a9650958ff73f83a71469781997cd54c1124f809e"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F015.png.provenance.json",
+        "sha256": "3786e6578be70829154fe5a7d094b93f13708b9dc2b0e2506b02266089e50768"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F015-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F015-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f016-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F016"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F016",
+          "representativeNativePath": "object/flame/flame4_stand.img",
+          "representativeFrameIndex": 1,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame4_stand/001.png",
+            "sha256": "e1278c9e7c47e4bbec235904d4ecbf96c1f03d934f615dc7e10dfa7c9b45ddff"
+          },
+          "width": 40,
+          "height": 40,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            0
+          ],
+          "sourceRgbaSha256": "83ad75cde7687b88f93d717272662fc146d319c618f3b3e13b2c5c1ce0670fe4",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame4_stand.img",
+              "frameIndex": 1,
+              "frameOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "左鼓横束第二相：相同工作区，卷曲形和象牙高光翻涌换位，保持向左鼓的结构。",
+          "visibleRole": "horizontal-body-left-curl",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F016.txt",
+        "sha256": "7833cb07807dcc4c52ea225e67a3f078378ac50f8d05d108ebaa5d11a1342835"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F016.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F016.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F016.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F016.png",
+          "sha256": "9d5589adac083c2e8079069372bc8aba75da6f4232d4c184de266533ecd8d3b2"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F016.png",
+          "sha256": "92027190741a5409a4ade42a925db61753f51ddd653d6c62448371e66497b266"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F016.png",
+          "sha256": "2aa04b591df852d3858c33c23d4177b7634712ecefa458e5c40558b0e5de8575"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F016.png.provenance.json",
+        "sha256": "4985e91a6131389782868f8922b52ca04ad8c255d93a860d1747b0656b328476"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F016-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F016-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f017-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F017"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F017",
+          "representativeNativePath": "object/flame/flame4_stand.img",
+          "representativeFrameIndex": 3,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame4_stand/003.png",
+            "sha256": "0d217b224ebe801578de948721bd1beb1f64e55297ab8a99d127de01198f74ae"
+          },
+          "width": 40,
+          "height": 40,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            0
+          ],
+          "sourceRgbaSha256": "721f48bca33490667207db27a4239bb2103ea5a3db21138fb2f4dca4b6272fa4",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame4_stand.img",
+              "frameIndex": 3,
+              "frameOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "左鼓横束较后相：竖向卷纹变细，内部透明缝扩大，保持整格分布而非缩成中心小火球。",
+          "visibleRole": "horizontal-body-left-curl",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F017.txt",
+        "sha256": "ca00c6bb16cd977edee2e3465a0cdf3f8a4c68b3d8b6d8e8aa0ab7f76461e384"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F017.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F017.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F017.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F017.png",
+          "sha256": "19ff1a0f9a19603e697bfe86bdbffbc11b0591a939624385a9212d77e1213a49"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F017.png",
+          "sha256": "d718c724497e3bb7839588f2979b7faa04a045232d807af8c27f015c574cc566"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F017.png",
+          "sha256": "ce280de198ecd484bfd97c273ff0f84821c3a7e949f0fc29d9f9e382da103d52"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F017.png.provenance.json",
+        "sha256": "3a1dbe0caf558527de8d9a9f71b1c916dfd2e544c7b80e02b57b349a0254daa4"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F017-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F017-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f018-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F018"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F018",
+          "representativeNativePath": "object/flame/flame4_stand.img",
+          "representativeFrameIndex": 4,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame4_stand/004.png",
+            "sha256": "000f79ae355fa66984a4650a0f92f8c3350f251d313397e813e18d4c932a90ae"
+          },
+          "width": 39,
+          "height": 39,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            1,
+            0
+          ],
+          "sourceRgbaSha256": "49659d50b79ef98934c9d0cc777e0c097cf4bf03db7599cee9a3c31f103ce3bb",
+          "rawOffsetRegisteredWindowLTRB": [
+            1,
+            0,
+            40,
+            39
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            39,
+            39
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame4_stand.img",
+              "frameIndex": 4,
+              "frameOffset": [
+                1,
+                0
+              ]
+            },
+            {
+              "nativePath": "object/flame/flame8_stand.img",
+              "frameIndex": 4,
+              "frameOffset": [
+                1,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "左鼓横束衰减：几道分离的纵向云火弯条，向左鼓，原39×39窗口[1,0,40,39]；不是右鼓条的软件镜像。",
+          "visibleRole": "vertical-curl-decay",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F018.txt",
+        "sha256": "6c9d0d09f1db61c0681db7a3ea10565ca1d31d81121dbc0d41a9490703e0a638"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F018.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F018.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F018.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F018.png",
+          "sha256": "11f41416f6e1a557d631ec7123f4bcbf488fc561447c9515d1d392e220b2903b"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F018.png",
+          "sha256": "9562308d3182f5a6771f7792672f0a8f2300c8b85e0d1bae229815cf940b0032"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F018.png",
+          "sha256": "87d2339edc2378013e4942e819cf07516acaa374dc75f1df5957c79a73b5c331"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F018.png.provenance.json",
+        "sha256": "76e41868d87eb4079c3f1c689935d4fd470f0c5ca110fe91e312e2991537b443"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F018-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F018-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f019-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F019"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F019",
+          "representativeNativePath": "object/flame/flame4_stand.img",
+          "representativeFrameIndex": 5,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame4_stand/005.png",
+            "sha256": "badceacd2be1aa71b86c1da935da0a7367ec006fa5eb17b561d888d2a2f87d30"
+          },
+          "width": 40,
+          "height": 39,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            1
+          ],
+          "sourceRgbaSha256": "9eaeb4df8d9c52a8e81dd7cfc0c427ac84415da51186a49d709858393b02899e",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            1,
+            40,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            40,
+            39
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame4_stand.img",
+              "frameIndex": 5,
+              "frameOffset": [
+                0,
+                1
+              ]
+            },
+            {
+              "nativePath": "object/flame/flame8_stand.img",
+              "frameIndex": 5,
+              "frameOffset": [
+                0,
+                1
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "左鼓横束更晚相：仅数处上／下角的短竖钩、微小火屑，中央为空；原40×39窗口[0,1,40,40]。",
+          "visibleRole": "corner-fragment-decay",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F019.txt",
+        "sha256": "a2d269b30d04519c38746619aea00bc608777677a6da68b944bb79c6e62c0856"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F019.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F019.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F019.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F019.png",
+          "sha256": "4db3204cbc6cf4b9043508bd8c27833caec409e4deb1409ec4e7d60d363852f8"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F019.png",
+          "sha256": "fb07c63df27bea2b3c6de18dd34a3136505db84ad255c8c8c20f42014c9e5ee3"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F019.png",
+          "sha256": "4e9034e755a974b8aa72cca66cd64030715271fe91508ab89cfa85ff1c74786f"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F019.png.provenance.json",
+        "sha256": "c9f91a9a5f95aaa39ff67e918bf08b633bf545589440325110e8c94a3198ea12"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F019-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F019-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f020-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F020"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F020",
+          "representativeNativePath": "object/flame/flame4_stand.img",
+          "representativeFrameIndex": 6,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame4_stand/006.png",
+            "sha256": "a0fa99f3d4c88e3c81f113f9f12450ee4827ebd30819fb4383d41bcc2e9c2f6f"
+          },
+          "width": 40,
+          "height": 39,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            0
+          ],
+          "sourceRgbaSha256": "5f650c92f2055b88b7e8ed093b45ea42379b7474978b972d23956dab14f5aa2d",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            0,
+            40,
+            39
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            40,
+            39
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame4_stand.img",
+              "frameIndex": 6,
+              "frameOffset": [
+                0,
+                0
+              ]
+            },
+            {
+              "nativePath": "object/flame/flame8_stand.img",
+              "frameIndex": 6,
+              "frameOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "左鼓横束末相：很少的淡金短弧和点散在周边，原40×39窗口[0,0,40,39]；不添加满屏星光。",
+          "visibleRole": "sparse-final-embers",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F020.txt",
+        "sha256": "761705316cbdec4bca69006d47f1e9acbd95e28c9be0594031275bae5db6c6c1"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F020.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F020.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F020.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F020.png",
+          "sha256": "f77db31a9b229dc1f61e53370e2554034c1c07992d3ac03a4719103462a66ca3"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F020.png",
+          "sha256": "65c404290af30dc0a63dd5e3e090e684cd5835ca0f9e39f94398b16e96db8006"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F020.png",
+          "sha256": "1912c41d072a3dae57a326510267ef677bd2ff098b442234ba381e5f1e57531a"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F020.png.provenance.json",
+        "sha256": "cbbb0a1a6698247b367fcfefd3edcb8a98f531c3067fa81715ebdba06a020add"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F020-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F020-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f021-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F021"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F021",
+          "representativeNativePath": "object/flame/flame5_stand.img",
+          "representativeFrameIndex": 0,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame5_stand/000.png",
+            "sha256": "27874cdfb9dd4f1dc54b93a7d2fedbdf2cc10cfddcb7387dd26faa2cae81f105"
+          },
+          "width": 40,
+          "height": 40,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            0
+          ],
+          "sourceRgbaSha256": "a4cef4a1c0849f41e91306ce72dba85b630e17d45e93384a2cdc867f5be3e052",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame5_stand.img",
+              "frameIndex": 0,
+              "frameOffset": [
+                0,
+                0
+              ]
+            },
+            {
+              "nativePath": "object/flame/flame5_stand.img",
+              "frameIndex": 2,
+              "frameOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "另一竖向束体首相：横排云火带的弯向与前一竖束相反；顶部／底部开放，同40×40工作区，独立重画。",
+          "visibleRole": "vertical-body-opposite-curl",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F021.txt",
+        "sha256": "06d78fe7c04630190a841347d7b60a2d6f9662c11ce9f969af0ac4875beac878"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F021.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F021.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F021.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F021.png",
+          "sha256": "277837c1843048b2dda3dd1fe37ffecb90f55da7079c56697cc11c83fc51da2c"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F021.png",
+          "sha256": "643262e030fd4d01b7416d283af701d934a3629ad93557a6407233716bbbc512"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F021.png",
+          "sha256": "a1cbe2d8d98d94c93bcb43e2923e35ffc502b558164800727e6e9afdc1637d58"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F021.png.provenance.json",
+        "sha256": "999fc9106f179a33e95bfddbc9f288fab0c71eb96c144e26a4f61b531d0217db"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F021-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F021-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f022-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F022"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F022",
+          "representativeNativePath": "object/flame/flame5_stand.img",
+          "representativeFrameIndex": 1,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame5_stand/001.png",
+            "sha256": "781d488cd91357f3a2582bec8b429cae94b5557dafc62ef0da82f0c146a21e69"
+          },
+          "width": 40,
+          "height": 40,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            0
+          ],
+          "sourceRgbaSha256": "216bbc7f48cbb19d1aefadb73ce016d7bf6ea50fa770468000e31e7df8fd31e0",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame5_stand.img",
+              "frameIndex": 1,
+              "frameOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "反向竖束第二相：横排弯纹向前翻涌，白亮波纹与金色槽线改变，轴线和工作区不变。",
+          "visibleRole": "vertical-body-opposite-curl",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F022.txt",
+        "sha256": "1cf6233555c5783763ae3b9b2acefe8b0316bf3e5250eb2c2cd56a6a1c970521"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F022.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F022.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F022.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F022.png",
+          "sha256": "03b75984854e4eb92d7a590d4edb077c72a4ad8ebc29fb543f5e72a0fa3a01e3"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F022.png",
+          "sha256": "301f7fc4493e724a92f5509da0d22e10bf1a136c708588b0976910cc13ef31d5"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F022.png",
+          "sha256": "c7c0ab506df94da5ec615cbc9e6beef9f795038962cfbb5a118ff2a2586dcdbc"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F022.png.provenance.json",
+        "sha256": "1b026ca5d7f5ad30ce3ab9a5f601293ceccc0a74c817542770a86f5585383ed5"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F022-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F022-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f023-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F023"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F023",
+          "representativeNativePath": "object/flame/flame5_stand.img",
+          "representativeFrameIndex": 3,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame5_stand/003.png",
+            "sha256": "ebdcdaa73a49af5e795c57439528c16499a184b7ca23730f8527c77c83065909"
+          },
+          "width": 40,
+          "height": 40,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            0
+          ],
+          "sourceRgbaSha256": "341dd94369c4ca1beffd55c2ae6061fe1afc50702b3b72ed311e2dfa794c1901",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            40,
+            40
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame5_stand.img",
+              "frameIndex": 3,
+              "frameOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "反向竖束较后相：横向波纹变细、间隙变大，仍保留独特相位的卷向和分布。",
+          "visibleRole": "vertical-body-opposite-curl",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F023.txt",
+        "sha256": "dac7949e6615dc49c654c3bf76cc85bff57cb8efaef1d5d80df29443778b32f0"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F023.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F023.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F023.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F023.png",
+          "sha256": "25f21ff9c47783f6d278f8ab800282f854b8b485e676ea3a97a02ea823249e16"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F023.png",
+          "sha256": "2a847fbe4cb7baefbce29f04dc95a4d6e33ed558f674cfb2eafd84bc8c2b490d"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F023.png",
+          "sha256": "3558f8930cf15cb2b337839a5a7763040c1af311f8a15f10f78c00536162ba7f"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F023.png.provenance.json",
+        "sha256": "f80b42d8a7c3a56af68ccb049ee08471974a99027c133388263fdf29ce91f6c0"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F023-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F023-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f024-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F024"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F024",
+          "representativeNativePath": "object/flame/flame5_stand.img",
+          "representativeFrameIndex": 4,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame5_stand/004.png",
+            "sha256": "d47f314b7bbb6b3e247e8b0b0251cc963276064b498cdcdd5126d67759f1c92e"
+          },
+          "width": 39,
+          "height": 39,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            1,
+            0
+          ],
+          "sourceRgbaSha256": "941c4f41a6a24f578b030f32065d0afa23623014e39c6e5512ff2cc33815f707",
+          "rawOffsetRegisteredWindowLTRB": [
+            1,
+            0,
+            40,
+            39
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            39,
+            39
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame5_stand.img",
+              "frameIndex": 4,
+              "frameOffset": [
+                1,
+                0
+              ]
+            },
+            {
+              "nativePath": "object/flame/flame9_stand.img",
+              "frameIndex": 4,
+              "frameOffset": [
+                1,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "反向竖束衰减：数条分离的横向波浪金火，与前一竖束的波形不同；原39×39窗口[1,0,40,39]。",
+          "visibleRole": "horizontal-curl-decay",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F024.txt",
+        "sha256": "d867c75795b737db7b99c83aa4fbb5aff9d59150217c633c1b5da1be6f9dcf1e"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F024.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F024.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F024.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F024.png",
+          "sha256": "03dcd7a29afa7e930e3e5a74ffa18e62a675936fcdc7d65963c70eaae4dabf00"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F024.png",
+          "sha256": "95a0365f949696084bc318918e392ae514a3bab93e691ce2f44ffad1f393de5d"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F024.png",
+          "sha256": "d18c44ddb5397af44ce4c7095f33035d2563e5be704d4645429b2f5632816726"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F024.png.provenance.json",
+        "sha256": "e43da398c5d95d1d311f5aeb411be164c0f474ce2f01061932c4f5c73d3dc43b"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F024-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F024-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f029-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F029"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F029",
+          "representativeNativePath": "object/flame/flame6_stand.img",
+          "representativeFrameIndex": 3,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame6_stand/003.png",
+            "sha256": "ef19957947e9af14ae527421265d3d3660f4d460142e1343da8ca12c8b407b1a"
+          },
+          "width": 31,
+          "height": 40,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            0
+          ],
+          "sourceRgbaSha256": "f9da01e8d5ea10c7370ea792c7abbb7ae6b516ec6d892ec34c63acb1e540f5ac",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            0,
+            31,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            31,
+            40
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame6_stand.img",
+              "frameIndex": 3,
+              "frameOffset": [
+                0,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "右端较后相：连续端帽大部退去，较瘦金火脊与若干断弧留下，靠左的束纹仍见；原31×40窗口[0,0,31,40]，右侧9/40空透。",
+          "visibleRole": "right-closed-endpoint",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F029.txt",
+        "sha256": "03b97c3882725b903abb91ddd27aa29ce0cae131ddabd603eb49cc73b62d74fd"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F029.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F029.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F029.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F029.png",
+          "sha256": "c7fdb0020dbee0498833f4291820cdcbbbc610c478dfbc8137ff6d32b67a5dfe"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F029.png",
+          "sha256": "56ea2dd7d473b7c74b92afae5c6f45245e834019e56bc2bc4519dd336dc72ef9"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F029.png",
+          "sha256": "e65e912f07d2701217de86e2768a225384286e07418fe5e0a6eaac16a742aeaf"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F029.png.provenance.json",
+        "sha256": "7d72c7c9b0c5bef9a8b8da075a267bbf5492b08d2239fb6989ca434906f3e08d"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F029-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F029-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f032-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F032"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F032",
+          "representativeNativePath": "object/flame/flame7_stand.img",
+          "representativeFrameIndex": 3,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame7_stand/003.png",
+            "sha256": "4db2210fb642c0f7167e24c67ff8c51fb6a6c1731592f253c788d71f43a6512c"
+          },
+          "width": 40,
+          "height": 31,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            0,
+            9
+          ],
+          "sourceRgbaSha256": "882f0748423a5c2eb54a58b3c7d5ea0f12e09a424a3702c80db25a8ace6c8367",
+          "rawOffsetRegisteredWindowLTRB": [
+            0,
+            9,
+            40,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            40,
+            31
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame7_stand.img",
+              "frameIndex": 3,
+              "frameOffset": [
+                0,
+                9
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "上端较后相：上封口大量散开，少数火结／短弧上扬，剩余束体占更低区域；原40×31窗口[0,9,40,40]，顶部9/40透明。",
+          "visibleRole": "top-closed-endpoint",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F032.txt",
+        "sha256": "9e38d090a6c5e6bdc05ab4a02b8fb506862f367c866fa0fc01cbac3ef36106ed"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F032.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F032.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F032.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F032.png",
+          "sha256": "fd7a58a628d66ac280af85315a8c671388b406b220f7cfc466b4bb2b4cfbdc6c"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F032.png",
+          "sha256": "8a43ec0f358569cb8317724e98170676afb378dec7f8ac5ee989caf89bbecf9e"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F032.png",
+          "sha256": "650532b287d9dbd443ea3675c618d53ceb4b2c083fda9acd76132c9dc233fc4d"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F032.png.provenance.json",
+        "sha256": "368032622ebcb9104f03e1f1e37e4425dcb0930bcfe6f962768738b65725aa1f"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F032-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F032-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    },
+    {
+      "jobId": "flames-single-f035-v1",
+      "columns": 1,
+      "rows": 1,
+      "distinctPhaseCount": 1,
+      "requestedCanvas": [
+        1024,
+        1024
+      ],
+      "commonLogicalPhaseCanvas": [
+        40,
+        40
+      ],
+      "phaseIds": [
+        "F035"
+      ],
+      "phaseDescriptions": [
+        {
+          "phaseId": "F035",
+          "representativeNativePath": "object/flame/flame8_stand.img",
+          "representativeFrameIndex": 3,
+          "sourceRaster": {
+            "file": "assets/native-client-effects/flames-own-v1/source/flame8_stand/003.png",
+            "sha256": "7b2b8c3a80d209fc0638edc871557deb2f4e5e4463c225d05a79394b500626ef"
+          },
+          "width": 31,
+          "height": 40,
+          "pixelMode": 3,
+          "representativeFrameOffset": [
+            9,
+            0
+          ],
+          "sourceRgbaSha256": "4116d424b275fa2571d44228714878e066904620f0742f8f107d0bd2efbf34cb",
+          "rawOffsetRegisteredWindowLTRB": [
+            9,
+            0,
+            40,
+            40
+          ],
+          "sourceAlphaExtrema": [
+            0,
+            255
+          ],
+          "sourceVisibleAlpha8BBox": [
+            0,
+            0,
+            31,
+            40
+          ],
+          "sourcePositionUses": [
+            {
+              "nativePath": "object/flame/flame8_stand.img",
+              "frameIndex": 3,
+              "frameOffset": [
+                9,
+                0
+              ]
+            }
+          ],
+          "visibleRoleAndPhaseDescription": "左端较后相：封口多已消散，只剩瘦脊和断开的火钩，右半还见束纹；原31×40窗口[9,0,40,40]，左侧9/40透明。",
+          "visibleRole": "left-closed-endpoint",
+          "roleEvidence": "Static source full-frame and40x40 raw-offset contact inspection; top/bottom/left/right refer only to image cap location, not proven native direction dispatch.",
+          "nativeGameplayDirectionVerified": false
+        }
+      ],
+      "prompt": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-prompts/F035.txt",
+        "sha256": "e32040e3f7e29a7d3225121ca963424734afc92257bd1ac567f9708b1d80a6d9"
+      },
+      "tool": "image_gen.imagegen",
+      "transparent_background": true,
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-inputs\\F035.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-guides\\F035.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-effects\\flames-own-v1\\single-phase-source\\F035.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\effects\\flame-ten-burst-v1.png"
+      ],
+      "referenceRecords": [
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F035.png",
+          "sha256": "03166aa240aba3c23f60c6a838ee164307d4ac3b02f692377977187970a9f40a"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-guides/F035.png",
+          "sha256": "4472de6e0e632b2d8a024f9a60bab7fa87190a2f84a8ea4c06dd882b7f200149"
+        },
+        {
+          "file": "assets/native-client-effects/flames-own-v1/single-phase-source/F035.png",
+          "sha256": "83b6888cd9182ceb431fac01b57de37d05c232e40e4087d721fd5ce10d5fe9e4"
+        },
+        {
+          "file": "assets/effects/flame-ten-burst-v1.png",
+          "sha256": "0dc4ae2eae638137b3ff8e59b85b493ce46d20520f4f651d131860b9004f1e6f"
+        }
+      ],
+      "referenceRoles": [
+        "Complete unmodified own reference crop to edit",
+        "Single-phase diagnosis only; no guidepixels in output",
+        "Exact original phase/raw-offset geometry only; no sourceRGBOrAlpha",
+        "Existing own flame10 style only"
+      ],
+      "editSourceCropProvenance": {
+        "file": "assets/native-client-effects/flames-own-v1/single-phase-inputs/F035.png.provenance.json",
+        "sha256": "1542bf03029691ab710a6beada6db219ccbfb2d7303296c3253cd3e6190e8daf"
+      },
+      "expectedCopiedMasterFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F035-v1.png",
+      "expectedGenerationRecordFile": "assets/native-client-effects/flames-own-v1/single-phase-masters/F035-v1.png.generation.json",
+      "actualModel": null,
+      "actualQuality": null,
+      "generated": false
+    }
+  ],
+  "diagnosis": {
+    "file": "assets/native-client-effects/flames-own-v1/single-phase-diagnosis.json",
+    "sha256": "f675fd7f0e10e7c4ef38196dae55fca938bb55085bf7c679076cbad79a3b162d"
+  },
+  "selectedLayoutNotChangedYet": true,
+  "requiresPilotGateBeforeSelectingAll": true,
+  "modelCallsPerformedByPreparation": 0,
+  "noPixelCodeBackgroundRemoval": true
+}

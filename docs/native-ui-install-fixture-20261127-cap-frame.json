@@ -1,0 +1,2299 @@
+{
+  "schemaVersion": 1,
+  "verifiedOn": "2026-11-27",
+  "scope": "Isolated nonexecuting fixture install/repeat/readback/restore",
+  "fixtureRoot": ".artifacts/native-ui-install-smoke/runtime/client-patched",
+  "manifest": {
+    "file": "assets/native-client-bundle/review-v1/manifest.json",
+    "sha256": "1cdae789996f731b3904abf8999d18c22f62538dd3c48b10fa8010f7767fb979"
+  },
+  "sourceContract": {
+    "file": "assets/native-client-bundle/review-v1/source-contract.json",
+    "sha256": "52aaa79f7f74e51732c0f80bf63456db34fba318af06fb30b6a687c86ab55de5"
+  },
+  "sourceInputs": [
+    {
+      "file": ".artifacts/reference-inputs/object.pkg",
+      "sha256": "3f5a8dfe0f629bd8bbd02ea81226f69be968e1e4c5d737ac78439a7221c1188a"
+    },
+    {
+      "file": ".artifacts/reference-inputs/object.idx",
+      "sha256": "7f26487ceef121ab4352fab8d26051ddb88c8db8fc591c4ac4f267ac5c6e355e"
+    },
+    {
+      "file": ".artifacts/reference-inputs/QQTang-Local-v1.3.4.zip",
+      "sha256": "fd9d80320605bebbe6c5d42fa182dfbe74486405fa3718093513b10969fabec7"
+    }
+  ],
+  "hydratedMissingLooseSources": [
+    {
+      "nativePath": "res/uiRes/icon/cap/cap116.img",
+      "sha256": "cf7a5947c4b2d34553648e8593b5e75103377da0b85922385220859b3af1cf47"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap117.img",
+      "sha256": "8fceaa1118e28c73a6ce58801141758a36d8482e1434485890d7e1ae6ba0e7d9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap120.img",
+      "sha256": "3d669e03e1971d5d56465c6f84062bbf02440dd4a4e4ab92aa2f3835648860de"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap140.img",
+      "sha256": "62b25e02ca70a2a13ecaf63d2f25a66314a8d65d30ce3e58c0fa24add6a892a6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap142.img",
+      "sha256": "24862ff37c155094db567d661753f996ff4cc10cc8382c716a7c1738d0de1fc5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap143.img",
+      "sha256": "20f4cac4fa756a46ac91b58d7c4217e9dd031246d9187d7534911bc482b7c4c3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap145.img",
+      "sha256": "df37fd595d5dc61ee35294851756001ff94e23c078a04536e0b09a8580806961"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap146.img",
+      "sha256": "4450d38e66a3dbc7e94de419cae37f18f40ee03a9fa6eabfe28a9578d2b933eb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap147.img",
+      "sha256": "2c55ddb0ade87e2f6c4bd15ae182bf616f8a29b48e30eb8217db99e2cdaefd79"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap149.img",
+      "sha256": "d2a69641fc1ec34e8ffc634417f3f2fd6ea6cebc27fa24aaf81bb7fe4ca780cc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap150.img",
+      "sha256": "bbdb213eb1e6668fa2105e24e12742a42bb31cb2ca14db510709bb1f8310bcdf"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap151.img",
+      "sha256": "a4a623f11481b372a9851aa0b1478ad2870aafee944bea7df9cc338bdbdfcc88"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap153.img",
+      "sha256": "09d91830cd85377bebd70e57e20018c5eb5002e53669d1495d3136c5479e5103"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap155.img",
+      "sha256": "ecdc6856dc9f904935ef0482bba92c75ba2493d52cc297b6b96b05aeef1a6956"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap156.img",
+      "sha256": "18a9370c391edd09cc785ca5e0adcf86e56fff62571db0a2d56f3e333e28a814"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap157.img",
+      "sha256": "7963162e370f0f9d49a8c74eac3b21727f158d1361345a3d86bc60671cbd552a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap158.img",
+      "sha256": "33e8c934c3fab889b8928b7c1b1dcd283f0a29520adb86eb4f757723a97e7e7f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap159.img",
+      "sha256": "d588783ea6038a8a7c459595993a33c2c158528ebbf052430c0a608a05b157de"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap160.img",
+      "sha256": "5fb01fa0a1052531ccca569da7e806cb802266025e2f1524fd07cfaec22e64a7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap161.img",
+      "sha256": "5bb8c0613d790239867b87877274a12ab05680461c3fcf94f52d84daa1f866d6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap162.img",
+      "sha256": "0b903045f51b9ea7707ebd117cecbb33fbb3adb2e8314c52e33db39e5b5614fb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap163.img",
+      "sha256": "379be9cfe70bbfbf85b41f5d9a94ecc97116463f923c6f785cd7df648e4ce800"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap164.img",
+      "sha256": "5e3870e3efe14c40226b7e78d5ab4761327851da5d7b7e09a79c8850e8ecda0f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap165.img",
+      "sha256": "89e6a4e72699b2cbf6af365956f6b750f86183d846f658f708c3c003c0e1db14"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap166.img",
+      "sha256": "4d57db027404604048ea788297c54395d0c976f66dbddb985ecdc72abcc02236"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap167.img",
+      "sha256": "5920bb89fa0e0809e10e57d5d19407a709db327dcb571c84e81693e37a28de28"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap168.img",
+      "sha256": "acceab719ab8ff9cd8670f65aac0bcec046919da4e2bc75ba1c27245b22880e3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap170.img",
+      "sha256": "bff234fc225cc25ccb0930c8d1635e7c8c487c6104136a809400e61b873bdfda"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap173.img",
+      "sha256": "5a83ced55d703ca46380eed1ccb6ebc3ae8f1a026440e6f2b3c5a30ddfb02f53"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap174.img",
+      "sha256": "f9dc4f3a5cff7358c760bfaca9c3c80afd19b251dff84baecd321b2833d307d5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap176.img",
+      "sha256": "41b9b5afe46e49a31e0dae067d13a98d68f0b18e074b3825e0804022d7b75bb5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap177.img",
+      "sha256": "b67870a1316ce7c7062c1f417bf80b69a84c1fad603eba0c3483dc42cd74dc22"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap179.img",
+      "sha256": "9c36c2e188d91a06d78cfae07e17b715b1d0fc6fed659025b20689f7476e2711"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap180.img",
+      "sha256": "46f7b547dfd1015a1b2d7846f485a289884ee6fb3134a0542240fcadc0e2c837"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap181.img",
+      "sha256": "70450be1d84d25c0af7fa97d00969de57abe8af96352e30630d0871da6fb5362"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap183.img",
+      "sha256": "1e36eabc95dc71a4579da6cd4136e871d20058d347ec56fc3582b6755e5520c3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap184.img",
+      "sha256": "c5a3249d586abee3644e18bede32ed8510f7f870f40613e063aace4da641c557"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap185.img",
+      "sha256": "fd1c1ce37888671b8539de3e18711faec9c4c4a62f16d241a78e7c48405fe34e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap186.img",
+      "sha256": "5c65fe0b2ffd2aee23cb7432986c55a928ad38fcee777bc240d9fa194c162aae"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap189.img",
+      "sha256": "0ecf6b047798768f84bbcb81e1d33698c636e4e293d8ae5f07c53a6c6a984acf"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap190.img",
+      "sha256": "1bf5845c5fdea62fec666040701ba661c2e497dfd09670c82fa30407c7cddaa2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap191.img",
+      "sha256": "5c95ff1c2f438901701951677487efad126f10d8e797e4dd4e99a47d06a900c2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap192.img",
+      "sha256": "f3356de4f4d75dd583d7def6c0f9cf9d92dece740fa39c3f97b58ed1062db9cb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap193.img",
+      "sha256": "feadadb9fa10af16a82023c1d3fd1627171670dd14e2535b5b4cad15b8ca285a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap194.img",
+      "sha256": "16795ebb98f94b6cb187afd9cd4f862ee5419226a543bf5aeebcab35f51acbc0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap195.img",
+      "sha256": "0134c192f1c0af7f2444f8354a3de1bd033472dd119d2442f65d2b67c2e0cc06"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap196.img",
+      "sha256": "e280529ce9fba593a5e8b77698ead7538f62cf1c6bc64c7135877011d3a489e5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap197.img",
+      "sha256": "33e91448be821a5020d11c2ae834bc812921c7942a9d8e9e50295022a12b8f01"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap198.img",
+      "sha256": "76ffec3aba06c02a9f9eb8fff8d4d924277e26089fb30b78487f5f190059b687"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap200.img",
+      "sha256": "eaa66a89886913424010548681168b99a7ea153cab2b733188db48b0e34270b7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap201.img",
+      "sha256": "182d5983fbe9b4e17494d0325f436b032152c3be69afa6db790c9c26f3526f73"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap202.img",
+      "sha256": "e00dba8d66a99670de4219fdd835bec22d62b75c32cf68e050d14d7ea8e913da"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap204.img",
+      "sha256": "4fd2a2a1415e467c1fe4cc862b56d18f17cd17f93ca8f0f9e9fc15189cefef19"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap205.img",
+      "sha256": "6f252413aef896cee89e3b8accf3f07ba1d60cfb1c8815ab379f44fc22ffcf9a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap206.img",
+      "sha256": "e875a63e413481d490a6a7e83c8c06f6d45968551b844a029f3bd05009a8f016"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap207.img",
+      "sha256": "d9dddbc56f342bc59887ced7e9b87bf9fc502a9a03761eee20cc39ac9eaa9e68"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap208.img",
+      "sha256": "d87e5ed044d1e08a67b2bd3986835397ee661717d54fba027684d07baa9210e5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap209.img",
+      "sha256": "59616f1c87cb457c92a02fe7e8b115b209d226927775e21f18b3e01de5c308c9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap210.img",
+      "sha256": "f8b301cc2a72c55419b4832674c8073ab4926d382b5c77324e5c1aa58ca9a339"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap212.img",
+      "sha256": "26a3c112a9db9d487ee5793c6dc297c41afc32f77707f7a5bc2057e627ad137c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap213.img",
+      "sha256": "0471823a8d45ae8fc9c2497782dedd4f9d9a7e3a5a40a5d65480974110c255cd"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap214.img",
+      "sha256": "9762e8a2fd83f4589f3dcd3f8ca62846e6f8b3135d03a6cf8ffcd9f1f70c6679"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap215.img",
+      "sha256": "b0e3a0853012d269e32316202c0d9a44d4a9e4808196b3d232f6e82833a985e9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap216.img",
+      "sha256": "3f64b10ea9db0df3423efcf3f563a457a91d768a3b60fb7a26b23b2fbb6dda25"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap217.img",
+      "sha256": "fca3d0cd92d8404870152091f1790a367d0812c20e3f521a7617284cd030f991"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap218.img",
+      "sha256": "238991d8ec736bad5a5d0fc2e699cbce86741ebf683c015a55e6dc1d70552466"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap219.img",
+      "sha256": "2ff87816a24ed22c79df64594d7a4268acf816a4617bf4552e683633d3311153"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap220.img",
+      "sha256": "00c5b33d81386f49231ec00dbd25e2683ebd7d1217e759de7ad89d551e00100c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap221.img",
+      "sha256": "f6cae30f59193d1832556aa91640b2c12d473f81e0ebcbc831c04b5204f3f4aa"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap222.img",
+      "sha256": "8a520c07341696c71626e250767621f506444f25e3d51da3076df3f7bf9c503f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap223.img",
+      "sha256": "be50cdb236608d35b79969abe67ed20b7fccc535433b3e84ce94aa393269fc51"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap225.img",
+      "sha256": "3c607f4301df3d483482fa983e32315936c4dbc7d0c0f864bd7a87a17e5f2c51"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap226.img",
+      "sha256": "b2dab56669e1aeb4ae21d79e2dfa7b947764dfee08fac8928c7ff64ceb453c97"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap227.img",
+      "sha256": "392f157b996835276e2cd0483f982df2d3d37b8c4aedd9c96e72ec3e97cf956b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap231.img",
+      "sha256": "170666b30b9f9ef4364592722637aa0ec231f4f44db761677114e05871811e60"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap232.img",
+      "sha256": "723388e1e9552b999b1742c3ff72e78f9422c6509603f9cbcc3eccf97517929f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap233.img",
+      "sha256": "4f60d32393f2405452196e1a213a514f87434995aaef3ff776f40aeebf21d1f5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap235.img",
+      "sha256": "d4f4108fe7432d8da51d63c44471b4dc3c79c9d0ca17cc5e86c9208d97d69353"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap237.img",
+      "sha256": "134151f0e6df6645fa731bf3126fa15b37bb68c657abd05745b1e6b79d92ba59"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap238.img",
+      "sha256": "7a55a33f4c3a52005152a61fc42aaa1f28c508980797d0029b1f3b0926b7943d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap239.img",
+      "sha256": "06b50dab31cd975d0d4a947a54053fb5df6638b273e63fae17a78ba639563f69"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap240.img",
+      "sha256": "b373e751ece9dc3cdd16de3f723fa00a03503972fe19bbeb651a3e1ee763c24c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap241.img",
+      "sha256": "1e181dfc728b60d2704a03ef1772bd679251bdb08743269d14177e0e10b51fce"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap242.img",
+      "sha256": "7e9ef9530b7d9c35a58d10ebf886e565397ba0d0ce0b9be9abae20ccd01292b6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap243.img",
+      "sha256": "30cc7989c27eae7c55a37fdae73c4f755205178c8ee00a7c655fa5a46d1da81b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap244.img",
+      "sha256": "0c9c4193d97df0dcf63f8e93c216f238a6fea3fc9aee3fc958251ef4fde172a4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap245.img",
+      "sha256": "3528a9989ef3d6f2c15bb3dd4ca7ec097f0fd1acb77e9513324623ffdc9b3356"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap246.img",
+      "sha256": "9992b07ce9dddff973df92b39da402c475615749105bb1362ef2d7a6729b6f0e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap247.img",
+      "sha256": "7ed2623529e50dd7b0dbec80a26491f8d8b1bf880c527fd342834ee06dd1d4c3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap248.img",
+      "sha256": "2517cbdb2f0760d6cbe1c5c94d3324f7086e7da5c18400f25cf947a1cdf59b55"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap249.img",
+      "sha256": "a3609e5789709289cdd6bbd7a99a45630950830ab057bc922e019658b6057c74"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap250.img",
+      "sha256": "5c3bc19c930dabcb9d76a6e42653c141073a16dae10dbf81d50fdbd96fdf5dba"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap251.img",
+      "sha256": "5af9a68f55fd90157ccbf96522d2d16265370100e384ad08d4d76127c1d24c40"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap252.img",
+      "sha256": "bd604bae9077f87ae95323cd357cda9f11d8115209f0d2411fb73bdadd15e283"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap253.img",
+      "sha256": "b59d017ff48d9871b2fb09a039ac326864f0c863250ef395a7a9606a6697dd9a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap254.img",
+      "sha256": "22b717d5f5714effc9e6a8820623d9fc92b63af71fb5fbf78d15d55d6b69acef"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap255.img",
+      "sha256": "c60382159b204d22afb13fa482a6020a9832feb25a19ac5ddcb6de8cd0266963"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap258.img",
+      "sha256": "e7b72aa675fa8eccbc7f15434441a2cadd73231ea3f77687d5bd99933a5eecc0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap259.img",
+      "sha256": "74ffc56c64441c675156695e6fe6f7bf26aa3af481db4bbe3b552b19565badd6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap26.img",
+      "sha256": "8af1de1bae8665ccbece83dcf2c56eef2dd4cd3236273b34852fff40fc0bab9e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap260.img",
+      "sha256": "2d7e75e6a9d5c4b097335142d32ec21ffe40d9c63c393e11bfd5608976a8ac73"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap261.img",
+      "sha256": "c7b89800045c083f59f64853a0f802069b7f6dfbc16b93e2f9f81d2cee855e01"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap262.img",
+      "sha256": "dcb8fd80367acae5fefc7c00d1874965f25fb1f1dbc81afce6ab460cdbbd7d15"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap263.img",
+      "sha256": "09b0cfe636a7d52bc6ea3356c035bfa5b4bcc206d9618279629209c76aa8f0e9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap264.img",
+      "sha256": "bf6bd871d734c4ea6d606e7b062425646e6709fd25f7b6536abd931edb125dc8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap265.img",
+      "sha256": "5d372583632dd7a2dc6cab1083c726849268f1b6a9381a4f28f2e3ee19b446a4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap266.img",
+      "sha256": "aa2f3a1777ebc08a02a546a7125b765b4551a315bf680829efe3e65a1c6effa0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap267.img",
+      "sha256": "2e5c79ad04b3e46d1911cc8a96ca5e13dac93953346ee383d24518827fbcbd7f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap268.img",
+      "sha256": "dfc21e12d1d12e8ebcba890459352f1194a06600401fb9bbcd801709709645bc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap269.img",
+      "sha256": "20f760e2e5320e00b7ff4887e1f6925a12fa23601c0fba3f8e49b2b3fa9c6be7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap27.img",
+      "sha256": "c75da7f03cd4be99c7065744a5f7741fc6764f16aefd7561079f488b93b773d6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap270.img",
+      "sha256": "2a7b99f364592b3f181d331e3a514c66bd5f86e7decbf4a83e052904c2e5ff2f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap271.img",
+      "sha256": "c80e43a753521b189a3daed4d71e854494bb387833b7aae2fb1c39095c56a859"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap272.img",
+      "sha256": "2b0c582ba8d42e804e90ce64ea60e9ea1ea1eb9feee29e497a6d13d5c23d5619"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap273.img",
+      "sha256": "44d22cbcd39a8dbed60ab00febe44545ef62c46dbd658684ec635430a2432cc5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap274.img",
+      "sha256": "64dfbadb17c901fa710af7d1390334e3aa9b1993583a333929fbbbb778c27b97"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap275.img",
+      "sha256": "e4b83d0155cf7e2b4338a4059602dd62ef47446eea6d1098e48fbed1cf2a6b05"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap276.img",
+      "sha256": "a8fa8b5f43ec41107e705c5f22cb37d16747340864bd7f80a48886a6c0f0a8e8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap277.img",
+      "sha256": "8f0b30fca3c46c8d64435a3923a77709d08e8962ed52eb9e4d0ed6239e14fe08"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap278.img",
+      "sha256": "d43637d383b7c78529feeab8e2981f45bfec5180a23362556495f971de0811df"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap279.img",
+      "sha256": "f2b29962668e5ad42c7674fe0562138136f937c0ca0cf2e6120b1025299634a9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap28.img",
+      "sha256": "27b349daad74c1065cf734fa22defa12c2d6f9a10485429221a7dcde8296e2e3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap280.img",
+      "sha256": "d8eb52b115c022eaa828f96de3bbcb9423d20a1c96885c4bf91d819595fd749f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap281.img",
+      "sha256": "b3586e1a64342f104362b6eb9c3a90baaf2e71aa09b19ef10ea951269081f208"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap282.img",
+      "sha256": "edaa13e91bfafb63f20d242122ed0c2451c71534b52425fa84ebd3074113113a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap283.img",
+      "sha256": "0ca3b61aa60467810958ecb80c9c22e295680c78a8cee56d661193d051339069"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap284.img",
+      "sha256": "c307304acc0ffcdcf3f0bbb729a74d2d1b069ad3c616b5db0f15de4e224a17e1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap285.img",
+      "sha256": "cf7c4e05019435514e89fda1b136e180c6154d7871b07b78251d40e7a9fad620"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap287.img",
+      "sha256": "caa5ffc5f2acb0a9fa0299deb76bd5cd76dba30341c875bf32354ed3d0e91968"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap288.img",
+      "sha256": "8ecca0c2263aa5674247af4e9144a1fcd5bb5efdf05f806c44ea28e1a95051ea"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap29.img",
+      "sha256": "ecd13622143c2373b584b53efc10d530025c7509a12a72ac2ce1d08f1c926311"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap299.img",
+      "sha256": "2afcdd63ac4c3efff846ef1b6e1275f59c4de116a8449681d8af22b37142e477"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap301.img",
+      "sha256": "af07ab64284f65f1e3f0a343bfe5b652cb20533c48ad3405dfc5072ef1bdde24"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap308.img",
+      "sha256": "fe707f91025345974d50c1fad2008d73bddee2dd3755c8236cb607480b099aa7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap311.img",
+      "sha256": "9162674e664da349cef903a2ead0e24781ce29d49c6a5f69b01e346346c0bb4c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap313.img",
+      "sha256": "e025a8a4d046801cb60896b5033b09ba02532a0ca89074754c78b90cacaf0ab0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap314.img",
+      "sha256": "56c80c02d9d0f05627a50f3e192c5b4f743888a3b1c08b900909a8e7507a2516"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap315.img",
+      "sha256": "12424822b27008eaf8abd7bfab726f0449a3cdfe53ca5441eed3056861c98170"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap317.img",
+      "sha256": "3e75eee9337f8e9a6dc71a345e34cac154ad771bc7830f1e4b0c46d7e0642969"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap318.img",
+      "sha256": "0357f903a5e1795d0935998c63c0e6c52b3bc53d00deecfb77f31088cadb52c2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap319.img",
+      "sha256": "6c5b2fef3cb5b1079f720af56a3b87058b6935976b0e83c247cd6e715eb7ae22"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap320.img",
+      "sha256": "1b8f83f74f80f5069b38e8be5ef69092ad367126965601f023039b01fc1787d3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap321.img",
+      "sha256": "ff90c396ed782855e49ad3091ea43fcdf8e9dd285ddf08e22192889407a0bc10"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap325.img",
+      "sha256": "4e5b504854013b2e65e61380230aaac91b779040fa4bcd4849b312803f361a31"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap326.img",
+      "sha256": "1d4258f078803d2faeb21564eb04697f7c6870ab76146953e8eba9705d95a12d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap327.img",
+      "sha256": "f340c3feacbf1bdfd4af69ac406b5da8321d70cacfd4aed07dfa02830292e347"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap329.img",
+      "sha256": "a7b4512905f286ca3594b80116add3ddf0639957422c6cdef38910bdbd077ebe"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap330.img",
+      "sha256": "fb5a52ca544d99df9d48195ae89e4eb1f27c1cb415c2a3aaac135ac53a93ca14"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap331.img",
+      "sha256": "2bb0a975b1828b0f2502db16afcdb59c0fdbb5913e09f162a721dd177aaecc40"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap332.img",
+      "sha256": "d97fc9e8a669244936de89ff705f714fc7c013eb2adcb77b8828d06f974b7cd7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap333.img",
+      "sha256": "fc2ac2ca2c288d746d75623af60bdb8616c87a009dfbaac0952d81cb70891e47"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap334.img",
+      "sha256": "dfffad4884029e8907f3062b212b9831945e78aa450b2148644bb190989e67d5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap335.img",
+      "sha256": "22e8733ec4102636852bb33a2dae4e596217d72d7e0a5353eae3bad65055646b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap336.img",
+      "sha256": "7b241a2febd3331fa8cf405d2743288a34769e31b20c954c30b97c80b259b51d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap337.img",
+      "sha256": "3d85ad49a3250319cb2304da01ef3444ad120c58d9b2af09a84b853a271df2e7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap340.img",
+      "sha256": "ae5f45b2cdb74acf90f14cc48ceeb32f4afe94d014c0adbe4fe424296c231438"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap341.img",
+      "sha256": "e1071a00a77c83d0739dc7753c202d0c39c56187f5d13660d9034636c8e0dd4f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap342.img",
+      "sha256": "a540f68ecf3fa56445ace6500c3bd5f3e8ef2300c386120055f7a6d4dab60527"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap343.img",
+      "sha256": "a79ac730315d3438d08e672914798bbde1e6940030610c27a9affd0cff97f637"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap344.img",
+      "sha256": "47f2e93158bbceaa70119fdea948422e5b4e2b3a1793976b593443d3d04a1882"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap345.img",
+      "sha256": "e2c626fcd76123a6cda62938ff7a04c97dccdf2784005c3cd4a69d44c32c0c58"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap348.img",
+      "sha256": "92b97b5efa895ecd33e16d0690b456104656f565848e281090d32cce5cebb52b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap349.img",
+      "sha256": "baab7e823579e82cafcdf2b2d20d57bcc504ac4e843c376f044b362e0504a668"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap350.img",
+      "sha256": "d6815a1345f7dfa1aa15f9c7ec414750830c93bb776da236d76d22f022faeac1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap352.img",
+      "sha256": "1a85a0e87d7586fd371c4fce933d5cb8132bd410501f592ad1e73d9bbe8949b4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap353.img",
+      "sha256": "a4c673e5901ee4d09ea3cbac4a83ecf3d54d54ce5440eaf8ad05d081c3ce1205"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap354.img",
+      "sha256": "3f8c203b29389748e5cf500daf9f72d46eb525dafc0b4b473b946754ddab7ef6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap356.img",
+      "sha256": "3d17ab54ba3c26437b814b761958faa78dbfc3638a828b77ec27be285f52b7ca"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap357.img",
+      "sha256": "f90bf053f38ce340df7484058b1f3dfc2f31dbf6dd86bdd19164ebb73d6aa26a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap360.img",
+      "sha256": "f531507a28ec94ec355af8a623bcb74fdcbeff55b585582520e53d0d23feb84b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap362.img",
+      "sha256": "faa1c7e1a2739b8db6b9dd9e029be57a41db1ea3ec1fd9ab760b51394538561c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap363.img",
+      "sha256": "25e9a5fbbb28766eb1dc7345667cb622ee04932ef52383f53b8f36e59c9a7f38"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap366.img",
+      "sha256": "7097d174380f5d602554fe330fab6f845c9cb8cb167850efe80debb59b0b4a69"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap367.img",
+      "sha256": "7bb4823567dab0a687cf3f448ba0cc7a51f1be23646a7336f424453c79141519"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap368.img",
+      "sha256": "34662708098f039c62110ce58c04fa04618c1ad9560b2e5f9205a6a600cee15c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap369.img",
+      "sha256": "30dfff55e09e945277ef1ae894bbd6b4309ba6170c50c9b0305f8449a508212d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap370.img",
+      "sha256": "217f062224d898574478b59350707f8c3c29fb82b0f43ca4f09f59ed4b68489a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap371.img",
+      "sha256": "4f433a5a34f52de4c0bbfede147ef1b03c8ad0e6d1aa30ace18bc856ae1952ab"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap372.img",
+      "sha256": "eeff80f82b610cec595f550be65104ead3f8a1e8e058c4f2fea43ac0f3ad5501"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap375.img",
+      "sha256": "ae49d0f3fcbed54bf172790cc440bf33a23d91a8a7a54152abcbcc9181708e29"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap376.img",
+      "sha256": "c358d828292c67f5f25c985d8b55aa51f6a4f4e14e29ed9a67660cad964d34ac"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap377.img",
+      "sha256": "d6fff00b5e4800314e3c7763fcecdc9a506f8a4bec2e801314342cac85f7e1c9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap378.img",
+      "sha256": "13f3f999bf59ae9e7033de14c959202a562f66716a12079a15dd78554f14653b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap379.img",
+      "sha256": "7886a763ca849606ec59a326f1a18c2690b63522c6ea6811d7a81a456da9e359"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap381.img",
+      "sha256": "9667b275b760c1d0176f6452f08153be9411717e39e6b09787773603d5cf8511"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap382.img",
+      "sha256": "e71215140a2bbe54d442e8758135537f1a7e36f1f8e782b11ce35ae90042e3ba"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap383.img",
+      "sha256": "46a0db78361435fd89da1c6ce4c5d91b161bf9f2ca9f9cdce6d2f2f1c62dda9d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap384.img",
+      "sha256": "38feb7f21752a28ff1032700da1cd1aa52f2b3a9c32a76577a10ef7bdfa6c200"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap385.img",
+      "sha256": "e0e08bafc4b4c03b8a4e5ee0bfb4eb6632365ed653e4ac7cfd7de9563c1f4c67"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap386.img",
+      "sha256": "215f0d90155fbb1422cb43951d3f3a924045f2e3a22286d95d88e4597a361244"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap388.img",
+      "sha256": "9f3c912d94e29fb66247b4b5b10f0d8b1b12b563548671e8f5828df9398c7be0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap389.img",
+      "sha256": "1d5298b84db76186607f9560a8614864b648ab60eaa0647104f620ffb5abdc7f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap390.img",
+      "sha256": "97cb6287827325eaa5a591d9071c19c517a052b6b5d55c313beb1b855c02208b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap392.img",
+      "sha256": "d161698c601c8f604994ac77697c6cb914d76781c4dcbde7c7ea7e5d6e30fa71"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap393.img",
+      "sha256": "30b6c958f92c83b271a3055319c72f2d978a5165db960c86ecac1e5be9fe00d8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap394.img",
+      "sha256": "dc789a42bfd99d570d1ac94b6bd9876161498460692c2b0831dffededbb5b9db"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap395.img",
+      "sha256": "492a8bc1383d71201b2cde4c58ce9b4a1432d701a518fe90035851349a6bee6a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap396.img",
+      "sha256": "006beaa57245852758272c7fad3c12b57f011b0637080ea86cb2576a677f592a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap398.img",
+      "sha256": "753ae28c7fe56e69b48b7aa97232069418145321019468a3a1b26e9c4ac15403"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap399.img",
+      "sha256": "7c1dcfa2c3e56327822d35c7a51f59d3a2a52f5fd52c027044c7e0b0e7a49c40"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap400.img",
+      "sha256": "94aaaa04d1b82d5dc4a9559bbbf58002c66e6e591e01f5c6487782e6eca548ed"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap401.img",
+      "sha256": "16f20ef86ad3e289a159b7a65c15b32ca2ead544b8b4f4fa2e883797f558e916"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap409.img",
+      "sha256": "420e8c8fe8f4973a16de6ce0d67473a71a3d04306fa3be7d04833bd0e74d1923"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap410.img",
+      "sha256": "a012b9ac2ab58d1f51aa70c5f6976e7de011cfb1da2676018fc6fe0f5401e04e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap411.img",
+      "sha256": "f29cb0ab2615e3ff918b691d168ce2104be4dfb1e921f7813cae62a56a25937b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap412.img",
+      "sha256": "771855480c80b2f3b8afc1767b2f63d28a73ad918ee846960c6c3d93ec7bcdb5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap413.img",
+      "sha256": "2621100608dc42f85640447375767539f9cbf3c918e48ff2b96813cfa98b292a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap414.img",
+      "sha256": "cbd0fb8ac133853e94b7f38697df4fa70f71a54e12fe7a9bcf0fa7357fd0ebee"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap415.img",
+      "sha256": "36f7eb8dd4a4703115240ff7d0b397664a2201680ca64c5cdc44097d05e8fb89"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap416.img",
+      "sha256": "9f0ba0122e0c113ed0ade3bb361066a8ce4471b7ac196f705e3a8a0c6ff35010"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap419.img",
+      "sha256": "7cf14b0b11295c034aaa0cda86e211dc0a6e14c6d750069f43aa9fedb7ba9698"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap420.img",
+      "sha256": "e9e215d7016e886e54550cf83a0ccba209a9110967cc4525a2b546b5472c8e68"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap421.img",
+      "sha256": "c56dd3274a3764727994eea670e6cd985f0fa4c3a5c30f18c959947050320804"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap422.img",
+      "sha256": "257a8410572a4edba7ffacccc682ef7e37cd63eb538192338a2d1b62d27eb821"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap423.img",
+      "sha256": "a96e63415b0f15767f4deaed06b03b253ae6877aa2c9a08ab21a298b9f819735"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap429.img",
+      "sha256": "74169c9fdfe8b877bfc72d0cc92d17cebe77f45fcb054d834800ab633f557ff3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap431.img",
+      "sha256": "14e9f225435403d48d372df62dbb31603f88e54c2e7b635584f69b383f0b2812"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap432.img",
+      "sha256": "f31c7749c4d0afafe088066c48a0c069340059132e81e2f2f7a8d95472e19661"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap433.img",
+      "sha256": "1d6afdfeed5c26cdce07e72a66d4b573fd9e22cd37ac25983dff7453e3019c6b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap435.img",
+      "sha256": "a872f445b7c02de2d3e292cd2d381f8df966767662e31e1d4692556143754903"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap436.img",
+      "sha256": "20dca1bac8ffe6ec09533ecf3c6fba1462ab33ce7023422754c98a655285d8d5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap437.img",
+      "sha256": "e3a71b84dfa29733928dcd423a9da5a08571d970933f6d469e7c31bc75ecc0ab"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap438.img",
+      "sha256": "b4b36d08d0656c0a563543eb706ac2bc8ab38ab5369b61566b35265e5c06f074"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap439.img",
+      "sha256": "08a2656b1baa47ee3034408e6339a2b144a9b5120377cc7bf101f1430fa7b0f2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap444.img",
+      "sha256": "48124dbec908c48ec2a563c47a348c85bc5c76431943a46a2bc0d602d788e16d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap445.img",
+      "sha256": "3761e6318dbdbaa8e9ed7f97082f95ef28fe2eb0a154a9fff64647c53813e48f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap446.img",
+      "sha256": "25137323ceff5e3f31e4cd059c7f36db647cd75c70a1058cf6634de3f5ade10d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap447.img",
+      "sha256": "a435835e1d62c3acf4705530538cdf1894f0329c0db0463b19a99cc674725123"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap450.img",
+      "sha256": "60675590f37c2f08796aca506e127b5b62c65f1cf84e1840d93eb2c5661feaae"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap451.img",
+      "sha256": "796fd9a10a353031e99d14796caea93f17db813ffa907ca87afafecc651a4626"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap452.img",
+      "sha256": "1a7471cdc3e6bf51b5be741daa6479ce2f221a9982c3ddf81da40bc133174f15"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap453.img",
+      "sha256": "aebd07fb1d6e2ff9586002f04af0b13b72c27d8c02a262c62f7c2a5dc7cf4a3b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap455.img",
+      "sha256": "0a5ed91b5b2f77b907fc6ce3d85988750688ec3a88c3c35a7bb561b69e9add1c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap456.img",
+      "sha256": "9234a7426ac4987e80abf344e26105b517c05458bb78b6fe045bc5e9f283fd56"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap457.img",
+      "sha256": "91585a89ded6ca6658a28382ec442ad5bf06026dea38fcfc034d71850e4c6cd3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap458.img",
+      "sha256": "629d6c5621ad4242afa50c07e2a63a0e7645625d191e3660a95e4784a9757069"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap459.img",
+      "sha256": "4a3463c8fd97f71569ee873d268524b7865305c5634896a20b1cf9d029c7e6f4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap463.img",
+      "sha256": "d6dc516392304c7fb53654eb60ad7ef62486d14db7a96d9e6be8fbb96a947856"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap464.img",
+      "sha256": "e176a01476a885d90abe3b9a9bd85e15916cc680688b4338d99e29f87f798a31"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap465.img",
+      "sha256": "8d3c3aef9bf1d0061c775f6af7f7c0e71d8e0372a31f77ff5bc068db688171ae"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap466.img",
+      "sha256": "23c6130edcfe9c0b4a12fece18b0dc0b13d8326ea9378140cd73595ad52aa35c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap467.img",
+      "sha256": "b613a2959bab43d3eb1a5e4bd0606a4336f1c7364b58ec9be29712777dbfa254"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap469.img",
+      "sha256": "3248452870725865890fe86fa1dd6512f2098ca654f0904d1c58312076d69b0f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap470.img",
+      "sha256": "eca5559f11e56d7d799ccd966f15a49deedfa4dd6ddc41312253aeb40a02b281"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap471.img",
+      "sha256": "81ed656d9e9d1f0dea40f99976f0bf4e9a5baf6d04ce6429fbb617b464b9688f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap472.img",
+      "sha256": "29120f85f7db2cdd86e1092f1eb9ff13a596c96acd568b5664e66003dd8d9ff3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap473.img",
+      "sha256": "ae4775978683381b419a104045bf9fb3d0767ff495b1b52cbef6da4f90170f47"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap474.img",
+      "sha256": "6b539123a4380d4f8fbbbc18708c82065ac246f05fb19d3b43ccf55975bcb606"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap475.img",
+      "sha256": "b712c6ceaba9b7f188f1c2b6124e2ad3c9c31d9e27b2f78ccf10f37178bf08e9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap478.img",
+      "sha256": "96521a8efd8ed097c6471b800dfb539a61e7d27b16c8925c14325a7f0d44da96"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap479.img",
+      "sha256": "570e0ea2942ac94042e7f213a794a0079374c97da9155dbf5764a1a1e06fc3b6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap480.img",
+      "sha256": "653d62d0645d73b2a0d977c505a4849b41dbfc39782affec68622cf285913fb4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap481.img",
+      "sha256": "562e5d26494aec270b6d4d10d21e4292706d90d6426c42ee38d129c10b6c72c0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap482.img",
+      "sha256": "c6a52f6df5ca9571ebfd7541561ed7253f0f99e464c034e23894bb72f09ac0d1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap483.img",
+      "sha256": "0825ff0f1f5fbc135458ec7340a1d8ca062e6667d7e28be8e5aba46dbfcccd72"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap484.img",
+      "sha256": "dc6923593b036b8650ed060dac40007ebc23b50d2b8a83eead8c1e6c644a18db"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap485.img",
+      "sha256": "94484ed905138830854ea0561fcf2fb5516cdb791dc9c00dc4a9c66e814a8873"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap487.img",
+      "sha256": "a7d04ab864606e9c580527c88c2921b1e59b20e221a454396edf4bcba6efb412"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap488.img",
+      "sha256": "024eda66f2034d9f825f75f31546f62293b8b442d3b8ae9df377af9aa2f22076"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap489.img",
+      "sha256": "f2281c3ee6516759e6d393973f84220a69d2995b35491b0b131f2d65de3e4c15"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap490.img",
+      "sha256": "96b64ccd523fd9f3fd9de6f68fdcdda6c70b25d47f633ca3a5a114ac8767533d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap492.img",
+      "sha256": "5a155bbf5baa137b7f63be5acf7715ef7d1869346248702501a162e48b226347"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap493.img",
+      "sha256": "b18a8cfac72cda7172af83699cc41a69e7e0c87c7c53ebdaef187f58b78a80ea"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap495.img",
+      "sha256": "c5d4edf2dafdadb6684d0fcd39346006c806393704cfcf1305c559e21cab30bc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap496.img",
+      "sha256": "4833f35e53d0eb63f83c001d61cc5c595cb2bab07c4c810faf6aeb7394f4ab6c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap497.img",
+      "sha256": "ac6ed5943f33b7d72b9647160e1d0e1396995da280d4b45d3adc180705390447"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap499.img",
+      "sha256": "974ac6a03f194f1a17017f53a43d843deecf1bb672d01a0384c9ec509c49d0ad"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap50.img",
+      "sha256": "2031968e2a82d57fe345a39fdd080ec5a2b6de68fd8788e73522ac166593bb7f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap500.img",
+      "sha256": "fabf824cfe1df77e4ff5db7515a1fa1b20c2a5205de9774d11b63601218210c3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap501.img",
+      "sha256": "50c34c9124a0a4176fd3349ad83a94cf1cfb324bfd71c84e065145a5a0f65d32"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap502.img",
+      "sha256": "1da7ad01185bf7961038e733ae2964af5c410f9c4ee9b7f5e7c16362710ccc24"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap503.img",
+      "sha256": "98a0847efd1c332b27fc97a8dc92bd7358ba7dd7c67d372371f246b68d63696d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap504.img",
+      "sha256": "89740af3d58ff01206201f513dc8185e62cb29a800ccaf94b94bb4606c9ec3d4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap505.img",
+      "sha256": "80463cc7528ac0bf499ee1b41054d729b89b9b672f209bb00e226fe9068487bc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap506.img",
+      "sha256": "cf4a23d1200cd027655597bc767bdaf12e840fc695894617a268dcfb1702668d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap507.img",
+      "sha256": "f11736a733b72e0248cfd60221a0bf8efd00412554d91ef6db7f70ef71aeba24"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap508.img",
+      "sha256": "b6953a856bbcd093ca3fb161a9d267d3a5d64b760022d74c6e127cf2321032d2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap509.img",
+      "sha256": "4052787f0a05c571c6a5fd83167f46711296035d8c6083701846f8d177e71315"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap510.img",
+      "sha256": "57108a7c71473409cf1f1e667a8e1eede2b03acab0b7f97f447e65ea1e08fa62"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap512.img",
+      "sha256": "96601b2d30c8da1e56be6e88deb5adafc2af310b25e9129e71bbdd0cb7b8c206"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap513.img",
+      "sha256": "8c703726516158e5b5910b4f1be8a05b114cbb794ed519fd70d418a8c059de4d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap515.img",
+      "sha256": "eb3597bde909e71ca8436c5b602af463c90fe7f018f33ece5915380e9f4522e1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap517.img",
+      "sha256": "2e0f936c11594dcbd6c40b7951c7df4654c7baadb02a03712656ac569ec6d112"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap518.img",
+      "sha256": "318ae2e0f65ed366ab79b5f1bcc99c949186dfb38461db1400b6dcd0565b7358"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap519.img",
+      "sha256": "bf7fef118e09a837a8be7baa84939af85276fad23cfcf7c0a01ac490e44933a2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap520.img",
+      "sha256": "d927d9997116164c395672fcbaf86c5f719577143acfdfbfaec9d9fa1a96b4ac"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap521.img",
+      "sha256": "f5d55537f92ba01a88fc1009bd2be2a81caa9904abdd5a7d5c8a2abb7263d745"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap522.img",
+      "sha256": "8758c4db68e2a9bc1f83857246189499192325761734fd3cc14dbef9e9b169fe"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap523.img",
+      "sha256": "4cdd75381386418dbd14ec62b9e7611086ba0b6ba606ac3415db1352ed736ba6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap525.img",
+      "sha256": "57412da818a8bbbb4bfef3a6d8af4adac6820049a3b36dc785c24eb55e83d53b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap526.img",
+      "sha256": "98939bb8c9a85a3a8099a8b25652b9db1915fab7b17375d9c4c3a29ba49cde0b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap527.img",
+      "sha256": "fd921db87a80277e93a4b12ecc3c954c645ab9c806ccb46683292bd07e2d1326"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap528.img",
+      "sha256": "9d975d22d4c4520619840a84f3053b1c11e516528fd8047dac24f09aa8e65c4c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap529.img",
+      "sha256": "c208f31e6a9c60e4ec0665c701be035ef61abe655fd71cfb2969a83cc9a8c924"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap530.img",
+      "sha256": "c93d934316e1b0216783fe2e0c2c485aeb0bb171abcb7158c86216e70a906e8a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap531.img",
+      "sha256": "ef4ed32d4ce174643913d3646a8765f418b39c1a55969290fe7723f530a29ea0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap532.img",
+      "sha256": "0d26c88395f8983d4141d83b8620c7bc46988e8f8a9ead9d91f0746786e2df2b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap533.img",
+      "sha256": "01ca58c8460f871873196c0ee9e115b21c70d964e7c00855bdb7ab15c935101d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap534.img",
+      "sha256": "96fef0ebcd8adc687c17fa33836c8c671e0e5841b712e013842cb5e8df9c2de4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap535.img",
+      "sha256": "5965c756fdca260aadaa3b968d0cce8032aca4f44191d9500560e8d8ea4bf4fa"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap536.img",
+      "sha256": "1c2f89211396de142667cddffa9b4102856ffe893845359a541197e5712af0c5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap537.img",
+      "sha256": "68cc1ed3360dc13dfece74fb314f5e806944ccb350ccc2bd0b5ce69b12a9fa6b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap538.img",
+      "sha256": "1b0a10f29dda9f6671067852c52ed6f880d9aa0b9b244f6cd6578d52b3f9c958"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap539.img",
+      "sha256": "6ff73f83ab0a8f4789692a6862d106b3a29c5aff9abf5a54ed07ede7e1e71f7d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap540.img",
+      "sha256": "9af98c0ee1d84ff08a032430d5b5c13a04e72caed59af76502a23114b5661fb4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap541.img",
+      "sha256": "c09fd4a6020399f2f03f6dba04ed430e8ef4b9445f094d97848f0ae7865709d5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap542.img",
+      "sha256": "61fed7ad7f3a9ea85d438653a111416d52cd88832e600fb08e93a309dd55d217"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap543.img",
+      "sha256": "e8663c64e17b78bd4f5d610306df946ffa4c2e9ec294cd171b01fbdbce2ff1a0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap544.img",
+      "sha256": "d8ebf68897a4be7159aa20cc6051e53762f65f6ac254accfb5bcc4df3487c55d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap546.img",
+      "sha256": "4ac63de9c4c1c776b4a3817f9880c0fc2332dacfde7e50a984412af9d65fc6ce"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap547.img",
+      "sha256": "3dadb840d01eefd60ca66e20f94aac775a4afaa02c34271298cf9546cec4ece3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap548.img",
+      "sha256": "9d4d52543ac3ff93d1ea6c3b5bc4e6dc710066a4e896018182cc57df0151fef3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap549.img",
+      "sha256": "77733f6d28330539019ec3ec14953a9284a0a916b96d6f185339c4d322369ce5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap550.img",
+      "sha256": "85c7ed8b032468801dbde6a09782fe55437e887210d3ccdbbadf30193af4bc3c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap551.img",
+      "sha256": "022a38c08f575566504487cbd802a64ffc2ea575bafb27c54f24bbeaf6246832"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap552.img",
+      "sha256": "8ef50dd0af2b0236a5de9931ab42cb16993d1dbc8c14f323f725be94dbcadac9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap553.img",
+      "sha256": "97488f1e12c66291e92a7a1000bb2c2fce05d6b7a35d25638c1469c4d6341673"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap555.img",
+      "sha256": "cf3f773c164eee973bac781414f20456f7ab8db1ea08d574f9597576d83a58c2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap556.img",
+      "sha256": "ab9df2606523a40463387dc21d705ea165c0b28ce1dc3cc1a9194efc35d1a1e8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap557.img",
+      "sha256": "a8a7581cfe346adf615f97e98f0d468653f499279ac20d31402a2eebea9b022c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap558.img",
+      "sha256": "3c90e433db1cfd2fb8c94e84853cbe56be2894cc974a4a9bc01796d01a513c2f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap559.img",
+      "sha256": "f197dbdf314cda075ef9308b67eabb9e7ce39fbf5664e7b0630af819388cf8cb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap56.img",
+      "sha256": "353fecaee359dcb41db6e5ffcaa9d24692f3168d9798a6cf4a32ce5db25dacde"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap560.img",
+      "sha256": "0990c4763e245cc29b26fda4a177c286ce31ae9f39e3e58a58e0b01f2408cbd4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap561.img",
+      "sha256": "a7aa96affa8c68b7979051d20ba861194c4ca6485ec2e6d8a078134a31d08c0c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap562.img",
+      "sha256": "b927f4674d88e6300ff057226fd284fef36bed9ddf3443ae988da094c9b27d07"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap563.img",
+      "sha256": "684f90dc919887e1856a82dfa8257eaeb86792f42fd3c869032b31136c4ad375"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap564.img",
+      "sha256": "dfc0f9c3ca9c488c6d99259c49b2b937cdcf87e46ab4de3de7f8a251e5777fb5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap565.img",
+      "sha256": "3e57f35b39bb21cbcf5b1fecf9b2b9c4a0d62f967f96db56269f6e063c2f2999"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap566.img",
+      "sha256": "9992f45d10fe02fc01f570e11599a8e5d88374e9a459b0765798fb6290b185c8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap567.img",
+      "sha256": "bc3f42a20e8d654f42ce84484503ac4145e95e5cc74e3f96713cc0a9e6af8487"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap568.img",
+      "sha256": "c441ded8b08eaac3403e09a92749eaa9493a17bce42a7d42ae14ea0db7a91942"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap569.img",
+      "sha256": "d785ba46aa25049bfe239b38bf4be600b11ab7f10e592991a62f479eff8ef8bb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap570.img",
+      "sha256": "b7ab5edfb23b8393fdbc5524d391f33c580ccbcdadddc1d76ed63fb18742bf1c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap571.img",
+      "sha256": "9ae37383a4788640f4cda03ec72cb9c42185c287dde15e921f75f356d62e31b4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap572.img",
+      "sha256": "341caf35aa300a6f6458db119b727e6a60dddb45be9d8149b09fdeab9f955d38"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap573.img",
+      "sha256": "1f1f282d03ccdf5e89c3d00430d9947e488bfb6cb39bf5dbfffec838b854676f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap574.img",
+      "sha256": "9b9346f1ad78cfd03b181420238949f92c08c74a29ca6a13fd2d83dacbbe19be"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap575.img",
+      "sha256": "8975ba53d4fd7f77a36ce9db16ce256376460fa9649d01b61d0c16f52e0facc8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap576.img",
+      "sha256": "129d63a430c35153fd81c24f4fff64dc292ffbe2ae1a3dafe508a5a65832239d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap577.img",
+      "sha256": "025993b351c5ebd1e06f47391e48c10887ad7ce0e049558861fbd54e77629c2a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap578.img",
+      "sha256": "9dbb1c04843991d85b302a766707267392233c87d1dbbf51335e43d165c39c0f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap579.img",
+      "sha256": "df2c60f4d4a0b4fb9c6548007ff62e2faf654769040f77b3e5851dd595a6eca6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap580.img",
+      "sha256": "fe24ade5dc3980ddd105cbaaba1bbc8c280ca0152c64b828d150822bf04dca1b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap583.img",
+      "sha256": "d772e041309a2e3b5845d7414e125d8c7fcabb6f8d42e8aa05888a59d32831b9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap584.img",
+      "sha256": "613b0e2d88336be5acb74e3c02eafb5ad138870459215b7dd1589c7c4ff0e8f1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap585.img",
+      "sha256": "aa0d4ec1c21dac8e8fe1e79643a86d710bce6ad72c7fae9609e9e1eaf7a18907"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap586.img",
+      "sha256": "25d777e0d585192d973c9774b6d3e03e03748161bfff1deaf0c3615ae995a267"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap587.img",
+      "sha256": "9ef0ad6cdc4a621bf883d65d57d66a09ef336efdf3993b88d01da167bdd62276"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap588.img",
+      "sha256": "944ae7e1782db6b192238bdafdd8c2c86c53150d67ce512bb6ac2b38a0315343"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap589.img",
+      "sha256": "87e6f9de89f9e17fec5429fb86a3d050581ff8df90dd9f821ef01ab4a4d0d09c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap590.img",
+      "sha256": "fc9ae03f43f522a40b0de5b1c82fc4f2f8c23e7343b0d691e8996be0ff6b1b76"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap592.img",
+      "sha256": "c83b5c808ea948bb9794723171695a07980b9d5e2acb5573eaab8074cb3b8538"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap593.img",
+      "sha256": "399d375565518c2b72a4e65d805bc37b2c770f06b37ec006581537618c562396"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap594.img",
+      "sha256": "3223ee20e78c6ad5f534b68d171d6bd81b7d6977190ada3f4ebad0da9e18f67b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap595.img",
+      "sha256": "87efd54fbdb83c98bd1816b49a4c94b21838460e38ecac97d2cea8ef3bf5104c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap596.img",
+      "sha256": "0f42835d84565685e9346644ebd94b0a5a328325e1da0fe88236b3bc4ca1f766"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap597.img",
+      "sha256": "a11e6e4197beef842623f5ba96e3f146486cddb8381ef2ae12cc970f9f29c97c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap598.img",
+      "sha256": "925e284485d0a6be7db2ffd409f2bf462a1a0352980dedf9f4c50e3390507940"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap599.img",
+      "sha256": "bb1e0fcfb4d59567bbeddae91525b55f53b68317b1af8c40434378db3c81bf7c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap60.img",
+      "sha256": "6e0e6594f82102a0ddc6f91136b7b3f66655a116242aca61fe561c5ee63aebae"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap600.img",
+      "sha256": "d6af17c2bb6291c3adb5cd90d8435f950d24897cab295005950e3b1a11a275d9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap601.img",
+      "sha256": "58ff259b05bf40944b97cee8504a6875f8cc881fb81b1e5f5a547cdc36782918"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap602.img",
+      "sha256": "ad0e8f347125a5655c6895e4759f61f330513db221287ef5b23952c6d5f16366"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap603.img",
+      "sha256": "433e638a6440001edeb533e2f11a8cbd9a6dfc4e71c27aa286462fac20202a68"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap604.img",
+      "sha256": "8824eaab144de9cecdae7dd18df8ea75c7661437ce5331751f0a61a08bf48116"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap605.img",
+      "sha256": "e8c9f91119b5ecba8ebfbb8063ffd16e786bd263b368cc8a1f2fa15a08307015"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap606.img",
+      "sha256": "136571facbf013bb3fa3bffd2f1e5da437d480955e26df32a8307d2ce9392112"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap607.img",
+      "sha256": "acad35f39372a7b7febac708eddaecbb07657f6ee0b8bc10577eaec64240b876"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap608.img",
+      "sha256": "88bb7776040286c8fc7e1443339688af2b9d1ab129aae2f17c2497c70d0445ec"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap609.img",
+      "sha256": "faac30488ccd2232d843ed230f05ee0651b6c2fdd3a67b4ffa5528bf693205b1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap61.img",
+      "sha256": "4e7c167d44338288ddb249cea9d31da3ef911ed396160412cb041b74e8db5f74"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap610.img",
+      "sha256": "0f4f6088ce10f020c97a9962a4cd994db369285bac3a0f0bc528603a67f5fb31"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap611.img",
+      "sha256": "7263dde61ea2baed7357630b9932be24e1b570e5b43fbc111c5657e30195796f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap612.img",
+      "sha256": "03130d15d6c2f57878b64cc5aaa81a6b14454e629e9cf7d4a5d540e6929061c6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap613.img",
+      "sha256": "1a5f7e70db9995dff64490d351ce0e0d8c10e81abe4049a6999e9dadb2e6aaa3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap614.img",
+      "sha256": "bacc5a842d70f83bc00af315f89b961234e828fb18d077dec8977b23aafc78af"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap615.img",
+      "sha256": "e15996d5e12c68824e636a30f6fc5e17f26ee1a3bdbae36098bd71f04e515f19"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap616.img",
+      "sha256": "addde11dd0eed0dd9691705f07fa139c0f98f99cde02f744e90a257ce4f1abe8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap617.img",
+      "sha256": "bebe366417d0da890be65f89b0157ba7ea719647d4493bfb3dd769467935d37e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap618.img",
+      "sha256": "9b5f32a1642b8b6dd89f5c53678f6fb665d3be428411b05cdf6340b5e4bef4d1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap619.img",
+      "sha256": "b3ecbbd979f874ab94106ab2cd3fcbfd96bb36f5eeb04a634ea02a0635d0b1be"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap620.img",
+      "sha256": "d202cb1613da39c0e16d1aef51a72aad2dbae1cc8557de9d1a9ec85961eb4523"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap621.img",
+      "sha256": "af5b4e8f2db1c27b3f08ccaec04a91dbdc3c213b9f973a165be810dba4111c11"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap622.img",
+      "sha256": "4e5c34591c6af4fdd9e1349828a4d5cf2cee7966f0eeb97a30e89b2100aea272"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap623.img",
+      "sha256": "6d755f06b0699c1e55572bc6157f30f5bd481a3d356a8c51d1fe8f71a4faa646"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap624.img",
+      "sha256": "3b9c3aa59d3e7e58b9623936ec6aacbd010520b0dbcd736c98c639897b96f0ea"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap625.img",
+      "sha256": "87fc7682bb83d01de730503ee78a5214ea199b4e0d1e22e4876d4b57ed0851ab"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap626.img",
+      "sha256": "e780157b346789c96fd656c6c88e3958894d8c3d5be7baca16c875ffceca0ae3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap627.img",
+      "sha256": "ea0732b37bf84f605e36edaddfa7e6e4925a3a62e214745f2c16ea9a06a0c481"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap628.img",
+      "sha256": "4c69243f171d3c8180220df47997599f34067bd7fbdf184554eccdb8ac941fa6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap629.img",
+      "sha256": "44e4ddd36c3daaaa685906c33880845185791ec83e1d1a4e6ea5725d974b5444"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap630.img",
+      "sha256": "c21a1126a98833e77ec995af096a906ce85fc136ad22bc2d6f04969d48bf4818"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap631.img",
+      "sha256": "40659b490da8c7c18075991e3a2e8a3eac60a066b1de2849e28485fb609fab34"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap632.img",
+      "sha256": "a3dd1cb43fb6041df225b12a76efae5b92f6362a218dc60bfb7c3a6f5bf2ab62"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap67.img",
+      "sha256": "9333e138be0bf67fcd1f4b6b98681ee2b448a2976032ff069096b52308aa5b98"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap69.img",
+      "sha256": "1d6fcfed02e7828f15a85b6333b4de1b12278072535a56d7b72d70e135acd109"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap70.img",
+      "sha256": "ff72e702d0ec12bc110984d59065c97b5989d714a02102937bcd5d445444810d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap71.img",
+      "sha256": "20b54ebe2214e9748bb81d88f05eb93631991e7361cff84a77948c84ab2b420c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap77.img",
+      "sha256": "5ffa20f5aa2fdac81e556db8da48e7b9d926ae4e6032d9f703e105ddf41381cb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap80.img",
+      "sha256": "8b50316eafda627252a23e7adb089bebbe70bf1c31a5c212cd3abeef04bdbb8c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap81.img",
+      "sha256": "11e35cc0715520765f55e653837846c234b8a2efcfe1a78bc9ffdd734ad0e7d8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap82.img",
+      "sha256": "5d6724e7561d68bf2b28a20458b0717df1152f5f03e362c2775fd4033c93cb48"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap83.img",
+      "sha256": "59a3b54e3f799484bb9468240e1557532492fe00d0a8b32307ebf77cc27d2229"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cap/cap85.img",
+      "sha256": "8cab0af9e419325c58ab4a0fb1827a2f0fe616b23bc826d946818dfed6c0ec50"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame1.img",
+      "sha256": "163c3c3cb7a3111f60f94c32eb6af6384dc86dffc65316425405ad80d0b5a0c3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame10.img",
+      "sha256": "c5b5f17dbfc85314f6cc2b0d268309d9cd13a8c3667a821031968484653d6fef"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame100.img",
+      "sha256": "3d19367d737eca7cca7b04dfe813eea3ad7113396a7ee646b0b669e841e75e67"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame101.img",
+      "sha256": "e586c683830f6a6cc49949a5f1ccfc0faa35de85ff6cfbd84e0cf0459e562be1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame102.img",
+      "sha256": "f53dbde3281e03b15502acecfe3fbb5bf3a2e2b7a94af0650f143f3aea0f1c14"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame103.img",
+      "sha256": "4021c040c6ab0ce9dacf4fc9c5323568ee538ffa05563544ff1e0053713d32bc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame104.img",
+      "sha256": "872063c114dd464f0121dd4dd6d2776299571c0d86975744401f91a447ffe18d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame11.img",
+      "sha256": "19a89f58895d2ab94cec595f8ec4fa646b63f50c9a145d0394591562b11ee482"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame111.img",
+      "sha256": "362362b0d8e0f615b5fb9dd537b1bc8775fba203c36dbebda73824dcca639ca0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame112.img",
+      "sha256": "1efe9316a6b0b9dc7e98d83c3d0ca87b954fe91bbd1a5f493b6954909ba13710"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame113.img",
+      "sha256": "d37661e9f90916398c543b4502defd5a5c0d627bb14bd4dd46ba3cf49eca06a7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame114.img",
+      "sha256": "8a8369f49d14e7667b0a94d25301d6cf40ccbdd9757c5cb3c8d2256a3a612bd2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame115.img",
+      "sha256": "1f5936db0e75113ccb122c6fd7e41584de23f1cf495f79f0682b5d7b0460d612"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame116.img",
+      "sha256": "221330f623c44e63e928eda9eee7f4d3bd1c60fb6bf1b971bd556c9875f3a45b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame117.img",
+      "sha256": "6d8f8cdb445a58efee543e8b18abca9392bf76fbb2c8f6d427b4d173e9c92d4f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame118.img",
+      "sha256": "4b63383c64de581891e7457367f41ba24f02708c07f4e9ea06e61950e230dda3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame119.img",
+      "sha256": "9c0411ec8700f2ef139d39043dcc6dfea16eb67ac0689773688836a791471766"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame12.img",
+      "sha256": "08e3b61cd68d0febc465bbb0f0eb0a2f93b49f9413a274ead4c9002da4c07ffa"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame120.img",
+      "sha256": "e4eb6faf785da9c54b00e5829bb6978873631302725733a0a2f01d704701fc45"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame121.img",
+      "sha256": "0b940aef747b65c614cc903e7fb03f76a914f49b1c0def736e7a904379139aa4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame122.img",
+      "sha256": "081adccc9eb272d886d547d1ec65ff7b5d32bf7c070a2adce2ff8d1b3676171b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame123.img",
+      "sha256": "886e6f85d85a9aa80e622e1eca1bad23b560c405c73884134b0409679dd11eb3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame124.img",
+      "sha256": "9cdc381f34c5e23c16c94e82b8f9ea3a225119bb7c654693e69ace504ec08b17"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame13.img",
+      "sha256": "74e9a0a04f0e7741cf78584c2fbc461224ae8b39fcbc2845a7429b22699695f5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame131.img",
+      "sha256": "9b07ee8160958cd46381ef968406b999111b482236c871b4942c66942e7fa269"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame135.img",
+      "sha256": "6b9606bf027119752f1c57d119c917d61bd3cb4ebc87b8da94a1da6abc8f3a67"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame136.img",
+      "sha256": "4a0b18aaed221c7d6c2c2e3cff721458a7172a17edb9b6700f7851ca960dee47"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame137.img",
+      "sha256": "0dc3236e0e80b12233609795faba9a13537f53846efc9a747ef351a7fcc85d28"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame138.img",
+      "sha256": "f89397cfddc8d41c28f994b3a8da631e95ddc46c2f1ce43398c9fcef014deb34"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame139.img",
+      "sha256": "a5c0377c95ca968664be3eff8504f9ea3f0d1b1d5f83dfe317f6ac4a11f9af19"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame14.img",
+      "sha256": "c467474751c3bed4b234620ba87c85ace9f0dfcf0c0c8c90775427add7e71da5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame140.img",
+      "sha256": "5c590dca74d8d5aa9e36cb1c72ca6e8b94881f5de9accbf0bf0be265e4f84d97"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame145.img",
+      "sha256": "eafec8790c908e4e22626e9ef8784443d10fba3e07404ec8fc8f8f0f2c6dc030"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame146.img",
+      "sha256": "a0b73b8b5d599e69fc3f653b826481f8d05c1faff34b035e524e882a11a39021"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame150.img",
+      "sha256": "868c4439b0c12df315b1b924dc0eb3ceb111b61a13e3b4f55772927ac96a8ae2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame151.img",
+      "sha256": "18c9c81fce341f0af4515dbac37ec3f0bab26dd94781585315b569d34c1942a7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame152.img",
+      "sha256": "e6284bc9d25891d8b25f2c6bc98f47126d8d5823aeab4dd58a02f35482ffdeb3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame153.img",
+      "sha256": "73e9a63bc006245925423f95754659a46b3c358f5dd7acc9450552349394959a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame154.img",
+      "sha256": "e27ffc8e8ade119feb9622e09bc3b0d55c1d17a6c019e7f160fe981b65222fcb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame155.img",
+      "sha256": "e5751b89468bb561bf958a005d003805530197e5859bfa5ca41bd7c21d026a3b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame156.img",
+      "sha256": "f884257636419048d3b0cfaeaed208aebed5c472f140741327d385906b4c3d77"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame157.img",
+      "sha256": "14c4747c212e16941b5f83bb1ffe0a0a9ee81e061a5c6fedd1cfb425374c73db"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame158.img",
+      "sha256": "f85ff74d32e798ca80f5208ee8dd857dd1172959ff089dc70b4bc1e2cca077a1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame159.img",
+      "sha256": "f7e6656aeb318ecc4fe0bda92fa5d220eeeb0053504d482b9a3e2b77f201f1aa"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame163.img",
+      "sha256": "556b8b5d515306c6ec5f40228cc71e238104665aaa1c6e5f59d64f3077950826"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame164.img",
+      "sha256": "30e2ce0139e780d5f2aaf453a0c3b43217978a1708639a6cf08ec5bb1888e8c5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame165.img",
+      "sha256": "00b24b27558b55e25d9153640020070a3fd96e8c2e5a631f539f89840be8615e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame166.img",
+      "sha256": "f184f304e88f64a1b8f56cc26dc3501a1ea958701ab123a463a2e54b6d79f62a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame167.img",
+      "sha256": "0b80820dd3fcc702a4f1510ac6c80dc5e53a2c42415507a6e2a47227946c8588"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame168.img",
+      "sha256": "8b5288b94b29b37b6c229312e3e3e3def24fa5493ad1ba176dc666ef7e11806f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame169.img",
+      "sha256": "a9475d7d0f5ec85c04e9e87758f2da3aa8102b925d1c7f4d4a4a6a6e61c0d1a4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame170.img",
+      "sha256": "f35acfe290931baf3070f9cf1d5f77bb9818dcc85f7c6f9a35163ea62a2fb604"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame171.img",
+      "sha256": "dd16e852dec4b4b68a57cf7c9f52d248db1dbcacb6bb9fc567c9d92af0b91aef"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame172.img",
+      "sha256": "8a0c05abbc0f6fe3dd29c6657ce54698ed2f15776fc98419b976f34c22388d6d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame173.img",
+      "sha256": "e9790f49bd2be0a71a31ca9309921fb29b24637980252ee723b805c4985b9363"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame174.img",
+      "sha256": "6735c286297792316d5b06ec14a66c1f2ce3fb9ed8fa54fae37eb6a37b9a9f85"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame175.img",
+      "sha256": "b3650f6f667969c83105ff1fc9ad65d10ff61dc22362b745dfae0f27f8342700"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame176.img",
+      "sha256": "426ab4462df9a66c6aa3fb6d7253df77e9c5ab0f09300e91f223225291c2eadb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame177.img",
+      "sha256": "ce736ab12a5c034c43f5a8c62f928b0cd20a009e27778610ca30217623c35bf2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame178.img",
+      "sha256": "b9b0b5dca37431e5774379bd80545696d08e955b1edbe142d772c8010aa383ac"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame179.img",
+      "sha256": "6a7b64837cf413022f6a9a66f52ccb3eee03d7f3dc35f96dea0dba9920e06941"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame180.img",
+      "sha256": "47a408e315b474ae851a5415b64b615280fd0e0160464fcb3fdce4a7142ce465"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame181.img",
+      "sha256": "a7c4ca40e06dff84f1150d45141dd25613d05226d6bb95379313e8d6b2a01b31"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame182.img",
+      "sha256": "36566831e5b33e8c1d12301d6dd567a581652e3f3dede62ed0519b06bebff0e7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame183.img",
+      "sha256": "3710359bef083407730bad734e28776d9fe7151d580dbb971cd484569f937051"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame184.img",
+      "sha256": "523f310431d8284a4188b91755bf9772b376524df7a4d0d959efadb893ecb0f3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame185.img",
+      "sha256": "1403bdc4765321c57f775eda906d277e20f181330a4fe7ab69535e49c4535963"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame186.img",
+      "sha256": "60dc91f4d911b29493c5c7df629428cb4d199183db0d04c41049d5ead3e73b66"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame187.img",
+      "sha256": "96cdbccdb21cc4f6a9ce5dbab293a7f0c6c6903b6a3f8faa6b679a253b6a3fde"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame188.img",
+      "sha256": "8cc33436a2b205d3b7c9deb4fc4bfd3c3ce0614e0aac31451e26e85d6b4494f5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame189.img",
+      "sha256": "b776223f0510f8d1b1789e1b2a1c790d16517f3154392f6bd702d890de0a7ec3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame190.img",
+      "sha256": "d66cb8697f3ee01daa1dd017fc1cf65e8a80ec4873cf616ae17c0b07942c0871"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame191.img",
+      "sha256": "7ee1f48736ad1b8b976652f121b3eaa1b002dad5ad24677301f25f1e81c01a74"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame192.img",
+      "sha256": "473fa44d80f4be84b0193da3e216620f5508f90792a2b001c90d8aabfd86fd38"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame193.img",
+      "sha256": "b5ee673165aa8bc57676bd74389f7e152697c59261f34e261c0d0c6c5b05ce7d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame194.img",
+      "sha256": "858e1a641c855c82673b0a9a79766054e2cacfe44c3a757ef00cf29d886f83cc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame195.img",
+      "sha256": "82d8af5cfd79971827196fe4a5cdd9ea3a13380d54f681b0d0d4f983128fde23"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame196.img",
+      "sha256": "e9fae7cc18d1dddbd32c8fdcf2db13f2eb740517adf7df9fea8bea486e7d5ba2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame197.img",
+      "sha256": "5e56aa5fc7105d96de17924e5492c3ade63e37dba766a372d8d56d4cee2ab808"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame198.img",
+      "sha256": "7fbf0122512ba00fc3c4225c9505aa6560350133be14d2d9266d55cf06abef8b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame199.img",
+      "sha256": "4968e11ff10991d37b76cc277e6127b39e66d96e10cfda049f48a8c6268d74d8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame20.img",
+      "sha256": "30c3c04dc1a4c654c8f6a9f3393514b3ed5926fcc1d5b0640e6d5682225daee2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame21.img",
+      "sha256": "a585f36fd54c064bd24f5535f11400df5b4d880f3d37132d2043360da8e0f1bb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame23.img",
+      "sha256": "603258bf9b512138b7e559b716ae1f6a80f27bc1a4a305acd6d026118e9d55cc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame24.img",
+      "sha256": "a0c90594761b6fba4e7a34fc828f9b35facd8af21f679a34e10f624b68323e76"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame25.img",
+      "sha256": "ac4a7042e09d919154bffa8a54723ad34754ce89254febc163d0965a7b5bc7de"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame26.img",
+      "sha256": "0963d8acbf4f1beae3f286f2c4f8d16fd95c38730586530886e5fbe5c7d4cfd7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame27.img",
+      "sha256": "84b7aad1de9d6e7bdee501b29805fad99923cc682bbff40748df2e23eb53959e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame28.img",
+      "sha256": "5b132ba3368208603ee75a9f88ee1dea84a90fc39c80096e14270800850ce0d1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame29.img",
+      "sha256": "f117ccb4349021d0fead83f1e7d23f6389a82c9f76688e3ca8fd5e71358a2edb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame3.img",
+      "sha256": "56f1dd5eb5c72504fa8e7081747294d95d505890c634f92eea8cfd383e836a2b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame30.img",
+      "sha256": "c30990a005a4bfc777737e9daf5f94771e3188a189ddbf019cbeb819e261481a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame31.img",
+      "sha256": "52005c5c1f26ea50ddcc359a30c81c23cc10dcc50cfcadfffb5077df313e1db6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame32.img",
+      "sha256": "93dad0c9c958cccd2633b127ae4f2e29da6bb6fb8dd2c324ee7fb08d825baf51"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame33.img",
+      "sha256": "cc4644c18f58177465aec9332ec4f4f0b7c94425c03bdb95c55bd8937ee9eef6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame34.img",
+      "sha256": "3255e3f38be547e860550fbe6851e1fddee9761b9bd3eddbb76a51ce62863867"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame35.img",
+      "sha256": "855362eab217bb0d6c975c6abc17c8525cbd7478b4bf4ed59095948004c6b1f3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame36.img",
+      "sha256": "edac336703964632bc637bed9d8df1761b82ed34a94a01d49fda9e5d5f931987"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame37.img",
+      "sha256": "1ebe0c995467dc7089c76fb2853b8b38eee8c9457128dd05f7d628bf8d7bb181"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame38.img",
+      "sha256": "3788930b80474b5d302ebc96ab6aff3e7230e3cbf3f096dfe0a538047531d5ca"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame39.img",
+      "sha256": "9a6876602822134fd3e2f7aa2873b11a42f807990482ffdeb95ec70cfaefe3eb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame4.img",
+      "sha256": "35431a1feda7c85f950254064b111cc1953b724c309ad1d80c8609894b7b6a45"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame40.img",
+      "sha256": "ae1914dce5660f19f775b8458228469d6235d8c817a68bc21abf4ed1ada12e72"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame41.img",
+      "sha256": "c02c144103344954a59262c94174a84a61ef45baa298172800b502e58edaa2bd"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame42.img",
+      "sha256": "8a024eb1c24e5655af4e87867bab08a7f32f5ba8a0235647a4928864ab7a4c44"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame43.img",
+      "sha256": "20a46e2fefe987e9c93aa4ede05c2f4b73c7ba8dc922f4dc365354bfa498a67f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame5.img",
+      "sha256": "b8d6937006041efab8350e609d82defd02b379b19b2a802d7e5b3abea5f6b193"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame50.img",
+      "sha256": "522f130f73cd64cf7db23d0540d4ad8c0b4663c64dcba3df27323d1ceae90e74"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame51.img",
+      "sha256": "cadc44d66158c55e66695c280ae8a5fea77dc4d0dfbb2c86e21b1e3b6330abf1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame52.img",
+      "sha256": "6de036e0c60149a8a38e8b47802d13df2a9f955d8fec7da459304f57c1f9245d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame54.img",
+      "sha256": "5afb9f27c82279c7637b07b85842b148fed46eb4f7c9454ec18cfff32336a4c3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame55.img",
+      "sha256": "8796563e5a9c6f2ef618b2bedcf3a592db38dd65568f8d6190b221e6cf2f3d2f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame56.img",
+      "sha256": "1199c2b1f7eab45c1ed99dae02dd9b544910649c2fd9523f95eb7fa01711fc19"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame57.img",
+      "sha256": "b421b4a41b2e70b6ac35ebeb3e4a5bf5416e123d100d16a668a531ced9f5cb90"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame58.img",
+      "sha256": "dbff88af3dbbcc28af92cf66263bfa61637e25e876b60554b916b8dd73c94d72"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame59.img",
+      "sha256": "079e55270e6fe419167e21bb98f04c709deea63b4c2e2c4fe279e0c4d95ae596"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame6.img",
+      "sha256": "7c2b43a845bf7151ca3adf1ce1c9d1fdf961934d4618b698bfa094a900ffc06c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame60.img",
+      "sha256": "bf34ac7cbaa4adbad430fe2dd15a1427e16419e96699599cc7c4f818828b883a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame61.img",
+      "sha256": "79ac8647e056dbec31f3c297acaadbd23dee365a697c701f593572e23a121427"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame65.img",
+      "sha256": "80ebd7c553ee926b0ed8088944bd9bb775c6d85f190b2847399a6322215a7a91"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame66.img",
+      "sha256": "f584ddc8b5328c20b6e3bff4399ebc8a19134e6ce5fef96fbdc36804c8d9a217"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame67.img",
+      "sha256": "7f77036d2dfa9bde11bb9a316610873c6f6dd2acfd250144af75439350b17785"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame68.img",
+      "sha256": "eed087da4cf0724e2b883c788dd2dfd60ceb33bb23071aad42ba91e072d8a01c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame69.img",
+      "sha256": "a93006ae53dfad783022790da485e49a815e887d836c9a59bd80e0336672baa7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame7.img",
+      "sha256": "b1529ff507cf4fb4a6cd1a4f371c98ab3b5d7a3c33acc5ff57e1af1af2c25b89"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame70.img",
+      "sha256": "a95003a8f5f8b40b9b47b23fe07112b5a6b60e14b35a73c51935b016dee17fc9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame71.img",
+      "sha256": "2a3da8128891fb5c7e355b3b2bd5e5e6601e46978a0d0bd7cad44f91ef1b51fd"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame72.img",
+      "sha256": "a2fb1608ebb88f6fb45f8919c76ad43107d3fba68c7508d3229c66449202f398"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame73.img",
+      "sha256": "fc54615ab501d2c65ea7fbe43b42db0285860f3c4dbaa9cf654b8476df97cdad"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame74.img",
+      "sha256": "daea12dc32b9db9bd7b19becc48831d7274b968446881df6a53b5acbf84dbcaa"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame75.img",
+      "sha256": "0b911a7ca93fd3fc9e1b79b89d5737ca033927e54dd79ef6035d37069f132f49"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame76.img",
+      "sha256": "9b4aa84cb5cc37ce3a6e4dc239609176a1e88dfcbe3932e71a73b1a3ea772758"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame77.img",
+      "sha256": "95c08cefe68d0b2ad2ae6e8e6c1cd1c5ecd404c1308e2c8395050dca1a4c04b7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame78.img",
+      "sha256": "558f6a2f95ca3bc8517423779378517a4df6a28d820df9c86346db3fa98b2de6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame79.img",
+      "sha256": "c7d86493dd922dc99d83f3436bf4f2a20f6ac7df29384fb33b03523af5f58231"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame8.img",
+      "sha256": "831ff244e1cdc7d142764ffd53da1250248d28c27d831b2df60f7758ff281a5c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame80.img",
+      "sha256": "d690a446c6b5d5eb43d4a4537f941252d343794d2b8b73a736c1e217f8de5686"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame81.img",
+      "sha256": "0d398a636b95d8f2773debed4ebfeaa727813d91dfc3b0b4bb734482683178d6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame82.img",
+      "sha256": "49ad33958a32de97fae01c9a329e8a5938c90bb4dc09f9b70d659a2503c6c871"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame83.img",
+      "sha256": "918d3637fe2e0376e65171c7369a1a1745da08d026fb538b109e131533b25ef8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame86.img",
+      "sha256": "b08a6a90b49d5581e6effbfaaf8683144f1dc8a1ef4e108190137d23ec50c1c2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame87.img",
+      "sha256": "9607f177ce5839dd78e51842d9f0e13d60cf10acc23a745c2a75244ecf464514"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame89.img",
+      "sha256": "6f83695f2e6eb76d92e229f6cabb5d93e89455fa9f83a3debd8808a2f92b8cee"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame9.img",
+      "sha256": "f7317331e382af20e818362797c0e91e58dbf6d6e1d4c5c000c6f5a3fef8c4c6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame90.img",
+      "sha256": "6734e4bf9e73fc831fc3480ffc73dd7d3ef33d58477e8dca3f2eb2e804503348"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame91.img",
+      "sha256": "f135826409a7d66620ecf0a3585388895ed7998cdd7f9576622862cf8779f37e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame92.img",
+      "sha256": "d4f4581c12d71e03550b6001d19de0b612d445e71952307086b36557c11f327d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame93.img",
+      "sha256": "3e719a0fcb4a762d23a3e3ef0d791f8d25eb2570d3602f3ffd46aec42ef0cc49"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame94.img",
+      "sha256": "33bcea5f8c049efac3453aaf406c603ce8a39b2a57d6d9d1c4962db305551268"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame95.img",
+      "sha256": "9eb060ccf0896f1cb928500f23004cabe9b0c7754a029b4b4cdd69dae55218c7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame96.img",
+      "sha256": "da91830bf8439903cf27965722189f9f5999cff50dac03331639935aa17dae84"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame97.img",
+      "sha256": "ec526dc8370c563bd88034e0a006a848ab1f2e0f9b2ac15a09823b663fb61586"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame98.img",
+      "sha256": "339f341bc7ef37dc8b6e8679d37c499806e648fbe31a48e4b4aba59ab6b583ab"
+    },
+    {
+      "nativePath": "res/uiRes/icon/frame/frame99.img",
+      "sha256": "97f8efecaeb0c513fcd8dee3ea7c99372f5e01243ac8b4d8dc7d8aa21027c1a2"
+    }
+  ],
+  "pillowVersion": "13.0.0",
+  "verifier": {
+    "file": "scripts/verify-native-install-fixture.py",
+    "sha256": "34f1fc8c4fbc204466de25911fe57903e38c1f6777230523fa4dd6d2d5bcb62d"
+  },
+  "installer": {
+    "file": "scripts/install-native-ui.py",
+    "sha256": "df563e9713f869896e7dc138937fe0517efe759923134cb6510cba84b3d67166"
+  },
+  "codec": {
+    "file": "scripts/native-ui-format.py",
+    "sha256": "44c2643eb25b28daaaa4c0f914072bf249b8bf22c4161a5ee4e4c1d46d138508"
+  },
+  "nativeResourcesReadBack": 3054,
+  "nonemptyPositionsReadBack": 5415,
+  "packedReplacements": 1109,
+  "looseReplacements": 1945,
+  "unchangedPackedEntries": 2373,
+  "unconvertedEmotionFilesStillSource": 0,
+  "originalPackagePrefixPreserved": true,
+  "unrelatedFixtureFilesUnchanged": true,
+  "installedPackageSha256": "0a6538c54b11182355710ecae69ddb0987a71266989b28fa96db028fe87d4244",
+  "installedIndexSha256": "bb2adac56275a40d60354dca9532a1ae8788279040b62d039e5b97b98f5c5d2d",
+  "repeatApplyAlreadyInstalled": true,
+  "fullDecodedReadbacks": 2,
+  "fixtureClientExeBytes": 35,
+  "fixtureClientExeSha256": "a0133388881d054aee5b3853eaf40cc92a897a5e1c214c65f74724da87aead5b",
+  "fixtureExeIsNonexecutingStub": true,
+  "sourceProgramsExecuted": false,
+  "sourceInputsUnchanged": true,
+  "nativeRuntimeVerified": false,
+  "restoreVerified": true,
+  "restoredFiles": 1947
+}

@@ -7,8 +7,14 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'assets/native-client-maps/selected-v1'
+PVE_MANIFEST = 'assets/native-client-maps/pve-v1/manifest.json'
+BRICK_REPAIR_MANIFEST = 'assets/native-client-maps/pve-brick-repair-v1/manifest.json'
+BRICK_REPAIR_PATHS = {f'object/mapelem/pve/elem{number}_stand.img': 18000 + number
+                      for number in range(217, 229)}
 INPUTS = ('assets/native-client-maps/town-common-v1/manifest.json',
-          'assets/native-client-maps/pve-v1/manifest.json')
+          PVE_MANIFEST,
+          'assets/native-client-maps/families-v1/manifest.json',
+          BRICK_REPAIR_MANIFEST)
 
 
 def record(path):
@@ -44,7 +50,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true')
     check = parser.parse_args().check
-    items, sources, selections, manifests, contracts = {}, {}, set(), [], []
+    items, sources, selections, manifests, contracts, owners = {}, {}, set(), [], [], {}
+    repairs = []
     baseline, archive_sha, excluded = None, None, []
     for name in INPUTS:
         path = ROOT / name
@@ -62,6 +69,8 @@ def main():
         item_keys = {item['nativePath'].casefold() for item in manifest['items']}
         if len(originals) != len(contract['items']) or len(item_keys) != len(manifest['items']) or item_keys != set(originals):
             raise ValueError('Duplicate or incomplete batch source contract')
+        if name == BRICK_REPAIR_MANIFEST and item_keys != set(BRICK_REPAIR_PATHS):
+            raise ValueError('Brick repair must cover exactly the twelve documented source paths')
         selected = {p.casefold() for p in manifest['defaultInstallNativePaths']}
         if len(selected) != len(manifest['defaultInstallNativePaths']):
             raise ValueError('Duplicate default map selection')
@@ -69,8 +78,26 @@ def main():
         for item in manifest['items']:
             key = item['nativePath'].casefold()
             source = originals[key]
-            if key in items or item['sourceSha256'] != source['sourceSha256']:
-                raise ValueError('Map destination conflict or source identity disagreement')
+            if item['sourceSha256'] != source['sourceSha256']:
+                raise ValueError('Map source identity disagreement')
+            if key in items:
+                previous = items[key]
+                if (name != BRICK_REPAIR_MANIFEST or key not in BRICK_REPAIR_PATHS or
+                        owners[key] != PVE_MANIFEST or key in selections or
+                        previous['elementId'] != BRICK_REPAIR_PATHS[key] or
+                        item['elementId'] != previous['elementId'] or
+                        item['sourceSha256'] != previous['sourceSha256'] or
+                        not previous.get('knownMaterialClassificationIssues') or
+                        previous['sha256'] == item['sha256']):
+                    raise ValueError('Undeclared or incompatible map destination replacement')
+                repairs.append({'nativePath':item['nativePath'],'elementId':item['elementId'],
+                                'sourceSha256':item['sourceSha256'],
+                                'previousCandidate':{'file':previous['file'],'sha256':previous['sha256']},
+                                'previousExclusion':previous['knownMaterialClassificationIssues'],
+                                'replacementCandidate':{'file':item['file'],'sha256':item['sha256']},
+                                'logicalResourceCountUnchanged':True})
+            elif name == BRICK_REPAIR_MANIFEST:
+                raise ValueError('Brick repair cannot introduce a new logical map resource')
             checked({'file': item['file'], 'sha256': item['sha256']})
             if item['sha256'] == item['sourceSha256']:
                 raise ValueError('An original image is not an own-art replacement')
@@ -78,12 +105,13 @@ def main():
                 if not frame.get('empty', False):
                     checked({'file': frame['file'], 'sha256': frame['sha256']})
             if key in selected:
-                if (not item['defaultInstallEligible'] or item['visualAlphaWarnings'] or item.get('knownMaterialClassificationIssues') or
+                if (not item['defaultInstallEligible'] or item['visualAlphaWarnings'] or item.get('knownMaterialClassificationIssues') or item.get('knownSemanticIssues') or
                         not item['nativeDecodedAlphaClassAndEnvelopeMatchSource'] or
                         not item['defaultInstallEligibilityVerifiedAfterNativeEncoding']):
                     raise ValueError('Default selection failed its native alpha gate')
                 found.add(key)
             items[key], sources[key] = item, source
+            owners[key] = name
         if found != selected or selected & selections:
             raise ValueError('Missing or overlapping default map resources')
         selections.update(selected)
@@ -99,6 +127,9 @@ def main():
     material_exclusions = [{'nativePath': item['nativePath'], 'elementId': item['elementId'],
                             'issues': item['knownMaterialClassificationIssues']}
                            for item in ordered if item.get('knownMaterialClassificationIssues')]
+    semantic_exclusions = [{'nativePath': item['nativePath'], 'elementId': item['elementId'],
+                            'issues': item['knownSemanticIssues']}
+                           for item in ordered if item.get('knownSemanticIssues')]
     contract_path = HERE / 'source-contract.json'
     save(contract_path, {'schemaVersion': 1, 'scope': 'Source contracts of the selected native map batches',
                         'sourceArchiveSha256': archive_sha, **baseline, 'inputSourceContracts': contracts,
@@ -115,8 +146,10 @@ def main():
               'visualAlphaWarningResourceCount': len(warnings), 'visualAlphaWarningResources': warnings,
               'artworkWarningResourceCount': len(artwork_warnings), 'artworkWarningResources': artwork_warnings,
               'materialReviewExcludedResourceCount': len(material_exclusions), 'materialReviewExcludedResources': material_exclusions,
+              'semanticReviewExcludedResourceCount': len(semantic_exclusions), 'semanticReviewExcludedResources': semantic_exclusions,
               'excludedUnexportedResources': excluded, 'builder': record(Path(__file__).resolve()),
-              'defaultInstallPolicy': 'Union of each batch default subset. Alpha eligibility is not artwork, geometry, lookup, timing or runtime acceptance. Artwork warnings remain pending.',
+              'replacedCandidateResources': repairs,
+              'defaultInstallPolicy': 'Union of each batch default subset, with only the twelve explicitly documented excluded PVE brick candidates replaced by their same-path repairs. Alpha eligibility is not artwork, geometry, lookup, timing or runtime acceptance. Artwork warnings remain pending.',
               'newModelGeneration': False, 'nativeTimingVerified': False, 'nativeRuntimeVerified': False,
               'visualAccepted': False, 'geometryAccepted': False, 'allMapArtComplete': False}
     save(HERE / 'manifest.json', result, check)

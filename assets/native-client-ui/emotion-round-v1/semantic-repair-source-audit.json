@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "sourceContract": {
+    "file": "assets/native-client-ui/emotion-round-v1/source-contract.json",
+    "sha256": "1abd9dc14ec4cf5fdc5fa767c17db8579f86298b2798dd81456e806f1d8a61ef"
+  },
+  "sourceKey": "normal/007",
+  "sourcePhaseObservation": "All four unique source phases share the same eyes/mouth; only the cheek-blush region changes.",
+  "sourceEvidence": [
+    {
+      "sourceFrameIndex": 1,
+      "sourceFrame": {
+        "file": "assets/native-client-ui/emotion-round-v1/references/source-frames/normal/007/01.png",
+        "sha256": "f8e03c8f14c7a6e13a8cf0da3b3b618214e1388da5edebd4696ffed2f1e9efb4",
+        "index": 1,
+        "sourceFrameIndex": 1,
+        "width": 37,
+        "height": 31,
+        "pixelMode": 3,
+        "frameOffset": [
+          2,
+          5
+        ],
+        "decodedRgbaSha256": "d77f4ec40614291fc8ceb66b6420c59fcf3863ea02144dc0a38b3487b19c27d1",
+        "sameSourceRasterAsFrame": null,
+        "sourceFrameDurationMs": null
+      },
+      "differentRawPixelCountComparedToFrame0": 8,
+      "allChangedPixelsWithinBlushRegion": true,
+      "blushRegionLTRB": [
+        7,
+        15,
+        30,
+        20
+      ],
+      "eyeMouthAndOtherPixelsOutsideRegionExactlyEqual": true
+    },
+    {
+      "sourceFrameIndex": 2,
+      "sourceFrame": {
+        "file": "assets/native-client-ui/emotion-round-v1/references/source-frames/normal/007/02.png",
+        "sha256": "5c1ccb7513a50cd5e972b0e97a07595a440131004333f27417ad48d787327f0c",
+        "index": 2,
+        "sourceFrameIndex": 2,
+        "width": 37,
+        "height": 31,
+        "pixelMode": 3,
+        "frameOffset": [
+          2,
+          6
+        ],
+        "decodedRgbaSha256": "e92d2d7b9d7dd6980671d60bee619f5696c885885d17c8ac9175ce660079d7e1",
+        "sameSourceRasterAsFrame": null,
+        "sourceFrameDurationMs": null
+      },
+      "differentRawPixelCountComparedToFrame0": 24,
+      "allChangedPixelsWithinBlushRegion": true,
+      "blushRegionLTRB": [
+        7,
+        15,
+        30,
+        20
+      ],
+      "eyeMouthAndOtherPixelsOutsideRegionExactlyEqual": true
+    },
+    {
+      "sourceFrameIndex": 4,
+      "sourceFrame": {
+        "file": "assets/native-client-ui/emotion-round-v1/references/source-frames/normal/007/04.png",
+        "sha256": "06514c8606cf164a24891d86a581e819346df6735dc0a0619e834c76c7497df5",
+        "index": 4,
+        "sourceFrameIndex": 4,
+        "width": 37,
+        "height": 31,
+        "pixelMode": 3,
+        "frameOffset": [
+          2,
+          6
+        ],
+        "decodedRgbaSha256": "3b69b90889c3514ffe5ee7a26ede8c0be6924376f2b6aba34184867b9045e8f2",
+        "sameSourceRasterAsFrame": null,
+        "sourceFrameDurationMs": null
+      },
+      "differentRawPixelCountComparedToFrame0": 33,
+      "allChangedPixelsWithinBlushRegion": true,
+      "blushRegionLTRB": [
+        7,
+        15,
+        30,
+        20
+      ],
+      "eyeMouthAndOtherPixelsOutsideRegionExactlyEqual": true
+    }
+  ],
+  "originalGeneratedMismatch": {
+    "master": {
+      "file": "assets/native-client-ui/emotion-round-v1/mother-round-02-v1.png",
+      "sha256": "65724c7747521612c33a36b28b16bc52d3106439eff4e3b7e534bd154317013f"
+    },
+    "generationRecord": {
+      "file": "assets/native-client-ui/emotion-round-v1/mother-round-02-v1.png.generation.json",
+      "sha256": "b294eb4f7864204cefa97a6866727bd24c1b8f7deadbd6d87cff77bc92e68eea"
+    },
+    "slotIndex": 0,
+    "sourceRectLTRB": [
+      0,
+      0,
+      256,
+      256
+    ],
+    "mappedSourcePhase": "007/4",
+    "observedMismatch": "Open sparkling wet eyes; the other three own007 cells have closed pinched eyes and the same small3-shaped kiss mouth. This adds an eye action absent from the source."
+  },
+  "ownSameFamilyReference": {
+    "file": "assets/native-client-ui/emotion-round-v1/painted-cells/007/02.png",
+    "sha256": "0ca436d3ccc610368c3c0a8c8c45b4a5d93ea3e9550b719b71fc25b1806fb365"
+  },
+  "referenceProvenance": {
+    "file": "assets/native-client-ui/emotion-round-v1/painted-cells/007/02.png.provenance.json",
+    "sha256": "6c52d9907b2fcca97463864ae80be877ceb08efbe7edc0e9edb10869e6209a97"
+  },
+  "repairRequired": true,
+  "sourceAlphaReused": false,
+  "sourceTimingVerified": false,
+  "nativeRuntimeVerified": false,
+  "visualAccepted": false
+}

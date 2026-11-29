@@ -1,0 +1,874 @@
+{
+  "schemaVersion": 1,
+  "jobId": "cladorn-15",
+  "category": "cladorn",
+  "grid": {
+    "columns": 7,
+    "rows": 3,
+    "cellCount": 21,
+    "order": "row-major"
+  },
+  "motherOutput": "assets/native-client-ui/cladorn-extra-v1/mother-cladorn-15-v1.png",
+  "generationRecordOutput": "assets/native-client-ui/cladorn-extra-v1/mother-cladorn-15-v1.png.generation.json",
+  "prompt": {
+    "file": "assets/native-client-ui/cladorn-extra-v1/prompts/cladorn-15.txt",
+    "sha256": "5865468487cba234a4d7a91c2272ab5e08456ebb811dc96f729c739b3b964ca6"
+  },
+  "referencesInActualAttachmentOrder": [
+    {
+      "file": "references/image/current-20261127/01-mail-event.png",
+      "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413"
+    },
+    {
+      "file": "references/image/current-20261127/team-ui-v2.png",
+      "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94"
+    },
+    {
+      "file": "assets/native-client-ui/cladorn-extra-v1/references/character-calligrapher-style.png",
+      "sha256": "34d13fe2558dee7ab8403180a7cd4c26e95b0b9795181053057b5759c69a5614"
+    },
+    {
+      "file": "assets/native-client-ui/cladorn-extra-v1/job-source-contacts/cladorn-15.png",
+      "sha256": "034f9b14a4f9e0ecd2414c0aa2fcc539fcbafe67f3639a8116f2e2bc75597d13"
+    }
+  ],
+  "styleSnapshotSources": [
+    {
+      "snapshot": {
+        "file": "references/image/current-20261127/01-mail-event.png",
+        "sha256": "f1c1cb5cac9cab31aea470a01de0e8c5f5a353840f1c61d4b5dc14d41bd53413"
+      },
+      "sourceRecord": {
+        "file": "references/image/current-20261127/01-mail-event.png.source.json",
+        "sha256": "ab32f65b474bb948310acfec9ac607143b94af1cb4fa04b4519e6633613b7ea9"
+      },
+      "sourceAbsolutePath": "F:\\work\\image\\designs\\mail-ui-v1\\01-mail-event.png",
+      "purpose": "界面颜色和金玉手绘材质"
+    },
+    {
+      "snapshot": {
+        "file": "references/image/current-20261127/team-ui-v2.png",
+        "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94"
+      },
+      "sourceRecord": {
+        "file": "references/image/current-20261127/team-ui-v2.png.source.json",
+        "sha256": "a0e9e0679f6a1e6c92e2312f77e617fb7af5c682c9ded60d7aa72fb480e27654"
+      },
+      "sourceAbsolutePath": "F:\\work\\image\\designs\\team-ui-v2\\team-ui-v2.png",
+      "purpose": "界面面板控件及同套图标画法"
+    },
+    {
+      "snapshot": {
+        "file": "assets/native-client-ui/cladorn-extra-v1/references/character-calligrapher-style.png",
+        "sha256": "34d13fe2558dee7ab8403180a7cd4c26e95b0b9795181053057b5759c69a5614"
+      },
+      "sourceRecord": {
+        "file": "assets/native-client-ui/cladorn-extra-v1/references/character-calligrapher-style.png.source.json",
+        "sha256": "396b7de024d86b26000cb0b29563b61bc920cd6d7e531abeafb82979e2c01e03"
+      },
+      "sourceAbsolutePath": "E:\\work\\image\\Forge_道家卡牌美术_20261029_021828\\references\\art\\character-calligrapher-style.png",
+      "purpose": "用户指定Q版人物比例、短身体服装、宽袖与绢料/玉金材质的实际图像输入；不复制参考人物身份或法器"
+    }
+  ],
+  "sourceSemanticPage": {
+    "file": "assets/native-client-ui/cladorn-extra-v1/semantic-parts/cladorn-15.json",
+    "sha256": "5347c378159212f3d786ad626adcd32f1b584a1a9f103081578e822d90bf16ee"
+  },
+  "cells": [
+    {
+      "slot": 0,
+      "classIndex": 338,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn548.img",
+      "itemId": 4693,
+      "category": "cladorn",
+      "resourceNumber": 548,
+      "sourceName": "河童服",
+      "sourceSize": [
+        40,
+        24
+      ],
+      "sourceDecodedRgbaSha256": "c5b3bc9a494918b988d387499cf6017de47f39f1d0dc1fe62e288d1417817d73",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn548.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            8,
+            19
+          ],
+          "classIndex": 338
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn548.img",
+          "itemId": 4693,
+          "category": "cladorn",
+          "resourceNumber": 548,
+          "sourceName": "河童服"
+        }
+      ],
+      "sourceVisualObservation": "浅绿河童身体，圆浅绿腹、左右短掌和两条弯短腿，肩部开空。",
+      "ownArtworkRequest": "原创河灵身体套，无头玉绿绒身、象牙水叶腹片，完整双短鳍掌与双弯蹼足，暖金云缝和青玉扣；不添河童头盘、鸟喙或脸。"
+    },
+    {
+      "slot": 1,
+      "classIndex": 339,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn549.img",
+      "itemId": 4694,
+      "category": "cladorn",
+      "resourceNumber": 549,
+      "sourceName": "撒哈拉勇者",
+      "sourceSize": [
+        30,
+        24
+      ],
+      "sourceDecodedRgbaSha256": "abb27770527ff72a8c7771f6b6664de9457bfb3960fee6a316ed6b8fd9cf084c",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn549.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            13,
+            16
+          ],
+          "classIndex": 339
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn549.img",
+          "itemId": 4694,
+          "category": "cladorn",
+          "resourceNumber": 549,
+          "sourceName": "撒哈拉勇者"
+        }
+      ],
+      "sourceVisualObservation": "金橙斜披身衣，左肩红玫瑰，中央金领边，底部多条长细流苏。",
+      "ownArtworkRequest": "原创沙琥行者身衣，完整赭金斜绢胸片、左肩青玉朱梅扣与全幅长流苏，象牙内领和铜云边；不加头冠、人脸或真实徽标。"
+    },
+    {
+      "slot": 2,
+      "classIndex": 340,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn550.img",
+      "itemId": 4695,
+      "category": "cladorn",
+      "resourceNumber": 550,
+      "sourceName": "男式泳裤",
+      "sourceSize": [
+        28,
+        21
+      ],
+      "sourceDecodedRgbaSha256": "536288199a0c852c360ff142f9b9c71ed45851637380e4d7e69d85242d0a97ff",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn550.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            15,
+            21
+          ],
+          "classIndex": 340
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn550.img",
+          "itemId": 4695,
+          "category": "cladorn",
+          "resourceNumber": 550,
+          "sourceName": "男式泳裤"
+        }
+      ],
+      "sourceVisualObservation": "无头浅杏肩胸和双短臂，中央白灰小块，下配红色短泳裤，黄腰线。",
+      "ownArtworkRequest": "原创男式泳裤展示身体件，无头抽象浅杏肩胸与完整双短臂、朱砂双裤腿泳裤、暖金抽绳和青玉侧叶绣；不画乳头、性感细节、人脸或旧白格标。"
+    },
+    {
+      "slot": 3,
+      "classIndex": 341,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn551.img",
+      "itemId": 4696,
+      "category": "cladorn",
+      "resourceNumber": 551,
+      "sourceName": "蓝色忍者衫",
+      "sourceSize": [
+        28,
+        21
+      ],
+      "sourceDecodedRgbaSha256": "66933d1f183e90672324afc3d7a13c4da196f83c67dbe34c38e51c043bb71953",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn551.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            15,
+            21
+          ],
+          "classIndex": 341
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn551.img",
+          "itemId": 4696,
+          "category": "cladorn",
+          "resourceNumber": 551,
+          "sourceName": "蓝色忍者衫"
+        }
+      ],
+      "sourceVisualObservation": "蓝色短忍者衣，双圆袖、中央白色交叉胸纹，黑蓝裤腿，颈口空。",
+      "ownArtworkRequest": "原创碧忍练行身衣，完整宝蓝圆护袖与墨蓝双裤腿、象牙斜襟和青玉腰扣，暖金叶绣替大X标；无头面罩、忍者徽或旧人物脸。"
+    },
+    {
+      "slot": 4,
+      "classIndex": 342,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn552.img",
+      "itemId": 4697,
+      "category": "cladorn",
+      "resourceNumber": 552,
+      "sourceName": "夏日北海道泳装",
+      "sourceSize": [
+        26,
+        20
+      ],
+      "sourceDecodedRgbaSha256": "308c861310a01067b036925460d2640ef1725d86fae9d4c5ce199404577ac41e",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn552.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            15,
+            20
+          ],
+          "classIndex": 342
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn552.img",
+          "itemId": 4697,
+          "category": "cladorn",
+          "resourceNumber": 552,
+          "sourceName": "夏日北海道泳装"
+        }
+      ],
+      "sourceVisualObservation": "蓝白横条泳装，深V颈口，下为蓝色泳裤，左右浅杏双臂和下方短腿。",
+      "ownArtworkRequest": "原创蓝潮条纹泳装展示身，无头中性浅杏双臂与腰侧，完整玉蓝象牙条纹短泳衣及蓝短泳裤，青玉叶扣、暖金边；不加脸、品牌或性感细节。"
+    },
+    {
+      "slot": 5,
+      "classIndex": 343,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn553.img",
+      "itemId": 4698,
+      "category": "cladorn",
+      "resourceNumber": 553,
+      "sourceName": "粉蝶华服[勇气",
+      "sourceSize": [
+        56,
+        33
+      ],
+      "sourceDecodedRgbaSha256": "db4e2d32b30b4b025d611f3649948106fd9b7b4c2082f0f2b25fa1d399ac0caf",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn553.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            11
+          ],
+          "classIndex": 343
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn553.img",
+          "itemId": 4698,
+          "category": "cladorn",
+          "resourceNumber": 553,
+          "sourceName": "粉蝶华服[勇气"
+        }
+      ],
+      "sourceVisualObservation": "浅粉华服身，双巨大透明粉蝶翼上扬并有下翼瓣，中间粉褶裙和空领。",
+      "ownArtworkRequest": "原创粉蝶绢华服，无头象牙桃粉身裙、完整左右上下瓣薄蝶翼，浅青玉叶翅脉与暖金腰结，粉绡分层裙；不画蝴蝶头、仙子脸或冠，双翼全保。"
+    },
+    {
+      "slot": 6,
+      "classIndex": 344,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn554.img",
+      "itemId": 1735,
+      "category": "cladorn",
+      "resourceNumber": 554,
+      "sourceName": "白羊座黄金圣衣",
+      "sourceSize": [
+        48,
+        26
+      ],
+      "sourceDecodedRgbaSha256": "921d066215bb070e62a490dbf0dc4e09f6be02d38ce51b13071584dd7637b21f",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn554.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            5,
+            14
+          ],
+          "classIndex": 344
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn554.img",
+          "itemId": 1735,
+          "category": "cladorn",
+          "resourceNumber": 554,
+          "sourceName": "白羊座黄金圣衣"
+        }
+      ],
+      "sourceVisualObservation": "金色圣衣身体，左右高大卷弯羊角肩，竖甲胸身、护臂和双金靴。",
+      "ownArtworkRequest": "原创绒岚金玉身甲，完整双外卷公羊角肩护、象牙夹青玉六角胸板、铜金分节护臂与双靴，墨玉织腰；全新圆叶板甲结构，无旧圣衣符号、头盔或脸。"
+    },
+    {
+      "slot": 7,
+      "classIndex": 345,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn555.img",
+      "itemId": 1736,
+      "category": "cladorn",
+      "resourceNumber": 555,
+      "sourceName": "处女座黄金圣衣",
+      "sourceSize": [
+        38,
+        26
+      ],
+      "sourceDecodedRgbaSha256": "c25a1135abc8ccd76b0707edc863b8414464c205dd1a46a9deb2535570c26f33",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn555.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            10,
+            14
+          ],
+          "classIndex": 345
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn555.img",
+          "itemId": 1736,
+          "category": "cladorn",
+          "resourceNumber": 555,
+          "sourceName": "处女座黄金圣衣"
+        }
+      ],
+      "sourceVisualObservation": "金色宽肩圣甲，双横展肩片、中央尖圆护腹和细竖胸线，下部双金靴。",
+      "ownArtworkRequest": "原创莲仪金身甲，完整双平展莲杯肩护、象牙青玉花胸板、铜金瓣形腹甲和双靴，玉绿短绢腰边；重做分片与扣位，不复制星座圣衣纹，不画头盔、人头或脸。"
+    },
+    {
+      "slot": 8,
+      "classIndex": 346,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn556.img",
+      "itemId": 1737,
+      "category": "cladorn",
+      "resourceNumber": 556,
+      "sourceName": "金牛座黄金圣衣",
+      "sourceSize": [
+        48,
+        28
+      ],
+      "sourceDecodedRgbaSha256": "e4d56020cd1019750696aad85b891cccd4713dad5b4c3643a49fcb4d4935032c",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn556.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            4,
+            15
+          ],
+          "classIndex": 346
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn556.img",
+          "itemId": 1737,
+          "category": "cladorn",
+          "resourceNumber": 556,
+          "sourceName": "金牛座黄金圣衣"
+        }
+      ],
+      "sourceVisualObservation": "金色重甲身，左右巨大上弯牛角肩，中央浅白胸甲、厚护臂和双金靴。",
+      "ownArtworkRequest": "原创岩牛铜玉身甲，完整双弧牛角肩与圆厚护拳、象牙山云胸块、墨玉宽腰和双重靴，暖金叶鳞；重做胸腹和关节，不画牛头、旧圣衣符或人脸。"
+    },
+    {
+      "slot": 9,
+      "classIndex": 347,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn557.img",
+      "itemId": 1738,
+      "category": "cladorn",
+      "resourceNumber": 557,
+      "sourceName": "巨蟹座黄金圣衣",
+      "sourceSize": [
+        46,
+        26
+      ],
+      "sourceDecodedRgbaSha256": "094423dc20e30ba6800f36780f59c446c36cba1f30ffa7598cdda2a4a86f3939",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn557.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            6,
+            14
+          ],
+          "classIndex": 347
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn557.img",
+          "itemId": 1738,
+          "category": "cladorn",
+          "resourceNumber": 557,
+          "sourceName": "巨蟹座黄金圣衣"
+        }
+      ],
+      "sourceVisualObservation": "黄金蟹甲身，肩上有左右细长水平尖翅，中央亮圆胸核，下有短甲腿。",
+      "ownArtworkRequest": "原创潮蟹金玉身甲，完整双横弯钳叶肩护、象牙云盾嵌青玉葫芦核、铜金叠鳞腹片和双靴；不用旧圆灯胸及圣衣线图，无蟹头或头盔。"
+    },
+    {
+      "slot": 10,
+      "classIndex": 348,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn558.img",
+      "itemId": 1739,
+      "category": "cladorn",
+      "resourceNumber": 558,
+      "sourceName": "摩羯座黄金圣衣",
+      "sourceSize": [
+        46,
+        32
+      ],
+      "sourceDecodedRgbaSha256": "e634123861fc5c6f3ae62b64496d3f371857fabe9516e6c851c4561da2342f04",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn558.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            6,
+            11
+          ],
+          "classIndex": 348
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn558.img",
+          "itemId": 1739,
+          "category": "cladorn",
+          "resourceNumber": 558,
+          "sourceName": "摩羯座黄金圣衣"
+        }
+      ],
+      "sourceVisualObservation": "金褐山羊甲身，两侧尖弯角肩上扬，中央白色V胸片，双臂与金靴完整。",
+      "ownArtworkRequest": "原创峦羊金身甲，完整双弯山角肩护、象牙竖山褶胸片、玉青织腰和铜金分层腿靴；重做甲片扣位，不保旧白V圣甲，不加头脸。"
+    },
+    {
+      "slot": 11,
+      "classIndex": 349,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn559.img",
+      "itemId": 1740,
+      "category": "cladorn",
+      "resourceNumber": 559,
+      "sourceName": "射手座黄金圣衣",
+      "sourceSize": [
+        53,
+        46
+      ],
+      "sourceDecodedRgbaSha256": "3f36611e53d3e28c316434676fce904d95ae74d0b9874c7b559a01a33ffb762a",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn559.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            2,
+            3
+          ],
+          "classIndex": 349
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn559.img",
+          "itemId": 1740,
+          "category": "cladorn",
+          "resourceNumber": 559,
+          "sourceName": "射手座黄金圣衣"
+        }
+      ],
+      "sourceVisualObservation": "金色射手甲身，左右翼肩、两只金靴，左边有很高的细弯弓杆向上伸。",
+      "ownArtworkRequest": "原创羽弦金玉身甲，完整双短雕羽肩与左侧全高栗金叶弓、象牙护腹和青玉胸叶，铜金护臂双靴、墨绿绢腰；不加射手脸、头或旧圣衣符。"
+    },
+    {
+      "slot": 12,
+      "classIndex": 350,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn560.img",
+      "itemId": 1741,
+      "category": "cladorn",
+      "resourceNumber": 560,
+      "sourceName": "狮子座黄金圣衣",
+      "sourceSize": [
+        42,
+        27
+      ],
+      "sourceDecodedRgbaSha256": "c834bfd465a7b3a5a1fb3dd952685beca8ae17da07acd3b4bc834d0377a0110f",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn560.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            8,
+            14
+          ],
+          "classIndex": 350
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn560.img",
+          "itemId": 1741,
+          "category": "cladorn",
+          "resourceNumber": 560,
+          "sourceName": "狮子座黄金圣衣"
+        }
+      ],
+      "sourceVisualObservation": "黄金狮甲身，双侧宽大圆方肩、厚护臂、中央圆胸纹和双金靴。",
+      "ownArtworkRequest": "原创绒阳金玉身甲，完整双瓣狮鬃肩护、象牙青玉梅胸盾和铜金厚护腕，双金靴、朱砂细腰绢；不复刻旧圆胸甲线，不加狮头、人头或面罩。"
+    },
+    {
+      "slot": 13,
+      "classIndex": 351,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn561.img",
+      "itemId": 1742,
+      "category": "cladorn",
+      "resourceNumber": 561,
+      "sourceName": "双鱼座黄金圣衣",
+      "sourceSize": [
+        50,
+        30
+      ],
+      "sourceDecodedRgbaSha256": "bbfe54905fe05068a867db266237f32500fd2684859f8d3ee54edd3023a5d663",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn561.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            4,
+            12
+          ],
+          "classIndex": 351
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn561.img",
+          "itemId": 1742,
+          "category": "cladorn",
+          "resourceNumber": 561,
+          "sourceName": "双鱼座黄金圣衣"
+        }
+      ],
+      "sourceVisualObservation": "黄金双鱼甲身，两侧羽鳍肩长片斜向上伸，中央浅胸片，双足金靴。",
+      "ownArtworkRequest": "原创双汐金身甲，完整双三叶鱼鳍肩与护臂、象牙交叠鳞胸嵌青玉花、铜金分瓣腰甲和双靴；全新板甲结构，无鱼头、旧圣衣字形或脸。"
+    },
+    {
+      "slot": 14,
+      "classIndex": 352,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn562.img",
+      "itemId": 1743,
+      "category": "cladorn",
+      "resourceNumber": 562,
+      "sourceName": "双子座黄金圣衣",
+      "sourceSize": [
+        46,
+        28
+      ],
+      "sourceDecodedRgbaSha256": "ff5617db47c9288564861b9b8cae82127c4b7ae907bc12093b6a3a1f20569810",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn562.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            6,
+            13
+          ],
+          "classIndex": 352
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn562.img",
+          "itemId": 1743,
+          "category": "cladorn",
+          "resourceNumber": 562,
+          "sourceName": "双子座黄金圣衣"
+        }
+      ],
+      "sourceVisualObservation": "黄金双子甲身，左右巨圆凹杯形肩甲，中央小蓝圆核，长腹片与双靴。",
+      "ownArtworkRequest": "原创双云铜玉身甲，完整双凹月杯肩、两片对称青玉叶护胸与象牙分襟腹片，铜金环扣和双重靴；不画双子脸、旧圆核圣衣线或头盔。"
+    },
+    {
+      "slot": 15,
+      "classIndex": 353,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn563.img",
+      "itemId": 1744,
+      "category": "cladorn",
+      "resourceNumber": 563,
+      "sourceName": "水瓶座黄金圣衣",
+      "sourceSize": [
+        48,
+        29
+      ],
+      "sourceDecodedRgbaSha256": "5345c6b3e82eba670699dfa81c7ac384b932c80c84ed22de684ff92c07017065",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn563.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            5,
+            13
+          ],
+          "classIndex": 353
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn563.img",
+          "itemId": 1744,
+          "category": "cladorn",
+          "resourceNumber": 563,
+          "sourceName": "水瓶座黄金圣衣"
+        }
+      ],
+      "sourceVisualObservation": "金色水瓶甲身，双横展长口杯状肩甲，中央白金长胸板和宽腰，双金靴。",
+      "ownArtworkRequest": "原创流泉金玉身甲，完整双水罐口肩护、象牙葫芦护胸与青玉流水纵片、铜金分层裙甲及双靴；重做扣纹与关节，无旧圣衣符、头或脸。"
+    },
+    {
+      "slot": 16,
+      "classIndex": 354,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn564.img",
+      "itemId": 1745,
+      "category": "cladorn",
+      "resourceNumber": 564,
+      "sourceName": "天秤座黄金圣衣",
+      "sourceSize": [
+        48,
+        33
+      ],
+      "sourceDecodedRgbaSha256": "5c9351d675aedc17d97ab7608f5438e5de2611e742d1f0615fd13fe0c9adc892",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn564.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            5,
+            11
+          ],
+          "classIndex": 354
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn564.img",
+          "itemId": 1745,
+          "category": "cladorn",
+          "resourceNumber": 564,
+          "sourceName": "天秤座黄金圣衣"
+        }
+      ],
+      "sourceVisualObservation": "金色天秤甲身，左侧长杆斜向上伸，右侧有圆金护盾，中央宽胸腰与双靴。",
+      "ownArtworkRequest": "原创衡叶金玉身甲，完整左长叶杖与右圆云叶盾、象牙宽护胸嵌青玉秤纹，铜金腕甲腰甲和双靴；保杖盾全长，不画旧圣衣标志、人脸或冠。"
+    },
+    {
+      "slot": 17,
+      "classIndex": 355,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn565.img",
+      "itemId": 1746,
+      "category": "cladorn",
+      "resourceNumber": 565,
+      "sourceName": "天蝎座黄金圣衣",
+      "sourceSize": [
+        48,
+        35
+      ],
+      "sourceDecodedRgbaSha256": "72dfe4a5e5cf940b0ba58dd310efdb7098c3ef84abe492b8e9f92ebbfcc1116a",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn565.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            5,
+            10
+          ],
+          "classIndex": 355
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn565.img",
+          "itemId": 1746,
+          "category": "cladorn",
+          "resourceNumber": 565,
+          "sourceName": "天蝎座黄金圣衣"
+        }
+      ],
+      "sourceVisualObservation": "金色天蝎甲身，左右很高的弯角钳肩，中央直竖胸腹甲和双金靴。",
+      "ownArtworkRequest": "原创钳云铜玉身甲，完整双高卷叶钳肩、青玉纵叶胸板与象牙腹片，铜金节臂、短绢腰穗和双重靴；重做板甲，不加蝎头、额外尾、旧圣衣符或脸。"
+    },
+    {
+      "slot": 18,
+      "classIndex": 356,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn566.img",
+      "itemId": 1747,
+      "category": "cladorn",
+      "resourceNumber": 566,
+      "sourceName": "教皇袍",
+      "sourceSize": [
+        54,
+        41
+      ],
+      "sourceDecodedRgbaSha256": "491128bac3a21511585a90ee217f4f347b1641d20ec7c256a0eb51f1df81dbae",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn566.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            1,
+            8
+          ],
+          "classIndex": 356
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn566.img",
+          "itemId": 1747,
+          "category": "cladorn",
+          "resourceNumber": 566,
+          "sourceName": "教皇袍"
+        }
+      ],
+      "sourceVisualObservation": "红色宽肩教皇袍，左右细白肩杆斜上伸，中央金蓝胸片，下是长白灰百褶裙。",
+      "ownArtworkRequest": "原创丹仪大礼身袍，完整朱砂宽肩披与双细象牙肩绢、青玉叶胸章，暖金卷领和全幅米白长褶裙；不加教皇头冠、脸、十字或旧圣甲徽。"
+    },
+    {
+      "slot": 19,
+      "classIndex": 357,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn567.img",
+      "itemId": 2278,
+      "category": "cladorn",
+      "resourceNumber": 567,
+      "sourceName": "天使裙",
+      "sourceSize": [
+        56,
+        34
+      ],
+      "sourceDecodedRgbaSha256": "7407acc4cd41beba2c906f83c16c37839b7af233a157e0ccb2712191fb80af40",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn567.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            10
+          ],
+          "classIndex": 357
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn567.img",
+          "itemId": 2278,
+          "category": "cladorn",
+          "resourceNumber": 567,
+          "sourceName": "天使裙"
+        }
+      ],
+      "sourceVisualObservation": "粉色天使短裙，双浅蓝肩结和层叠粉裙，左右有多枚分离小粉心与圆点。",
+      "ownArtworkRequest": "原创粉莲天使身裙，完整象牙桃粉胸衣、双玉蓝肩花和五瓣绢裙，保左右全部独立小粉玉心/点坠，暖金小叶腰扣；无天使头脸、冠或背景光雾。"
+    },
+    {
+      "slot": 20,
+      "classIndex": 358,
+      "nativePath": "res/uiRes/icon/cladorn/cladorn568.img",
+      "itemId": 2279,
+      "category": "cladorn",
+      "resourceNumber": 568,
+      "sourceName": "黑玫瑰裙",
+      "sourceSize": [
+        43,
+        27
+      ],
+      "sourceDecodedRgbaSha256": "1bf15d7c7717a854328ea9f36d25230c3cd4b450df70c4c1f4c0737b8824979d",
+      "sourcePositions": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn568.img",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            7,
+            15
+          ],
+          "classIndex": 358
+        }
+      ],
+      "sourceCatalogBindings": [
+        {
+          "nativePath": "res/uiRes/icon/cladorn/cladorn568.img",
+          "itemId": 2279,
+          "category": "cladorn",
+          "resourceNumber": 568,
+          "sourceName": "黑玫瑰裙"
+        }
+      ],
+      "sourceVisualObservation": "黑玫瑰身裙，双黑绿高展宽袖，中央粉白花领，下接亮玫粉多片裙摆。",
+      "ownArtworkRequest": "原创墨玫绢身裙，完整双墨玉黑绿瓣袖、象牙新玫叶领结和梅粉多褶裙，青玉腰扣、暖金细花边；不画黑玫瑰头饰、人脸或旧角色符。"
+    }
+  ],
+  "input": {
+    "prompt": "为原创游戏《灵葫大作战》画道家Q版高清手绘身体装扮库存母图，精确7列×3行，恰好21件完整独立服饰，横向逐行顺序，无空位或占位图。这是身体衣装/盔甲/袍裙/玩偶服/围巾等库存，不是帽子或头饰；不能把衣服画成道冠或面具。每格只画所指定的衣装本体与完整袖、领、下摆、鞋脚、尾、披风及配套组件；只有条目明确指定才用全新Q版无身份示范小身体，不复制原角色脸或原IP，不自行增加人头、头饰、场景或武器。附件1邮件与附件2组队图参考玉绿象牙白暖金、朱砂桃粉点缀的精细圆润道家Q手绘，绢、棉绒、皮革、玉、金属按物件分别表现，不把不同服饰统一成同款白绿袍。附件3只参考原创Q人物大头短身比例、宽松衣料和细腻手绘完成度，不复制参考人物身份或整张图。附件4是本页实际原件类型/方向/组合参照，旧蓝框、影子、商标、旧IP及像素线条不照搬，不复制源RGB/Alpha。全部重新原创设计，每个编号保持自己的服装种类、主色关系和功能，不用一件通用道袍填满不同格。真正RGBA透明PNG，主体外Alpha0；不画纸底、白底、灰底、彩雾、棋盘、光晕、格线、标签、数字、字母、水印。每件完整居中缩入本格，四边尽量至少24px真透明，相邻件尽量48px真透明走廊；长袖、裙摆、肩甲、裙边、手足、垂带、尾巴、翅与分离小件不能跨格或截断。不画世界动作连续帧。\n\n第1格（行1列1，cladorn资源548）：原创河灵身体套，无头玉绿绒身、象牙水叶腹片，完整双短鳍掌与双弯蹼足，暖金云缝和青玉扣；不添河童头盘、鸟喙或脸。\n第2格（行1列2，cladorn资源549）：原创沙琥行者身衣，完整赭金斜绢胸片、左肩青玉朱梅扣与全幅长流苏，象牙内领和铜云边；不加头冠、人脸或真实徽标。\n第3格（行1列3，cladorn资源550）：原创男式泳裤展示身体件，无头抽象浅杏肩胸与完整双短臂、朱砂双裤腿泳裤、暖金抽绳和青玉侧叶绣；不画乳头、性感细节、人脸或旧白格标。\n第4格（行1列4，cladorn资源551）：原创碧忍练行身衣，完整宝蓝圆护袖与墨蓝双裤腿、象牙斜襟和青玉腰扣，暖金叶绣替大X标；无头面罩、忍者徽或旧人物脸。\n第5格（行1列5，cladorn资源552）：原创蓝潮条纹泳装展示身，无头中性浅杏双臂与腰侧，完整玉蓝象牙条纹短泳衣及蓝短泳裤，青玉叶扣、暖金边；不加脸、品牌或性感细节。\n第6格（行1列6，cladorn资源553）：原创粉蝶绢华服，无头象牙桃粉身裙、完整左右上下瓣薄蝶翼，浅青玉叶翅脉与暖金腰结，粉绡分层裙；不画蝴蝶头、仙子脸或冠，双翼全保。\n第7格（行1列7，cladorn资源554）：原创绒岚金玉身甲，完整双外卷公羊角肩护、象牙夹青玉六角胸板、铜金分节护臂与双靴，墨玉织腰；全新圆叶板甲结构，无旧圣衣符号、头盔或脸。\n第8格（行2列1，cladorn资源555）：原创莲仪金身甲，完整双平展莲杯肩护、象牙青玉花胸板、铜金瓣形腹甲和双靴，玉绿短绢腰边；重做分片与扣位，不复制星座圣衣纹，不画头盔、人头或脸。\n第9格（行2列2，cladorn资源556）：原创岩牛铜玉身甲，完整双弧牛角肩与圆厚护拳、象牙山云胸块、墨玉宽腰和双重靴，暖金叶鳞；重做胸腹和关节，不画牛头、旧圣衣符或人脸。\n第10格（行2列3，cladorn资源557）：原创潮蟹金玉身甲，完整双横弯钳叶肩护、象牙云盾嵌青玉葫芦核、铜金叠鳞腹片和双靴；不用旧圆灯胸及圣衣线图，无蟹头或头盔。\n第11格（行2列4，cladorn资源558）：原创峦羊金身甲，完整双弯山角肩护、象牙竖山褶胸片、玉青织腰和铜金分层腿靴；重做甲片扣位，不保旧白V圣甲，不加头脸。\n第12格（行2列5，cladorn资源559）：原创羽弦金玉身甲，完整双短雕羽肩与左侧全高栗金叶弓、象牙护腹和青玉胸叶，铜金护臂双靴、墨绿绢腰；不加射手脸、头或旧圣衣符。\n第13格（行2列6，cladorn资源560）：原创绒阳金玉身甲，完整双瓣狮鬃肩护、象牙青玉梅胸盾和铜金厚护腕，双金靴、朱砂细腰绢；不复刻旧圆胸甲线，不加狮头、人头或面罩。\n第14格（行2列7，cladorn资源561）：原创双汐金身甲，完整双三叶鱼鳍肩与护臂、象牙交叠鳞胸嵌青玉花、铜金分瓣腰甲和双靴；全新板甲结构，无鱼头、旧圣衣字形或脸。\n第15格（行3列1，cladorn资源562）：原创双云铜玉身甲，完整双凹月杯肩、两片对称青玉叶护胸与象牙分襟腹片，铜金环扣和双重靴；不画双子脸、旧圆核圣衣线或头盔。\n第16格（行3列2，cladorn资源563）：原创流泉金玉身甲，完整双水罐口肩护、象牙葫芦护胸与青玉流水纵片、铜金分层裙甲及双靴；重做扣纹与关节，无旧圣衣符、头或脸。\n第17格（行3列3，cladorn资源564）：原创衡叶金玉身甲，完整左长叶杖与右圆云叶盾、象牙宽护胸嵌青玉秤纹，铜金腕甲腰甲和双靴；保杖盾全长，不画旧圣衣标志、人脸或冠。\n第18格（行3列4，cladorn资源565）：原创钳云铜玉身甲，完整双高卷叶钳肩、青玉纵叶胸板与象牙腹片，铜金节臂、短绢腰穗和双重靴；重做板甲，不加蝎头、额外尾、旧圣衣符或脸。\n第19格（行3列5，cladorn资源566）：原创丹仪大礼身袍，完整朱砂宽肩披与双细象牙肩绢、青玉叶胸章，暖金卷领和全幅米白长褶裙；不加教皇头冠、脸、十字或旧圣甲徽。\n第20格（行3列6，cladorn资源567）：原创粉莲天使身裙，完整象牙桃粉胸衣、双玉蓝肩花和五瓣绢裙，保左右全部独立小粉玉心/点坠，暖金小叶腰扣；无天使头脸、冠或背景光雾。\n第21格（行3列7，cladorn资源568）：原创墨玫绢身裙，完整双墨玉黑绿瓣袖、象牙新玫叶领结和梅粉多褶裙，青玉腰扣、暖金细花边；不画黑玫瑰头饰、人脸或旧角色符。\n",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\references\\image\\current-20261127\\01-mail-event.png",
+      "E:\\work\\qqtang-daoist-remake\\references\\image\\current-20261127\\team-ui-v2.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cladorn-extra-v1\\references\\character-calligrapher-style.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\cladorn-extra-v1\\job-source-contacts\\cladorn-15.png"
+    ],
+    "transparent_background": true
+  },
+  "transparentBackground": true,
+  "minimumTransparentMarginPx": 24,
+  "visibleAlphaGateThreshold": 8,
+  "worldAnimationIncluded": false,
+  "sourceOnly": true,
+  "modelInvokedByThisScript": false,
+  "crossCategoryCapArtworkReuseAllowed": false,
+  "outerCanvasExceptionsAllowed": false
+}

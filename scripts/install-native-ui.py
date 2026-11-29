@@ -70,11 +70,46 @@ def child(root, relative):
     return path
 
 
+def inspect_replacement(item, source, replacement):
+    """Inspect declared pixels while preserving one exact, uninterpreted source suffix."""
+    native_path = 'res/uiRes/icon/cladorn/cladorn568.img'
+    if item['nativePath'] != native_path:
+        return codec.inspect_native(replacement, metadata_only=True)
+    source_sha = 'c6d8fa2b43e379c48888a01d2005bf6a725580563e752fb5eb24e90d529256d3'
+    tail_sha = '6ded93a41d14a55d88af0af9b2d3d4324b397927bd9421c1877f8c1c134274e5'
+    header_sha = '063bb57e18fbe46137f231e5d7f1acac5a515cc41685b62d779882d02bc06c0e'
+    original = source['metadata']
+    if (source.get('nativePath') != native_path or source.get('sourceSha256') != source_sha
+            or item.get('sourceSha256') != source_sha or original.get('sha256') != source_sha
+            or original.get('byteLength') != 5228 or original.get('parsedByteLength') != 4712
+            or original.get('trailingByteLength') != 516
+            or original.get('trailingBytesSha256') != tail_sha
+            or item.get('containerNormalization')):
+        raise ValueError('Preserved native suffix does not match the exact source contract')
+    if (len(replacement) != 5228 or digest(replacement[:68]) != header_sha
+            or digest(replacement[4712:]) != tail_sha):
+        raise ValueError('Preserved native header, length or opaque suffix changed')
+    metadata, _ = codec.inspect_native(replacement[:4712], metadata_only=True)
+    frame = metadata['frames'][0]
+    if (metadata['version'] != 65537 or metadata['frameCount'] != 1
+            or (frame['pixelDataOffset'], frame['pixelByteLength'], frame['width'], frame['height'],
+                frame['pixelMode'], frame['frameOffset'], frame['unknownImageHeaderWord'])
+            != (68, 4644, 43, 27, 8, [7, 15], 176)):
+        raise ValueError('Preserved native declared pixel envelope changed')
+    metadata.update(byteLength=len(replacement), sha256=digest(replacement), parsedByteLength=4712,
+                    trailingByteLength=516, trailingBytesSha256=tail_sha,
+                    strictCompleteContainerAccepted=False, strictDeclaredStructureAccepted=False,
+                    referenceOnlyOpaqueVersionedSuffix=True, runtimeUsable=False,
+                    suffixInterpretation='Uninterpreted; original suffix retained byte-for-byte',
+                    inspectionScope='Exact allowlisted header and declared pixels; complete suffix semantics unverified')
+    return metadata, None
+
+
 def native_replacement(item, source):
     replacement = (ROOT/item['file']).read_bytes()
     if digest(replacement) != item['sha256']:
         raise ValueError('Native patch image differs')
-    inspected, _ = codec.inspect_native(replacement, metadata_only=True)
+    inspected, _ = inspect_replacement(item, source, replacement)
     original = source['metadata']
     if original.get('format') == 'TGA':
         if (inspected.get('format') != 'TGA' or any(inspected.get(k) != original.get(k)

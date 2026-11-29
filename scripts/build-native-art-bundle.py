@@ -10,9 +10,24 @@ INPUTS = (
     ('ui','assets/native-client-ui/login-v1/manifest.json'),
     ('inventory','assets/native-client-ui/inventory-v1/manifest.json'),
     ('inventory-phases','assets/native-client-ui/inventory-phases-v1/manifest.json'),
+    ('extra-icons','assets/native-client-ui/extra-icons-v1/manifest.json'),
+    ('mouth-extra','assets/native-client-ui/mouth-extra-v1/manifest.json'),
+    ('npack-extra','assets/native-client-ui/npack-extra-v1/manifest.json'),
+    ('fpack-extra','assets/native-client-ui/fpack-extra-v1/manifest.json'),
+    ('cap-extra','assets/native-client-ui/cap-extra-v1/manifest.json'),
+    ('frame-extra','assets/native-client-ui/frame-extra-v1/manifest.json'),
     ('emotion-symbols','assets/native-client-ui/emotion-symbols-v1/manifest.json'),
     ('emotion-static','assets/native-client-ui/emotion-static-v1/manifest.json'),
+    ('emotion-props-motion','assets/native-client-ui/emotion-props-motion-v1/manifest.json'),
+    ('emotion-actors','assets/native-client-ui/emotion-actors-v1/manifest.json'),
+    ('emotion-round','assets/native-client-ui/emotion-round-v1/manifest.json'),
+    ('emotion-pink','assets/native-client-ui/emotion-pink-v1/manifest.json'),
+    ('emotion-gold','assets/native-client-ui/emotion-gold-v1/manifest.json'),
     ('head-world','assets/native-client-heads/world-v1/manifest.json'),
+    ('head-world-extra','assets/native-client-heads/world-extra-v1/manifest.json'),
+    ('effects-world','assets/native-client-effects/world-v1/manifest.json'),
+    ('flames-own','assets/native-client-effects/flames-own-v1/manifest.json'),
+    ('world-ready','assets/native-client-world/ready-v1/manifest.json'),
 )
 
 
@@ -104,6 +119,7 @@ def main():
             raise ValueError('Default map selection has missing or overlapping resources')
         groups.append({'group':group,'manifest':record(manifest_path),'nativeResources':len(selected),
                        'sourcePositions':sum(len(items[key]['frames']) for key in selected),
+                       'nonemptyPositions':sum(not frame.get('empty',False) for key in selected for frame in items[key]['frames']),
                        'selection':'defaultInstallNativePaths' if selection is not None else 'all prepared items'})
         manifests.append(record(manifest_path))
         contracts.append(record(contract_path))
@@ -114,12 +130,16 @@ def main():
               'sourceContract':record(HERE/'source-contract.json'),'inputManifests':manifests,'groups':groups,
               'items':[items[key] for key in sorted(items)],'nativeResources':len(items),
               'sourcePositions':sum(len(item['frames']) for item in items.values()),
+              'nonemptyPositions':sum(not frame.get('empty',False) for item in items.values() for frame in item['frames']),
+              'sourcePositionsMeaning':'Declared frame records; nonemptyPositions excludes original structural empty records.',
               'builder':record(Path(__file__).resolve()),'newModelGeneration':False,'nativeBuildInvokesImageModel':False,
               'upstreamArtwork':'Input manifests carry the artwork and generation records; this composer does not generate images.',
               'fullGameArtComplete':False,'visualAccepted':False,'nativeRuntimeVerified':False}
     write_json(HERE/'manifest.json',result,args.check)
     print(json.dumps({'nativeResources':result['nativeResources'],'sourcePositions':result['sourcePositions'],
-                      'groups':groups,'replay':args.check},ensure_ascii=False))
+                      'nonemptyPositions':result['nonemptyPositions'],
+                      'groups':[{key:entry[key] for key in ('group','nativeResources','sourcePositions','nonemptyPositions')}
+                                for entry in groups],'replay':args.check},ensure_ascii=False))
 
 
 if __name__ == '__main__':

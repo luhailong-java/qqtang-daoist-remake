@@ -36,15 +36,21 @@ def verify(client, manifest_paths, verified_on=None):
             raise ValueError('Source contract differs')
         contract = json.loads(contract_path.read_bytes())
         sources = {e['nativePath']:e for e in contract['items']}
-        count = 0
+        count, declared_count, nonempty_count = 0, 0, 0
         for item in manifest['items']:
             key = item['nativePath'].lower()
             if key in seen:
                 raise ValueError('Two active batches target the same native art')
             seen.add(key)
             expected = installer.native_replacement(item,sources[item['nativePath']])
-            metadata,_ = installer.codec.inspect_native(expected,metadata_only=True)
+            metadata,_ = installer.inspect_replacement(item, sources[item['nativePath']], expected)
             previews = {e['index']:e for e in item['frames']}
+            if len(previews) != len(item['frames']):
+                raise ValueError('Duplicate native preview position')
+            expected_indices = {frame['index'] for frame in metadata['frames'] if not frame['empty']}
+            if {index for index, frame in previews.items() if not frame.get('empty',False)} != expected_indices:
+                raise ValueError('Native previews must cover every nonempty source position')
+            nonempty = 0
             for frame in metadata['frames']:
                 if frame['empty']:
                     continue
@@ -56,6 +62,7 @@ def verify(client, manifest_paths, verified_on=None):
                 with Image.open(preview_path) as png:
                     if (png.mode,png.size,png.tobytes()) != (image.mode,image.size,image.tobytes()):
                         raise ValueError('Native preview differs from the installed encoded pixels')
+                nonempty += 1
             loose = installer.child(client,item['nativePath'])
             if item['sourceLoose']:
                 if loose.read_bytes() != expected:
@@ -68,11 +75,16 @@ def verify(client, manifest_paths, verified_on=None):
                     raise ValueError(f'Installed packed art differs: {item["nativePath"]}')
                 patched.add(key)
             count += len(item['frames'])
+            declared_count += len(metadata['frames'])
+            nonempty_count += nonempty
             resources.append({'nativePath':item['nativePath'],'sourceSha256':item['sourceSha256'],
                               'installedSha256':sha(expected),'sourcePacked':item['sourcePacked'],
                               'sourceLoose':item['sourceLoose'],'sourcePositions':len(item['frames']),
+                              'originalDeclaredPositions':len(metadata['frames']),
+                              'nonemptyPositions':nonempty,
                               'containerNormalization':item.get('containerNormalization')})
-        batches.append({'manifest':record(path),'nativeResources':len(manifest['items']),'sourcePositions':count})
+        batches.append({'manifest':record(path),'nativeResources':len(manifest['items']),'sourcePositions':count,
+                        'originalDeclaredPositions':declared_count,'nonemptyPositions':nonempty_count})
     # The package baseline is inert source data; unchanged entries must remain exact.
     source_package = (ROOT/'.artifacts/reference-inputs/object.pkg').read_bytes()
     source_index = (ROOT/'.artifacts/reference-inputs/object.idx').read_bytes()
@@ -91,6 +103,9 @@ def verify(client, manifest_paths, verified_on=None):
             'verification':'Static file readback, native image decode and source index comparison; no client executed',
             'batches':batches,'nativeResources':len(resources),
             'sourcePositions':sum(e['sourcePositions'] for e in resources),
+            'sourcePositionsMeaning':'Records listed in manifests, which can include empty records; use nonemptyPositions for decoded image coverage.',
+            'originalDeclaredPositions':sum(e['originalDeclaredPositions'] for e in resources),
+            'nonemptyPositions':sum(e['nonemptyPositions'] for e in resources),
             'packedResources':len(patched),'looseResources':sum(e['sourceLoose'] for e in resources),
             'unchangedPackedResources':len(entries)-len(patched),'originalPackagePrefixPreserved':True,
             'installedPackageSha256':sha(package),'installedIndexSha256':sha(index),
