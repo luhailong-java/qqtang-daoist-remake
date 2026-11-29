@@ -6,6 +6,7 @@ installs graphics. This converter writes only its isolated batch and two docs.
 import argparse
 from collections import Counter, defaultdict
 import copy
+from datetime import date
 import hashlib
 from importlib import util
 import io
@@ -933,7 +934,7 @@ def read_one_dimg(data):
             'payloadEnd': payload_end}, picture
 
 
-def independent_readback(manifest_sha256, check=False):
+def independent_readback(manifest_sha256, check=False, verified_on=None):
     """Read source/native bytes with struct+Pillow, never call project codecs."""
     manifest_path = HERE / 'manifest.json'
     require(ref(manifest_path)['sha256'] == manifest_sha256, 'Pinned bg manifest differs')
@@ -1044,7 +1045,9 @@ def independent_readback(manifest_sha256, check=False):
                     'Independent ownership rectangles leave holes or fail completeRGBA mother rejoin')
             rejoined.append({'master':entry['master'],'jobId':entry['jobId'],'size':list(master.size),
                              'completeRgbaReassemblyVerified':True,'allOriginalIncludingUnusedCellsRetained':True})
-    report = {'schemaVersion':1,'verifiedOn':'2026-11-27','scope':'Independent direct struct/Pillow source/native disk readback and affine payload replay',
+    require(isinstance(verified_on, str), 'Specify actual independent readback date')
+    verified_on = date.fromisoformat(verified_on).isoformat()
+    report = {'schemaVersion':1,'verifiedOn':verified_on,'scope':'Independent direct struct/Pillow source/native disk readback and affine payload replay',
         'manifest':ref(manifest_path),'verifier':ref(Path(__file__).resolve()),'sourceArchiveSha256':ARCHIVE_SHA,
         'nativeResourcesReadBack':TOTAL,'independentSourceRgbaClasses':len(old_keys),
         'independentNativeRgbaClasses':len(new_keys),'sourceAliasPositionsPreserved':1,
@@ -1053,7 +1056,7 @@ def independent_readback(manifest_sha256, check=False):
         'sourceProgramsExecuted':False,'projectCodecFunctionsCalledByThisIndependentReadback':False,
         'nativeRuntimeVerified':False,'visualAccepted':False,'worldArtOrAttachmentCompleted':False,
         'pillowVersion':PILLOW_VERSION,'resources':rows}
-    path = HERE / 'native-independent-readback-20261127.json'
+    path = HERE / f'native-independent-readback-{verified_on.replace("-", "")}.json'
     save_json(path,report,check)
     return {k:v for k,v in report.items() if k not in ('resources','wholeMothersRejoined')}
 
@@ -1111,13 +1114,16 @@ def main():
     parser.add_argument('--prepare-ownership',action='store_true')
     parser.add_argument('--independent-check',action='store_true')
     parser.add_argument('--manifest-sha256')
+    parser.add_argument('--verified-on', type=date.fromisoformat,
+                        help='Independent readback date in the user timezone; not a generation date')
     parser.add_argument('--check',action='store_true')
     parser.add_argument('--job',choices=[f'bg-{i:02}' for i in range(1,PAGE_COUNT+1)])
     args=parser.parse_args()
     require(sum((args.source,args.gate,args.prepare_ownership,args.independent_check))<=1,'Choose source, gate, ownership or independent readback')
     if args.independent_check:
         require(args.manifest_sha256 and re.fullmatch('[0-9a-f]{64}',args.manifest_sha256),'Pin exact frozen manifest SHA for independent readback')
-        print(json.dumps(independent_readback(args.manifest_sha256,args.check),ensure_ascii=False))
+        require(args.verified_on is not None, 'Specify actual independent readback date with --verified-on')
+        print(json.dumps(independent_readback(args.manifest_sha256,args.check,args.verified_on.isoformat()),ensure_ascii=False))
         return
     if args.prepare_ownership:
         print(json.dumps(prepare_ownership(json.loads((HERE/'imagegen-jobs.json').read_bytes()),args.check),ensure_ascii=False))

@@ -12,14 +12,14 @@ import io
 import json
 import math
 import struct
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 import re
 import zipfile
 from PIL import Image, ImageDraw, __version__ as PILLOW_VERSION
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'assets/native-client-ui/bomb-extra-v1'
-DOC = ROOT / 'docs/NATIVE_BOMB_EXTRA_20261127.json'
+DOC = ROOT / 'docs/NATIVE_BOMB_EXTRA_20261129.json'
 ARCHIVE = ROOT / '.artifacts/reference-inputs/QQTang-Local-v1.3.4.zip'
 ARCHIVE_SHA = 'fd9d80320605bebbe6c5d42fa182dfbe74486405fa3718093513b10969fabec7'
 PREFIX = 'QQTang-Local/runtime/client-patched/'
@@ -50,7 +50,10 @@ def ref(path):
 
 def save(path, data, check=False, immutable=False):
     resolved = path.resolve()
-    require(resolved.is_relative_to(HERE.resolve()) or resolved in (DOC.resolve(), DOC.with_suffix('.md').resolve(), DOC.with_suffix('.readback.json').resolve()),
+    dated_readback = (resolved.parent == (ROOT / 'docs').resolve()
+                      and re.fullmatch(r'NATIVE_BOMB_EXTRA_READBACK_[0-9]{8}(?:_[a-z0-9-]+)?\.json', resolved.name))
+    require(resolved.is_relative_to(HERE.resolve()) or dated_readback
+            or resolved in (DOC.resolve(), DOC.with_suffix('.md').resolve()),
             'Bomb output escaped isolated batch')
     for parent in (path, *path.parents):
         if parent == ROOT:
@@ -363,6 +366,12 @@ def document(source, plan, manifest=None, check=False):
         value.update({'manifest':ref(HERE/'manifest.json'),'rawWarningCount':manifest['rawWarningCount'],
             'nativeClipAudit':manifest['nativeClipAudit'],'verifiedUpstreamGenerationRecords':manifest['verifiedUpstreamGenerationRecords'],
             'reportedUpstreamGenerationCountIncludingEdits':manifest['reportedUpstreamGenerationCountIncludingEdits'],
+            'verifiedUpstreamGenerationRecordCount':manifest['verifiedUpstreamGenerationRecordCount'],
+            'upstreamGenerationRecordsWithoutDisclosedCount':manifest['upstreamGenerationRecordsWithoutDisclosedCount'],
+            'actualBatchGenerationRecords':manifest['actualBatchGenerationRecords'],
+            'reportedBatchGenerationCountIncludingEdits':manifest['reportedBatchGenerationCountIncludingEdits'],
+            'builtinSubmissionAccounting':manifest['builtinSubmissionAccounting'],
+            'actualMotherViewRecords':manifest['actualMotherViewRecords'],
             'referenceInputs':manifest['referenceInputs'],'previews':manifest['previews'],
             'minimalRealImageRepairClasses':manifest['minimalRealImageRepairClasses']})
     save_json(DOC,value,check)
@@ -377,7 +386,7 @@ def document(source, plan, manifest=None, check=False):
         '库存静帧不等于世界泡泡动作、原时序、挂点或实际客户端；这些及用户视觉、整款美术完成均未验。','', '## 参考图','',
         '每次实际生成前，root须打开所选请求input内三张真实输入；下列清单按成图目标列出绝对路径、用途及拼图原图。原F盘参考经字节不变拷贝，原绝对路径与SHA保存在source.json。','']
     if manifest:
-        lines += [f'本批实际导出 {exported} 路径；来源独立RGBA {CLASS_TOTAL}，原生独立RGBA以manifest核验值为准。实际IG（含真修稿）{manifest["reportedUpstreamGenerationCountIncludingEdits"]} 次；raw留白/走廊等WARN {manifest["rawWarningCount"]} 项均保留。',
+        lines += [f'本批实际导出 {exported} 路径；来源独立RGBA {CLASS_TOTAL}，原生独立RGBA以manifest核验值为准。本批12张真实返回母图／{manifest["builtinSubmissionAccounting"]["successfulHostImageReturnCount"]}次成功返回，另有{manifest["builtinSubmissionAccounting"]["knownFailedToolSubmissionCount"]}次已记录的失败工具提交，已知工具提交总数{manifest["builtinSubmissionAccounting"]["knownToolSubmissionCount"]}；失败的模型端计数未披露，总模型生成数保持null。另连同旧24排除依据核验的全上游共{manifest["verifiedUpstreamGenerationRecordCount"]}份生成记录，其中{len(manifest["upstreamGenerationRecordsWithoutDisclosedCount"])}份历史记录未披露调用数，全上游调用总数保持null，不能计作本批新生成。raw留白/走廊等WARN {manifest["rawWarningCount"]} 项均保留。',
             f'原生Alpha≥8裁切 {manifest["nativeClipAudit"]["visibleAlpha8PixelsClipped"]}；Alpha1–7重采样尾部裁切 {manifest["nativeClipAudit"]["lowAlpha1To7PixelsClipped"]}，按每个原生位置计数；全母图和完整RGBA格未擦除。',
             '实际参考输入、各母图/修稿/原native/decoded/完整raw格/pad格和交付接触表逐图清单：`assets/native-client-ui/bomb-extra-v1/reference-inputs.json`。用户视觉与客户端运行验收仍false。','']
     for canonical_job in plan['jobs']:
@@ -644,6 +653,32 @@ def native_contacts(items, check=False):
     return contacts
 
 
+def actual_mother_reviews(audit):
+    """Bind operator view records to the exact returned mothers, not approval."""
+    records = []
+    for mother in audit['masters']:
+        path = HERE / 'mother-reviews' / f'{mother["jobId"]}-{mother["master"]["sha256"][:12]}.json'
+        require(path.is_file(), 'Actual mother still awaits explicit image review: ' + mother['jobId'])
+        review = json.loads(path.read_bytes())
+        def exact_identity(value, expected):
+            return {k: value.get(k) for k in ('file', 'sha256')} == expected
+        require(exact_identity(review['mother'], mother['master'])
+                and exact_identity(review['generationRecord'], mother['generationRecord'])
+                and exact_identity(review['request'], mother['imagegenRequest'])
+                and review['actuallyOpenedWith'] == 'tools.view_image'
+                and review['visualAccepted'] is False and review['nativeRuntimeVerified'] is False,
+                'Actual mother review refers to another image/request or relabels acceptance')
+        require([(c['classIndex'], c['resourceNumber']) for c in review['cells']]
+                == [(c['classIndex'], c['resourceNumber']) for c in mother['cells']],
+                'Actual mother review source bindings differ')
+        selected = {c['classIndex'] for c in mother['cells'] if c['selectedForNative']}
+        require(all(b.get('classIndex') is not None and b['classIndex'] not in selected
+                    for b in review.get('semanticBlockers', [])),
+                'Selected bomb class still has a semantic review blocker')
+        records.append(ref(path))
+    return records
+
+
 def actual_reference_report(items, previews, audit, check=False):
     """Describe actual selected inputs per image, with snapshots and composites."""
     jobs, composites = {}, {}
@@ -750,6 +785,7 @@ def export(source, plan, check=False):
             'Real bomb gate blockers: ' + json.dumps([{'jobId': m['jobId'], 'blockers': m['blockers']}
                 for m in audit['masters'] if m['blockers']], ensure_ascii=False))
     save_json(HERE / 'master-grid-audit.json', audit, check)
+    evidence_graph = ref(HERE / 'master-grid-audit.json')
     # Preserve every complete original ownership crop, including the old cells
     # superseded by a minimal repair; raw mothers themselves are never rewritten.
     for mother in audit['masters']:
@@ -834,12 +870,34 @@ def export(source, plan, check=False):
                 'sourceDeclaredCanvas': original['metadata']['declaredCanvas'], 'frames': [frame],
                 'sourceFullyOpaque': source['uniqueRgbaClasses'][index]['sourceFullyOpaque'],
                 'catalogSemanticEvidence': original['catalogSemanticEvidence'],
-                'verifiedPaintEvidenceFiles': shared.evidence({'provenance': ref(provenance)}),
+                'verifiedPaintEvidenceFiles': sorted({r['file']: r for r in (
+                    ref(raw_path), ref(raw_provenance), ref(painted_path), ref(provenance),
+                    ref(source_png), ref(Path(str(source_png) + '.source.json')),
+                    origin['master'], origin['generationRecord'], origin['imagegenRequest'])}.values(),
+                    key=lambda r: r['file']),
+                'verifiedPaintEvidenceGraph': evidence_graph,
+                'evidenceScope': 'Direct actual per-resource lineage files plus complete shared SHA-bound upstream graph; transitive records are checked per mother and retained centrally instead of duplicated in every item',
                 'technicalFormatVerified': True, 'nonpixelSourceBytesPreserved': True,
                 'nativeEncodedRoundTripVerified': True, 'sourceFrameOrderPreserved': True,
                 'sourceAlphaReused': False, 'sourcePixelsReused': False,
                 'nativeRuntimeVerified': False, 'visualAccepted': False, 'accepted': False})
     generation_records = [r for r in audit['verifiedPaintEvidenceFiles'] if r['file'].endswith('.png.generation.json')]
+    batch_generation_records = [r for r in generation_records if (ROOT / r['file']).is_relative_to(HERE)]
+    disclosed_counts = [(r, json.loads((ROOT / r['file']).read_bytes()).get('generationCount'))
+                        for r in generation_records]
+    unknown_counts = [r for r, count in disclosed_counts if type(count) is not int or count < 1]
+    known_count = sum(count for _, count in disclosed_counts if type(count) is int and count >= 1)
+    failures = []
+    for path in sorted(HERE.glob('failed-generation-attempts-*.json')):
+        attempt = json.loads(path.read_bytes())
+        require(attempt.get('tool') == 'image_gen.imagegen' and attempt.get('returnedImages') == 0
+                and attempt.get('modelSideGenerationCount') is None
+                and isinstance(attempt.get('jobs'), list) and attempt['jobs']
+                and all(isinstance(j.get('job'), str) and isinstance(j.get('error'), str)
+                        for j in attempt['jobs']), 'Failed builtin attempt accounting schema differs')
+        failures.append({'record': ref(path), 'knownFailedToolSubmissionCount': len(attempt['jobs']),
+                         'returnedImageCount': 0, 'modelSideGenerationCount': None})
+    failed_count = sum(r['knownFailedToolSubmissionCount'] for r in failures)
     manifest = {'schemaVersion': 1, 'id': source['id'], 'scope': '271 bubble-skin inventory-only stills from271 independent sourceRGBA classes; no world/timing/attachment inference',
         'sourceContract': ref(HERE / 'source-contract.json'), 'sourceRecords': ref(HERE / 'source-records.json'),
         'imagegenJobs': ref(HERE / 'imagegen-jobs.json'), 'items': items,
@@ -847,9 +905,23 @@ def export(source, plan, check=False):
         'selectedMasterAtlasCount': len({origin['master']['file'] for _, origin in cells.values()}),
         'originalAtlasCount': PAGE_COUNT, 'minimalRealImageRepairClasses': audit['minimalRepairClasses'],
         'verifiedUpstreamGenerationRecords': generation_records,
-        'reportedUpstreamGenerationCountIncludingEdits': sum(json.loads((ROOT / r['file']).read_bytes())['generationCount']
-                                                           for r in generation_records),
+        'verifiedUpstreamGenerationRecordCount': len(generation_records),
+        'reportedUpstreamGenerationCountIncludingEdits': None if unknown_counts else known_count,
+        'reportedUpstreamKnownGenerationCount': known_count,
+        'upstreamGenerationRecordsWithoutDisclosedCount': unknown_counts,
+        'actualBatchGenerationRecords': batch_generation_records,
+        'reportedBatchGenerationCountIncludingEdits': sum(json.loads((ROOT / r['file']).read_bytes())['generationCount']
+                                                         for r in batch_generation_records),
+        'builtinSubmissionAccounting': {'successfulHostImageReturnCount': len(batch_generation_records),
+            'successfulToolSubmissionCount': len(batch_generation_records),
+            'knownFailedToolSubmissionCount': failed_count,
+            'knownToolSubmissionCount': len(batch_generation_records) + failed_count,
+            'actualModelSideTotalGenerationCount': None,
+            'failedSubmissionRecords': failures,
+            'scope': 'Successful host returns and known tool submissions only; failures disclose no model-side generation accounting. Never infer a total model generation count from success images.'},
+        'generationCountScope': 'Legacy reportedBatchGenerationCountIncludingEdits counts successful host image returns only, not all submissions or model-side generations. Full upstream count also reaches historical records through source/exclusion records and remains null when undisclosed.',
         'masterGridAudit': ref(HERE / 'master-grid-audit.json'),
+        'actualMotherViewRecords': actual_mother_reviews(audit),
         'rawWarningCount': sum(len(r['warnings']) for r in audit['masters']),
         'packaging': 'Only24px actualAlpha0 around complete rawRGBA ownership cells; exactRGBA crop and whole-mother reassembly',
         'converterSources': [ref(Path(__file__).resolve()), ref(ROOT / 'scripts/build-native-fpack-extra.py'),
@@ -1171,6 +1243,10 @@ def main():
     parser.add_argument('--manifest-sha256')
     parser.add_argument('--contacts-viewed', action='store_true')
     parser.add_argument('--write-readback-report', action='store_true')
+    parser.add_argument('--verified-on', type=date.fromisoformat,
+                        help='Actual independent readback date; not a generation date')
+    parser.add_argument('--report-revision',
+                        help='New immutable report suffix when an earlier same-day freeze is retained')
     parser.add_argument('--source',action='store_true')
     parser.add_argument('--gate',action='store_true')
     parser.add_argument('--prepare-ownership',action='store_true')
@@ -1182,12 +1258,17 @@ def main():
         result = independent_readback(args.manifest_sha256, args.contacts_viewed)
         if args.write_readback_report:
             require(args.manifest_sha256 is not None, 'Dated readback freeze requires explicit actual manifest SHA')
-            path = DOC.with_suffix('.readback.json')
+            require(args.verified_on is not None, 'Dated readback freeze requires explicit --verified-on')
+            result['verifiedOn'] = args.verified_on.isoformat()
+            require(args.report_revision is None or re.fullmatch('[a-z0-9-]+', args.report_revision),
+                    'Invalid immutable report revision')
+            suffix = '_' + args.report_revision if args.report_revision else ''
+            path = ROOT / f'docs/NATIVE_BOMB_EXTRA_READBACK_{args.verified_on.strftime("%Y%m%d")}{suffix}.json'
             require(not path.exists(), 'Frozen dated readback already exists; refuse overwrite')
             save_json(path, result)
         print(json.dumps({k:result[k] for k in ('nativeDiskResources','nativeUniqueCompleteRgbaClasses','allSavedMothersReassembledRgbaExactly','actualAlpha8PixelsClipped','actualAlpha1To7PixelsClipped','verifiedEvidenceGraphFileCount')}, ensure_ascii=False))
         return
-    require(not(args.manifest_sha256 or args.contacts_viewed or args.write_readback_report), 'Readback flags require --readback')
+    require(not(args.manifest_sha256 or args.contacts_viewed or args.write_readback_report or args.verified_on or args.report_revision), 'Readback flags require --readback')
     require(sum((args.source,args.gate,args.prepare_ownership))<=1,'Choose source, gate or ownership')
     if args.prepare_ownership:
         print(json.dumps(prepare_ownership(json.loads((HERE/'imagegen-jobs.json').read_bytes()),args.check),ensure_ascii=False))

@@ -1,6 +1,14 @@
 # 统一原生图片安装包
 
-2026-11-15第二批。当前统一包 **1,568资源／2,634非空位置**：UI865／1618、库存583／602、五件头饰世界10／240、地图110／174。UI另保留1个结构空位。用户提供的目录已升级并完整静态回读。[清单](manifest.json) · [源合同](source-contract.json) · [实际回读](../../../docs/native-client-installation-20261115B.json)
+当前实际目录已安装 **4,267 个自有图形资源／6,628 个非空帧位**。清单列出6,631帧记录，源结构声明6,632；各计数分别保留。本阶段背景库存389件、身体装扮359件、泡泡271件和道具194件均已纳入。[当前清单](manifest.json) · [源合同](source-contract.json) · [实际回读](../../../docs/native-client-installation-20261129-expanded.json)
+
+原object.pkg完整前缀保留，1,109条索引指向自有像素流，另2,373条不变；替换3,158个松散图像，总3,160个实际文件。Client.exe未改，原程序未执行。[隔离安装、重复安装、双回读及逐字节恢复](../../../docs/native-ui-install-fixture-20261129-expanded.json)
+
+静态清查的1,005条非库存UI图像路径已覆盖，不能据此证明所有动态页面、启动媒体、PE内嵌图标及运行效果已完成。人物连续动作、佩戴世界状态、地图全态、怪物／特效、其余库存和音频继续制作。**全部UI运行终验、整款美术和手游交付仍未完成。** [逐源路径覆盖与剩余](../../../docs/native-art-coverage-20261129.md) · [背景逐成图参考](../../../docs/NATIVE_BG_EXTRA_READBACK_20261129.md) · [QQ堂参照源](../../../docs/QQTANG_REFERENCE_SOURCE.md)
+
+## 以下为11月15日历史批次
+
+当时统一包为 **1,568资源／2,634非空位置**：UI865／1618、库存583／602、五件头饰世界10／240、地图110／174。以下数字保留对应日期范围，不是当前安装量。[历史回读](../../../docs/native-client-installation-20261115B.json)
 
 原object.pkg完整前缀保留，882条索引指向自有zlib流，其他2,600条不变；替换686个松散图像，总688个实际文件。原文件备份保留在忽略的 `.artifacts/native-client-ui-backup/review-v1/` 客户端专属子目录。Client.exe不变。副本已通过安装、重复安装、两次完整解码回读和688文件恢复；真实客户端未运行。
 
@@ -24,4 +32,4 @@ python -B scripts/install-native-ui.py --client-root "$env:USERPROFILE\Downloads
 
 共享链接颜色和五份UI文案数据独立于图形包，图片恢复不撤回数据层。撤回数据时先文字、再颜色；颜色工具不会直接覆盖132ffe组合版本。[文字及恢复](../../native-client-ui/brand-text-v1/README.md) · [颜色及恢复](../../native-client-ui/text-color-v1/README.md)
 
-**全部UI和整款美术仍未完成。** 140个聊天表情／564个位置和2622个库存图像路径待换；人物完整动作、其余装扮、地图全态、怪物、特效、音频和运行验收继续待补。[最新差额](../../../docs/NATIVE_UI_REMAINING_20261115B.md) · [本次完整交付](../../../docs/ART_DELIVERY_20261115B.md)
+当时尚余140个聊天表情／564个位置和2622个库存图像路径；这些是11月15日差额，当前表情已纳入。当前缺口以本文开头的新覆盖账为准。[历史差额](../../../docs/NATIVE_UI_REMAINING_20261115B.md) · [历史交付](../../../docs/ART_DELIVERY_20261115B.md)

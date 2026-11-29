@@ -18,7 +18,7 @@ from PIL import Image, ImageDraw, __version__ as PILLOW_VERSION
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'assets/native-client-ui/cladorn-extra-v1'
-REPORT = ROOT / 'docs/NATIVE_CLADORN_EXTRA_READBACK_20261127.json'
+REPORT = ROOT / 'docs/NATIVE_CLADORN_EXTRA_READBACK_20261129.json'
 REPORT_MD = REPORT.with_suffix('.md')
 ARCHIVE_SHA = 'fd9d80320605bebbe6c5d42fa182dfbe74486405fa3718093513b10969fabec7'
 PREFIX = 'QQTang-Local/runtime/client-patched/'
@@ -872,8 +872,8 @@ def audit(manifest_sha=None):
     require(selected_request_classes == set(range(TOTAL)), 'Selected immutable requests do not cover all359 source classes')
     request_summary = verify_request_selection(groups, manifest, history)
     check_receipt_ref = contact_receipt_ref = None
-    check_receipt_path = HERE / 'native-export-check-20261127.json'
-    contact_receipt_path = HERE / 'native-contact-observations-20261127.json'
+    check_receipt_path = HERE / 'native-export-check-20261129.json'
+    contact_receipt_path = HERE / 'native-contact-observations-20261129.json'
     if check_receipt_path.exists() or contact_receipt_path.exists():
         require(check_receipt_path.is_file() and contact_receipt_path.is_file(), 'Cladorn final QA receipt pair incomplete')
         check_receipt_ref, contact_receipt_ref = ref(check_receipt_path), ref(contact_receipt_path)
@@ -934,7 +934,7 @@ def write_reports(result):
     require(result['readOnlyReproductionReceipt'] is not None and result['delegatedActualContactViewReceipt'] is not None,
             'Dated cladorn freeze requires the completed same-manifest read-only check and delegated actual contact view receipts')
     REPORT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    lines = ['# cladorn359 独立磁盘回读（2026-11-27）', '',
+    lines = ['# cladorn359 独立磁盘回读（2026-11-29）', '',
         '359资源／359非空单帧／359独立完整RGBA类已用直接struct/Pillow程序核验。此检查器没有导入项目codec/exporter或执行原程序。', '',
         '| 对象 | SHA-256 |', '|---|---|',
         f'| cladorn manifest | `{result["frozenManifest"]["sha256"]}` |',

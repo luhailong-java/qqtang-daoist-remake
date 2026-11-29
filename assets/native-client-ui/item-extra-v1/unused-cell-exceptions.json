@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "decidedOn": "2026-11-29",
+  "decisionAuthority": "Root integration decision communicated to bg_finish; not user visual approval",
+  "entries": [
+    {
+      "jobId": "item-03",
+      "master": {
+        "file": "assets/native-client-ui/item-extra-v1/mother-item-03-v1.png",
+        "sha256": "c31ff9f01706a9d3f6bedc4e81c62e5242a648be4a77059d8959d2465933bd42"
+      },
+      "cellIndex": 23,
+      "slotNumberOneBased": 24,
+      "expectedNativeTargetCount": 0,
+      "maximumObservedAlphaAllowed": 1,
+      "requiredActualAlphaExtrema": [
+        0,
+        1
+      ],
+      "originalStrictGate": {
+        "file": "assets/native-client-ui/item-extra-v1/strict-empty-alpha0-gate-20261129.json",
+        "sha256": "a9d073200802c35c41a1c00b7aa7cf9b11b7b0c4051497561f6fb803961b0afe"
+      },
+      "policy": "Retain complete unused original RGBA cell and exact whole-mother reassembly. Preserve request Alpha0 failure as WARN; never encode this cell, erase Alpha1, create Alpha0 or apply this exception to a target cell, another mother SHA or another slot.",
+      "requestAlpha0Met": false,
+      "nativeResourceGeneratedFromThisCell": false
+    }
+  ],
+  "visualAccepted": false,
+  "nativeRuntimeVerified": false
+}

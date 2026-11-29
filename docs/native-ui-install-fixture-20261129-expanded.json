@@ -1,0 +1,3359 @@
+{
+  "schemaVersion": 1,
+  "verifiedOn": "2026-11-29",
+  "scope": "Isolated nonexecuting fixture install/repeat/readback/restore",
+  "fixtureRoot": ".artifacts/native-ui-install-smoke/runtime/client-patched",
+  "manifest": {
+    "file": "assets/native-client-bundle/review-v1/manifest.json",
+    "sha256": "e89fa56bb53c967be2cbf32a1ada4d753732722822ee70a1d6e4f66f8203259d"
+  },
+  "sourceContract": {
+    "file": "assets/native-client-bundle/review-v1/source-contract.json",
+    "sha256": "31d1b135fe086b3bb4320286c4796e442af67ee368391e7bf23a4421e79059a5"
+  },
+  "sourceInputs": [
+    {
+      "file": ".artifacts/reference-inputs/object.pkg",
+      "sha256": "3f5a8dfe0f629bd8bbd02ea81226f69be968e1e4c5d737ac78439a7221c1188a"
+    },
+    {
+      "file": ".artifacts/reference-inputs/object.idx",
+      "sha256": "7f26487ceef121ab4352fab8d26051ddb88c8db8fc591c4ac4f267ac5c6e355e"
+    },
+    {
+      "file": ".artifacts/reference-inputs/QQTang-Local-v1.3.4.zip",
+      "sha256": "fd9d80320605bebbe6c5d42fa182dfbe74486405fa3718093513b10969fabec7"
+    }
+  ],
+  "hydratedMissingLooseSources": [
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb105.img",
+      "sha256": "da1765252da5140ca304035ec55ac71a36053a8df2c787ae3ea349475d7089b4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb106.img",
+      "sha256": "9b5167b6965be8959506a2d80887ccfa9d09419f1ad35c044276b04a87ca8c23"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb107.img",
+      "sha256": "0e97b2bb8b02829039be5d18f3271c6a15dc88a1c7df3aacb0b303f2053696f5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb108.img",
+      "sha256": "32fb8b90661a951de185256b81c8a595ce1fd57ee8f63799ea48ac6603ecd581"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb109.img",
+      "sha256": "1473ff230832c090b0415cdcdba0202ab22078d35a4fdc94fd76496cc2c8331b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb110.img",
+      "sha256": "27743b86ed63446d2f521fbc423150b0a71bae096e9a3ccb7f078c9c45412320"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb111.img",
+      "sha256": "b6a5a3e0d8fbe1e75ba09dbe691d2cb9a0420f478746afa869a7767720c38a72"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb112.img",
+      "sha256": "fed5535ff9234c0f031d4054dfedfff87f8a93d1ff4793e1113e58005e24bfbb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb113.img",
+      "sha256": "7cd13189056d6ffa10e8a634bdb109fb78513c021b2fb6b00630aa6ffde77f4a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb114.img",
+      "sha256": "a2689c134f7afa80d00f40a42841d938a743019add2ac96c09a0f1a58f31aef3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb115.img",
+      "sha256": "91c5a3a817674566a273e2d0d1568560db033005df6d49560241e8c9f7c969ac"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb116.img",
+      "sha256": "290cee539996188ab194933eb9db6bd76e71ee2e91304143f3aa436ff27b777c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb117.img",
+      "sha256": "dbe1eb9d13e0d1cc59b1d83f2f9144ab6fd3158c1fb131c3ab4eb1045b56d95a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb118.img",
+      "sha256": "9d4cab578ef7599a6acafea0458585092c2547b29ed2a8fe7bc979252adc1389"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb119.img",
+      "sha256": "fda43dad0f4063a7413d4f08db4546c92dd55ee8b497853203a01d5fba5fb8a6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb120.img",
+      "sha256": "90e86141e27d0e08377b668090bc0b29bef99be383e97a1470ee6c9f4ab86928"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb121.img",
+      "sha256": "9899a7509950a78195826753d2ea562df47f506105d5332bf3dc7b5673ac0a49"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb122.img",
+      "sha256": "1691158968631a789d32bd20eed154f840044bfa773f619a34ad93be2dc4feaa"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb123.img",
+      "sha256": "7a1c11ec91efdcf25a63235152d0ea1dd3b9cf0c4e8086663085e33279e93658"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb125.img",
+      "sha256": "07d121c3035885a765b473fa04356597647c9f945b97a9832084f4fa16da161f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb127.img",
+      "sha256": "aabb853ec9c1d04bf5669b8fc4a93a49bafdcfb6415a2511a6886601d6a0e89a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb128.img",
+      "sha256": "8b409c75bb47c6c44a6549d6ab534c4924be2c957ae1a8b34c849b3dff89ae89"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb129.img",
+      "sha256": "c030209051b3736355c5b222e189c66758849b6c945739611ce11a428c22c168"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb130.img",
+      "sha256": "04e6e750f7f524a81d4bd62036c605130b916f889241e7289551ddf0d603e81d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb131.img",
+      "sha256": "5ef43593903ab2bcf98cf892efea3ee3b5d4e8e34d5f41234d166ce35fcef078"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb132.img",
+      "sha256": "8c0699d2da5789d60b6fcbb46d3a42e70f5a335be99f8e4ec3ab70f4c3e89192"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb133.img",
+      "sha256": "8523108603abef54381665f1ae9a825f7c8b0475f3cd0430fd30a4c67cc6f150"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb134.img",
+      "sha256": "65cf69f80781bf2c6eba4e20bec22f4c986b1eac01d609c600db6e9bf1cd869b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb135.img",
+      "sha256": "6a1533fad02da1ef7fd54eb1ad2ec5dc4d51ddcdc071a76601dc581cd2be3570"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb136.img",
+      "sha256": "c72ec1e19de466d080a67bb9f2134a7145bf21334c8ec2aa65a2508777592f91"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb137.img",
+      "sha256": "92b096bc423ef860b4575a6410cafd22e722eb01431a6924e8081f8bd96c0c4e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb140.img",
+      "sha256": "cec2ad55293fb2a0546be4237cbeefd452f826220286bf1a0355780a330e6361"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb141.img",
+      "sha256": "288c1dc3dcca024b4936e767913727ecd4864fec60d39f3cf05fe151fc8f8746"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb143.img",
+      "sha256": "9cce3fa2b370ab0b830a58688c435a100fa7b2f0d89b62f586b556778910f6a4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb144.img",
+      "sha256": "b7f52ad91715dbb6781c32fce32ee16a30432872531275c32dbdc8c0e9b4360a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb145.img",
+      "sha256": "7bb18a0a11911dba5831f04f5a7817ceacb1fb67f9c3d48be85387b080f3b514"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb146.img",
+      "sha256": "ae23aac163df3d11d54d36d950f30039c907554535f5eccfcf3bc153a4a67863"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb147.img",
+      "sha256": "67527309152630ae90738f17e2b5fee763c91a24c1fe681bba8293bbf5b3229f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb148.img",
+      "sha256": "eaec8b54964ccef47fdd9aac00501f318fd847efd5d5ca22c266e41e91093bba"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb149.img",
+      "sha256": "66e792f879c7e97c926674babd1363c972f8edf83dd56280b358b9955a1f3302"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb150.img",
+      "sha256": "580b2feb5061ae57d116c06dc14339fab396cbac1bcf6e8cfd76159642de298b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb151.img",
+      "sha256": "50dd1695fb34158020c4d2758f1e238cae27381b257843049724604b0684977a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb152.img",
+      "sha256": "cfdf4bea7d4f08e13559a6ca185424b9a93a91aead851b8c2185b4b8528ed177"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb154.img",
+      "sha256": "23c59ec7cf5109c6441f44914aaae56852bc3d6b028e3d09df93c472e45b12be"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb155.img",
+      "sha256": "394649085fa5ac40fdf43ed79cd11b3c66abfc851801c218c0e0947c23608a10"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb160.img",
+      "sha256": "31bc771d913ca9b5c990af7f17eff27a86c279e9ab98634805c7783995477508"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb161.img",
+      "sha256": "638b36e073524d79c539e2a5e1d2a8e791a951d448d582fd56e5856d4f446e90"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb162.img",
+      "sha256": "311d8f590b15c2c723763e924e2686be27635a70d64f26d449b61f685cd33420"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb163.img",
+      "sha256": "3e5199f30ef444527a7db65e38e9332517d997523bd7a04aecee87d9b1f1a978"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb164.img",
+      "sha256": "b86c5dd641f7cf8065be57369ef27c878860dacd53f4c2eae251e66b02a802de"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb165.img",
+      "sha256": "31ea81967ebf69704445b3812aa67ed4ca52432459d19fba75be704c2a64eb1d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb166.img",
+      "sha256": "27d8325084530b927490d80efa123998a6c2919d49e4cdb52b571de51e87525f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb167.img",
+      "sha256": "60aeae5af076c85ffe4e80e07640354646ca96a5d041bef76aaf3b510a0fe072"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb168.img",
+      "sha256": "5cc8a9abf21091db929e156dd63d66e6dcfccc30cb249bda2973ca69aebf1211"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb169.img",
+      "sha256": "e48be3abc6cec461f86d3d2b04c5ff21ee9d22cd9b8e2c47518ed3763ee3b008"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb170.img",
+      "sha256": "29bc0fbb3744def2a05d0b4cd3ddc78142bb7e896a34f05b71a3f4fc7c3cd7bd"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb171.img",
+      "sha256": "92f7692c6a9479fee0c298ea3c8502382ad8a89c780dade47a20d29c0f5dac7b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb172.img",
+      "sha256": "9b19a171a9e82b92734b680dd01ff3cbd85898389f1682dde13d3948fdf5674a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb173.img",
+      "sha256": "760f8b1edfbcd014800c1ac1f6ed3b953f721f15fd4e6b88ac2fe848ce461af0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb174.img",
+      "sha256": "5cb4ee5980cb8440ab4465c237489105a54cdaac100c580b6ef815461418373a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb175.img",
+      "sha256": "9bab5a8dcbb0bfe52116e33c91a6ac88dbcb50bf0aabb424abbcf44cdcf25625"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb176.img",
+      "sha256": "19b0164beaffb8b8c4ac7caf50e7ed4511a55f5c6f23572932f36aeb39129de7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb177.img",
+      "sha256": "f6af3bf2c64b8419d0f75eb88286874bd716de71d7192eaa09d7e35885665aca"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb178.img",
+      "sha256": "3afbab1e89501cce5e1a1655662c1dc3fb83218dbe3d89c8ce62c4e75db1dcf3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb179.img",
+      "sha256": "5570dd7569b18d2c5348f125e1ea873451f783480b60387973305e5f226b2ca2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb180.img",
+      "sha256": "dbc5ca290db467ec8d0bb6db4c454fea49122c84e403b827bb2fae02b484be54"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb181.img",
+      "sha256": "cc29f788ea9743fb41dd0944d0c8f2d35ac5c00a86346703d68ccf6ba770d2d3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb182.img",
+      "sha256": "130d539972a7037059e1fa3b155fdb0eef9994133a3206685de23b760d00fb24"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb183.img",
+      "sha256": "e06889d1b18fafa41b38f89e41498bb746161c10baa10972c95ccc42b154475d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb184.img",
+      "sha256": "80d55e599aa67b3840e567bd730eb3ef05671f207534b8dcdb20ad49be7b5346"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb20.img",
+      "sha256": "f02875ebd92e115b969246c78471fda695d7f0eb7c926a221e217bc9215f4280"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb201.img",
+      "sha256": "0114ee8093fbdce2f38a5d7c2913cc03d8e33c8a2f038f0e930839a6608bde2d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb202.img",
+      "sha256": "ccf6308594ca40bd511e8a8796c48db966b5e28366b8a2210d8b3bfc65811bda"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb203.img",
+      "sha256": "2363e7c119457e7330d0495dc9d5618cb92c7cfb1e2600d93744848aa9e376ab"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb205.img",
+      "sha256": "641809c3c88d858af313c86daabdb26b088014bb426d44d105edcdcaccae80c2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb206.img",
+      "sha256": "9c60221808c54f79149f755becaa4a56a9bc30d0de64376cb15efa42cbcc0765"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb207.img",
+      "sha256": "5a18751c4a041d4aacd1ba09a10cbf0967fffe06a28fbfa6c653ea0b460144fe"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb208.img",
+      "sha256": "2a20209b703120d3eee3fd116bb194e44aa4764e35258bb1653a4bb8f9cdc19c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb209.img",
+      "sha256": "972ddfeb46a90b0bd2ad89b6a7b2b35517224ced734c74ec41f098b437b9a68e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb21.img",
+      "sha256": "f3e0a66e9fe5274139de9aff8e4b2e45a6114e7fcb3dbe273e52c2a0630fd57e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb210.img",
+      "sha256": "a802534aeeaa28ecebf1c9b7a0876a82fbbd9dcbb39f65c272cf7640913a5fd3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb211.img",
+      "sha256": "85b7e2f9faa0cb2f87587937e2a137f609c0072bd9cef723d1ef34d4ecf5f1b2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb212.img",
+      "sha256": "ff52c835c5b8a07419825b16ca435b355d66ab2dde3b620503e886da2dd9b970"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb213.img",
+      "sha256": "cd22eaa0b16dcedb061860a56a7e35121f683ea9a8573ff4f0d6497f042214df"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb214.img",
+      "sha256": "0cdb923b9b32f803b4c0f6a9c4c8c89128e38c4a3ae6b13eafc363c85ec0cc68"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb215.img",
+      "sha256": "11ab1bda70d7152f9fa2fc4dacaf491a663d8787cdcc66385228883cc9828f88"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb216.img",
+      "sha256": "f0c99b9606aab0c31c21008d1c5da1331a79906be163d0a5ac7d585ba855db36"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb217.img",
+      "sha256": "0c6d9dcfeae6b28da970f67e140adcb3667478078f29715b5a1d9c9ed237db01"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb218.img",
+      "sha256": "80df18e7d596780a0c8b7dd033ccae87a3e05fe46d4faa4c4cfb4b55f7152f74"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb219.img",
+      "sha256": "311ee1055872403989181909e19687db9f887a8f90dea9e263551b6ef903246d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb22.img",
+      "sha256": "88766c3a19d86ee8b19a52c9edc219629b5835f32d3701ed638a821489becf19"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb221.img",
+      "sha256": "fc103408fdc7f27c0e655b6bf877e479dfb1e30cb7ead2dc1e8eb6350f07bd2f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb222.img",
+      "sha256": "2a5e96c42a1e70ed3b33df2df2e179c866ca9aeeec094ae50c677ec9bc2d6455"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb223.img",
+      "sha256": "6c7d3bc52fe6f4714bef10c59047c5ed3dede3e34b704f8ea70c3dad7a4bf6c2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb224.img",
+      "sha256": "e0d91d6197c61f5ba0f84fd3593db797c063e4712ab1e75cb8f68132aabea94f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb227.img",
+      "sha256": "85c7c6eb314d7eb8fe458267ff2a40a588fee331c68725f0521f74e161a5e60f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb228.img",
+      "sha256": "3f215041528d61379c9cc440a1cbcb484838a5e41aacaed890148c07f3a14c24"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb229.img",
+      "sha256": "c9c371a3c86b6505737279adb8007c1c96e95d9e210f2d03455829fbee07f823"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb23.img",
+      "sha256": "94989472bc60b73bb6c304d7f886b46215a4b8cef693cbeba2c8f81df984bdc5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb230.img",
+      "sha256": "be7071c7316c930ce6ae970ddf78d463d21fe6b2a947d1a1746bd3256908312f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb231.img",
+      "sha256": "9b092d42b6bb4327fd8abdeb2169e867971b4f612a9c446acc942c027b5d567d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb233.img",
+      "sha256": "ed0b09b36dc914f5af1d74627e2a0a7732956ea9c4cd302194c351ac3fdab1d7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb235.img",
+      "sha256": "f6c0f91e4e10405334ccdc6bf20b230a76330e631ffa6e12ddefcc9d4e87b155"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb236.img",
+      "sha256": "e57dbab9c253a907e03bccf71ce00a22d1517b40300a0abc970129a3d65089c4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb237.img",
+      "sha256": "c3006f90867d7c49f4a669970459652b3b6bbd56e49ca1a1f1bfa2a83acd96d7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb238.img",
+      "sha256": "4f6a7f449372c92bce7db3caa17503ede8b5d3c09e0f7bcf16db23f5f60a4242"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb239.img",
+      "sha256": "d9682e9c9f6c1e0e03996278f962048afc5d0d2153f6ae5150c85d17a3311cfc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb241.img",
+      "sha256": "ae5842b6f27745227c7b806b2b8d52313c09778ad1ed268a2a27708632805eab"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb242.img",
+      "sha256": "0b5139b4d3c43f150a75f56f1f285aab393ac4f632bd52b470dbdc080d56e88b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb243.img",
+      "sha256": "22637041fd77e29f51b3271daf229d74b16afb57e3ed08e3889d0aee5c1e89fe"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb244.img",
+      "sha256": "e7d7089648008c7130c2439bb144fc35164eaa5dfd5de98462daaa54bc979809"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb245.img",
+      "sha256": "e6fb926711914137a3678da92493c292f6f5ef9b2040e99103e452926b920691"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb246.img",
+      "sha256": "28b3f8fb34b119bb356e7cf18d74b770eb238d77df4c52fbc807fbeecbc9f315"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb247.img",
+      "sha256": "db0e290ce0cccb47259dad601a3626f8740f312879ba4b14b96069fc59ac0fe2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb25.img",
+      "sha256": "e550d7ae59cd9f2bd34a85816f85d01db4c6139a596346fdbf6b241587b324f9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb250.img",
+      "sha256": "2883a961d7821b3df42abe9bb81e9aa06556d5a74283c0ec49fdf4867834bd5c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb251.img",
+      "sha256": "98bbb22990fbf0c7b947346f17addc5f8e4278eddab55bd1adefd0290d85ed87"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb252.img",
+      "sha256": "9b935a058ef549b9e8b7347f54f8c253fbbb1a8660384167159b626ca805ba6d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb253.img",
+      "sha256": "949143df7e6f059cbadd3cddf25e709c11c01105e4a198150287e9c820997a0e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb255.img",
+      "sha256": "7f9cdef5a67f1d0030219ddeb6204ebf642961e7c4f6473669a3517613a1c8f9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb256.img",
+      "sha256": "46dad3a6d9ac7468da6a137f72054fb83d045ec72e9df2cbcdb4e391234c8b38"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb257.img",
+      "sha256": "df13f8118750043165e83a4b988782d3ebb2d5d75f2fb4eb3b4f7a04825db045"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb258.img",
+      "sha256": "2c5a460ffd034c1d1890b566ed5eee0873f9bc568ce3a3e26a7306ddcba30e08"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb259.img",
+      "sha256": "ecdf70439da5a5da9f1bfd45bebba2188e17c742964e2803880b862ce4315861"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb26.img",
+      "sha256": "3cc15e251d89cb99d96e6d34db2276108005145d552efa7e6372ba8b4c383656"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb260.img",
+      "sha256": "946b729ba0ca0e453b1b19a6c3007c33bd4d9d8bc0ddb780aa3b4e13ecf39dbe"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb261.img",
+      "sha256": "f29335f808f20e658af04c0cd3e0d10e0b5eac6d916b373905d4916837eae5ef"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb262.img",
+      "sha256": "c27f535ef39c981b5d47e08c07f0611f26e440112d464394503eff197dbeb2cd"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb264.img",
+      "sha256": "6e12678bc068b838def4dd9f73dab15ccfdfc31cb56dad15dbbafb15fd9eb500"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb266.img",
+      "sha256": "299c6a8fda3334d8e2e5546e3a04438648085fa9847e90b3ea307d2090f6d5ad"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb267.img",
+      "sha256": "61e00b9d9402533114402edff114013056acecef2c740f50d8d90363fbeb0017"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb268.img",
+      "sha256": "35956653b91dad931bdc3b29374e0deb305cf89f2be98a7a16081f2c19b17957"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb27.img",
+      "sha256": "5c857ef06ec544e36b48a8b756020a2a4279e7fb03ab6d86af911a6f160e3e7b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb271.img",
+      "sha256": "9b3722cbdbf563b8f3e0f497c6e055ad279f6a57cd4322aaea6cb29c4f80c994"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb272.img",
+      "sha256": "011f08927949546cb2adbda9f1b688fa01b2e31eebfac122d03f00141738518e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb273.img",
+      "sha256": "b987b7ea5fc579d398598140f058ad5d0a2d2b47b2db581c459bbd835cf0588f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb274.img",
+      "sha256": "cea94d15a3434f382d0e22da313461eb6dcf3ba305dfeffa89d2c13ac3a4d830"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb275.img",
+      "sha256": "719390cc3e6ea3bb137aa50043d83fa4597dbcd588d86af8a7b50f53e9e4f843"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb276.img",
+      "sha256": "5d5b32a95e4a460f5535c47a4c6ccd96c39871ed1cda1fac68f986b7ec87f9cd"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb277.img",
+      "sha256": "26d8ee964a62583d5f18edd1088ffdf7e97e0a459b48455bac79b7e4402260f3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb278.img",
+      "sha256": "e8d211c2f3b004b0723a64fc6c252874e00dd1ea5d0280832080fec59a771d42"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb279.img",
+      "sha256": "b7f6592c4c107a4f757385dd8f76bc0e25d8042ef6115e1754f91266af16c9dd"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb280.img",
+      "sha256": "242af9cff17ac37484b7e6bb5415bb70f5159ffefaaf072ebc8f0985e52a4a9f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb281.img",
+      "sha256": "0210092fe9637fb88d2b6da858cd0e169dc0cbe1f60284f9eda5e6c1e872285b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb282.img",
+      "sha256": "eb9cd37539867a19bd6e2c2f4f0be93a7f4ebdc57c82e637118a221e95ae1f9a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb283.img",
+      "sha256": "8a69add9070e2f8019c880fbe8ab52574977a014307c357f8dc9619a61fa4824"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb284.img",
+      "sha256": "1363fd8f7766a38ba7c01225378ec8987ba10f1add8ce003c5ed57ddf77eec0b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb285.img",
+      "sha256": "8f64df284449728b36aea1733c5fe990872fa1a343b1214014d64e42e16c3207"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb286.img",
+      "sha256": "993188033a1c4807feff14b64bd46c64e571f7ae554f2ea56e7b6974fa4b3912"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb288.img",
+      "sha256": "3c05a2af8ad1c111577c8f4ea735ce7a6eef0f5ef3928db5fab5665d8f17f2e6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb289.img",
+      "sha256": "4bee751fc95016a73c8d8c3dc0df3a1aa401c7b73e7b95bb8b3cf25eccfed96f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb290.img",
+      "sha256": "99cb7160693a92790a35eaaf11ab93a465fd6b9e4c81f77ae458c90229dafe40"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb291.img",
+      "sha256": "b58f1966af0eaf1fb260091c0a2c0e19fe5497ff561b1fa178f814c9639c3293"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb292.img",
+      "sha256": "0c3ad3652fd0b7a031b4c51dbe6c38f09b2b7198943c9ec17d043d4b6ec050a0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb293.img",
+      "sha256": "019d6613a4cc47e4a50d4568a19cbf41317d6cf37b8117ae3773fadc93e15ba6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb294.img",
+      "sha256": "3fc28f392f2de12e80df500d0946e2b7cc23ecc8bcd3344e2aa527297a6072aa"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb295.img",
+      "sha256": "3e3cb736c20370d327757325e2a8f26b75db3a3384130538f0b9261d66214d0f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb296.img",
+      "sha256": "72a996ad94e005280ca2c031d9a75a6d140e56afd6902806b0ccbe14e5db705d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb297.img",
+      "sha256": "21800bd9d225258c07eb783cf336f2db442e44503557f357d4972536c4779a6f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb298.img",
+      "sha256": "ae02708735597b759f1ebd68ef497202aa3b96ba8e726ae905725965647a22ef"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb299.img",
+      "sha256": "b39c8f2bee0a70eb3c10d08da00d094eafaabb1f150c7e4f2cb735829ec63231"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb3.img",
+      "sha256": "b18809d808dffffcd9a019e45c0a1fb400d549fbfb0b6a7408924ad089a02211"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb300.img",
+      "sha256": "7e4438b755066e6811c5f709e88d98c280d74bc54faaed7b1f81d45536676354"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb301.img",
+      "sha256": "bdb489a24cbd10e94057df1c5744dfc67ba06604239c03a7da575a22925060ed"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb302.img",
+      "sha256": "730465a3bdcb84acf7818024e48df026dd70dc356caca3fbda0c2de5183b846c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb303.img",
+      "sha256": "011043c6d2fe552ca0163f4ee234f6cb9dcf06047f04c32797b8c52e643ed680"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb304.img",
+      "sha256": "b4f181554b750475f45d309bdd74315d40c13b5cf2fbd9958c6d3464045a6bdb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb305.img",
+      "sha256": "d7c3b8cdc98c8658bdc49a69a566347bb04fc4b6383ad9384350e04c032764b8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb306.img",
+      "sha256": "f3e4fa3579478d17f7fcde84cf620b508db2978805dd2fb95d480a45110b59da"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb307.img",
+      "sha256": "cd36e7d45f35894aa5c53ca79114116bca37855b9c1779ac9dfc70cc4d4a9f9a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb308.img",
+      "sha256": "218d8c9099d1fe306df400ce8649092ac383d346fa1d7746ef728aba5bb06702"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb309.img",
+      "sha256": "56a3203c6e897d272723cbe837e588d0fab3c29cae1f1813be3548c672754309"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb310.img",
+      "sha256": "c068f8ee4d93e20f944c44cfa131389ae51f3d3f5ca293941f09babd21a98099"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb311.img",
+      "sha256": "609beab0b547ca1a80d04fcd4c5b06abed0a8f0cc6e3a03cd731707088872ba2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb312.img",
+      "sha256": "62309749c14e1a5e45e18cc7840d492aaff0a641ab0f5c0da0038aba8d1a893c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb313.img",
+      "sha256": "84dc210b06718923613fb31f52fdf3c6bec32618fdef58258553bc3948158647"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb314.img",
+      "sha256": "b2746c0a3928399e7208c02fc8a7b120218054d9f063f763e5185045f47d4c48"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb315.img",
+      "sha256": "55fe79ba873aa08e53a4be9f81b6fb9cc509eaef15ac95a5ee0a967a7cf3e5e3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb316.img",
+      "sha256": "4c3f2619abfb682b1e4129bd0f296f3e350eb56431754fb8777acdaeb220019f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb317.img",
+      "sha256": "cdeb427ff5b9e961bffb78cee25ccbf2f7b65fe200832bfa92d798c9d62d1741"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb318.img",
+      "sha256": "30b60ba3e953af6452a0292976331b4956cb771d47ca1a0f9496cdab1abe73ce"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb319.img",
+      "sha256": "3720882bded57938858ab4c63f90159a6eb46ece2cacee03fff4480037264084"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb320.img",
+      "sha256": "bb34127aa05e478cbcc8b27574cf05c8a25b3c8df9f21037dc4a2f8bdda9be78"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb321.img",
+      "sha256": "c5fe2f0814d7595452d127c8fec06653b1483f5cd94dd199cabd0c8186e68b78"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb322.img",
+      "sha256": "c9b613d9f430d18f434d7581589620d731331a0bc62fd91756f4cd32bd55bdc2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb323.img",
+      "sha256": "c3b7b30bfa756a2d31e3493b3447a9782b01dd4359f1fe16d347be2f303f42f3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb324.img",
+      "sha256": "229afba2429d96425433f0ee530a247d2e3e6cfdae5f8413433427fafac6758f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb325.img",
+      "sha256": "bc5ac5a3fe2ff36c8e5061ae413e4ce132a0b3a7cafc4e4d57adc1bbe1821a82"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb326.img",
+      "sha256": "fafb47fe75ed5f365dcd67e331a5bff19946661df89cf77c26c1cf7f6c192ebf"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb327.img",
+      "sha256": "d8d0d183ffc97c94e689949f5804eab25fc569ff2feec4e5a1ceafa4f00747fa"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb328.img",
+      "sha256": "513c5288c0cdcdc5df48401ec7d02e4fb4c5913389bb1e1c9ab2ee0f157db972"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb329.img",
+      "sha256": "7b1acdb8b1c2d4bc6b892b38d955fd1261c3a61e58da0efc92ae50ccebf32315"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb330.img",
+      "sha256": "fc74638066b6cbab59a8de1e23161254b73ddc84a6f8317a7c73044d589940b4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb331.img",
+      "sha256": "03f465f23da4b3c45fbe8e93871fcb2b5e17129486a23dc9e5f6abc2cf6bc8fe"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb332.img",
+      "sha256": "e861faf77202924e3c56a97a524f38030ff8c55325c2e37eb53b27952277f97c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb333.img",
+      "sha256": "cabf9c16296d0cc8e297e41aac442a2da9453b7e05391a954401a6997151fd13"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb334.img",
+      "sha256": "64d6d497ded7bbb71328c7454d4064558a1b98215b10c001589502e493153bf3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb335.img",
+      "sha256": "43676be140c4a49e45cac3a914f6bc83ad6f1b06f1d4f9c5ae559a568dcdaff2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb336.img",
+      "sha256": "6a9d54fac02cca6163aaac32557fa5dcff7265fa293bb1c4b4060ebe4ecb9307"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb337.img",
+      "sha256": "3d536332b9bf3ef428fa66d1eb2dee006e98e7b83980594da9ce13e27416a0e7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb338.img",
+      "sha256": "e1e70db846033b98a680f6c8942444d03b7bb8ff918a8485b36e96c7b3c6dae7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb339.img",
+      "sha256": "ad086d6b6ffa73cb5abf06ebf3474c6e742f5832b030b3979c75a45921773a5c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb340.img",
+      "sha256": "3b3c56db421f61b30ea2f7db54fe411ffd70efa6520f4cec728bc36f7570b4bb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb341.img",
+      "sha256": "8de887db9ae86fe57e138469a34bc4cd25756e6f3c047c6e70773f3d7abbed5a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb342.img",
+      "sha256": "7bf127938775cbef78e7161d17ae524377e965c29814574a40b6b57e774cd24e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb343.img",
+      "sha256": "d9963a1e92d82bb605375ca5cefeb6663e5dbf6cc47f5d835142a82ba1502e16"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb345.img",
+      "sha256": "3ded10014dd28287369df5791ab30e5f43d58b42763b53eb9f5fec043d7cc44e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb346.img",
+      "sha256": "68aff64ac733be0b990868225c2b392c86e8cc032175d599e57903ae1dba513d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb347.img",
+      "sha256": "4f04cea5e7f386f4779cd51b4bdca643b760d44362df53c4ffa37a5b49e5f5c0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb348.img",
+      "sha256": "dba244570e71aa947d588954e5edc49bc6b12026f0f9c487f6d4d3efe00a60c3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb349.img",
+      "sha256": "096f56fc614684fd36352ce42fea76ac1a5ddcf513fbe18bc03518b80766e4d8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb350.img",
+      "sha256": "265f850fa4a98f844ab7c11b7392961d61b18077879e0e4fc972156f84ca8882"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb351.img",
+      "sha256": "4f20a0f06e57a9d105e68fb4ab6d3cbf5ae58251b761ae19cef18315ee59dd41"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb352.img",
+      "sha256": "d105811d143decc40c13e2ad0493b69bdf9e0649cb471a70d98db6ba0729a9a8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb353.img",
+      "sha256": "77e22821bcf1e94855bc01579c2435104373540486be0d5e1c62049b1219a3da"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb354.img",
+      "sha256": "e147490f0698fcdbad21a85fb56882a9bf8e55fb08979d9a15a368ad0573f89b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb355.img",
+      "sha256": "7501db830070bb316bea7235d1a68a0fa7dc6872535c198538ec38dfa79c5ea5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb356.img",
+      "sha256": "e7119bbabf07bf7376f2d153b7e4c6f560189e8451092a4668243ae58b2710dc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb357.img",
+      "sha256": "2c7ebf88247ff8c2e762f7cc77d4a4f2bcbabb8437e1e7b7cfe1b858918700cb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb358.img",
+      "sha256": "80efc76e0d28ce3001d7104b98194e28dc9500db23bb8dcc6af84406ce04d4cb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb359.img",
+      "sha256": "8e9757b0da291e15aabf8760d1b2bac9a840b7731a5e4057e6bd5edc36401d41"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb360.img",
+      "sha256": "a3c3a4b722b58a21124e352c292c2b58c0cbc318522a3d319be9046d1e91a5b0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb361.img",
+      "sha256": "4301530253a3a9237da74fb505ffcfae2a633e5357454f3d856e38556cbadfdc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb362.img",
+      "sha256": "4fee6ac9e7fa7e414529a845033989c5044ed8a104e53671a34132c516533b28"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb363.img",
+      "sha256": "e361c46c553b4019c5a4d23039e095a55efa33f8073fbdb15d88d50695194250"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb45.img",
+      "sha256": "2365e771a2e10daee4b868d7e5c80165366dcfe8223cb62e7a8f0e0161ad7ce7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb46.img",
+      "sha256": "436b89c4d272d1d6048e34f4e8fe7776a1707f33dae1832f2fd6ae919b635a90"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb47.img",
+      "sha256": "af3db568e1db674e35d959ca5b8ea193a8b9eb5d16b8adb47d69809feb2960bb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb48.img",
+      "sha256": "f034086a0cc829cab7b027ce111c00bd35bd33461b5e04a2d6ad30056feeb8f2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb49.img",
+      "sha256": "6569c188eb2ba44da500325ef17d332ca0dded80ce6419aba9523a56570f761d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb5.img",
+      "sha256": "98e7912f037889543a878cf6783ddaddaf6a554cc775dde330495f50a52b04d6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb50.img",
+      "sha256": "2988265fe9aeb6de9d4fb43f0a07b0b89662eb6366612882b53f1c55f888477c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb51.img",
+      "sha256": "39e73dd15ca8ce2891a6f495e7380a865963959e4042f4e9780625f9fecd96e3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb52.img",
+      "sha256": "05888f77bc6c4b64512f09592d352e12286c492c71c0a82d6df639ccee5ac3ab"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb53.img",
+      "sha256": "a7e7a9127ee1fc9c777795f65bb81ef53627db5667e26d721bf84665217666b8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb54.img",
+      "sha256": "60b90341a4950089a5f7b2902951914c44fc7602075e77627717784f441db7dc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb55.img",
+      "sha256": "591dc717b8c43f5f189d2cb2db283e3eb95f5a7600b1f0938f5a00f09ffc1b02"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb56.img",
+      "sha256": "8f8fe42ea6c517ccc5a297ade3d2a3879c7e9ba09bf64bb01ade96245b260637"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb57.img",
+      "sha256": "fb5837fe00110ec05fa528bfd02f47ee9c22efb41cc11150a4baf7c4a8d2a393"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb58.img",
+      "sha256": "abac93ea9b981a378957f1ea5bb64c64b31c15c30edbc33f99042742dff5144f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb59.img",
+      "sha256": "2e67e18001f3da799d2a94d55c5ca678e0a1a773b2230c9b869cb14c06268008"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb6.img",
+      "sha256": "a4823edb7d4c16086d7a471768599c4501d769181d18d42384301da231c3bf88"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb60.img",
+      "sha256": "280eb4bb8fdef20dd0251f209edc88f8062d18b12a733027b7f38881593f42e0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb63.img",
+      "sha256": "d24455193976aa702a570a4e975b9c4c768d5d168aa7079e212f5752eb4367bf"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb64.img",
+      "sha256": "2409a86edfb25692c5243a2367b8fff72f8603e32e6f2f395634c1eb7b15f59d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb66.img",
+      "sha256": "f854f4c34826121891296ef99c1a5ab625498eeb2a13dfcb831ecb8af7286f0f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb67.img",
+      "sha256": "08249ea3ebef6461fe3ca1807ab41fb8ccbd9b4b27382f849117fd9fb9f7fee5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb68.img",
+      "sha256": "2cf4d41165665eac90dbb7064366ce3ce8cf5ecf39ab6edcfb61c26194cef3c3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb69.img",
+      "sha256": "60271aeec1c31e02b13b7dc34bf86fc71ec9852630b3aca536d3aa9a3481c7cf"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb7.img",
+      "sha256": "28422b63437a43f36d162324b2bcf91740747ab9196924aae0cc7369b095b174"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb70.img",
+      "sha256": "ea78c0f854a8128a36a3aba7dfd7dfeb46bdf83e08d93646b156b6f04821297e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb71.img",
+      "sha256": "b3b084f866219d90a55c80985ea422dd7f1425639b2f8af7d9d91b09ff334d82"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb73.img",
+      "sha256": "0663d3b2521c8fb662cd7b560543e3495c089a620d648181bbc3cbaf886d3291"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb74.img",
+      "sha256": "0e337c608066803837fa2e2597fcae85dd0750c2a1cd4989dacdc560eb36ca8b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb75.img",
+      "sha256": "3a04e8d21edb53abc99b97269afdf31d47db6b51b2912a3341af702a779d165b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb76.img",
+      "sha256": "39470846c9f5cb6949ae573fce107c7014a35b21d43d1efca26a2db7825b6ff3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb77.img",
+      "sha256": "038f7887636f94cb40ac377f28e3d38c5a12cfe768dc473ef2e2418d0315ab17"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb78.img",
+      "sha256": "173cbc654beb145b260e1fe7b97892898f1a8d2b2eb439b50ee4818ea7c43190"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb79.img",
+      "sha256": "3e5a96b0c0307ffcc31b3eb1986a94f3398c9f330d70a865d7216a6ddf2f3bfc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb80.img",
+      "sha256": "aec1c39e7273408fadc8b6f91e15cdc7f83bdde1c4b538cebacc52ed54641b92"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb81.img",
+      "sha256": "7587239be218c0c293802a489c519ab7dc7d7d6f91b85eddbd4c4930b37f144a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb82.img",
+      "sha256": "7863ae5e74d46fb50a38a1d64e7e4e24c93274b50fdacde4a36ffacdcadde1b6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb83.img",
+      "sha256": "a7fe33a65de9f89a0cdba7c643e2fb2659e2d4a68452fd26fe08561b2ca72697"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb84.img",
+      "sha256": "b83131c92da79183c0a1bf5382b8961228e1babdfbeb0a4ba3999f2614f071f6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb85.img",
+      "sha256": "5de2db02ab91bda98f2b53c2dda53a68884f8bb67b72d019b916606208f79df3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb86.img",
+      "sha256": "38b14a20245d9b6abcd56990219aeb40ee6cb557cc8dae05d78acb302eea63e3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb87.img",
+      "sha256": "1f30d60403d93788f31ac173849bdbb00b9b82143a45769b400e7ea7296fea5e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb88.img",
+      "sha256": "ad04869c54245997a638f4c05abb0089c23e5e28f433d37195fba9031493423a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb89.img",
+      "sha256": "1d08151eb976b446dbd5018538bdd38b4a47c3ff13d949922183abc35b657403"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb90.img",
+      "sha256": "562d431b2e7408a45bdc68920db513d38ceab7dbf1f7f6aa5044e93764123271"
+    },
+    {
+      "nativePath": "res/uiRes/icon/bomb/bomb91.img",
+      "sha256": "ed961c4ceaa957e99f89cdfa35e20e3e8a60eb84f9d371e2de9c98eec04950d6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn100.img",
+      "sha256": "e397ff4187036434615d558e35cf3be9832eb15086c47b1871f1ad2772841856"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn101.img",
+      "sha256": "0df74bc743da080d4e1d9d13a05082af8f37b9426e4e74e95c384bedd663ee32"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn102.img",
+      "sha256": "a74fe18e9d9faef2d9e3bd166f14c30ed6680a8dee907b6c0016532265985ddd"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn103.img",
+      "sha256": "cf6a6a466d1ca6fec44292ea64f1083e3c8c34fe47f0b9aecee8cfbb3125fcc8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn104.img",
+      "sha256": "b2591c8c987dc9cb7606c8e609b145c4db841258fdfad943bf3dbde7a2574b7a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn11.img",
+      "sha256": "493178c78aeb6c76fdbdcb77afdc3624890fa0320d0c1a7b7db0d9caf55f39cb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn119.img",
+      "sha256": "ec84d3078b894d02f4a2959721ba69e7616c6a73aa6cda85e223ce24b0807ccd"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn12.img",
+      "sha256": "a2d9e76d2dd0040b3399a2633dd3d979624fce510bd84b7d9189bfa777447588"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn122.img",
+      "sha256": "3c72eb24e47312aacccf0c30f4230afd69edbb3160b254805dccee99765bc7b5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn123.img",
+      "sha256": "a7ed754a2385012909af822524d4dc13f107918fc7ec32cdc1b63c2054fe249c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn13.img",
+      "sha256": "8d6da1dae2051111e58eee050db9bede267fdbcff905b4993344a7bd93c2024c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn130.img",
+      "sha256": "07950408a5878fd7265d2659d3507f6b9b495d4570370228887f450939a8ce3f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn131.img",
+      "sha256": "abd98c965e989e3943c1dce79912fb78d8708f6db9f17005c1f19f2051c0eb69"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn132.img",
+      "sha256": "8b76844ade0c42bb5a7173ab9d0de1b2069831e311f001ca8d6ff31c4e56ebfd"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn135.img",
+      "sha256": "a9f2efdce47f2d26d6e8fda62f6c925803db3541862395880fd322ba21d8ad07"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn136.img",
+      "sha256": "c95c0a68fb75144ff92b09db148c95718924ae5ca0514c1c32615941098ed791"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn137.img",
+      "sha256": "b8c31cfdb5dcae0941e25d01a7962fb7d74d49ad0fd254417f59081b411d39be"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn138.img",
+      "sha256": "7cd3bcbbaf47580ed1d5e8fd31601123155809c4e4f85621359ec51c238e3b0a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn139.img",
+      "sha256": "f40a825a5569c61fa51408a093e2136cae1d954c13f8df7d39bc54d797bd77c0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn14.img",
+      "sha256": "4112a7f16ae308e269dabacba773471d56b15291cb23725804ba293ed396186f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn140.img",
+      "sha256": "ecf4f3c0871f04c301b6522996180583a26977bd1e56a0dfeae331bcbd11170a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn141.img",
+      "sha256": "21709bd819cbef2463b09e2f7d3b08e36844d11ae64c22e8f8a3d3498a828ef5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn143.img",
+      "sha256": "f4534e5c1058909699eb23bc0c7e2afb00b8ce132058d25396f08749d442d017"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn144.img",
+      "sha256": "61d69c05d3be78c1e7eaccec858a31a4fda1b67266d5e6445ee39ebd3d4bcc44"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn145.img",
+      "sha256": "d6106e0d813bc84016dad36e61951a642c53f6180b68ff310dd9e3de1bf55671"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn146.img",
+      "sha256": "564edd5949af6060d723a43f30b64d98602bba993d10cfaa1eb683a05afe881d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn147.img",
+      "sha256": "7da504798b900b3b8bab6445421264e88b7ef98510105fdd2ea6374a55f6a089"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn148.img",
+      "sha256": "29eddbcba5c1958905daf66a40a8d212f53184be9c2819cd65d21e9a145cec29"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn149.img",
+      "sha256": "303dcf0ce3e6b3e63e5c8e6e39fcf5b113ef7b6cc6dc14878bfe820b907ad77b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn150.img",
+      "sha256": "60a99e5f6eb600c760139e5c26fef7f773a84011f98f5837f1fc89fabe83732f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn152.img",
+      "sha256": "1abfc6140fc2ba495d3cd7915f578d4e1a08dd515a7205c6c9ba6da19db427b0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn156.img",
+      "sha256": "0c6a4c83b77df4fa94be241b38659c25a5f8a8f475c28951d56e6970634668ce"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn157.img",
+      "sha256": "efd66f9f8661772c2e08e19d8cd27dcf9954ccec243090b7378c7a3d0beb040d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn158.img",
+      "sha256": "b48d21c4e320a27bb75c580cd777fe01af1c2149f48d37a12d98acea41d2baa5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn159.img",
+      "sha256": "39774bc3a14818ec5799a510beb2db2832c22a73594284bfcd326c1c29759fe2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn160.img",
+      "sha256": "67ca5a92e930c80a25e78de48f923abfc852c16f681258a4943611e93f0bd83a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn161.img",
+      "sha256": "6d13461a570c7e4ca961e25a117e70f025754e170530a76440566805cffd763a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn162.img",
+      "sha256": "48090bbab2008b5e5c409eb34eb804cf2a81d3375b573bc2750ddd12639f69c0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn163.img",
+      "sha256": "3ccce2dc4fec9c64a00bd3030610f13ee32eb3065c229a9b32edec91790d18ba"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn164.img",
+      "sha256": "aedc176424f5279af31b1b71ddc95394ccd79b6249730f08317a9c41fb1a7c5b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn165.img",
+      "sha256": "a79e0fe3b93d73e91ac053b32ceaae13560d40c1fbe70ea8470db1aed191610e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn167.img",
+      "sha256": "9550120b3bd77744178213c9d94a3f0686bd926e1a69eed5189a1d3340d7084b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn171.img",
+      "sha256": "30416a2a12d784857703dcb54b5564b667e0f34ec81107f69568346bbf930c23"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn176.img",
+      "sha256": "0e7a86fa2af4cd1094866584863029590ef8ccb1d1c7a69b13dfeb77767f54f2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn183.img",
+      "sha256": "d7f424c148916c416b7dc0ef48842becbbdc377b7f17402aec674161c0847cb4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn187.img",
+      "sha256": "f2a61d040421967804b183d5106d64858869a5ca151efb1e6aead77a84823c08"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn188.img",
+      "sha256": "30ef78c3e2c0413f1fcad9809db69f9ba73467fa51eacf2313576ed32bbb8db7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn191.img",
+      "sha256": "c58d570ef2157b4374dd88400b3f8d87611fa3783d62a6d540bd7c902b358de4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn193.img",
+      "sha256": "322f9a192e60235739effceda9e597c5d938f4a53de703eeb74fb221fb0a726a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn194.img",
+      "sha256": "42e6f8ddcf285754ec9441bbb208addf4abe3d49a3fb072eafdf879364480dc6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn195.img",
+      "sha256": "8227b8822b0c3c676d510bc5387e02951eadf7fe1303923edbd7abae02e9fa51"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn196.img",
+      "sha256": "8d275ce052d3f3c4da443086f72c990133affff5260cd7080f8238330bbee1c1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn197.img",
+      "sha256": "60f5873908cc0e3f60179b81a5c908c91e66033ff9063ed028fef7dcc8316006"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn198.img",
+      "sha256": "b2783fc71028ce3d88473d112d7617460fe49bf087a8b6b4a092517eaeef4f83"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn199.img",
+      "sha256": "fb4a4856ce08ef20244ea27524797ac437e472ef2387cf7129bda272afe21be9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn2.img",
+      "sha256": "dd572077773f18b0e81d844c39c7843a6f991f427ef23613f553e30451f39d25"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn20.img",
+      "sha256": "18713143ac0b1ba12bccac6f0833cbf81c9d8cc0b5bd284982c619369ad99946"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn200.img",
+      "sha256": "7d7f32a8f307bd9038e93089a7755e318b84232f73c80e1f1b77f0ec7f28ff67"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn201.img",
+      "sha256": "457c4d83242ff9e68eb7128507d792699f4d2098c3533a04b249840db96dc65f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn202.img",
+      "sha256": "b9b05d94e40aa6b6f00a79c2c1df2421fa7741e6d7c053f6cbb070392a76be81"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn203.img",
+      "sha256": "1b1b83b77446ec993e32e94efc7adec0366d44ea140e744834a9a35c65123022"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn204.img",
+      "sha256": "666b5a47d5a95ad2e1ddb4cc4c8bbad86e48a58cbbcbb0a0a3b605073bf547ec"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn205.img",
+      "sha256": "644d34248ad46685380cb99655ef010c30fe7241c21ca8297db2febd4d8b9803"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn206.img",
+      "sha256": "dca5f6452a47e2bc6c22bdefbb49c9fb4440e3d76831a4c649646671fc6b354c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn208.img",
+      "sha256": "dc010c238d5f7df763efbc80274f105ad85d9f045c69cf198c55f23888a2d97d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn209.img",
+      "sha256": "4dea2798c4b48b4431f1cc01f4d3cc9a9081ea65267f40d1d6fdcf91bf142433"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn21.img",
+      "sha256": "a88b633d7eb2a4dde3b92a38ed96992c465bbfd0975909ac0281da3c276e54c4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn210.img",
+      "sha256": "e87176847db643f1c4d085d5c0b5695e393e32519ff254adf830d4e44af5e373"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn211.img",
+      "sha256": "9888b94dee8f7eb20ba21e7bb1e4bace9f4af54e1e241e1e98d314edd3b6d8da"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn214.img",
+      "sha256": "93ab5fc27896db5b80b2d7b8cd80bcaab74e0a3d9a9b4299c058ecbdb9b6bc56"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn215.img",
+      "sha256": "a5390a44df992ee28b0cc5b27512dda175fb3cdcc212a6d43e57a2162bbc5a2d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn216.img",
+      "sha256": "bc2d2c0a6954b40cf11d42a93814fe9c4fc260ee3042e660f90ba8fe36e959b1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn217.img",
+      "sha256": "f1926561ab769de94f15401f8010b934fe046efd3b7070c89a14aa712778e7be"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn22.img",
+      "sha256": "5a0fe0922921ca793d053ca5b6cc2b7573a79ab1bcdb572e3c417d8a2707f48a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn220.img",
+      "sha256": "a3faca4d50c523d98ed286795ef7fefd145c82f0fdae205cf3754108ccadcc7f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn221.img",
+      "sha256": "f96fda98dc3e5b3c433d935f25aa08edd903b596ca3cff7d2b9c0260784ff73a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn222.img",
+      "sha256": "978bcd8abd8279ce24caf46a13d0f3834be766fe8240156de67809287b8fd1c5"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn223.img",
+      "sha256": "bad8eb7bd9ddeeccd7f57482da6805efdce8940392b9c4593ba491a5b0069413"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn224.img",
+      "sha256": "b29c983df2683623308a4fd17af78e80a050f9039691da347528d4c676a3e2ff"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn225.img",
+      "sha256": "9ba38ae3fa4b7b1b58525d16bafaefbbd3a90a068ce5922a26b2d9b30f7206dc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn228.img",
+      "sha256": "d2a784124deedf1945f65b0198dfdb74bb904141e48728485d4544c263969926"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn229.img",
+      "sha256": "a48c415b56d69908fdd93970326aafb9c79da205780474f36b0533fff2871241"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn23.img",
+      "sha256": "a91c6af8df5cd3204e0bf410f6471327a1fd6d3ad287e4abf17e546f64ab7724"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn230.img",
+      "sha256": "c2a1e718b4279be1d3cbbe4e7814734a88806052c4fba06d79aa9f8248f1cc47"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn232.img",
+      "sha256": "b411301478eaec4609397a3fc710341c961131f6bafd04ce16c591a78c768634"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn233.img",
+      "sha256": "84307578f636bed27768e0bfa9d86b95ffe7c4e09af73226e472cec4aa10eb0e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn234.img",
+      "sha256": "de31a9c344e71a9a4baee63c2650d2f9cb7f59d6497511c99a1bd611eeb8e3de"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn235.img",
+      "sha256": "088fe464ca6da065afdd88943f4f79fee71b7f98fbb7a4360140c74bb1356b27"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn236.img",
+      "sha256": "7ea4f6b4f5334bc1f5189f500796f4c7ce12492be50df6f4123a7a12fa0acb55"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn237.img",
+      "sha256": "6138b63751021fe4fc790d38c6bdcc62691c719bad1b508e1d67a778c19e70f8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn238.img",
+      "sha256": "15c1f5b26f41b33abd7cc50313734672810e8129ea2f7a0209f0953fa5093d11"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn239.img",
+      "sha256": "e6cf01564b5e56ab01e099b4f21c160eed3ed46dbc518ce60c7b09839516a52f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn24.img",
+      "sha256": "913be3b6b27951fff9a744c54e21b4421b506aecb189cc493a482d21c689bd40"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn240.img",
+      "sha256": "fdf6189bc45d1cd8e80e3a833fc74481934d26d1dc1f6f357a8abbb17d153cdf"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn243.img",
+      "sha256": "cfcb370dd26d1998429b7a356081b0a12ecacc8d1b627f0a46139b41b1a25ea1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn244.img",
+      "sha256": "cf155ad517e8ef49db3fe203e4cf7be67e7bc849a07242635e226e7c49069e17"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn246.img",
+      "sha256": "e344b450c23766f6baeb6af9569c65625ad79109e088ae929118a6f8f32f2da0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn247.img",
+      "sha256": "7fa708c9815360429dfdd3cb82ffab410e4046a57bee153066c970ac844e887c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn248.img",
+      "sha256": "81431248adc826b32fae02952a6f243fd040a1d7659295f07adef16f9b8ec33f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn249.img",
+      "sha256": "6675a74892f0d2502179d6cc359a00a335343122e25751cd795914edd46f49e7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn25.img",
+      "sha256": "3797be2ccdaeb3db8cd57e707f357212d8bc331c5191686c6fc2e21d69c46434"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn251.img",
+      "sha256": "187cdb6d65836b8afcfbccd0103f2e7e04af71e6fbd88f5591a385f59b8e0535"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn252.img",
+      "sha256": "cc21ce65e1784c45690b9e29a2b5ab3921fb5cd078f85042a8ad056d113e8417"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn253.img",
+      "sha256": "67a5cada07d292f48a32d9e2c5b6637e9aa99d6f4daa7b11ab1f629436d9df17"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn255.img",
+      "sha256": "9507d9702505facd8cd2abfcdc36b99f9c7b2a568bd92c87d47f4a04a6e8e9f8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn258.img",
+      "sha256": "8c7b8d2cf767f848d5a8952958f527e91e4bb430ad3e0ea7e947ed7334b9b372"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn259.img",
+      "sha256": "2a25e929d986f57233bac4c39cebb07c7cc938cdf3bbe4edd274b34b135e732b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn26.img",
+      "sha256": "188d2c88f481470a8a70bb8a2aa97e5e43693db8404c584e0e3c433d924be516"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn260.img",
+      "sha256": "6b933ee218f02adef49b62e6f62a3f73e8bf863702d9916672752c790a94a70a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn262.img",
+      "sha256": "12aef008471d3efbfa04f5fcf64638f3d28372f2f5844c7a87365346b2fe1685"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn263.img",
+      "sha256": "2577e739d12648c122a323cd325b41fe9ac1199047090e7ea9170cc92bb0de27"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn264.img",
+      "sha256": "21799e1f89a100fa7bfa6460e2287e363aac5c39871182bf971ca68ff34dc30b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn265.img",
+      "sha256": "faf887faeaaca464ad5d7a0cc8cff6d9822b456bbb8b4f1bd6708b25f9a846a0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn266.img",
+      "sha256": "d1250e60c32f6ccd27c95b8882a9673d6d343520d1a445cc5e1837203672fde4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn268.img",
+      "sha256": "47cee27e5f8cfcc2a99f1391a31b5ada9d4445f330525b60b52f4caab437d3fb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn269.img",
+      "sha256": "755944a59c46db6fab4549d518255e16f04c474a4f45059189e32cd4fbc18773"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn27.img",
+      "sha256": "bede57700234c39c7e862ecd68dd08de82f4d67ff8419cbec97ce9a2ffa6ac72"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn270.img",
+      "sha256": "876fe7b4f52a1045f36025aea3ddcb58b3602b700633f52ba32c8a8ff696dc96"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn273.img",
+      "sha256": "74f07c8cf51fcdbb9f1640f5f3437d48170d2adc587078b980d5922fb0013b66"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn274.img",
+      "sha256": "35f81e486ebf9e5410c931614b1226a73e77fad33eeef83a7c88d6d4ab0e2e8d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn276.img",
+      "sha256": "c4ec796c5a746345966b233076f1c3d8e13df050ba9cb64c7855f9e9a2c94a89"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn277.img",
+      "sha256": "8fc546fd2e5048f5e4b6fd181f3b73b272bab0e38b69fc4039165634f656ebe1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn278.img",
+      "sha256": "3dc302b8cc8b34c31c1cbc864bc3ce480747129ae352af3700a4f1427f03020e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn279.img",
+      "sha256": "5f8bff52f40bd8e4ac45bcb2b7d01a54a878374450e93ed45e3818678de22c7a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn28.img",
+      "sha256": "b9b661c4cccc153847a7342b6f159867a9af4c932053bfea157442ba0bc03e17"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn281.img",
+      "sha256": "5a42e7ba8b9b712e764ec8861a63430d4928ff4596bfd59774503e0070cf0c7d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn282.img",
+      "sha256": "be2284d70728b751392dd7182e7e3c18d0909acf69839988e29d6ab2a6aade18"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn284.img",
+      "sha256": "afd3b40e4a2d59d932e303f7b553a5d5af26338504ebd0b4c702197bc152f8dc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn285.img",
+      "sha256": "16fa69691025e9c2fb42c37b7ad44db096c6e7bf2091e5fac522c145813044cd"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn286.img",
+      "sha256": "82ae35153a51e2afce3707479c1b8d6e8eed1bbc8e75fdcfc07c532551d6959b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn288.img",
+      "sha256": "5b8321771d351cd03ef18b6739f56de3c16ff161d622822f28dbda4db9368ab4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn29.img",
+      "sha256": "177d3fecc7ad586784c840b3bbe449d168627356449648f6d273a71e30959101"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn3.img",
+      "sha256": "e0d48654cc0ff5c1dc28f044262c7b3aa6e27b6e7101acae5eb85efe3cfaa01a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn30.img",
+      "sha256": "e88f899495110e5fec967edcc3c3232559251a330077d5338d00a20ab053d063"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn303.img",
+      "sha256": "af5b69ac9a219ac8e4ea5a8ccc6d5d10fc3b9e23955f80bc0d5b11d103d9d18b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn307.img",
+      "sha256": "3f4636c51cc7975df4d5ca3a8898829198d12ad9da83cd62b09ab7b5602b34e4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn308.img",
+      "sha256": "cb873f76f037fba999210f8d3fe3ee60b19b2e12cc62c604d1b6db8a38b1d6c8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn309.img",
+      "sha256": "37664a72468dc52631b8a71b38844879dd911dff592fac8cdaa5eccedf4b220a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn31.img",
+      "sha256": "0a8240188c5aaadcf1fe78da96e829fdd6dc8749c5227603f08e8facf8c76689"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn310.img",
+      "sha256": "607fdf9b17c8464024b7b186800564c0664c35235f0e0c7abbdc70dfc7eb03d4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn312.img",
+      "sha256": "4d361289400ae431fe670404f16528a055930381ba6aea79b46612342748f2e0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn313.img",
+      "sha256": "19d2bb040c68ac99fc3c8140a9443da1f18f320e096e7bc6879310468705a95e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn314.img",
+      "sha256": "1559e3ad0117bc497ded9e43a633634e034bf722688cd6fe9489f704ff6c0b2b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn32.img",
+      "sha256": "25a940c0fa33da7456fe30d1af6048d6985bd8808442fdba2a560d06394ae318"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn321.img",
+      "sha256": "c7f852053619be6cd816f1683a2f7610511e0d548c41a2e660baa60773e0d735"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn322.img",
+      "sha256": "e620b1b31891af96e0aa09214d18d76e5d20365c8ac7d10cdfa6a96057816bca"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn323.img",
+      "sha256": "443e5d3f0abd7389aa43692da6993d78fd502e350f5070d02e1b88024759aea2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn33.img",
+      "sha256": "9fefb008bee1be2eb56c2d0f6997b4f8a4bed298d8ef802d5716ad5fd25412c9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn34.img",
+      "sha256": "a8a11f014937e3919141c9345a670f3f5a69cca6072497d44ac6daef45ac6b62"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn345.img",
+      "sha256": "47ce9063911d7eb8f8e14482129256c5503aebed119e99a8eb49b3a340c774d7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn346.img",
+      "sha256": "c5ab30d22ff8acaf462dcfe496011b31e52045f0dea766e3a45dca30f7f65a01"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn347.img",
+      "sha256": "d586c518874eb2a45eec02f059dc425893c84a52efe0fa7ebc3087bbafe01ac3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn348.img",
+      "sha256": "580ed7d34b4feadbb340e54607a69f184f84c9e9da7d73c5e7e93330bd2578e0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn358.img",
+      "sha256": "7d328ac3d137c1c21224d7967962362c156ba01ba160a86e0dbc9c8d3f633061"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn359.img",
+      "sha256": "708c0279353a30a431174b4f0ec5531dfaab34e6711f82bc026b7202e0653115"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn361.img",
+      "sha256": "0c890517290cbb734dd047f53b14e9bad468e5e8cdab41c073f1ddbda71d3c6c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn362.img",
+      "sha256": "9170e397a0206724e76891d4d411bce376db2849fbab660b159a047441b37cd9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn363.img",
+      "sha256": "cea22bc63badf97fd437db6e7aa7a10d5b5f277a2dbef63824955012b1bb5aa2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn365.img",
+      "sha256": "6d4cbf13a38855e096bc6cfdd62b433a8afd112c9dbf6f6e8943f5dfe57c9095"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn366.img",
+      "sha256": "62d1be1f956de8705d6377841546129f3173d40f5c2632ec98557fe5a1e12814"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn367.img",
+      "sha256": "cc47947b1e4b93f9957b4b892c00419bb07481facf7816c654f071e960df9559"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn368.img",
+      "sha256": "15400f7d386af8cf5c59aa5bc98ca62acf8e25689855ee457076e794f4d3e69c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn369.img",
+      "sha256": "a6f0a834ffdcfed9e39017fbba25215b44504fe9b9f4aee7b821763daa5b021c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn370.img",
+      "sha256": "3d7d8260ba0924b1a66999d92d316670b7ea8a0d9cbe52bc818013caaa3c58cc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn371.img",
+      "sha256": "fb8e435a1041e911b8abe2134a8da4b790083cc5366e73bdc5b74765b6709f25"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn372.img",
+      "sha256": "6e02db21d31f950e2a8c0ef424340f83dd50cea7c9bc21579f92698e9cfe0f08"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn373.img",
+      "sha256": "d9047b0b17c40ff6fb449e77ce12509ab37f7f55acb9c0475282ed6197eaac2e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn374.img",
+      "sha256": "d991000cf76e4407e49d5747ad6cafac6b15a4e58b8561f2f92fd06f9b78ea02"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn375.img",
+      "sha256": "3f1bc2dd0be046bd967324e14c0c4f8b448e82d6231e3cf8ef07c936c1856056"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn376.img",
+      "sha256": "f986e162ff6865bcddddc4d03de7d36be851661abc803ee715c23e6906e601ab"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn383.img",
+      "sha256": "2c364f56c72b08c7cb9f9f7d26d7c83e482482161d5a17fd90cafb2e8b2f08b3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn384.img",
+      "sha256": "6d5bf5920880abafff62da59fe8f10b23d9c25754e0952e2751236d6891eedd4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn387.img",
+      "sha256": "273b53bb4f40694d05d0adaff1af7a4e0eb2277e852e005b5ef9ba9f9f3950e8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn388.img",
+      "sha256": "a7171019c13ef93c61b5ec6b5f1c9b7a6dc5cfaedf9be7b62bbef0b1cd1de299"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn389.img",
+      "sha256": "c086affcfdfd3f9f354259b5fb335527c24c1c66ccc432593494ed0532e32977"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn39.img",
+      "sha256": "352f7d6a8690ba32c7d746e799dfb1b6c3c0dda0ede6023478d82ee08824b64e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn391.img",
+      "sha256": "4dd27921763e6e4364bdc33b90413dd4213bef0a1a15b1abdd444865860e88a1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn395.img",
+      "sha256": "32412e23a3fe4d27e623a4b9fad329119c2d4d7f059d6d63afc4c1f747f84d40"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn396.img",
+      "sha256": "f1ff905cf5fbb2d0ab318d09d271de0f62d4902e9f89ed308dd779ce103f4c19"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn399.img",
+      "sha256": "1ae035af4715a48885a1b5824558c13cf200ad4f944017f57e1e16b1edb5b03c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn400.img",
+      "sha256": "b47c05c808f4b109af1ab0ee7fb1597619bb35f2d9e14c5b00796eddb89bc4a9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn401.img",
+      "sha256": "0c5db7ed53b120ce2a99ebdae7dfdc29f12dec910c2b7dc953d773da3e31bca7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn404.img",
+      "sha256": "2c2b94777798bb4a05dd12c8b8a0d5b08192ca6b59db59bd4c677fdd5de6f5e9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn405.img",
+      "sha256": "583a0508f58319a034030b223cb4a64623d26ea679a972af961b2a22b2e2fb4d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn406.img",
+      "sha256": "7bd7f035b0d3c9e22aae61f3d6e901fbe8e933bd29540051e762b722782181f6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn407.img",
+      "sha256": "cbf1a21359cb34b598f9946f994077868d3da84867b20b135feb2dc8e532f390"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn408.img",
+      "sha256": "d571dc0768e2a27eb6544a94b0ff8365d86d0e1d25357ac06f4719a10775c197"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn409.img",
+      "sha256": "9d509e5a68c2e02968e60506f410a8e1ab43ca09e50eb53103a2a1d51edd2cfd"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn41.img",
+      "sha256": "2ce5f61bd588597d9f1753f323f564cf47e54bbc752d797ff5ed487eefb94564"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn410.img",
+      "sha256": "f40f2cd2090753be1f6c51400f783fe11d2e961db9604502d08bb0ae548b9b1b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn412.img",
+      "sha256": "85887feb552a91cad25af82342fb6678ca52ec0d657f0097bd17ed99fca8e537"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn413.img",
+      "sha256": "3d23dc29453b7e246c01ee3315a353691f8614a9e904ede593a36ea481b4d860"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn414.img",
+      "sha256": "ed551338cef429aad4b21bc00d1bcde8beea578d0ad1465679e965d48e474e43"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn419.img",
+      "sha256": "477e02d2e603fe930a031858d8c0e55b6eee28bb419e05274c9560c28657138c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn421.img",
+      "sha256": "80382f67a2efd96b9f6b7a8d3c2a1ab2c4c1477946b808ced1f135a19bc1a4dd"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn422.img",
+      "sha256": "c7c007438a86b6c36155794f308440888c6d29901d42b16796c1c40d6eebc79f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn424.img",
+      "sha256": "5ea3d4926eafa746a970d428432fafa9e9f1f70c4a2a9d1bccb684e55079ede2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn425.img",
+      "sha256": "9a8dc97131fca6a29902805547d1c7d62b32d780690ddf297ce2136e1db6d94c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn426.img",
+      "sha256": "cf7ae8a72019ea5d2d585d5c186c38a86bd1b1ff30a0f738b52c813487c51c12"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn429.img",
+      "sha256": "04bffc984fd315b071eded8ad37f266776545105c3a9d687a5de522ec5e86953"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn43.img",
+      "sha256": "2043073131faaad055c7fc1afb41f1610294cb25ef837d503e9aa6684fb13fd0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn430.img",
+      "sha256": "4818a7e825fb41e199ac5f50ccade4eba044a2f742a208bf10640d76e75bb662"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn431.img",
+      "sha256": "0986625bffbd68ebd626a0505f4136fa564ea4565d3f6fe6cc056cc4c0e31d7a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn432.img",
+      "sha256": "8bffe9e8f7483f17de6774d8c7a054461227b4811dce15316e7b9a3c86f9dda1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn433.img",
+      "sha256": "db9287a3befbc0824e193cfc5753935dff384abb0d32405efcc085a9f766761a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn435.img",
+      "sha256": "e0e97a3b87d167c3397d6768098a4e2c6ede3925358d6fa94285b6fd3dad4acb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn438.img",
+      "sha256": "351c1df6402e30da6b607dc512612bb800af667511ae3e03a1dfc6c333dec5c8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn439.img",
+      "sha256": "9f199ca71c2b5af16e2d686043682fef08abb1aeb9a4418d3ec044837b655fcc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn44.img",
+      "sha256": "da2ab0a8f9c7d1e083a72d7a9e9d724f9ebc611af04468a76f78b0d29d1810da"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn440.img",
+      "sha256": "3d5f9a97dad1a4b1335b65615e91132a69cedafecf6d19d8f85f732313000abc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn441.img",
+      "sha256": "11c03326fd8d0e3e3b6f7f3d3e31a506a4a7b115cba9395e63964636bf8ce335"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn442.img",
+      "sha256": "49cca58ff2c5f24830cfa2657572b95c5c21b15da2ce99617b5c561d02e415b7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn443.img",
+      "sha256": "30913065c7cb357461168a933c3ce70724a0d2747f1b59d8235595365f01ddd3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn444.img",
+      "sha256": "c63b90cf7ee192445da4fd23b9c9e787011078660f6542bc11a3a004dbee3d5a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn445.img",
+      "sha256": "367ce7f47a152ef126979d4af110e662ea289334cce20256aae896bbe0052d79"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn446.img",
+      "sha256": "0355297581dad75b9e03150efce33e724b0294066ef5e0df2d366258c6344b9c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn447.img",
+      "sha256": "bc6fb58bf3ffd83c738cde053804913d47b8843a87bbd5202bd0986be97f7874"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn448.img",
+      "sha256": "4650c176e65f6dca27c946595906b7bab5c5df0601fbccd6c684a7d219b78898"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn449.img",
+      "sha256": "b7da0e53c74529622e60186e8143ce57a8e021666558d95603651512a28f4bb0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn45.img",
+      "sha256": "439db81477415f66b39098973509a0e94c435f2ce658db7cbcdfd5fc0db5a3f3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn451.img",
+      "sha256": "c11140ec72a2ad434b874d964c6b558d3dd607d6859c25a40e3bc8894951fd52"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn452.img",
+      "sha256": "5df68e4b3d42c2ce3109823ea4b9906e94523b4c48d6aafe3f1901a2085bd23a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn455.img",
+      "sha256": "eb694b626348a062dc24a7484cbb4ab86cb36826511d97a0fa7ba72004cb2c82"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn456.img",
+      "sha256": "2d6907e04f2e063378b9879e0e9424e563a51e61c30986132c48288467e65030"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn457.img",
+      "sha256": "2454b0267f18dbd60349ca3a5802df853bcc06dc9e6717e2bcad2ca0c56f7d74"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn458.img",
+      "sha256": "330f484ef684bb21a49ffa0b7ef4f9d21b12e4bcfc3ca3c157668dabe071d3e9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn459.img",
+      "sha256": "22ef673e417fe7cff6a19dae5ce0a77bd0ba18bff3d5e1d7261bc020520485c3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn46.img",
+      "sha256": "754643409f8c44fcf8b6a76fe3b924bceda8b69a3cac0a1ff6b5a0e32c3ed039"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn461.img",
+      "sha256": "6041ea92741a0677d2c1bc1191f9901e085f5502267b345b0221a083e67ead4e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn463.img",
+      "sha256": "d758b80bb8a6a6a7f0cf7326144c04ec1dc7ba07c12fc30c4804333734818264"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn464.img",
+      "sha256": "4b3cb66649033b60d69f503d2cc2ac04508e166e38dc0f2682293f79d32a9546"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn465.img",
+      "sha256": "842e9fba80da0df837fab8b942682034c46654755f2e3e41f8f959e929bf6f41"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn466.img",
+      "sha256": "f203573e248402b581ddb4ad39e21f49f84f33f508d79d6aeda8281ab4199119"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn467.img",
+      "sha256": "52582deb4967780c74276726baa7e5ba18a34fe5b5277dd6b2b886a75d28630f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn468.img",
+      "sha256": "b41abfcaf90705260cd2fc9a05d9e5a7243c86df2c05e04308bd00dd00f08051"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn469.img",
+      "sha256": "8e7cb846c1327d89ad4e03b1c8bb33e0061051cdbdb5c71a7ba30da2c5e65f3e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn47.img",
+      "sha256": "6e1afe549b7b10d0ef043c39584774401416d59b65ceabc7fd0ef89058146603"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn470.img",
+      "sha256": "950dacc53023212d04bca4aad6dece22aa67994a49d940df3d1a7d76d76eba41"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn472.img",
+      "sha256": "c3e73c4b729a25a11f00e8d2c9c4abe01cd484c97bf07cf0656cd728af0c2ff9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn473.img",
+      "sha256": "529ea2c6cb36f39f2fba6665ccd1a9749d71f47536b36dafba524c2c40971a65"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn474.img",
+      "sha256": "9b8fa95879aa1a44c648a074dd5cbc258d80628385e138705f4b4b68a9229800"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn475.img",
+      "sha256": "ecfb132ff46571409dba095fe08f979f74bfe2cb62aac84353604c8a7b1bcf16"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn478.img",
+      "sha256": "62c4eac032763c46b95dfc9e6926f851ea32fe8eff4958ace5e7b3a96c49a0de"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn479.img",
+      "sha256": "b7cfa813b46afe58b29abbb4cc988c96fb11049e51a0a0b31dbd2ae38a2ad458"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn48.img",
+      "sha256": "ed1aa795300f30e7641f4d8b659cdb766c78e405c4f55ceef76f6749f349685c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn480.img",
+      "sha256": "877a0e37caa4deaf5a6b6c0c1cff915db31b5d8c2038bd6edcf77ec9b28174d0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn483.img",
+      "sha256": "b8679b5629523cf70bfe83899065970e487955428f29ca276fb0b8a276e355ef"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn484.img",
+      "sha256": "cb093a0325fe1ce276bf2065bfdd4125b679d42488e3e6f8cdb4fa376e0a9b2c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn485.img",
+      "sha256": "b4fb78c9cc92549c37fb8489ef48fd88406735a1b3cc7b494acc4831b574a073"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn487.img",
+      "sha256": "6cf990d19f992d1eea5dfb3864e129058e83f7bfa034e3f9cd801b26ab919c7e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn488.img",
+      "sha256": "4abdfac7643e84f5be1efca1f9579418a628e7de0256da7183dd6e8b29903a31"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn489.img",
+      "sha256": "eb1b811cccc6406782441f3ce6e9cbc6c2febc6aaa0abaeef365e60d96c2383f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn49.img",
+      "sha256": "cd5500b27b94a009a10fbf92cca0d88bc7ced9ef0a7aae01ee0d62b6f0126962"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn490.img",
+      "sha256": "46dc13b161bea0ee6adc464238374d9d5a8ea84c16475c65fb7a79526d235a51"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn491.img",
+      "sha256": "0bd8c73f55850b0fbbc1cd30880ffa3e922dc7275507caf577e9580d458fcdd0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn492.img",
+      "sha256": "3506a3fe558784af2a762d0e152473ef1a8f17d66f4df4402cd73925edb14a59"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn493.img",
+      "sha256": "28948887dff5b024235f8938c750378827e340d2b263cf5b93c78df0a368f822"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn497.img",
+      "sha256": "0e0c61c171af9c272ea392af2c541f43cb10bcfc6fe012c739de742b54ef5ff7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn499.img",
+      "sha256": "95a4f27f112718ae1b63974c6797366a098e6afa5fa4f40027a263c42f7b8e2e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn5.img",
+      "sha256": "0c6226925d1a1ce79b6ae0e40ad118ed75d04db134de81edd49fdfae7dc0454d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn50.img",
+      "sha256": "844ccf3c64a608029108fe3807eb8877dda14ae66ca3ce3ec6a144de4bbea5d1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn500.img",
+      "sha256": "623e61fdeeb95630b28fc06380b03783127a15ebafe7106b619b322b07e2f849"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn502.img",
+      "sha256": "7a978fd388a7676373749a3d2b8e0f7b1a82c54f6231ae80f3946988d3ecfef8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn503.img",
+      "sha256": "06740a9d5c52b9376b447460744b20ff7588257be815b362523be9b20ef1c003"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn504.img",
+      "sha256": "5e9ac6f1468960b91959149c8f997aaedebc4190c4101c742e81ea8303c668cc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn505.img",
+      "sha256": "37ef7caba84690d93e33c32a4b38780e093cb72621ff3229b72c9421056e9234"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn506.img",
+      "sha256": "b79e6ad370b2cdc43b67ddc6de4ed16f99811b1b1ac8c3a6b6d7fcd624891fe9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn507.img",
+      "sha256": "d2ad5c875a20fdb9e371f62a5bc43c5f2d228f6c723381bdd2d8ff52129b696c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn508.img",
+      "sha256": "929998634cc07c48c443d9c9b7e553fa4f475cb2a034d0c3eec95cff482d1c16"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn509.img",
+      "sha256": "89dd8fbde3d50447b2f8406c8d12914032f21e8424aa6cae257e4a5960e961f9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn510.img",
+      "sha256": "ce1beffe9735d332ea7311f7f354e55920cd2026a2509037c4c23c49933c9e71"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn511.img",
+      "sha256": "1c668a439be968f7b50617d10ddd5bdb4a9ba103d018e2048a5a56dc321f2fb1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn512.img",
+      "sha256": "68dfcf3cc812acd3ed41b889056b94b93671bb9c070d3b31fe1235ac2ee74037"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn513.img",
+      "sha256": "0a398b3aaabc1ce2066fe950b01cf4541e7abbfcd26a0d11596c9b28760a47ce"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn514.img",
+      "sha256": "118089436ae797375f8e4b7408bb4fafb65e5aa4e8eda4b242251f1f9226d6a4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn516.img",
+      "sha256": "fb858fa7e0e3865176c6bedee41b4a5c39abb912e55eb43136440c07a368d8f7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn517.img",
+      "sha256": "934869605b5ada4986f8eab5dd27988f7d7b1a75e4192b60048bf0eb8ed51c1e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn518.img",
+      "sha256": "e011b4d10434e1d1b04ac7464992d18d601e15b7c9b7d830e959a49fe346caf7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn519.img",
+      "sha256": "8c7dfdb1bc21dca0ca0a59b247df29007d2eedcfca5e826e1d4ee687d52eb810"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn520.img",
+      "sha256": "3b7b4a295456686ac573132a5aa4be502083eb666541a2f2e1667ba620697e1c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn521.img",
+      "sha256": "4a3da0cb61271249d79d94bb5ddd41bdd74b5d66e586f887a375ef8b114deae0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn522.img",
+      "sha256": "29ae09b5f865da865ed587a990c6b6dc3a0a6a65b89948dc8d4ee589730f764f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn523.img",
+      "sha256": "aa8f5450a2bb3fbb97713a9bb3501b2897b663b71a49a45fba45322b200a20b6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn524.img",
+      "sha256": "e5b44a6cc96bd947dfccaee0b1aa9814cffead277ed96a6af4fb433b9f033a56"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn525.img",
+      "sha256": "419f8cfc02ef40554515348771141e39695ad5f6d20e4fe35f9e334fbc233ba9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn526.img",
+      "sha256": "ae90838134f3d0de7f20814cbf323e0af69c157b5d54d00d9e26ad5c54bf9efa"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn527.img",
+      "sha256": "51df98c1801d33889b09850673d5a9249832fd58b26746544743fab76fef05ac"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn528.img",
+      "sha256": "350ecd86db277be232040ef46282da6bd8a611d85c5894dd819a26be833b2630"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn529.img",
+      "sha256": "85770055874a529148067ed78badfbaba65120bdbd87fd760c8533fb72b5ab7b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn53.img",
+      "sha256": "7ad5a5cef64edc75b953fa0f7d35b2c041187ce61263d3502f7430441c945d0b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn530.img",
+      "sha256": "7c784f9cd4d5b15a24dabaa58a53585071d46dc2bc46eb4cd3641a4410d8d559"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn531.img",
+      "sha256": "bc812b022c638982e0b225cb89d746fe2a4ddce3c9368400c9788f682309bd9d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn532.img",
+      "sha256": "9e7335211cb4e88c25917a1a8f3979cd74b6bb15462d5aa34b775bc0a2c112c8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn533.img",
+      "sha256": "dc9dc974b23c617a9231033deb09878e368dcd6518dcc7216625082fc7a901c3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn534.img",
+      "sha256": "bc59a9db5378c07d378a2e3cabc4e5871356c458295fb98d336eafad9252448b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn535.img",
+      "sha256": "ce47cb0fb20cd8269d327f97542f61c632746ad6d86425875ebe688512f6937f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn536.img",
+      "sha256": "536ce4ebfedddcb9a020c877692ddbc2953df80a3bae221ab81f239b2b627260"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn537.img",
+      "sha256": "12ec8cf6ec0cbeec11d4114040cda3736698466411d3c3e59a4d71b36237d78b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn538.img",
+      "sha256": "2a72e5abf23fc0fdc791f45832f63aee2b52da0ae7cff2a1ffbe8a2e22e19d11"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn539.img",
+      "sha256": "bb3448383f2b9061ce2ecdea8c7db0ab484b57ea1481694a1b4923fa83e2da3b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn54.img",
+      "sha256": "be9470d42cf25c9d3e61c32ae4975913c55f7656125adb71dde2c2d35bf54269"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn540.img",
+      "sha256": "64d89bdc12e6a4ee5d30b02f48745a786e7d44ab1b5b011f25a5026ed87759c6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn541.img",
+      "sha256": "ce8fba1ed1d67e0d117ac560633b4dc76686ce9cf303cbdd5e1cb51d7c120601"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn542.img",
+      "sha256": "50417daf52ec6a0194615bd36095f8727a58745cf08213b58045b2effa3a50f2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn543.img",
+      "sha256": "2fe28f124eb376ab849bdf72b91f90fdca8d2dbfb216fa7aa8c038d161cafa76"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn544.img",
+      "sha256": "21395ada077c32db25781fc2ed3499711db4fe451d1dd826ad2fd97a443761fb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn545.img",
+      "sha256": "ec657aae164ccaf1ebb127171576c1a999ca2246cd835140caecddf1dee36c4c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn546.img",
+      "sha256": "f523ebdeb043d7ff81d0204dc3589027fadc8efeee8e5133e1c486548df6ed69"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn547.img",
+      "sha256": "c74b248b972d64bde5c22e92138cd27eb2e1d0ede3a971b3ff21655331a7c9fd"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn548.img",
+      "sha256": "654e9e05914a73464836865a76e9fb1b838170bb9b772149309070d1c4a74c5f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn549.img",
+      "sha256": "f71094ab17525d1f80c46ee2b5d97d5088be667fea59089f524f9c158237a2eb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn550.img",
+      "sha256": "9acd1f84de39f6cc6ae437be57e4956426bd3f0b6d731ada951e74850ecc8910"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn551.img",
+      "sha256": "90642a942c4a4fc92785b5fa0b05b9b7eb154afa3ea727ecbe024f97bac2c117"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn552.img",
+      "sha256": "3f19025e9a646614cc63f11739f44bff0b83c8335f0ffa7f99f9e5418f15a2eb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn553.img",
+      "sha256": "af69d566777a33106d24a640cfae78cffc7d629bb43ae38e73784491b2221921"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn554.img",
+      "sha256": "0b6e3b3bb89e3fd8a5199b597a4556006fb262cb31e2fa4c5ac09494e658234b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn555.img",
+      "sha256": "cb1dc51aa3abbaad464d1cff26862945c7f0941f523bf457224b9951be4e3359"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn556.img",
+      "sha256": "ec9ecaf4ec36f56e3f118d41e7fed39a0024f1f950e55e89a6c0685d6f301f76"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn557.img",
+      "sha256": "430b0ed8eeb5e678492bf4ddba6e3e50f1ecb45bd25ce78036db977873c1ec58"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn558.img",
+      "sha256": "cea0b557abc258a45106e79ff67d54467abc7c302190d3f37ebdf017eb44057c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn559.img",
+      "sha256": "5a6c6d3f2cbe7e414b940a0e58c10b1c70519a6332f143fd80abf71dec87f054"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn56.img",
+      "sha256": "aa945b3205fb49b092047140c4261bf59d1b42c1aa904874834f5e2d259266c2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn560.img",
+      "sha256": "06f83dd46ae9984780c6147be7538892a93409cda836e04e6ed338097feb5a62"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn561.img",
+      "sha256": "f2a33e6ef876d790cbca3fb1b2a5b3e34259bdeb4aff8e9837726588bce71821"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn562.img",
+      "sha256": "2d42ddcf1a6deb48a0b3a0210f7920861d044a4b17296ff8a157b285260b7115"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn563.img",
+      "sha256": "e3723688cc99f0ed26c098c674ec13524ea9382ae251b92c0e586ba7bcb0d0b8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn564.img",
+      "sha256": "85bc2fd105a15d935e566df5a289e5bbea6287c7f5c1baa9400bae4ed73061f4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn565.img",
+      "sha256": "74ca357b8f41a33c073675a633df3256802b7b97ad6779fc7cc5386f7eb9dc68"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn566.img",
+      "sha256": "402c84a7fc3dc4a158af80846af24004b30897f385a656cc95817f4013b7b36a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn567.img",
+      "sha256": "10a14ddfb7bfaa2d8f26d80b2321322f3b1b6e90fa59c7003ee6ae761cbec2b9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn568.img",
+      "sha256": "c6d8fa2b43e379c48888a01d2005bf6a725580563e752fb5eb24e90d529256d3"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn58.img",
+      "sha256": "9d6804c3b65589991b927e0bf608e0d5ec5c79471948f4bf7e7a6c0529dad6b1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn6.img",
+      "sha256": "4e7c167d44338288ddb249cea9d31da3ef911ed396160412cb041b74e8db5f74"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn60.img",
+      "sha256": "95b31fde0c5e2c90b4595d232f9ee419765c7f93bfbffeb9172af742b6afa033"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn64.img",
+      "sha256": "38c6d504ec0d0a9bf89268b58291329f24f3eef3fd72bc9ddb9ebce82b6d17fb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn66.img",
+      "sha256": "7c35316da5e07744e09046d3df4b020b9c6f388c8529162474f6497c04c63ea4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn68.img",
+      "sha256": "310415a9648002743204956b8ca96713c081f5b18e4fd691d2fb393aeda1139f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn69.img",
+      "sha256": "c7f928b13086fbb60284ae9456d64f8f36f0f8d05445ad2f784065f8af7df55d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn7.img",
+      "sha256": "20b54ebe2214e9748bb81d88f05eb93631991e7361cff84a77948c84ab2b420c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn70.img",
+      "sha256": "195dc5ee5ab7d554230c12be0f3f18c1a068c44f2e760afcc2d100b43566d62d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn72.img",
+      "sha256": "4464a832ddf2ce2803f1de5cc7d7d15105daaf2d19b4154abd9f8a08cef6d4d1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn73.img",
+      "sha256": "83ae135e43c2c36bba97dc0364f4fe0c8f4355a2c9316183c506677864397794"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn79.img",
+      "sha256": "2fd68a90aa31ac862ba9398ce03bcf44b023702636fd23347fecfeb2c94c3239"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn8.img",
+      "sha256": "6d9ed7ce84e00a78d25de794ddcce8c38d960aa016b4d465cb6a8c5c13b06b5d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn81.img",
+      "sha256": "63936b1b8bf66c84368f5e6fb36e997f2ed076d4a7d1456980dbbbce1e897658"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn82.img",
+      "sha256": "53380173c8ddf640963a57b95f178dcbe666056a57021a63fd776973d0a23672"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn84.img",
+      "sha256": "e08b2dce5526addf56f33582766573645e73bad68e2e862815adc7b9873d80d9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn86.img",
+      "sha256": "4e68ebbd9dbb449763cb0d723db9a6d98cbada844315233eda762cb3973b2883"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn87.img",
+      "sha256": "704e7daeacf3f6f90f075c76fb65319f196f24781fdedc5a0eb555e19f0edf3a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn88.img",
+      "sha256": "51302c4f083147e58ac988e46d381531addd1488039c0f36b4d3603c0d58c24d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn90.img",
+      "sha256": "191b79de0a3a3ec4ae7b901818774614d84061c691ca655f1c8ff46b9a353d74"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn91.img",
+      "sha256": "4dce6fd45351c0f89540d823ef0da8fb47b399294abaaacd60845f3ae31c419a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn92.img",
+      "sha256": "b0b11690622589a7b6d2ba623aa293341fee2f4719cbb429fd88f9e840b76ad7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn93.img",
+      "sha256": "8e55ebec734d0e231c46fa5063e2e5f02d1088366d08ecbbc456760ef524e25e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn94.img",
+      "sha256": "32852076fd8ae48ab67f5102be7171c895328bb823afe04008a195c76926c495"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn95.img",
+      "sha256": "ea395b636a666f83fbff26c551974af1012e6e69367e3421124bab4cfb2a080b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn96.img",
+      "sha256": "cb7e3da49d2c5a147484ea8f5be9333496f46f8d25308a78536875b7342c81e4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn97.img",
+      "sha256": "26d44f2e629fe0e3e8cd36f69f22c399aef14fda3676f02fde5873fe73b5ab2b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/cladorn/cladorn98.img",
+      "sha256": "bf46bfe63c41a8a4b8628e4fd995a752ec9b8dacfb0ccb3c3651b8b540b039e1"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item1.img",
+      "sha256": "22f10b2cc3492852579f479f21c0c3f666128eadf04af8abaf76e73c24be46b6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item118.img",
+      "sha256": "04e0f045ecee15ac680b46440a5b1d9842ec66d332b5f46dc8e27d2c5efc66e4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item2.img",
+      "sha256": "bc621efa93f48018a802dfaa1ca2baa4579e9982fd0814bec993ca90b0b5ecd6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20002.img",
+      "sha256": "38ddabbe8a9496acc770ea25c8571f0a6a98c205763972ba25f17210a0712114"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20003.img",
+      "sha256": "c8a5649040b6158ab7835e7da7a0cae05c1467adcfac4bda1b353adf0c2d272e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20004.img",
+      "sha256": "558284dfc9e015b074eb9566da2be6370255f2e95dbb9dbb1e3bbdb006682785"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20005.img",
+      "sha256": "6558e1b315df2bd0e4a79ac9538e4f9d3f5185a4f7aed5c2610bb305898eb38a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20006.img",
+      "sha256": "be14ad5d9c52efebf4cb7440f786c16c06cbd1e48e37f2c6f32c539b02dab9c2"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20007.img",
+      "sha256": "51c4d4c2936e6596e53aabfed4e5c183919cf15567c0f40c3d4d32e2da8d0afd"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20008.img",
+      "sha256": "32c7610369c8e02a159446a3cbae12aff593aec30a294644b09d9460cac035b7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20009.img",
+      "sha256": "7e6391f80e5722d4e001cb2ceb983712547c67eb87fa5cada3b2ee7c57a95cfd"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20010.img",
+      "sha256": "884bd4473ed51e4df3e308f841b3dc34852f144d99ac79335ba62729f98bab0d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20011.img",
+      "sha256": "418090daf165e2ffe769de84093509a04d0b6882e7c49e0ec68deffe91673877"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20012.img",
+      "sha256": "3b4a3027332fcb728c7d2e1c69b03349c735deba22a24ca8b832ab0a3fa2308b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20013.img",
+      "sha256": "90052e1047b535494d4a4514475940dc531638ba884317290fdb6e12a02b2bae"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20014.img",
+      "sha256": "ae2233a4e8853a098b1383e32e52e12cdf99960091854d74085de605a78e2f2e"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20015.img",
+      "sha256": "12d8a06bc8e0164d0d769a5406216f6555393b2ba6a81d68b8dc6173673f3ca6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20016.img",
+      "sha256": "317ca9baa5925bcf51fbf640a51ba3f808c09842421aa8d1e65d1a042918d673"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20017.img",
+      "sha256": "f83cc17ece2ae863dc521f35453685df93c6ba210c25cf4d652c80f60f4e3037"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20018.img",
+      "sha256": "128d94248636a3348758b6de30b29920b08da177f780fcf42177d155cd120529"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20019.img",
+      "sha256": "163c759e13be302bfeaa2f85106199cc11e04a6f6ef2ef2e94f74755f0090ac6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20021.img",
+      "sha256": "0d012a8fb9c32e87a7a6b0fda24a367ca5da17542203d3ec903bd9ba31cb1c85"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20022.img",
+      "sha256": "983b674c55b9eb80a807a621020666f25e21e28437bb884bc40de1eb96f5ea77"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20023.img",
+      "sha256": "ec1202ebccf30a660f5a9330d08713dd613731514bdcc5486160210257083649"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20024.img",
+      "sha256": "99ab7cd9143615411debdfb835d9c629bbf6eb7c434310da44acd45a65f67541"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20025.img",
+      "sha256": "144ac938d4dfdcbdd42aeb28e7ca9ef906467895996b4254e11ec6cb874deb3c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20026.img",
+      "sha256": "1e52d27cbcf55e9afab3f98a7c5718fba095d3831884e43d673994265ff9b2d8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item20031.img",
+      "sha256": "0ea135ad8d59c2493abcd7c390531baf0c781d2d53ee03aa7af7ff79d78be571"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item21.img",
+      "sha256": "63a999c3a1d6a6f7e56698dc00c2d016954af7c1cb0600da3a9ec86e81045306"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item22.img",
+      "sha256": "dd5134ef0bd33c4196fa1a4e0345271cb4c1dc4ae12448697c617a447607336a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item23.img",
+      "sha256": "201f27317b4b1e24b0caa74a3f083a957aa823e3a4c690195339f51ed62f6e5a"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24002.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24003.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24004.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24005.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24006.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24007.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24008.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24009.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24010.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24011.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24012.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24013.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24014.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24015.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24016.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24017.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24018.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24019.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24020.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24021.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24022.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24023.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24024.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24025.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24026.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24027.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24028.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24030.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24031.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24032.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24033.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24034.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24035.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24036.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24037.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24038.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24039.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24040.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24042.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24043.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24044.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24045.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24047.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24048.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24049.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24050.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24051.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24052.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24053.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24054.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24055.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24056.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24057.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24058.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24059.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24060.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24061.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24062.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24063.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item24064.img",
+      "sha256": "6c555adce0fe7a0cccc7a59e25cdabdb6e72e571ec0ddfb6c5fac3735ddb9add"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item3.img",
+      "sha256": "a201c509f6e13818786e1588798143e2588525283e156d1221e8dacfbef4a30b"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30001.img",
+      "sha256": "27f6fc9b7f694aa605a5eebcce5dece374949c252af07c535b16b1cd358c15f8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30002.img",
+      "sha256": "27f6fc9b7f694aa605a5eebcce5dece374949c252af07c535b16b1cd358c15f8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30003.img",
+      "sha256": "27f6fc9b7f694aa605a5eebcce5dece374949c252af07c535b16b1cd358c15f8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30004.img",
+      "sha256": "27f6fc9b7f694aa605a5eebcce5dece374949c252af07c535b16b1cd358c15f8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30005.img",
+      "sha256": "27f6fc9b7f694aa605a5eebcce5dece374949c252af07c535b16b1cd358c15f8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30006.img",
+      "sha256": "27f6fc9b7f694aa605a5eebcce5dece374949c252af07c535b16b1cd358c15f8"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30007.img",
+      "sha256": "6a5e65332c2731a3df89e6297c2d87926f5e9d319182585452a2bd4218ad5ddf"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30008.img",
+      "sha256": "6a5e65332c2731a3df89e6297c2d87926f5e9d319182585452a2bd4218ad5ddf"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30009.img",
+      "sha256": "6a5e65332c2731a3df89e6297c2d87926f5e9d319182585452a2bd4218ad5ddf"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30010.img",
+      "sha256": "6a5e65332c2731a3df89e6297c2d87926f5e9d319182585452a2bd4218ad5ddf"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30011.img",
+      "sha256": "6a5e65332c2731a3df89e6297c2d87926f5e9d319182585452a2bd4218ad5ddf"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30012.img",
+      "sha256": "6a5e65332c2731a3df89e6297c2d87926f5e9d319182585452a2bd4218ad5ddf"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30013.img",
+      "sha256": "abee41bd3dc32a9e34c3d39b12345e956d67d7c38516b1e580cf5a4d5462e3ff"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30014.img",
+      "sha256": "5c64499d0d199d38e90e35d47f14dc6aa6bf0305396f965cd34f808911d3302f"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30015.img",
+      "sha256": "74de9af1dd3a33289850d27c8161dc53c401429d3157df865bad09f1f8d2ad11"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30016.img",
+      "sha256": "abee41bd3dc32a9e34c3d39b12345e956d67d7c38516b1e580cf5a4d5462e3ff"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30017.img",
+      "sha256": "abee41bd3dc32a9e34c3d39b12345e956d67d7c38516b1e580cf5a4d5462e3ff"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30018.img",
+      "sha256": "abee41bd3dc32a9e34c3d39b12345e956d67d7c38516b1e580cf5a4d5462e3ff"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30031.img",
+      "sha256": "9c74b1e9c9181ef8b3986716e53f96591cc905afafd21ee0eb98699ef54b02e7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30032.img",
+      "sha256": "9c74b1e9c9181ef8b3986716e53f96591cc905afafd21ee0eb98699ef54b02e7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30033.img",
+      "sha256": "9c74b1e9c9181ef8b3986716e53f96591cc905afafd21ee0eb98699ef54b02e7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30034.img",
+      "sha256": "9c74b1e9c9181ef8b3986716e53f96591cc905afafd21ee0eb98699ef54b02e7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30035.img",
+      "sha256": "9c74b1e9c9181ef8b3986716e53f96591cc905afafd21ee0eb98699ef54b02e7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30036.img",
+      "sha256": "9c74b1e9c9181ef8b3986716e53f96591cc905afafd21ee0eb98699ef54b02e7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30037.img",
+      "sha256": "dcd2068501958b8f34aefbdcbc55564fa258fa905a9ae93b2a202428bed274ea"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30038.img",
+      "sha256": "dcd2068501958b8f34aefbdcbc55564fa258fa905a9ae93b2a202428bed274ea"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30039.img",
+      "sha256": "dcd2068501958b8f34aefbdcbc55564fa258fa905a9ae93b2a202428bed274ea"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30040.img",
+      "sha256": "dcd2068501958b8f34aefbdcbc55564fa258fa905a9ae93b2a202428bed274ea"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30041.img",
+      "sha256": "dcd2068501958b8f34aefbdcbc55564fa258fa905a9ae93b2a202428bed274ea"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30042.img",
+      "sha256": "dcd2068501958b8f34aefbdcbc55564fa258fa905a9ae93b2a202428bed274ea"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30043.img",
+      "sha256": "6e86a9807ce5f92eeef0affaa19acce09375aa312970fc49c4afe12b9c128752"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30044.img",
+      "sha256": "6e86a9807ce5f92eeef0affaa19acce09375aa312970fc49c4afe12b9c128752"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30045.img",
+      "sha256": "6e86a9807ce5f92eeef0affaa19acce09375aa312970fc49c4afe12b9c128752"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30046.img",
+      "sha256": "6e86a9807ce5f92eeef0affaa19acce09375aa312970fc49c4afe12b9c128752"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30047.img",
+      "sha256": "6e86a9807ce5f92eeef0affaa19acce09375aa312970fc49c4afe12b9c128752"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30048.img",
+      "sha256": "6e86a9807ce5f92eeef0affaa19acce09375aa312970fc49c4afe12b9c128752"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30049.img",
+      "sha256": "137bf8476c943219749e24220d7371117b4ca7ea15397ccb70024cec83d6dc7c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30050.img",
+      "sha256": "137bf8476c943219749e24220d7371117b4ca7ea15397ccb70024cec83d6dc7c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30051.img",
+      "sha256": "137bf8476c943219749e24220d7371117b4ca7ea15397ccb70024cec83d6dc7c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30052.img",
+      "sha256": "137bf8476c943219749e24220d7371117b4ca7ea15397ccb70024cec83d6dc7c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30053.img",
+      "sha256": "137bf8476c943219749e24220d7371117b4ca7ea15397ccb70024cec83d6dc7c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30054.img",
+      "sha256": "137bf8476c943219749e24220d7371117b4ca7ea15397ccb70024cec83d6dc7c"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30055.img",
+      "sha256": "ebcb41146759e744459684f13591a99792d6fd613b280b41ff0a275d0e4aaaaf"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30056.img",
+      "sha256": "ebcb41146759e744459684f13591a99792d6fd613b280b41ff0a275d0e4aaaaf"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30057.img",
+      "sha256": "ebcb41146759e744459684f13591a99792d6fd613b280b41ff0a275d0e4aaaaf"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30058.img",
+      "sha256": "ebcb41146759e744459684f13591a99792d6fd613b280b41ff0a275d0e4aaaaf"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30059.img",
+      "sha256": "ebcb41146759e744459684f13591a99792d6fd613b280b41ff0a275d0e4aaaaf"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30060.img",
+      "sha256": "ebcb41146759e744459684f13591a99792d6fd613b280b41ff0a275d0e4aaaaf"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30061.img",
+      "sha256": "407b1b1999266bbe7c0da2de6f89493332c836a1be1fd27f16623dad3a9b2f72"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30062.img",
+      "sha256": "407b1b1999266bbe7c0da2de6f89493332c836a1be1fd27f16623dad3a9b2f72"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30063.img",
+      "sha256": "407b1b1999266bbe7c0da2de6f89493332c836a1be1fd27f16623dad3a9b2f72"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30064.img",
+      "sha256": "407b1b1999266bbe7c0da2de6f89493332c836a1be1fd27f16623dad3a9b2f72"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30065.img",
+      "sha256": "407b1b1999266bbe7c0da2de6f89493332c836a1be1fd27f16623dad3a9b2f72"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30066.img",
+      "sha256": "407b1b1999266bbe7c0da2de6f89493332c836a1be1fd27f16623dad3a9b2f72"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30067.img",
+      "sha256": "dc07c928247c3f52cf4c2c6a0dd673d4f3d6242b45a9fc08e8ee2323565bf3d9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30068.img",
+      "sha256": "2887e7f1fad39b9fbafdd9d9aca168050f4f16c6d3bc7346ae7012b3f95d32b4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30069.img",
+      "sha256": "364aecb716446b999fb42e19abc0f0938dedc80fdf06cf7af77c571e30c367eb"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30070.img",
+      "sha256": "d15d87ac4d9e3e28f732c8341a50a8db88897e44188ecef758e68d7408fcc3ad"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30071.img",
+      "sha256": "dc07c928247c3f52cf4c2c6a0dd673d4f3d6242b45a9fc08e8ee2323565bf3d9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30072.img",
+      "sha256": "dc07c928247c3f52cf4c2c6a0dd673d4f3d6242b45a9fc08e8ee2323565bf3d9"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30073.img",
+      "sha256": "a922adea063293d93d23bd80f6eb32852e16a8da5e4b1381e16b371fcf24c7bc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30074.img",
+      "sha256": "a922adea063293d93d23bd80f6eb32852e16a8da5e4b1381e16b371fcf24c7bc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30075.img",
+      "sha256": "a922adea063293d93d23bd80f6eb32852e16a8da5e4b1381e16b371fcf24c7bc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30076.img",
+      "sha256": "a922adea063293d93d23bd80f6eb32852e16a8da5e4b1381e16b371fcf24c7bc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30077.img",
+      "sha256": "a922adea063293d93d23bd80f6eb32852e16a8da5e4b1381e16b371fcf24c7bc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30078.img",
+      "sha256": "a922adea063293d93d23bd80f6eb32852e16a8da5e4b1381e16b371fcf24c7bc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30079.img",
+      "sha256": "69942ee09ac1a455ec657b0eda8e9fef449eaf7104b87d92c41b30731281aaed"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30080.img",
+      "sha256": "69942ee09ac1a455ec657b0eda8e9fef449eaf7104b87d92c41b30731281aaed"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30081.img",
+      "sha256": "69942ee09ac1a455ec657b0eda8e9fef449eaf7104b87d92c41b30731281aaed"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30082.img",
+      "sha256": "69942ee09ac1a455ec657b0eda8e9fef449eaf7104b87d92c41b30731281aaed"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30083.img",
+      "sha256": "69942ee09ac1a455ec657b0eda8e9fef449eaf7104b87d92c41b30731281aaed"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30084.img",
+      "sha256": "69942ee09ac1a455ec657b0eda8e9fef449eaf7104b87d92c41b30731281aaed"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30085.img",
+      "sha256": "e6dca6d237b55f687c3a83a75af1a8a91c1373d64cea4eeebe02a47ac3b25100"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30086.img",
+      "sha256": "4c623aef010d64b1e789f1ee81b25ea74270aa2b0036f4cd5ac670df536c2ed6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30087.img",
+      "sha256": "f5b970688440bded156f98b09cb2acc7d508c9cd7f7e14c39c977e568a765ee6"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30088.img",
+      "sha256": "e6dca6d237b55f687c3a83a75af1a8a91c1373d64cea4eeebe02a47ac3b25100"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30089.img",
+      "sha256": "e6dca6d237b55f687c3a83a75af1a8a91c1373d64cea4eeebe02a47ac3b25100"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30090.img",
+      "sha256": "e6dca6d237b55f687c3a83a75af1a8a91c1373d64cea4eeebe02a47ac3b25100"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30091.img",
+      "sha256": "01ccfe8e1b4041ab40f029ca0dcd2a769dea51ad0c72d901c47659956e8cd6c4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30092.img",
+      "sha256": "01ccfe8e1b4041ab40f029ca0dcd2a769dea51ad0c72d901c47659956e8cd6c4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30093.img",
+      "sha256": "01ccfe8e1b4041ab40f029ca0dcd2a769dea51ad0c72d901c47659956e8cd6c4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30094.img",
+      "sha256": "01ccfe8e1b4041ab40f029ca0dcd2a769dea51ad0c72d901c47659956e8cd6c4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30095.img",
+      "sha256": "01ccfe8e1b4041ab40f029ca0dcd2a769dea51ad0c72d901c47659956e8cd6c4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30096.img",
+      "sha256": "01ccfe8e1b4041ab40f029ca0dcd2a769dea51ad0c72d901c47659956e8cd6c4"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30097.img",
+      "sha256": "4a25c32e3c70edd4c8a5d36c58e2b3e2d575833671cd486451b95801c0c172cc"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30098.img",
+      "sha256": "1139cb8c510723c7071c25a5527e0f533b96b455a6c12cfc5a2a69fa62a31fd0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item30099.img",
+      "sha256": "1139cb8c510723c7071c25a5527e0f533b96b455a6c12cfc5a2a69fa62a31fd0"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item43.img",
+      "sha256": "6a6f76ee705efdf56f4b78320259ce5dccada14e3d9fe5a43f084d11b384e289"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item44.img",
+      "sha256": "45c093fbc1c1f4a3165aaee4973151fae20377f5330b7a640ffe9e4f23420400"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/Item46.img",
+      "sha256": "fb99b7708d39ece70d57a25f615acf8418f04e5d15f64e16d36544ad571bdbfe"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item470.img",
+      "sha256": "ffc7a6365aa486cd8d9664063d470d133894a721e976b240b7d717998f5515ab"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item471.img",
+      "sha256": "0655b7360d779eb939c782708b095666773772f90a05cb42137b1ac13edaa05d"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item472.img",
+      "sha256": "35b2a4566214e394892a67efd974118aa2dfa7f24083bacd4b3243a8af808a19"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item474.img",
+      "sha256": "d23ee082745f0dde59f80491f50597319cadc96dab77c77c609a884f2db6db80"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item475.img",
+      "sha256": "72430cf1c86cff6492c9d9788fdf63ffb59cfef1ed6a4c46aef11440df6bfcbe"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item476.img",
+      "sha256": "dd48e149eded4e0cd04a77af262a3f3dd34e52aaf716d0ec3c3980f3f6ab2901"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/Item48.img",
+      "sha256": "be858496f8b2826d987cd9f4b9e2bdb81d56d0de882fbc6f06a88446ed85d711"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item49.img",
+      "sha256": "ffad28cbbc8b1b23cbbd54250089ffa68565085418a9fb024c44ef061fdd2736"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item62.img",
+      "sha256": "69e39494f224dfece676a0729ba1df9a3a52bd830ef4fec8a93750356d224d59"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item63.img",
+      "sha256": "11cb7a4aac6039a7b76ed24930747330b79cd52f0b7847052dcb811f2d6b1841"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item64.img",
+      "sha256": "0a68a3bacf772db2be2f454c45c0765a87f50b75ffe0128f245d584240c342d7"
+    },
+    {
+      "nativePath": "res/uiRes/icon/item/item66.img",
+      "sha256": "5791210d64b15ab9e95122bd1199e68aad5f201ef98af44a9b727d88c4ab4f95"
+    }
+  ],
+  "pillowVersion": "13.0.0",
+  "verifier": {
+    "file": "scripts/verify-native-install-fixture.py",
+    "sha256": "3f4734400a6c2bf6c73cdfd255c1d6387359bb7a4f08cd156af70bf2563e4794"
+  },
+  "installer": {
+    "file": "scripts/install-native-ui.py",
+    "sha256": "efa82576e15435e4d9c25a88f5db39605447fd4767b1cecdee408d1b7239cfcb"
+  },
+  "codec": {
+    "file": "scripts/native-ui-format.py",
+    "sha256": "44c2643eb25b28daaaa4c0f914072bf249b8bf22c4161a5ee4e4c1d46d138508"
+  },
+  "nativeResourcesReadBack": 4267,
+  "nonemptyPositionsReadBack": 6628,
+  "packedReplacements": 1109,
+  "looseReplacements": 3158,
+  "unchangedPackedEntries": 2373,
+  "unconvertedEmotionFilesStillSource": 0,
+  "originalPackagePrefixPreserved": true,
+  "unrelatedFixtureFilesUnchanged": true,
+  "installedPackageSha256": "0a6538c54b11182355710ecae69ddb0987a71266989b28fa96db028fe87d4244",
+  "installedIndexSha256": "bb2adac56275a40d60354dca9532a1ae8788279040b62d039e5b97b98f5c5d2d",
+  "repeatApplyAlreadyInstalled": true,
+  "fullDecodedReadbacks": 2,
+  "fixtureClientExeBytes": 35,
+  "fixtureClientExeSha256": "a0133388881d054aee5b3853eaf40cc92a897a5e1c214c65f74724da87aead5b",
+  "fixtureExeIsNonexecutingStub": true,
+  "sourceProgramsExecuted": false,
+  "sourceInputsUnchanged": true,
+  "nativeRuntimeVerified": false,
+  "restoreVerified": true,
+  "restoredFiles": 3160
+}

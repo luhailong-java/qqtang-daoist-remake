@@ -18,6 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_CENSUS = Path('docs/ART_COMPLETION_BACKLOG_20261116.json')
 DEFAULT_OUTPUT = Path('docs/native-art-coverage-20261116.json')
+CURRENT_OUTPUT = Path('docs/native-art-coverage-20261129.json')
 IMAGE_FORMATS = {'QQF/DIMG', 'TGA', 'GIF', 'BMP', 'ICO', 'PNG', 'IMG-unknown'}
 IMAGE_EXTENSIONS = {'.img', '.gsa', '.gif', '.bmp', '.ico', '.png', '.tga'}
 AUDIO_FORMATS = {'WAV', 'OGG', 'MP3'}
@@ -155,8 +156,10 @@ def source_counts(row):
             'effectiveRuntimeStorageVariantUnverified': row.get('packedLooseIdentical') is False}
 
 
-def load_codec():
-    spec = util.spec_from_file_location('coverage_own_native_codec', ROOT / 'scripts/native-ui-format.py')
+def load_native_inspector():
+    # Import only our own inert installer definitions. Never invoke main(),
+    # client discovery or any installation operation during a coverage audit.
+    spec = util.spec_from_file_location('coverage_own_native_inspector', ROOT / 'scripts/install-native-ui.py')
     module = util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
@@ -172,7 +175,10 @@ def discover_manifests(selected_path, extra_paths):
 
 
 def collect_candidates(snapshot, source_by_path, selected_path, extra_paths):
-    codec = load_codec()
+    inspector = load_native_inspector()
+    for dependency in ('scripts/install-native-ui.py', 'scripts/native-ui-format.py',
+                       'scripts/inspect-reference-dimg.py'):
+        snapshot.record(dependency)
     files = discover_manifests(selected_path, extra_paths)
     variants, manifests, errors, skipped = defaultdict(dict), [], [], []
     pending, metadata_cache = defaultdict(list), {}
@@ -213,13 +219,21 @@ def collect_candidates(snapshot, source_by_path, selected_path, extra_paths):
                     raise ValueError('A source image or invalid SHA is not a replacement candidate')
                 raw, artifact = snapshot.read(item['file'], item['sha256'])
                 counts = {'listedFrameRecords': len(item.get('frames', [])), 'declaredPositions': None, 'nonemptyPositions': None}
+                framing = None
                 if source_kind(source) == 'image':
-                    cache_key = (artifact['file'], artifact['sha256'])
+                    cache_key = (artifact['file'], artifact['sha256'], key,
+                                 digest(json.dumps(original, sort_keys=True).encode('utf-8')))
                     if cache_key not in metadata_cache:
-                        metadata_cache[cache_key] = codec.inspect_native(raw, metadata_only=True)[0]
+                        metadata_cache[cache_key] = inspector.inspect_replacement(item, original, raw)[0]
                     metadata = metadata_cache[cache_key]
-                    if not metadata['strictDeclaredStructureAccepted']:
+                    preserved_suffix = metadata.get('referenceOnlyOpaqueVersionedSuffix') is True
+                    if not metadata['strictDeclaredStructureAccepted'] and not preserved_suffix:
                         raise ValueError('Prepared candidate has unparsed native framing')
+                    framing = {'strictDeclaredStructureAccepted': metadata['strictDeclaredStructureAccepted'],
+                               'exactSourceOpaqueSuffixPreserved': preserved_suffix,
+                               'completeContainerSemanticsUnverified': preserved_suffix,
+                               'opaqueSuffixBytes': metadata.get('trailingByteLength', 0),
+                               'opaqueSuffixSha256': metadata.get('trailingBytesSha256') if preserved_suffix else None}
                     frames = item.get('frames', [])
                     indices = [frame['index'] for frame in frames]
                     if len(indices) != len(set(indices)):
@@ -240,6 +254,7 @@ def collect_candidates(snapshot, source_by_path, selected_path, extra_paths):
                 allowed = eligible is None or key in eligible
                 record = {'nativePath': source['nativePath'], 'sourceSha256': item['sourceSha256'],
                           'artifact': artifact, 'counts': counts, 'eligibleByAtLeastOnePreparedManifest': allowed,
+                          'nativeFramingInspection': framing,
                           'includedBySelectedManifest': is_selected, 'manifests': [manifest_record],
                           'listedFrameRecordsByManifest': [{'manifest': manifest_record, 'listedFrameRecords': counts['listedFrameRecords']}],
                           'explicitSourceAlphaReused': item.get('sourceAlphaReused', manifest.get('sourceAlphaReused')),
@@ -453,6 +468,10 @@ def build(snapshot, args):
                              'boundary': 'The11972 archived image paths can include backup/alternate and unverified loading scopes; no active-game or whole-game percentage is derived.'},
             'totals': summarize(rows, bound), 'domains': domains, 'sourceGroups': groups,
             'resources': rows,
+            'selectedNativeFramingExceptions': [
+                {'nativePath': item['nativePath'], 'inspection': item['nativeFramingInspection']}
+                for item in selected.values()
+                if (item.get('nativeFramingInspection') or {}).get('exactSourceOpaqueSuffixPreserved')],
             'preparedNativeCandidateVersions': [{'id': key + '#' + sha, **variant}
                                                for key in sorted(variants) for sha, variant in sorted(variants[key].items())],
             'candidateManifests': manifests, 'candidateManifestErrors': errors,
@@ -498,6 +517,8 @@ def markdown(report):
     for row in report['domains']:
         installed = row['installedOwnPathsByBoundReceipt'] if bound else 'unknown'
         lines.append(f'| {row["domain"]} | {row["sourceResourcePaths"]} | {row["selectedCandidateResourcePaths"]} | {installed} | {row["eligiblePreparedNativeCandidatePaths"]} | {row["noPreparedNativeCandidatePaths"]} |')
+    for entry in report['selectedNativeFramingExceptions']:
+        lines += ['', f'已选`{entry["nativePath"]}`按精确路径、源SHA、原头和原尾检查，仅解释已知声明像素；{entry["inspection"]["opaqueSuffixBytes"]}字节未知尾完整保留。该项strictDeclaredStructureAccepted=false，完整容器语义与运行仍未知。此精确例外不推广到其他文件。']
     lines += ['', '资源path与帧位分开统计：JSON逐路径保留原归档declared/nonempty、候选实际编码declared/nonempty、清单列出的frame记录数和回执的三类计数。nonempty指原生结构非空记录，不证明Alpha可见、实际加载或姿态验收。未知元数据不填0；音频／呈现媒体不假设图像帧数。旧login缺省结构空位与新增火焰真实空位不会被nonempty覆盖。', '',
               '“有合格原生候选”指至少一个清单的技术默认子集，不等于用户视觉／原Alpha独立轮廓／原时序／挂点或运行已通过。已生成但尚未形成完整原生manifest的画稿不算已完成原生资源；97实体的101份未证动作绑定母稿单列。', '',
               '逐路径JSON还保留未进默认子集的候选、待补原因、源packed/loose冲突和潜在备用标记。两个pet100源路径存在packed/loose不同SHA，实际加载优先级没有用静态归档猜测。', '',
@@ -515,9 +536,12 @@ def write_reports(snapshot, args, report):
     if output_json.suffix.lower() != '.json' or output_md.suffix.lower() != '.md':
         raise ValueError('Coverage outputs require .json and .md extensions')
     for path in (output_json, output_md):
-        allowed_doc = path in (ROOT / DEFAULT_OUTPUT, (ROOT / DEFAULT_OUTPUT).with_suffix('.md'))
+        allowed_doc = path in tuple(ROOT / base.with_suffix(ext)
+                                   for base in (DEFAULT_OUTPUT, CURRENT_OUTPUT)
+                                   for ext in ('.json', '.md'))
         allowed_artifact = any(path.is_relative_to(ROOT / '.artifacts' / directory)
-                               for directory in ('full-art-audit-20261116', 'native-art-coverage-20261116'))
+                               for directory in ('full-art-audit-20261116', 'native-art-coverage-20261116',
+                                                 'native-art-coverage-20261129'))
         if not allowed_doc and not allowed_artifact:
             raise ValueError('Coverage outputs must be the dedicated docs pair or dedicated coverage .artifacts workspace')
         reject_reparse(path)

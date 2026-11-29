@@ -21,8 +21,8 @@ ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT / 'assets/native-client-ui/cladorn-extra-v1'
 PLAN = ROOT / 'docs/NATIVE_CLADORN_EXTRA_20261127.json'
 DOC = ROOT / 'docs/NATIVE_CLADORN_EXTRA_20261127.md'
-STATUS = HERE / 'native-export-status-20261127.json'
-STATUS_DOC = HERE / 'NATIVE_EXPORT_20261127.md'
+STATUS = HERE / 'native-export-status-20261129.json'
+STATUS_DOC = HERE / 'NATIVE_EXPORT_20261129.md'
 CATALOG = ROOT / 'references/qqtang-item-data/catalog.json'
 PREVIOUS = ROOT / 'assets/native-client-ui/inventory-v1/manifest.json'
 spec = util.spec_from_file_location('cladorn_static_helpers', ROOT / 'scripts/build-native-extra-icons.py')
@@ -572,7 +572,7 @@ def audit_mothers(jobs, check=False, output_path=None):
                 except (ValueError, OSError) as exc:
                     record['imageDiagnosticFailure'] = str(exc)
         records.append(record)
-    report = {'schemaVersion': 1, 'capturedOn': '2026-11-27', 'items': records,
+    report = {'schemaVersion': 1, 'capturedOn': '2026-11-29', 'items': records,
         'gateImplementationSha256': gate_id, 'sourceJobContracts': contracts,
         'plannedJobCount': len(jobs), 'returnedJobCount': sum(not r['missingOutputFields'] for r in records),
         'passedJobCount': sum(r['passed'] for r in records), 'allOwnershipPassed': all(r['passed'] for r in records),
@@ -939,7 +939,7 @@ def delivery_references(source, jobs, manifest, check=False):
             'directCompositionInputImages': inputs,
             'inheritedActualGenerationReferences': row['referencesActuallyAttached'],
             'newModelGeneration': False, 'nativeRuntimeVerified': False, 'visualAccepted': False})
-    report = {'schemaVersion': 1, 'capturedOn': '2026-11-27', 'images': records,
+    report = {'schemaVersion': 1, 'capturedOn': '2026-11-29', 'images': records,
         'actualGenerationHistory': history, 'actualReturnedGenerationCount': len(history),
         'nonselectedActualMotherCount': sum(not row['selectedForNativeExport'] for row in history),
         'derivedImages': derived, 'nativeContacts': contacts,
@@ -1048,7 +1048,7 @@ def disk_readback(source, manifest, check=False):
     if (len(rows), len(classes), len(unique)) != (359, 359, 359):
         raise ValueError('Cladorn disk readback must verify 359 native resources and 359 independent own rasters')
     path = HERE / 'native-byte-readback.json'
-    base.save_json(path, {'schemaVersion': 1, 'capturedOn': '2026-11-27', 'items': rows,
+    base.save_json(path, {'schemaVersion': 1, 'capturedOn': '2026-11-29', 'items': rows,
         'nativeResourceCount': len(rows), 'decodedPngCount': sum(len(r['frames']) for r in rows),
         'independentOwnNativeRgbaClasses': len(unique), 'actualDiskFilesReadBack': True,
         'sourceExactRgbaAliasesPreserved': True, 'sourceProgramsExecuted': False,
@@ -1192,7 +1192,9 @@ def export_native(source, jobs, check=False):
                 'initialMotherSemanticSpotChecks': base.ref(HERE / 'mother-semantic-observations-20261127.json')
                     if (HERE / 'mother-semantic-observations-20261127.json').is_file() else None,
                 'additionalMotherSemanticSpotChecks': [base.ref(path) for path in
-                    sorted(HERE.glob('mother-semantic-observations-*-20261127.json'))],
+                    sorted([*HERE.glob('mother-semantic-observations-*-20261127.json'),
+                            *HERE.glob('mother-semantic-observations-*-20261128.json'),
+                            *HERE.glob('mother-semantic-observations-*-20261129.json')])],
                 'sourceFramePositions': 359, 'outerCanvasExceptionsAllowed': False,
                 'actualModel': None, 'actualQuality': None, 'entrypoint': base.ref(Path(__file__).resolve())})
             manifest['converterSources'] = [base.ref(Path(__file__).resolve()), *manifest['converterSources']]
@@ -1213,7 +1215,7 @@ def export_native(source, jobs, check=False):
     manifest_path = HERE / 'manifest.json'
     manifest = json.loads(manifest_path.read_bytes())
     reference_list = manifest['deliveryReferenceList']
-    base.save_json(STATUS, {'schemaVersion': 1, 'capturedOn': '2026-11-27', 'manifest': base.ref(manifest_path),
+    base.save_json(STATUS, {'schemaVersion': 1, 'capturedOn': '2026-11-29', 'manifest': base.ref(manifest_path),
         'sourcePreparationPlan': base.ref(PLAN), 'sourcePreparationDocument': base.ref(DOC),
         'sourceContract': manifest['sourceContract'], 'sourceSelection': base.ref(HERE / 'source-selection.json'),
         'sourceRecords': base.ref(HERE / 'source-records.json'), 'generationJobs': base.ref(HERE / 'generation-jobs.json'),
@@ -1249,7 +1251,7 @@ def export_native(source, jobs, check=False):
         '--check重放所有来源、真实记录、裁切、缩放、编码、预览与磁盘回读，仅读取比较、不写文件。\n\n'
         '15页source/own浅底/own深底原生对照供候选检查。仅库存图标，不代表人物世界动作；'
         '视觉接受、原时序、运行及整款完成仍为false。本批不改实际客户端、统一包或Git。\n')
-    text += '\n[逐成图实际参考图](REFERENCE_IMAGES.md) · [原生导出状态](native-export-status-20261127.json)\n'
+    text += '\n[逐成图实际参考图](REFERENCE_IMAGES.md) · [原生导出状态](native-export-status-20261129.json)\n'
     base.save(STATUS_DOC, text.encode('utf-8'), check)
     return manifest
 
