@@ -23,6 +23,9 @@ OWN_UI_OVERRIDES = {
     'spring-server-picker': {'manifest':'assets/native-client-ui/spring-festival-server-picker-v1/manifest.json',
         'selection':HERE/'spring-server-picker-selection-20261130.json','sourceRows':'items',
         'resources':1,'skinManifest':SPRING_SKIN},
+    'spring-room-shop': {'manifest':'assets/native-client-ui/spring-festival-room-shop-v1/manifest.json',
+        'selection':HERE/'spring-room-shop-selection-20261130.json','sourceRows':'items','resources':2,
+        'previousGroup':'jade-core','skinManifest':'assets/native-client-ui/spring-festival-room-shop-v1/reference-inputs.json'},
 }
 
 
@@ -46,6 +49,7 @@ INPUTS = (
     ('jade-lobby', OWN_UI_OVERRIDES['jade-lobby']['manifest']),
     ('spring-entry', OWN_UI_OVERRIDES['spring-entry']['manifest']),
     ('spring-server-picker', OWN_UI_OVERRIDES['spring-server-picker']['manifest']),
+    ('spring-room-shop', OWN_UI_OVERRIDES['spring-room-shop']['manifest']),
     ('inventory','assets/native-client-ui/inventory-v1/manifest.json'),
     ('inventory-phases','assets/native-client-ui/inventory-phases-v1/manifest.json'),
     ('extra-icons','assets/native-client-ui/extra-icons-v1/manifest.json'),
@@ -131,12 +135,13 @@ def validate_authored_ui_override(kind, selection, previous, replacement, previo
         metadata[kind] = ('purpose',)
     if kind not in metadata or 'sourceRoleId' in replacement:
         raise ValueError('Unknown authored UI replacement kind or false source RoleID binding')
+    previous_owner = policy.get('previousGroup','ui')
     expected = {'nativePath':replacement['nativePath'],'sourceSha256':replacement['sourceSha256'],
-                'previousOwnerGroup':'ui','previousFile':previous['file'],'previousSha256':previous['sha256'],
+                'previousOwnerGroup':previous_owner,'previousFile':previous['file'],'previousSha256':previous['sha256'],
                 'replacementFile':replacement['file'],'replacementSha256':replacement['sha256'],
                 **{key:replacement[key]for key in metadata[kind]}}
     prefix = str(Path(OWN_UI_OVERRIDES[kind]['manifest']).parent.as_posix())+'/patch/'
-    if (selection != expected or previous_group != 'ui'
+    if (selection != expected or previous_group != previous_owner
             or previous['sourceSha256'] != replacement['sourceSha256']
             or replacement.get('supersededFile') != previous['file']
             or replacement.get('supersededSha256') != previous['sha256']
@@ -180,7 +185,9 @@ def main():
         overrides = None
         if policy:
             explicit = json.loads(policy['selection'].read_bytes())
-            if (filename != policy['manifest'] or explicit['previousManifest'] != manifests[0]
+            previous_group = policy.get('previousGroup','ui')
+            previous_manifest = next((entry['manifest'] for entry in groups if entry['group']==previous_group), None)
+            if (filename != policy['manifest'] or explicit['previousManifest'] != previous_manifest
                     or explicit['replacementManifest'] != record(manifest_path)
                     or explicit['replacementSourceContract'] != record(contract_path)):
                 raise ValueError('Authored UI selection is bound to another input snapshot')
@@ -245,8 +252,8 @@ def main():
         entry.update(nativeResources=len(keys),sourcePositions=sum(len(items[key]['frames']) for key in keys),
                      nonemptyPositions=sum(not f.get('empty',False) for key in keys for f in items[key]['frames']))
         if entry['group'] == 'ui':
-            entry['supersededOwnResources'] = len(override_records)
-            entry['selection'] = 'Remaining UI items after exact classic UI replacement selection'
+            entry['supersededOwnResources'] = sum(row['previousOwnerGroup']=='ui' for row in override_records)
+            entry['selection'] = 'Remaining base UI items after exact own-art replacement selection'
     contract_output = {'schemaVersion':1,'sourceArchiveSha256':source_archive,**baseline,
                        'inputSourceContracts':contracts,'items':[sources[key] for key in sorted(sources)]}
     write_json(HERE/'source-contract.json',contract_output,args.check)

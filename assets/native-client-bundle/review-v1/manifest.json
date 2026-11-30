@@ -3,7 +3,7 @@
   "scope": "Selected Daoist native graphics installation bundle",
   "sourceContract": {
     "file": "assets/native-client-bundle/review-v1/source-contract.json",
-    "sha256": "6257b01577417cf0a4fdbcfaf28cd66c9388b03e54d6a4280da5f14fb3650265"
+    "sha256": "f3837766792c4436205e102be9d1bb6edddc8b761f312ef44b56eaf7a00e72ee"
   },
   "inputManifests": [
     {
@@ -41,6 +41,10 @@
     {
       "file": "assets/native-client-ui/spring-festival-server-picker-v1/manifest.json",
       "sha256": "620878fb4b06d30f1af3a60b1afc32ad42a09d44bebbbd20b6d2f28739ef586f"
+    },
+    {
+      "file": "assets/native-client-ui/spring-festival-room-shop-v1/manifest.json",
+      "sha256": "6156a9dcc47bf7e063d28d4d78797b04fee5d4fc38d987c4fbf0d31d53c8a631"
     },
     {
       "file": "assets/native-client-ui/inventory-v1/manifest.json",
@@ -165,7 +169,7 @@
       "nativeResources": 717,
       "sourcePositions": 1445,
       "nonemptyPositions": 1445,
-      "selection": "Remaining UI items after exact classic UI replacement selection",
+      "selection": "Remaining base UI items after exact own-art replacement selection",
       "supersededOwnResources": 120
     },
     {
@@ -218,9 +222,9 @@
         "file": "assets/native-client-ui/jade-parchment-core-v1/manifest.json",
         "sha256": "49b7ad3e9ed3b19465d256ffae5ea0462a7f283852dcdf4a30cda59d609cc05d"
       },
-      "nativeResources": 2,
-      "sourcePositions": 2,
-      "nonemptyPositions": 2,
+      "nativeResources": 0,
+      "sourcePositions": 0,
+      "nonemptyPositions": 0,
       "selection": "all prepared items"
     },
     {
@@ -254,6 +258,17 @@
       "nativeResources": 1,
       "sourcePositions": 1,
       "nonemptyPositions": 1,
+      "selection": "all prepared items"
+    },
+    {
+      "group": "spring-room-shop",
+      "manifest": {
+        "file": "assets/native-client-ui/spring-festival-room-shop-v1/manifest.json",
+        "sha256": "6156a9dcc47bf7e063d28d4d78797b04fee5d4fc38d987c4fbf0d31d53c8a631"
+      },
+      "nativeResources": 2,
+      "sourcePositions": 2,
+      "nonemptyPositions": 2,
       "selection": "all prepared items"
     },
     {
@@ -621,6 +636,13 @@
         "selection": {
           "file": "assets/native-client-bundle/review-v1/spring-server-picker-selection-20261130.json",
           "sha256": "fe5f221d062b1fbbf340e119ffdbd9de39602f36af38a193a7a9051169e6ef2c"
+        }
+      },
+      {
+        "group": "spring-room-shop",
+        "selection": {
+          "file": "assets/native-client-bundle/review-v1/spring-room-shop-selection-20261130.json",
+          "sha256": "131a04eb43e852e9857344ee23940926cbd4ab4f12375453ff43e7f6c6c4a78e"
         }
       }
     ],
@@ -1941,6 +1963,26 @@
         "replacementFile": "assets/native-client-ui/spring-festival-server-picker-v1/patch/object/ui/selSect/dlg_selserver.img",
         "replacementSha256": "0fee912487c7e90f4ba71a214c380d198da314e4f0559d14952d7eee825febf3",
         "purpose": "spring-festival-server-picker"
+      },
+      {
+        "nativePath": "object/ui/bg/bg_room.img",
+        "sourceSha256": "47f1f4583776afaef1ab897a8b2e4c8bf07ac4d52b6c3d290dfd51397a0c7c55",
+        "previousOwnerGroup": "jade-core",
+        "previousFile": "assets/native-client-ui/jade-parchment-core-v1/patch/object/ui/bg/bg_room.img",
+        "previousSha256": "32807ed02a5eb9df1187b4d7568140a46a0aa01b808a851c96383c3f5cebf2c3",
+        "replacementFile": "assets/native-client-ui/spring-festival-room-shop-v1/patch/object/ui/bg/bg_room.img",
+        "replacementSha256": "7e8ae2c2ca93ac3fee1360976cdc29e054a7da070f4697ce862772e65aa85f82",
+        "purpose": "spring-festival-room-background"
+      },
+      {
+        "nativePath": "object/ui/bg/bg_shop.img",
+        "sourceSha256": "ae18e74bc15653af2e25aefa65b311beb77301ad441ad31b91ed8bc98c64194a",
+        "previousOwnerGroup": "jade-core",
+        "previousFile": "assets/native-client-ui/jade-parchment-core-v1/patch/object/ui/bg/bg_shop.img",
+        "previousSha256": "192d78c18cc2bd1d64fe2d152191db9e2a1b0a213a31c9cca8046992aa522ad0",
+        "replacementFile": "assets/native-client-ui/spring-festival-room-shop-v1/patch/object/ui/bg/bg_shop.img",
+        "replacementSha256": "17a6649d1d9601e663dae757bff4a68e84d288eb37652e88dd6cdd7ade374314",
+        "purpose": "spring-festival-shop-background"
       }
     ]
   },
@@ -236035,23 +236077,23 @@
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/jade-parchment-core-v1/patch/object/ui/bg/bg_room.img",
-      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\jade-parchment-core-v1\\patch\\object\\ui\\bg\\bg_room.img",
-      "sha256": "32807ed02a5eb9df1187b4d7568140a46a0aa01b808a851c96383c3f5cebf2c3",
+      "file": "assets/native-client-ui/spring-festival-room-shop-v1/patch/object/ui/bg/bg_room.img",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\spring-festival-room-shop-v1\\patch\\object\\ui\\bg\\bg_room.img",
+      "sha256": "7e8ae2c2ca93ac3fee1360976cdc29e054a7da070f4697ce862772e65aa85f82",
       "bytes": 1920068,
       "nativePath": "object/ui/bg/bg_room.img",
       "sourceSha256": "47f1f4583776afaef1ab897a8b2e4c8bf07ac4d52b6c3d290dfd51397a0c7c55",
       "sourceLoose": false,
       "sourcePacked": true,
-      "supersededFile": "assets/native-client-ui/login-v1/patch/object/ui/bg/bg_room.img",
-      "supersededSha256": "3617e6f92fc49693abccc4e2c98f0862b4681831d372f84737fbca8fe296b736",
-      "purpose": "jade-parchment-room-background",
+      "supersededFile": "assets/native-client-ui/jade-parchment-core-v1/patch/object/ui/bg/bg_room.img",
+      "supersededSha256": "32807ed02a5eb9df1187b4d7568140a46a0aa01b808a851c96383c3f5cebf2c3",
+      "purpose": "spring-festival-room-background",
       "frames": [
         {
-          "file": "assets/native-client-ui/jade-parchment-core-v1/decoded/object__ui__bg__bg_room-00.png",
-          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\jade-parchment-core-v1\\decoded\\object__ui__bg__bg_room-00.png",
-          "sha256": "158dfdc9bfd2c218491cb285b4499294cce57eda339e1a0bc57ee77683f62a04",
-          "bytes": 511071,
+          "file": "assets/native-client-ui/spring-festival-room-shop-v1/decoded/object__ui__bg__bg_room-00.png",
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\spring-festival-room-shop-v1\\decoded\\object__ui__bg__bg_room-00.png",
+          "sha256": "aa8888bcf12226e3ad85d86284cc639f39b87e9745d3945132c96e86cff87288",
+          "bytes": 547568,
           "index": 0,
           "width": 800,
           "height": 600,
@@ -236060,7 +236102,7 @@
             0,
             0
           ],
-          "decodedRgbaSha256": "5cc50986d2fc1952e57e27fe49cb45cc4e84f1e1e67d9e1911b21a24a9877286",
+          "decodedRgbaSha256": "ff0bdb832abb92962716d096732029c2a7413c208f0dd2e6fe6129e5f3bc46f1",
           "alphaExtrema": [
             255,
             255
@@ -236133,23 +236175,23 @@
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/jade-parchment-core-v1/patch/object/ui/bg/bg_shop.img",
-      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\jade-parchment-core-v1\\patch\\object\\ui\\bg\\bg_shop.img",
-      "sha256": "192d78c18cc2bd1d64fe2d152191db9e2a1b0a213a31c9cca8046992aa522ad0",
+      "file": "assets/native-client-ui/spring-festival-room-shop-v1/patch/object/ui/bg/bg_shop.img",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\spring-festival-room-shop-v1\\patch\\object\\ui\\bg\\bg_shop.img",
+      "sha256": "17a6649d1d9601e663dae757bff4a68e84d288eb37652e88dd6cdd7ade374314",
       "bytes": 1920068,
       "nativePath": "object/ui/bg/bg_shop.img",
       "sourceSha256": "ae18e74bc15653af2e25aefa65b311beb77301ad441ad31b91ed8bc98c64194a",
       "sourceLoose": false,
       "sourcePacked": true,
-      "supersededFile": "assets/native-client-ui/login-v1/patch/object/ui/bg/bg_shop.img",
-      "supersededSha256": "ae493d8405f16b80c888c6084d20f01cbaa94b22aefc6f9c8aa85667784d81e6",
-      "purpose": "jade-parchment-shop-background",
+      "supersededFile": "assets/native-client-ui/jade-parchment-core-v1/patch/object/ui/bg/bg_shop.img",
+      "supersededSha256": "192d78c18cc2bd1d64fe2d152191db9e2a1b0a213a31c9cca8046992aa522ad0",
+      "purpose": "spring-festival-shop-background",
       "frames": [
         {
-          "file": "assets/native-client-ui/jade-parchment-core-v1/decoded/object__ui__bg__bg_shop-00.png",
-          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\jade-parchment-core-v1\\decoded\\object__ui__bg__bg_shop-00.png",
-          "sha256": "a59d30a81580d92888c1221644047e61e8d635fc5e763bb0602b13b1c4b47b56",
-          "bytes": 481862,
+          "file": "assets/native-client-ui/spring-festival-room-shop-v1/decoded/object__ui__bg__bg_shop-00.png",
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\spring-festival-room-shop-v1\\decoded\\object__ui__bg__bg_shop-00.png",
+          "sha256": "f3639287a5e79743335a50359e8082d507ffb2e5b178c5aecf8543db1afe38fa",
+          "bytes": 505305,
           "index": 0,
           "width": 800,
           "height": 600,
@@ -236158,7 +236200,7 @@
             0,
             0
           ],
-          "decodedRgbaSha256": "64f324636a147fca3f750b034c540b5a689f30f68ca4585c1f81e8892961923f",
+          "decodedRgbaSha256": "44ed7f91e5831e5c723b91236c848dc43d974385197d36be69a29367b16e6b05",
           "alphaExtrema": [
             255,
             255
@@ -1051153,7 +1051195,7 @@
   "sourcePositionsMeaning": "Declared frame records; nonemptyPositions excludes original structural empty records.",
   "builder": {
     "file": "scripts/build-native-art-bundle.py",
-    "sha256": "f6dd584dfe77ca58d342058021f01657b0e5f447dcd1a084e03712eaaaa941e2"
+    "sha256": "93ca01b6ab5cda3d81b89c2954d21cbe442e2e6c5fe655d4b5b814c3ef4a05f2"
   },
   "newModelGeneration": false,
   "nativeBuildInvokesImageModel": false,

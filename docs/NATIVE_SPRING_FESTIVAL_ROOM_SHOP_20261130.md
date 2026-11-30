@@ -40,3 +40,5 @@
 - 房间的深玉文字区、队伍签、装备格和其标题的测试内区逐像素一致。右侧资料面板因浅透明纸层露出新背景，测试内区的单通道最大差值为 2/255。商城的货币、名片和 15 个道具格测试内区逐像素一致。
 - 左侧大面板坐标仍按现有玉绢版。局部背景纹理对应房间 `[13, 84, 500, 487]` 和商城 `[11, 41, 420, 581]`，相对于各面板加入纹理前，单通道最大差值分别为 20/255 和 19/255。坐标以左、上、右、下记录，右和下为开区间。
 - `python -B scripts/build-native-spring-festival-room-shop.py --check` 可重复核验本地候选。动态控件叠放、各状态和画面验收仍待客户端确认。[逐图来源及拼图成员](E:/work/qqtang-daoist-remake/assets/native-client-ui/spring-festival-room-shop-v1/reference-inputs.json) · [矩形和回读证据](E:/work/qqtang-daoist-remake/assets/native-client-ui/spring-festival-room-shop-v1/verification.json)
+
+2026-11-30，两条底图已写入用户下载目录。实际封包和索引分别与隔离副本同哈希，逐资源回读通过，Client.exe 保持原哈希。 [安装回执](native-client-installation-20261130-spring-room-shop.json) · [隔离安装与恢复回执](native-ui-install-fixture-20261130-spring-room-shop.json)

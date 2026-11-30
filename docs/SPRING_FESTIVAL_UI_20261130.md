@@ -4,7 +4,7 @@
 
 大厅空列表使用灯笼纸架，开放等待席用软坐垫，关闭席用玉铜锁，AI 陪练标签用机关灵。四张切片按现有状态字段调用，角色槽中的经典人物和席位操作沿用原逻辑。 [房间状态逐图参考](../assets/ui/spring-festival-v2/room-states/REFERENCE_IMAGES.md)
 
-本地原生区域选择面板采用纸绢、深玉名单底和春节挂饰，另有原生格式回读。浏览器画稿属于独立程序的界面，原生面板用作下载目录中的兼容替换。 [原生面板与参考](NATIVE_SPRING_FESTIVAL_SERVER_PICKER_20261130.md)
+下载目录已换入区域选择面板、房间和商城底图。区域选择采用纸绢、深玉名单底和春节挂饰。房间与商城沿用玉绢控件位置，并加入「结伴灯廊」和「迎春衣阁」。三处都完成了静态回读，实际控件叠放与交互仍待实机验收。 [区域选择参考](NATIVE_SPRING_FESTIVAL_SERVER_PICKER_20261130.md) · [房间和商城参考](NATIVE_SPRING_FESTIVAL_ROOM_SHOP_20261130.md) · [安装回执](native-client-installation-20261130-spring-room-shop.json)
 
 ## 整款美术状态
 
