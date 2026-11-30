@@ -9,19 +9,24 @@ HERE = ROOT/'assets/native-client-bundle/review-v1'
 CLASSIC_GROUP = 'classics-ui'
 CLASSIC_MANIFEST = 'assets/native-client-ui/classics-character-portraits-v1/manifest.json'
 CLASSIC_SELECTION = HERE/'classics-ui-selection-20261129.json'
+JADE_SKIN = 'assets/ui/jade-parchment-v1/manifest.json'
+SPRING_SKIN = 'assets/ui/spring-festival-v1/manifest.json'
 OWN_UI_OVERRIDES = {
     CLASSIC_GROUP: {'manifest':CLASSIC_MANIFEST,'selection':CLASSIC_SELECTION,'sourceRows':'resources','resources':92},
     'classics-promotions': {'manifest':'assets/native-client-ui/classics-promotions-v1/manifest.json',
         'selection':HERE/'classics-promotions-selection-20261130.json','sourceRows':'items','resources':15},
     'classics-task': {'manifest':'assets/native-client-ui/classics-task-portraits-v1/manifest.json',
         'selection':HERE/'classics-task-selection-20261130.json','sourceRows':'items','resources':3},
+    'spring-entry': {'manifest':'assets/native-client-ui/spring-festival-entry-v1/manifest.json',
+        'selection':HERE/'spring-entry-selection-20261130.json','sourceRows':'items',
+        'resources':1,'skinManifest':SPRING_SKIN},
 }
 
 
 def jade_ui_policy(part, resources):
     return {'manifest':f'assets/native-client-ui/jade-parchment-{part}-v1/manifest.json',
             'selection':HERE/f'jade-{part}-selection-20261130.json',
-            'sourceRows':'items','resources':resources,'ownSkin':True}
+            'sourceRows':'items','resources':resources,'skinManifest':JADE_SKIN}
 
 
 for jade_part, jade_count in (('login', 4), ('core', 2), ('lobby', 2)):
@@ -36,6 +41,7 @@ INPUTS = (
     ('jade-login', OWN_UI_OVERRIDES['jade-login']['manifest']),
     ('jade-core', OWN_UI_OVERRIDES['jade-core']['manifest']),
     ('jade-lobby', OWN_UI_OVERRIDES['jade-lobby']['manifest']),
+    ('spring-entry', OWN_UI_OVERRIDES['spring-entry']['manifest']),
     ('inventory','assets/native-client-ui/inventory-v1/manifest.json'),
     ('inventory-phases','assets/native-client-ui/inventory-phases-v1/manifest.json'),
     ('extra-icons','assets/native-client-ui/extra-icons-v1/manifest.json'),
@@ -117,7 +123,7 @@ def validate_authored_ui_override(kind, selection, previous, replacement, previo
     metadata = {'classics-promotions':('authoredHeroIdentity','purpose'),
                 'classics-task':('authoredHeroIdentities','purpose')}
     policy = OWN_UI_OVERRIDES.get(kind)
-    if policy and policy.get('ownSkin'):
+    if policy and policy.get('skinManifest'):
         metadata[kind] = ('purpose',)
     if kind not in metadata or 'sourceRoleId' in replacement:
         raise ValueError('Unknown authored UI replacement kind or false source RoleID binding')
@@ -173,18 +179,18 @@ def main():
             if (filename != policy['manifest'] or explicit['previousManifest'] != manifests[0]
                     or explicit['replacementManifest'] != record(manifest_path)
                     or explicit['replacementSourceContract'] != record(contract_path)):
-                raise ValueError('Classic UI selection is bound to another input snapshot')
-            if policy.get('ownSkin'):
+                raise ValueError('Authored UI selection is bound to another input snapshot')
+            if policy.get('skinManifest'):
                 skin = checked(explicit['ownSkin'])
-                if skin != ROOT/'assets/ui/jade-parchment-v1/manifest.json':
-                    raise ValueError('Jade UI selection is not bound to the original jade/parchment kit')
+                if skin != ROOT/policy['skinManifest']:
+                    raise ValueError('Authored UI selection is not bound to its original skin')
             else:
                 checked(explicit['classicRoster'])
             overrides = {e['nativePath'].casefold():e for e in explicit['items']}
             if (len(overrides) != len(explicit['items']) or explicit['resources'] != len(overrides)
                     or len(overrides) != policy['resources']
                     or set(overrides) != {e['nativePath'].casefold() for e in manifest['items']}):
-                raise ValueError('Classic UI selection differs from exact replacement paths')
+                raise ValueError('Authored UI selection differs from exact replacement paths')
             override_selections.append({'group':group,'selection':record(policy['selection'])})
         selection = None
         if group == 'maps':
@@ -215,7 +221,7 @@ def main():
                     raise ValueError('Conflicting native destinations on Windows')
                 continue
             if overrides is not None:
-                raise ValueError('Classic UI overrides require an existing old own UI destination')
+                raise ValueError('Authored UI overrides require an existing old own UI destination')
             items[key] = item
             sources[key] = originals[key]
             owners[key] = group

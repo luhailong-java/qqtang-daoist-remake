@@ -1,6 +1,8 @@
 # 《灵葫大作战》参照的《QQ堂》与客户端来源
 
-更新：2026-11-14，America/New_York。
+更新于 2026-11-30，America/New_York。
+
+以下保存本地兼容工作所用的 QQ 堂参照和历史范围。独立春节预览使用自有程序、固定原创地图「春灯道场」与运行资源清单。社区客户端、原地图数据和研究用图片留在研究路径。 [独立构建范围](INDEPENDENT_BUILD_SCOPE.md) · [春节资产逐图参考](../assets/ui/spring-festival-v1/REFERENCE_IMAGES.md)
 
 ## 参照对象
 
