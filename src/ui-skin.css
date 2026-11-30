@@ -204,3 +204,78 @@ input[type=range]::-webkit-slider-thumb{background:url('../assets/ui/controls/sl
   .login-world-title::before{width:16px;height:23px}
   .login-panel::after{width:27px;height:24px;right:9px}
 }
+
+:root{
+  --spring-lobby:url('../assets/ui/spring-festival-v2/scenes/lobby/master-v1.png');
+  --spring-room:url('../assets/ui/spring-festival-v2/scenes/room/master-v1.png');
+  --spring-wardrobe:url('../assets/ui/spring-festival-v2/scenes/shop/master-v1.png');
+  --spring-control-primary:url('../assets/ui/spring-festival-v2/controls/jade-primary.png');
+  --spring-control-secondary:url('../assets/ui/spring-festival-v2/controls/silk-secondary.png');
+}
+.spring-lobby-heading,.spring-room-heading{
+  min-height:108px;
+  padding:16px clamp(14px,2.8vw,30px);
+  border:1px solid #cbae74;
+  border-radius:12px;
+  background:
+    linear-gradient(90deg,#faf0dccc 0%,#faf0dcf7 32%,#faf0dc22 72%),
+    var(--spring-heading-scene) right center / cover #faf0dc;
+}
+.spring-lobby-heading{--spring-heading-scene:var(--spring-lobby)}
+.spring-room-heading{--spring-heading-scene:var(--spring-room)}
+.spring-room-heading h2{overflow-wrap:anywhere}
+.spring-lobby-heading p,.spring-room-heading p{color:#4d5140}
+.spring-lobby-heading p.eyebrow,.spring-room-heading p.eyebrow{color:#82493b}
+.announcement-art{background-image:var(--spring-lobby);opacity:1}
+.announcement-art::before{background:none}
+.wardrobe-display{
+  display:grid;
+  align-items:end;
+  justify-items:center;
+  min-height:clamp(238px,26vw,360px);
+  padding:14px;
+  border:1px solid #ccb179;
+  border-radius:10px;
+  background:var(--spring-wardrobe) 50% 68% / cover #f2e3c5;
+}
+.wardrobe-display>.sprite{
+  width:min(100%,270px);
+  height:auto;
+  aspect-ratio:1;
+}
+.wardrobe-preview h3{color:#294e3f}
+.wardrobe-preview p{color:#625347}
+.btn.primary,.btn.secondary,.nav-tab,.filter{
+  --spring-button-edge:6px min(31px,32%);
+}
+.btn.large{--spring-button-edge:8px min(39px,32%)}
+.btn.primary,.btn.primary:hover:not(:disabled),.btn.primary:active:not(:disabled),.btn.primary:focus-visible,
+.nav-tab.active,.filter.active{
+  color:#fff2cf;
+  border-image:var(--spring-control-primary) 16 78 fill / var(--spring-button-edge) stretch;
+}
+.btn.secondary,.btn.secondary:hover:not(:disabled),.nav-tab:not(.active),.filter:not(.active){
+  color:#253c30;
+  border-image:var(--spring-control-secondary) 16 78 fill / var(--spring-button-edge) stretch;
+}
+.nav-tab:active,.filter:active{filter:brightness(.92)}
+.titlebar .btn:focus-visible,.touch-controls button:focus-visible{outline-color:#a47a35}
+.dpad button{
+  background:url('../assets/ui/spring-festival-v2/hud/direction-base.png') center / 100% 100% no-repeat;
+  border:0;
+  border-radius:50%;
+  box-shadow:none;
+}
+.dpad button:active{filter:brightness(.92);transform:translateY(1px)}
+.touch-actions .painted-icon,.match-actions .painted-icon{
+  width:28px;
+  height:28px;
+  flex-basis:28px;
+}
+@media(max-width:650px){
+  .spring-lobby-heading,.spring-room-heading{
+    background-image:linear-gradient(90deg,#faf0dcf7 0%,#faf0dcdb 56%,#faf0dc33),var(--spring-heading-scene);
+    background-position:center,65% center;
+  }
+  .wardrobe-display{grid-column:1;grid-row:1/5;min-height:132px;padding:7px}
+}

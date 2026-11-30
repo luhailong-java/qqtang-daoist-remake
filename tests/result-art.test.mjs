@@ -20,5 +20,8 @@ test('pending results and absent participants cannot be displayed or recorded as
 test('outcome presentation is immutable and asset paths are fixed local PNGs',()=>{
   const states=[resultPresentation('red','red'),resultPresentation('draw','red'),resultPresentation('blue','red')];
   assert.equal(new Set(states.map(state=>state.file)).size,3);
-  for(const state of states){assert.ok(Object.isFrozen(state));assert.match(state.file,/^assets\/ui\/results\/(victory|draw|defeat)\.png$/);}
+  for(const state of states){
+    assert.ok(Object.isFrozen(state));
+    assert.equal(state.file,`assets/ui/spring-festival-v2/results/${state.id}.png`);
+  }
 });
