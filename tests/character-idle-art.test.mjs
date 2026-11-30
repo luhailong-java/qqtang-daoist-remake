@@ -9,7 +9,7 @@ import {CHARACTERS} from '../src/game.js';
 const fromRoot = file => new URL('../' + file, import.meta.url);
 const manifest = JSON.parse(await readFile(fromRoot('assets/characters/idle/v1/manifest.json'), 'utf8'));
 
-test('four exact cardinal stills per identity have verified RGBA files and the same foot root', async () => {
+test('archived superseded cardinal stills retain their original RGBA files and recorded root', async () => {
   const expected = CHARACTERS.flatMap(character => ['N', 'E', 'S', 'W'].map(direction => `${character.id}/${direction}`));
   assert.deepEqual(manifest.frames.map(frame => `${frame.characterId}/${frame.direction}`).sort(), expected.sort());
   assert.equal(new Set(manifest.frames.map(frame => frame.sha256)).size, 16);
@@ -21,8 +21,11 @@ test('four exact cardinal stills per identity have verified RGBA files and the s
   }
 });
 
-test('directional stills are decoded lazily and use the same root without mirroring', async t => {
-  t.mock.method(globalThis, 'fetch', async () => ({ok: true, json: async () => manifest}));
+test('matching classic directional stills remain lazy and use their explicit root without mirroring', async t => {
+  const current = structuredClone(manifest);
+  const aliases = {maomao:'guan-yu',asha:'lin-chong',wukong:'sun-wukong',titan:'zhao-yun'};
+  current.frames = current.frames.map(frame => ({...frame,appearanceIdentity:aliases[frame.characterId],file:`assets/characters/classics-motion-v1/${aliases[frame.characterId]}/idle-${frame.direction}.png`}));
+  t.mock.method(globalThis, 'fetch', async () => ({ok: true, json: async () => current}));
   globalThis.Image = class { async decode() { this.naturalWidth = 256; } };
   t.after(() => { delete globalThis.Image; });
   const draws = [];
@@ -36,7 +39,23 @@ test('directional stills are decoded lazily and use the same root without mirror
   assert.equal(drawCharacterIdle(ctx, 'maomao', {dx:-1,dy:0}, 55, 100, 110), true);
   assert.equal(drawCharacterIdle(ctx, 'unknown', 'E', 55, 100, 110), false);
   assert.deepEqual(draws, [
-    ['assets/characters/idle/v1/daoist-child-E.png', 0, 0.3125, 110, 110],
-    ['assets/characters/idle/v1/daoist-child-W.png', 0, 0.3125, 110, 110],
+    ['assets/characters/classics-motion-v1/guan-yu/idle-E.png', 0, 0.3125, 110, 110],
+    ['assets/characters/classics-motion-v1/guan-yu/idle-W.png', 0, 0.3125, 110, 110],
   ]);
+});
+
+test('a stale idle or run manifest cannot restore rejected character identities', async t => {
+  const oldRun = JSON.parse(await readFile(fromRoot('assets/characters/motion/manifest.json'), 'utf8'));
+  t.mock.method(globalThis, 'fetch', async url => ({ok:true,json:async()=>String(url).includes('/idle/')?manifest:oldRun}));
+  let decoded=0;
+  globalThis.Image=class {async decode(){decoded++;this.naturalWidth=256;}};
+  t.after(()=>{delete globalThis.Image;});
+  const isolated=await import('../src/character-motion.js?classic-stale-identity-test');
+  await isolated.loadCharacterIdle();await isolated.loadCharacterMotion();
+  const ctx={drawImage(){assert.fail('Old identity must not be drawn');}};
+  for(const id of [...CHARACTERS.map(entry=>entry.id),'daoist-child','moon-shadow','mountain-guardian','lotus-healer']) {
+    assert.equal(isolated.drawCharacterIdle(ctx,id,'E',55,100,110),false);
+    assert.equal(isolated.drawCharacterMotion(ctx,id,55,100,110,{direction:'E',allowCandidate:true}),false);
+  }
+  await setImmediate();assert.equal(decoded,0);
 });

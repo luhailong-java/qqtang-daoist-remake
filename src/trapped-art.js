@@ -1,3 +1,4 @@
+import {matchesClassicCharacterFrame} from './classic-character-identity.js';
 const frames = new Map();
 let pending;
 
@@ -8,6 +9,7 @@ export function loadTrappedArt() {
     if (manifest.schemaVersion !== 1 || manifest.state !== 'trapped' || !Array.isArray(manifest.frames)) return;
 
     await Promise.allSettled(manifest.frames.map(async frame => {
+      if (!matchesClassicCharacterFrame(frame.characterId, frame)) return;
       const image = new Image();
       image.src = './' + frame.file;
       await image.decode();

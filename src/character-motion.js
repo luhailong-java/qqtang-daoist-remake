@@ -1,9 +1,7 @@
 // Existing image-repository poses, exported on a shared 256px canvas.
 // Every available clip is a client candidate; enabling it is an explicit caller choice.
-const aliases = {
-  maomao: 'daoist-child', asha: 'moon-shadow',
-  wukong: 'mountain-guardian', titan: 'lotus-healer',
-};
+import {CLASSIC_CHARACTER_APPEARANCES, matchesClassicCharacterFrame} from './classic-character-identity.js';
+const aliases = Object.fromEntries(Object.entries(CLASSIC_CHARACTER_APPEARANCES).map(([id, appearance]) => [id, appearance.slug]));
 const imageCache = new Map();
 const pendingClips = new Map();
 const MAX_CACHED_FRAMES = 48;
@@ -41,6 +39,7 @@ export async function loadCharacterMotion() {
 }
 
 export function characterMotionStatus(id) {
+  if (!CLASSIC_CHARACTER_APPEARANCES[id] && !Object.values(CLASSIC_CHARACTER_APPEARANCES).some(appearance => appearance.slug === id)) return null;
   return manifest?.characters[characterMotionId(id)] || null;
 }
 
@@ -52,6 +51,7 @@ export function loadCharacterIdle() {
     const data = await response.json();
     if (data.schemaVersion !== 1 || !Array.isArray(data.frames)) return;
     for (const frame of data.frames) {
+      if (!matchesClassicCharacterFrame(frame.characterId, frame)) continue;
       idleFrames.set(`${frame.characterId}/${frame.direction}`, frame);
     }
   }).catch(() => {});

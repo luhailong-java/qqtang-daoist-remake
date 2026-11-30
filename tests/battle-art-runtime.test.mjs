@@ -210,15 +210,16 @@ test('needle, shield and bun are explicit original temporary slots with null nat
   assert.equal(new Set(draws.filter(draw => draw.file.endsWith('/bun.png')).map(draw => draw.file)).size, 1);
 });
 
-test('default tables match byte-reviewed originals, preserve the four identities and contain no legacy atlas paths', async () => {
+test('default tables bind classic identities and preserve verified own image bytes without legacy fallbacks', async () => {
   assert.deepEqual(JSON.parse(await readFile(rootFile('assets/art.json'), 'utf8')), ART_RUNTIME_FALLBACK);
   assert.doesNotMatch(JSON.stringify(ART_RUNTIME_FALLBACK), /qqtang-characters-v2\.png|game-atlas\.png/);
-  assert.deepEqual(ART_RUNTIME_FALLBACK.characters.assets.slice(0, 4).map(({file, width, height, rect}) => ({file, width, height, rect})), [
-    {file:'./assets/characters/runtime/daoist-child.png',width:1024,height:1024,rect:[195,59,633,907]},
-    {file:'./assets/characters/runtime/moon-shadow.png',width:1024,height:1024,rect:[124,59,775,906]},
-    {file:'./assets/characters/runtime/mountain-guardian.png',width:1024,height:1024,rect:[161,59,701,906]},
-    {file:'./assets/characters/runtime/lotus-healer.png',width:1024,height:1024,rect:[142,59,740,906]},
-  ]);
+  assert.deepEqual(ART_RUNTIME_FALLBACK.characters.assets.slice(0, 4).map(entry => entry.appearanceIdentity), ['guan-yu','lin-chong','sun-wukong','zhao-yun']);
+  for (const entry of ART_RUNTIME_FALLBACK.characters.assets.slice(0,4)) {
+    assert.equal(entry.file, `./assets/characters/classics-masters-v1/${entry.appearanceIdentity}/master-rgba.png`);
+    assert.deepEqual([entry.width,entry.height], [1536,1536]);
+    assert.equal(entry.representation, 'classic-static-hero-still');
+    assert.equal(entry.nativeRuntimeVerified, false);
+  }
   assert.deepEqual(ART_RUNTIME_FALLBACK.tiles.assets.slice(0, 3), [null, null, null]);
   const entries = ['characters','tiles','pickups','effects'].flatMap(sheet => ART_RUNTIME_FALLBACK[sheet].assets).filter(Boolean);
   for (const entry of entries) {

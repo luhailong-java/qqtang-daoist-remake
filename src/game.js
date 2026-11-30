@@ -1,4 +1,5 @@
 import {canTraverseSource,sourceFlameStep,projectSourceCollision,SourceMapError} from './original-maps.js';
+import {CLASSIC_CHARACTER_APPEARANCES} from './classic-character-identity.js';
 
 /** QQ堂规则重制原型：历史候选基线见 docs/QQTANG_ORIGINAL_RESEARCH.md。
  * 角色档位、5秒糖泡/困泡尚未经原客户端逐帧复测；地图为本轮布局。
@@ -9,10 +10,10 @@ import {canTraverseSource,sourceFlameStep,projectSourceCollision,SourceMapError}
  * 本模块内置权威动作节流；状态JSON可序列化，无浏览器依赖。
  */
 export const CHARACTERS=[
-  {id:'maomao',name:'道童',identity:'金发带道童',capacity:2,maxCapacity:6,range:2,maxRange:7,speed:5,maxSpeed:8,sprite:0,description:'金发带、太极葫芦与玉绿短袍，笑迎每一场相逢。'},
-  {id:'asha',name:'月影',identity:'月影少女',capacity:2,maxCapacity:6,range:2,maxRange:7,speed:5,maxSpeed:8,sprite:1,description:'银发月饰、蓝色围巾与双弯刃，清朗灵秀的月下行者。'},
-  {id:'wukong',name:'山岳',identity:'山岳守卫',capacity:2,maxCapacity:7,range:1,maxRange:8,speed:4,maxSpeed:7,sprite:2,description:'木珠、环首法杖与金绿圆盾，守望伙伴的山岳少年。'},
-  {id:'titan',name:'莲花',identity:'莲花医者',capacity:2,maxCapacity:6,range:3,maxRange:9,speed:3,maxSpeed:6,sprite:3,description:'莲冠粉穗、粉白长衣与莲灯药瓶，温暖明亮的莲花医者。'},
+  {id:'maomao',...CLASSIC_CHARACTER_APPEARANCES.maomao,capacity:2,maxCapacity:6,range:2,maxRange:7,speed:5,maxSpeed:8,sprite:0},
+  {id:'asha',...CLASSIC_CHARACTER_APPEARANCES.asha,capacity:2,maxCapacity:6,range:2,maxRange:7,speed:5,maxSpeed:8,sprite:1},
+  {id:'wukong',...CLASSIC_CHARACTER_APPEARANCES.wukong,capacity:2,maxCapacity:7,range:1,maxRange:8,speed:4,maxSpeed:7,sprite:2},
+  {id:'titan',...CLASSIC_CHARACTER_APPEARANCES.titan,capacity:2,maxCapacity:6,range:3,maxRange:9,speed:3,maxSpeed:6,sprite:3},
 ];
 export const MODES=[
   {id:'classic',name:'普通竞技',description:'团队对抗，同伴接触救援，敌人接触淘汰；全队离场判负。'},
@@ -58,8 +59,8 @@ export function createGame({mode='classic',map='courtyard',duration=180,seed=42,
   if(sourceMap&&(!sourceMap.playableModes?.includes(chosenMode)||sourceMap.kind!=='source-map'))throw new SourceMapError('SOURCE_RULE_UNSUPPORTED','此源地图未核验支持所选模式，不能编造目标点或关卡。');
   if(sourceMap&&Array.isArray(participants)&&participants.length>sourceMap.playerLimit)throw new SourceMapError('SOURCE_PLAYER_LIMIT',`此图最多${sourceMap.playerLimit}人。`);
   const source=Array.isArray(participants)&&participants.length?participants.slice(0,8):[
-    {id:'you',name:'你',character:'maomao',team:'red',isBot:false},{id:'bot-1',name:'月影 · AI',character:'asha',team:'blue',isBot:true},
-    {id:'bot-2',name:'山岳 · AI',character:'wukong',team:'red',isBot:true},{id:'bot-3',name:'莲花 · AI',character:'titan',team:'blue',isBot:true},
+    {id:'you',name:'你',character:'maomao',team:'red',isBot:false},{id:'bot-1',name:CLASSIC_CHARACTER_APPEARANCES.asha.name+' · AI',character:'asha',team:'blue',isBot:true},
+    {id:'bot-2',name:CLASSIC_CHARACTER_APPEARANCES.wukong.name+' · AI',character:'wukong',team:'red',isBot:true},{id:'bot-3',name:CLASSIC_CHARACTER_APPEARANCES.titan.name+' · AI',character:'titan',team:'blue',isBot:true},
   ];
   if(sourceMap&&source.length>sourceMap.playerLimit)throw new SourceMapError('SOURCE_PLAYER_LIMIT',`此图最多${sourceMap.playerLimit}人。`);
   const g={id:`qqt-${chosenMode}-${(Number(seed)>>>0).toString(36)}`,width:sourceMap?.width??DRAFT_WIDTH,height:sourceMap?.height??DRAFT_HEIGHT,grid:[],time:0,
