@@ -1,5 +1,4 @@
 """Occupied native UI paths require an explicitly reviewed old/new artwork pair."""
-import copy
 import importlib.util
 from pathlib import Path
 import unittest
@@ -32,5 +31,26 @@ class ClassicSelection(unittest.TestCase):
         self.after['file']='assets/native-client-world/other/patch/object/ui/room/char/xwk.img'
         self.selection['replacementFile']=self.after['file']
         with self.assertRaises(ValueError):bundle.validate_classic_override(self.selection,self.before,self.after,'ui')
+    def authored_pair(self,kind):
+        after=dict(self.after);selection=dict(self.selection)
+        for key in ('sourceRoleId','identityId'):
+            after.pop(key);selection.pop(key)
+        field,value=('authoredHeroIdentity','lin-chong')if kind=='classics-promotions'else('authoredHeroIdentities',['sun-wukong','lin-chong'])
+        after[field]=value;selection[field]=value;after['purpose']=selection['purpose']='Explicit authored UI illustration'
+        prefix='assets/native-client-ui/'+('classics-promotions-v1'if kind=='classics-promotions'else'classics-task-portraits-v1')+'/patch/'
+        after['file']=prefix+after['nativePath'];selection['replacementFile']=after['file']
+        return selection,after
+    def test_promotion_pair_does_not_require_invented_source_role(self):
+        selection,after=self.authored_pair('classics-promotions')
+        bundle.validate_authored_ui_override('classics-promotions',selection,self.before,after,'ui')
+    def test_task_pair_preserves_the_explicit_multiple_hero_choice(self):
+        selection,after=self.authored_pair('classics-task')
+        bundle.validate_authored_ui_override('classics-task',selection,self.before,after,'ui')
+    def test_changed_authored_identity_is_not_silently_selected(self):
+        selection,after=self.authored_pair('classics-promotions');after['authoredHeroIdentity']='another-person'
+        with self.assertRaises(ValueError):bundle.validate_authored_ui_override('classics-promotions',selection,self.before,after,'ui')
+    def test_nonrole_illustrations_cannot_claim_source_role_binding(self):
+        selection,after=self.authored_pair('classics-task');after['sourceRoleId']=15
+        with self.assertRaises(ValueError):bundle.validate_authored_ui_override('classics-task',selection,self.before,after,'ui')
 
 if __name__=='__main__':unittest.main()

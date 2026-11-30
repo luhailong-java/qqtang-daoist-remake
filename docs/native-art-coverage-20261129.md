@@ -2,9 +2,9 @@
 
 按固定源归档路径、当前候选字节和所给静态安装回执核对。此脚本未读取实际客户端目录、未运行原程序，报告不是运行时或用户视觉验收。
 
-清单：`assets/native-client-bundle/review-v1/manifest.json`，SHA `b986f1026945eb43b9cb17f2d6a827c4c1af56eda0181c3bc027fcc746aae5c6`。
+清单：`assets/native-client-bundle/review-v1/manifest.json`，SHA `75a6733d1410f9f57da3bdeedb818ceb4e055b65e7c6e53babc39d7892c2c224`。
 
-回执：`docs/native-client-installation-20261130-classics.json`，SHA `8747811e639ca80cd70776ff54984b5baa723338cd9402b1d7e973676dd02127`，捕获日期2026-11-30。
+回执：`docs/native-client-installation-20261130-classic18.json`，SHA `d0e5c708a8cf3c77f79731b73b52f24b0b46d900c24fd75f27d8baf71e1d84d5`，捕获日期2026-11-30。
 
 当前清单的完整路径／源SHA／安装SHA及可用帧计数与所给回执绑定。下列已装数仅证明该回执捕获时的快照。
 
@@ -16,7 +16,7 @@
 | font-atlas | 1 | 0 | 0 | 0 | 1 |
 | inventory-icons | 3205 | 3205 | 3205 | 3205 | 0 |
 | launcher-standalone-images | 1 | 1 | 1 | 1 | 0 |
-| maps-and-map-previews | 1760 | 320 | 320 | 320 | 994 |
+| maps-and-map-previews | 1760 | 320 | 320 | 320 | 980 |
 | opaque-nonmedia | 1 | 0 | 0 | 0 | 1 |
 | startup-and-presentation-media | 5 | 0 | 0 | 0 | 5 |
 | ui | 1005 | 1005 | 1005 | 1005 | 0 |

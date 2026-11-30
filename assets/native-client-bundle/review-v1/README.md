@@ -1,8 +1,8 @@
 # 统一原生图片安装包
 
-当前实际目录已安装 **4,604 个自有图形资源／6,965 个非空帧位**。清单列出6,968帧记录，源结构声明6,969；各计数分别保留。2026-11-30将其中92条旧自有人物UI换为20位三国/水浒/西游道家Q版，合计资源路径数不因此增加；旧UI最终归属745、新经典UI92，逐路径精确新旧SHA选择单保留。[当前清单](manifest.json) · [源合同](source-contract.json) · [实际回读](../../../docs/native-client-installation-20261130-classics.json) · [人物母版及逐图参考](../../../docs/CLASSICS_CHARACTER_DELIVERY_20261129.md) · [前批337资源](../../../docs/ART_DELIVERY_20261129_INVENTORY.md)
+当前实际目录已安装 **4,604 个自有图形资源／6,965 个非空帧位**。清单列出6,968帧记录，源结构声明6,969；各计数分别保留。2026-11-30其中110条人物相关UI/128帧已换为经典道家Q版：角色92、宣传/默认资料15、任务3；旧UI最终归属727，资源总数不因此增加。各组精确旧/新SHA选择单保留。[当前清单](manifest.json) · [源合同](source-contract.json) · [最新实际回读](../../../docs/native-client-installation-20261130-classic18.json) · [18条闭环及全部参考](../../../docs/CLASSICS_UI_LEGACY_RESOLUTION_20261130.md) · [20位母版](../../../docs/CLASSICS_CHARACTER_DELIVERY_20261129.md)
 
-原object.pkg完整前缀保留，1,109条索引指向自有像素流，另2,373条不变；替换3,495个松散图像，总3,497个实际文件。Client.exe未改，原程序未执行。[隔离安装、重复安装、双回读及逐字节恢复](../../../docs/native-ui-install-fixture-20261130-classics.json)
+原object.pkg完整前缀保留，1,109条索引指向自有像素流，另2,373条不变；替换3,495个松散图像，总3,497个实际文件。Client.exe未改，原程序未执行。[隔离安装、重复安装、双回读及逐字节恢复](../../../docs/native-ui-install-fixture-20261130-classic18.json)
 
 静态清查的1,005条非库存UI图像路径及3,205条库存图像路径已覆盖，不能据此证明所有动态页面、启动媒体、PE内嵌图标及运行效果已完成。人物连续动作、佩戴世界状态、地图全态、怪物／特效和音频继续制作。**全部UI运行终验、整款美术和手游交付仍未完成。** [逐源路径覆盖与剩余](../../../docs/native-art-coverage-20261129.md) · [背景逐成图参考](../../../docs/NATIVE_BG_EXTRA_READBACK_20261129.md) · [QQ堂参照源](../../../docs/QQTANG_REFERENCE_SOURCE.md)
 

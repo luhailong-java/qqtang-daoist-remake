@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "selectionPurpose": "Exact old-hero task illustration replacement; identities are authored, not recovered source RoleID bindings",
+  "previousManifest": {
+    "file": "assets/native-client-ui/login-v1/manifest.json",
+    "sha256": "6d789c739fdf195b7a42e57ee391765aedf132360114d088baff4326313cbfe5"
+  },
+  "replacementManifest": {
+    "file": "assets/native-client-ui/classics-task-portraits-v1/manifest.json",
+    "sha256": "17689d0e6ee59f1828e3abe2eef6c1cf1c0268107ee9e29c1701ded149ea295e"
+  },
+  "replacementSourceContract": {
+    "file": "assets/native-client-ui/classics-task-portraits-v1/source-contract.json",
+    "sha256": "c8f954a7f62667f2791da8369612ad1108634832ff05a7228adbaaf891585e80"
+  },
+  "classicRoster": {
+    "file": "assets/characters/classics-masters-v1/roster.json",
+    "sha256": "3cdcd25d92c5674cb339ab6a5932c91172a2200ea233da34ad74ece39919b6b5"
+  },
+  "items": [
+    {
+      "nativePath": "object/ui/task/btn_free.img",
+      "sourceSha256": "c2d79a8a22bc36689d9c7cb47f47406533a39955c31994dbc6d4195969f6c28d",
+      "previousOwnerGroup": "ui",
+      "previousFile": "assets/native-client-ui/login-v1/patch/object/ui/task/btn_free.img",
+      "previousSha256": "1ce7c6b4b70cd55f4f03c1e92f88ec741ae2bca6b6f4740f2d252f442260d3f3",
+      "replacementFile": "assets/native-client-ui/classics-task-portraits-v1/patch/object/ui/task/btn_free.img",
+      "replacementSha256": "51def8d6a6812cb1d92d3be5a59d6c85ebb9e1527e116ae54b3bb24dbb7c634b",
+      "authoredHeroIdentities": [
+        "sun-wukong"
+      ],
+      "purpose": "task-practice-choice"
+    },
+    {
+      "nativePath": "object/ui/task/btn_greenHand.img",
+      "sourceSha256": "9840d1e2d3474de533b75a2a07b4002a73f20a39d9fbc9057c756621951b51d1",
+      "previousOwnerGroup": "ui",
+      "previousFile": "assets/native-client-ui/login-v1/patch/object/ui/task/btn_greenHand.img",
+      "previousSha256": "3f16b60358c2fc0567339faa27581ace06410c2808dad7a94d404fcca4884210",
+      "replacementFile": "assets/native-client-ui/classics-task-portraits-v1/patch/object/ui/task/btn_greenHand.img",
+      "replacementSha256": "43d13c23e8991fb460dd70700e191477b961ad18eca8a95609f6ad322da0580e",
+      "authoredHeroIdentities": [
+        "lin-chong"
+      ],
+      "purpose": "task-practice-choice"
+    },
+    {
+      "nativePath": "object/ui/task/dlg_taskSelect.img",
+      "sourceSha256": "a538aa5fa6eb2785f91611f5c6eacbb307e5d4125e8d2caa75df05794bd29ad4",
+      "previousOwnerGroup": "ui",
+      "previousFile": "assets/native-client-ui/login-v1/patch/object/ui/task/dlg_taskSelect.img",
+      "previousSha256": "1ebc03c4cb90b3820a6e7ffc55ff3efe2385072c276a2c3d5272f681aef0b1d5",
+      "replacementFile": "assets/native-client-ui/classics-task-portraits-v1/patch/object/ui/task/dlg_taskSelect.img",
+      "replacementSha256": "92ba145aaebdf277c9ab53bfe804302a3803cd4dfcd06ed566fa17fe06ea2034",
+      "authoredHeroIdentities": [
+        "lin-chong",
+        "sun-wukong"
+      ],
+      "purpose": "task-practice-selector"
+    }
+  ],
+  "resources": 3,
+  "builder": {
+    "file": "scripts/select-native-classics-task-ui.py",
+    "sha256": "b55c077c2d7e35bd86cc95578271eadea25ae0964cbb4d031674e0e712a2842d"
+  },
+  "nativeRoleIdentityRecoveredFromSource": false,
+  "nativeRuntimeVerified": false,
+  "fullGameArtComplete": false
+}

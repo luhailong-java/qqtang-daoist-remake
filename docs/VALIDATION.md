@@ -1,8 +1,8 @@
 # 当前验证记录
 
-人物经典化接续：本机 Node91/91，旧idle/run/trapped身份过滤及默认名称已核对；精确新旧UI替换选择6项正反例通过。此前原生格式19/19、精确保留后缀5/5及单64图标8/8测试记录保留。2026-11-30，20角色92UI路径/110帧独立回读通过；实际目录全4,604资源／6,965非空帧位回读及隔离安装／重复安装／双回读／3497文件完整恢复均通过。[实际目录](native-client-installation-20261130-classics.json) · [隔离检查](native-ui-install-fixture-20261130-classics.json) · [当前覆盖账](native-art-coverage-20261129.md) · [浏览器91项与代码SHA](CLASSICS_BROWSER_VALIDATION_20261129.json)
+人物经典化接续：本机 Node91/91，旧idle/run/trapped身份过滤及默认名称已核对；精确新旧UI替换选择10项正反例通过并接入工作流，未冒称已运行新远端CI。此前格式测试记录保留。2026-11-30，92角色UI、15宣传/默认图、3任务图共110路径/128帧独立回读通过；实际目录全4,604资源／6,965非空帧位回读及隔离安装／重复安装／双回读／3497文件完整恢复均通过。[最新实际目录](native-client-installation-20261130-classic18.json) · [隔离检查](native-ui-install-fixture-20261130-classic18.json) · [当前覆盖账](native-art-coverage-20261129.md) · [18条依赖闭环](CLASSICS_UI_LEGACY_RESOLUTION_20261130.md) · [浏览器91项与代码SHA](CLASSICS_BROWSER_VALIDATION_20261129.json)
 
-构建检查在正常`npm run build`前核对dist及所有父路径无reparse，并限定本项目固定绝对输出目录。经典人物/UI接入后的包内逐文件SHA回读另见[当前构建字节回执](ART_BUILD_VERIFY_20261130_CLASSICS.json)，此前[库存构建回执](ART_BUILD_VERIFY_20261129_INVENTORY.json)保留。构建不替代原生运行或用户画面验收。
+构建检查在正常`npm run build`前核对dist及所有父路径无reparse，并限定本项目固定绝对输出目录。新增18UI接入后的包内逐文件SHA回读另见[当前构建字节回执](ART_BUILD_VERIFY_20261130_CLASSIC18.json)，此前[92角色UI回执](ART_BUILD_VERIFY_20261130_CLASSICS.json)及[库存回执](ART_BUILD_VERIFY_20261129_INVENTORY.json)保留。构建不替代原生运行或用户画面验收。
 
 这些结果不覆盖原客户端运行、页面视觉、原时序、世界挂点、全部人物动作、地图全态、怪物／特效、音频或手游。新增画稿有逐图真实参考和生成记录；整款美术及全部UI运行终验仍未通过。下面早期日期的46/52项测试、资源暂停与旧CI数字保留为历史范围，不能替代上述当前回读。
 

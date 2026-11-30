@@ -3,7 +3,7 @@
   "scope": "Selected Daoist native graphics installation bundle",
   "sourceContract": {
     "file": "assets/native-client-bundle/review-v1/source-contract.json",
-    "sha256": "f2c1df01ba3fc4ca0ea66264e5af57358b0fe778bdd25f88e85c93f8d4aa5a2b"
+    "sha256": "6681cc6fcaca7263b59d8ab64fc2649c7ba1b6c3f28d35b396ad462d019d8556"
   },
   "inputManifests": [
     {
@@ -13,6 +13,14 @@
     {
       "file": "assets/native-client-ui/classics-character-portraits-v1/manifest.json",
       "sha256": "59a52533b93ef1ce8e33da617c259d819e433c3d86504071ced6ce7d5069ee91"
+    },
+    {
+      "file": "assets/native-client-ui/classics-promotions-v1/manifest.json",
+      "sha256": "718a4d442d869737a177bbb39bbba39bb3f7fca13f4c160c8762f98b174eb6c0"
+    },
+    {
+      "file": "assets/native-client-ui/classics-task-portraits-v1/manifest.json",
+      "sha256": "17689d0e6ee59f1828e3abe2eef6c1cf1c0268107ee9e29c1701ded149ea295e"
     },
     {
       "file": "assets/native-client-ui/inventory-v1/manifest.json",
@@ -134,11 +142,11 @@
         "file": "assets/native-client-ui/login-v1/manifest.json",
         "sha256": "6d789c739fdf195b7a42e57ee391765aedf132360114d088baff4326313cbfe5"
       },
-      "nativeResources": 745,
-      "sourcePositions": 1480,
-      "nonemptyPositions": 1480,
+      "nativeResources": 727,
+      "sourcePositions": 1462,
+      "nonemptyPositions": 1462,
       "selection": "Remaining UI items after exact classic UI replacement selection",
-      "supersededOwnResources": 92
+      "supersededOwnResources": 110
     },
     {
       "group": "classics-ui",
@@ -149,6 +157,28 @@
       "nativeResources": 92,
       "sourcePositions": 110,
       "nonemptyPositions": 110,
+      "selection": "all prepared items"
+    },
+    {
+      "group": "classics-promotions",
+      "manifest": {
+        "file": "assets/native-client-ui/classics-promotions-v1/manifest.json",
+        "sha256": "718a4d442d869737a177bbb39bbba39bb3f7fca13f4c160c8762f98b174eb6c0"
+      },
+      "nativeResources": 15,
+      "sourcePositions": 15,
+      "nonemptyPositions": 15,
+      "selection": "all prepared items"
+    },
+    {
+      "group": "classics-task",
+      "manifest": {
+        "file": "assets/native-client-ui/classics-task-portraits-v1/manifest.json",
+        "sha256": "17689d0e6ee59f1828e3abe2eef6c1cf1c0268107ee9e29c1701ded149ea295e"
+      },
+      "nativeResources": 3,
+      "sourcePositions": 3,
+      "nonemptyPositions": 3,
       "selection": "all prepared items"
     },
     {
@@ -461,10 +491,29 @@
     }
   ],
   "explicitOwnUiReplacements": {
-    "selection": {
-      "file": "assets/native-client-bundle/review-v1/classics-ui-selection-20261129.json",
-      "sha256": "640afdd5f7d3d7e82c928ed586c8083109d624ef7541155fc64e2555673f10b3"
-    },
+    "selections": [
+      {
+        "group": "classics-ui",
+        "selection": {
+          "file": "assets/native-client-bundle/review-v1/classics-ui-selection-20261129.json",
+          "sha256": "640afdd5f7d3d7e82c928ed586c8083109d624ef7541155fc64e2555673f10b3"
+        }
+      },
+      {
+        "group": "classics-promotions",
+        "selection": {
+          "file": "assets/native-client-bundle/review-v1/classics-promotions-selection-20261130.json",
+          "sha256": "41cc90d08c6ffaa58866a67ce8cff2a7dc6f803a33282a9a4c8edc48eac346ad"
+        }
+      },
+      {
+        "group": "classics-task",
+        "selection": {
+          "file": "assets/native-client-bundle/review-v1/classics-task-selection-20261130.json",
+          "sha256": "13864b7df010599264773073ee4f40c8b333b6f6e6c888599ff3c14b6fcc0626"
+        }
+      }
+    ],
     "items": [
       {
         "nativePath": "object/ui/room/char/xwk.img",
@@ -1477,6 +1526,211 @@
         "replacementSha256": "09fd07c5a19567203aa15ec350f7025135cfdf72cdd36bc9db6d09eabc0200e6",
         "sourceRoleId": 22,
         "identityId": "tie-shan-gong-zhu"
+      },
+      {
+        "nativePath": "ui/pawnshop/pawnshopad.img",
+        "sourceSha256": "9a2ffb0704003e0c2b9b25593ee6500eec7be441b28d847a1d4e455cb5102af3",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/ui/pawnshop/pawnshopad.img",
+        "previousSha256": "e9eb9ccb9c167194734478c464a9a52836be043ea54a4db676b5aacdd8202ace",
+        "replacementFile": "assets/native-client-ui/classics-promotions-v1/patch/ui/pawnshop/pawnshopad.img",
+        "replacementSha256": "7654e7147f1f009350ce4963d355e6a24448b1e098cea4d752ba18a064b51b60",
+        "authoredHeroIdentity": "guan-yu",
+        "purpose": "promotional-theme-card"
+      },
+      {
+        "nativePath": "ui/selSect/ad2_0113_xinnian.img",
+        "sourceSha256": "98ed0ee8512ce506de58e9019bade28a6b9e02fc6c32e60ce670c40bca0b0675",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0113_xinnian.img",
+        "previousSha256": "b949e824139913017e2ac2fb581519db30101e3038f74be9cb03ea2c972d35e8",
+        "replacementFile": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0113_xinnian.img",
+        "replacementSha256": "51bc99f45d0235ff405eb741e777304d9b3e93e3e0b1510c715e1adb3322a311",
+        "authoredHeroIdentity": "liu-bei",
+        "purpose": "promotional-theme-card"
+      },
+      {
+        "nativePath": "ui/selSect/ad2_0216_qingren.img",
+        "sourceSha256": "dc31452b38d59fed686260962af5b82650c53c857ec678f63cd4cff4ffdcd802",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0216_qingren.img",
+        "previousSha256": "fa1f32f78034ed23716890c5981154f078d96e7bdc05a05b0e8ea4a136954825",
+        "replacementFile": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0216_qingren.img",
+        "replacementSha256": "844f420fd9b51e3d144663dcd8506eeca868d221c53c2a55daaf739ebe1e9e31",
+        "authoredHeroIdentity": "xiao-qiao",
+        "purpose": "promotional-theme-card"
+      },
+      {
+        "nativePath": "ui/selSect/ad2_0310_zhishu.img",
+        "sourceSha256": "a474996e75dce644a6391ac02a9fa55b49979aeb9d0dc969e2df1f72519dba63",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0310_zhishu.img",
+        "previousSha256": "d51a1fa9e5780f73e9f47fd5f7ee36e83c5d18014d50af51afac24296ecd482d",
+        "replacementFile": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0310_zhishu.img",
+        "replacementSha256": "2c340c0e0da8a597bc1ce4545e0caeee3f594cf33497987d31f0bd443eebb700",
+        "authoredHeroIdentity": "song-jiang",
+        "purpose": "promotional-theme-card"
+      },
+      {
+        "nativePath": "ui/selSect/ad2_0817_jianh.img",
+        "sourceSha256": "f6c96af0579dccaa393d825286c39c7b3f2a8063fd863a3cee3b883c66b31449",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0817_jianh.img",
+        "previousSha256": "fdae383e32f69953cda407e5b6da9fa9d2f85b0b110ddb7217844b8cd4bb822f",
+        "replacementFile": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0817_jianh.img",
+        "replacementSha256": "6daf6e1d0c71fcc830129ad47c74339d663ecf0d4a00ed17040284f68e40576d",
+        "authoredHeroIdentity": "zhao-yun",
+        "purpose": "promotional-theme-card"
+      },
+      {
+        "nativePath": "ui/selSect/ad2_0826_huanlegu.img",
+        "sourceSha256": "e41bc7d7b94a4d2ebebfbfd83c0845b1193c3217de599d6712ca5103ab9b258f",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0826_huanlegu.img",
+        "previousSha256": "cd0df6a919414daaee9bd03f7b287ad3b0b9761135088cf99df96d2dcffd52b0",
+        "replacementFile": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0826_huanlegu.img",
+        "replacementSha256": "dbbd769e91526ccfcf397f279530065b58154e5cba7d67d36e7aa4901c415d4b",
+        "authoredHeroIdentity": "sun-wukong",
+        "purpose": "promotional-theme-card"
+      },
+      {
+        "nativePath": "ui/selSect/ad2_0831_aizxl.tga",
+        "sourceSha256": "8465a53cd5097bac38c98fc786d79f23a060c461b81691c900223fb1cbcdf9fd",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0831_aizxl.tga",
+        "previousSha256": "68b00870afc47a7ab55112c025dc96b9085d4f28a9a4ab57004a721f0b0a9230",
+        "replacementFile": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0831_aizxl.tga",
+        "replacementSha256": "388aa68530c7d8857bb1813c413769d3accaa76f75174b245eb5b993e4fdc2f9",
+        "authoredHeroIdentity": "zhuge-liang",
+        "purpose": "promotional-theme-card"
+      },
+      {
+        "nativePath": "ui/selSect/ad2_0831_bianf.img",
+        "sourceSha256": "95d433aa10ad61d6b528d4fd83366f5f7ae8b33905fde033ce480ad2c1d0c73c",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0831_bianf.img",
+        "previousSha256": "5afbd092fa0757b0324c31d64efb27a6c29072f8f956b011665f1ba34fd22c8e",
+        "replacementFile": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0831_bianf.img",
+        "replacementSha256": "57fd2d900de8451f4078e352482317fc6eceb11dba3f2813304db437a4c69418",
+        "authoredHeroIdentity": "diao-chan",
+        "purpose": "promotional-theme-card"
+      },
+      {
+        "nativePath": "ui/selSect/ad2_0831_kaixue.img",
+        "sourceSha256": "42b2155cc883edd66d0f2c3d695fd750ee8b8c6a3625447e06ca545e72b41976",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0831_kaixue.img",
+        "previousSha256": "ad14cc6994289574e340a5857f8b13fabc49578ac60d7260938d44064e4ab382",
+        "replacementFile": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0831_kaixue.img",
+        "replacementSha256": "d33331258c4c15cfc5ce3811e0edce95aa59ea0b1c6c7636d9433add4c12ba50",
+        "authoredHeroIdentity": "tang-seng",
+        "purpose": "promotional-theme-card"
+      },
+      {
+        "nativePath": "ui/selSect/ad2_1110_boss.img",
+        "sourceSha256": "a483639eb9135f4b4f590b5f266914b1ed296b54ef758d800c433762b1d7acb6",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_1110_boss.img",
+        "previousSha256": "264bc77806c5130de20704247d4e80fbabee25c5d362382a3c559e0413ba1a9e",
+        "replacementFile": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_1110_boss.img",
+        "replacementSha256": "b1b6653444c927f8433825954863de28cca9be22cd18811cdd65a894dff39a30",
+        "authoredHeroIdentity": "wu-song",
+        "purpose": "promotional-theme-card"
+      },
+      {
+        "nativePath": "ui/selSect/ad2_1216_sdj.img",
+        "sourceSha256": "5e60b1c063f6dcdb9ce5d0b08b3d0ce4cf7e9e1258bb47cd0fa5eaaa0b932e1e",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_1216_sdj.img",
+        "previousSha256": "3c646db4aea9fbc53bc29fe21f6043305ac8c8c60e6e2059d3388f1cb2baa288",
+        "replacementFile": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_1216_sdj.img",
+        "replacementSha256": "13523e970629dfc17e163fd25ec73aaff6e7b8e04cfc5dd2b2f7379b7e237a69",
+        "authoredHeroIdentity": "sun-er-niang",
+        "purpose": "promotional-theme-card"
+      },
+      {
+        "nativePath": "ui/selSect/ad_0910_girl.img",
+        "sourceSha256": "0bcdc279953bca89ea6ba517a5d868070ddcea2343cfb0be1613b1ebb21bf248",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad_0910_girl.img",
+        "previousSha256": "d9a9a2f3f2590e5ca47ee7676df0379e61643b088f41362366af4f6451c20f1a",
+        "replacementFile": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad_0910_girl.img",
+        "replacementSha256": "681067162eccd99fee691ddc8feb0680ac0ed7a034b6a8db313a59fff79b8283",
+        "authoredHeroIdentity": "nu-er-guo-wang",
+        "purpose": "promotional-theme-card"
+      },
+      {
+        "nativePath": "ui/selSect/ad_1007_icetea.img",
+        "sourceSha256": "a6377bed731150987c256c7a92e591bf11f5cf9c252fba0490f815e62507e712",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad_1007_icetea.img",
+        "previousSha256": "e129aa33af4391617d3c3cb0b932e961c23ebf1d397ce85cc5f1b4273b895212",
+        "replacementFile": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad_1007_icetea.img",
+        "replacementSha256": "72974020ded79951b1cf5aa0e3dd526cad7b1801be46a4cc174ad89e0f95ad19",
+        "authoredHeroIdentity": "lin-chong",
+        "purpose": "promotional-theme-card"
+      },
+      {
+        "nativePath": "res/uiRes/avt_boy.gif",
+        "sourceSha256": "673b8f1ad2fd3c9f7b3cd64d89d9589ee194901d6981b6849baa53cadd85ea5b",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/res/uiRes/avt_boy.gif",
+        "previousSha256": "0a54adf596d897e16072393abd0b74b8d583544d32d788bdff8127ee7b992218",
+        "replacementFile": "assets/native-client-ui/classics-promotions-v1/patch/res/uiRes/avt_boy.gif",
+        "replacementSha256": "e98e06becaec48be1d45d79843a9c81e69806bd9354efc847e04bef62400283a",
+        "authoredHeroIdentity": "lin-chong",
+        "purpose": "default-profile-male"
+      },
+      {
+        "nativePath": "res/uiRes/avt_girl.gif",
+        "sourceSha256": "48498a0080baff52fc99860587b95ab8b888fdecd826226ecf6bf8b166692f6b",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/res/uiRes/avt_girl.gif",
+        "previousSha256": "a42575c9d09dabefaf47a0eb33bcd10eb3e46c6a45b60d75782312c520c0ee9b",
+        "replacementFile": "assets/native-client-ui/classics-promotions-v1/patch/res/uiRes/avt_girl.gif",
+        "replacementSha256": "a4d53ae62dfe27af1c54c86862633f7b214bf5dfcaac752ab26f22a2acf53361",
+        "authoredHeroIdentity": "sun-shangxiang",
+        "purpose": "default-profile-female"
+      },
+      {
+        "nativePath": "object/ui/task/btn_free.img",
+        "sourceSha256": "c2d79a8a22bc36689d9c7cb47f47406533a39955c31994dbc6d4195969f6c28d",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/object/ui/task/btn_free.img",
+        "previousSha256": "1ce7c6b4b70cd55f4f03c1e92f88ec741ae2bca6b6f4740f2d252f442260d3f3",
+        "replacementFile": "assets/native-client-ui/classics-task-portraits-v1/patch/object/ui/task/btn_free.img",
+        "replacementSha256": "51def8d6a6812cb1d92d3be5a59d6c85ebb9e1527e116ae54b3bb24dbb7c634b",
+        "authoredHeroIdentities": [
+          "sun-wukong"
+        ],
+        "purpose": "task-practice-choice"
+      },
+      {
+        "nativePath": "object/ui/task/btn_greenHand.img",
+        "sourceSha256": "9840d1e2d3474de533b75a2a07b4002a73f20a39d9fbc9057c756621951b51d1",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/object/ui/task/btn_greenHand.img",
+        "previousSha256": "3f16b60358c2fc0567339faa27581ace06410c2808dad7a94d404fcca4884210",
+        "replacementFile": "assets/native-client-ui/classics-task-portraits-v1/patch/object/ui/task/btn_greenHand.img",
+        "replacementSha256": "43d13c23e8991fb460dd70700e191477b961ad18eca8a95609f6ad322da0580e",
+        "authoredHeroIdentities": [
+          "lin-chong"
+        ],
+        "purpose": "task-practice-choice"
+      },
+      {
+        "nativePath": "object/ui/task/dlg_taskSelect.img",
+        "sourceSha256": "a538aa5fa6eb2785f91611f5c6eacbb307e5d4125e8d2caa75df05794bd29ad4",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/object/ui/task/dlg_taskSelect.img",
+        "previousSha256": "1ebc03c4cb90b3820a6e7ffc55ff3efe2385072c276a2c3d5272f681aef0b1d5",
+        "replacementFile": "assets/native-client-ui/classics-task-portraits-v1/patch/object/ui/task/dlg_taskSelect.img",
+        "replacementSha256": "92ba145aaebdf277c9ab53bfe804302a3803cd4dfcd06ed566fa17fe06ea2034",
+        "authoredHeroIdentities": [
+          "lin-chong",
+          "sun-wukong"
+        ],
+        "purpose": "task-practice-selector"
       }
     ]
   },
@@ -265205,16 +265459,18 @@
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/object/ui/task/btn_free.img",
-      "sha256": "1ce7c6b4b70cd55f4f03c1e92f88ec741ae2bca6b6f4740f2d252f442260d3f3",
+      "file": "assets/native-client-ui/classics-task-portraits-v1/patch/object/ui/task/btn_free.img",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-task-portraits-v1/patch/object/ui/task/btn_free.img",
+      "sha256": "51def8d6a6812cb1d92d3be5a59d6c85ebb9e1527e116ae54b3bb24dbb7c634b",
+      "bytes": 40836,
       "nativePath": "object/ui/task/btn_free.img",
       "sourceSha256": "c2d79a8a22bc36689d9c7cb47f47406533a39955c31994dbc6d4195969f6c28d",
-      "sourceLoose": false,
-      "sourcePacked": true,
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__task__btn_free-00.png",
-          "sha256": "f858f28c3f60dbeabe56e7c59f76ba9576a8698a4f0e68768dc3a98fd7d6456a",
+          "file": "assets/native-client-ui/classics-task-portraits-v1/decoded/object__ui__task__btn_free-00.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-task-portraits-v1/decoded/object__ui__task__btn_free-00.png",
+          "sha256": "03367a70da21c41823abde4d78d290dc077f71f8bfa49b34fbb58286bbc9eb27",
+          "bytes": 18416,
           "index": 0,
           "width": 112,
           "height": 91,
@@ -265222,25 +265478,41 @@
           "frameOffset": [
             0,
             0
+          ],
+          "decodedRgbaSha256": "72a3971e4af607fd70b1cfe7ee9a2a115d8ca73c444bc909b7bb8255fbbcdda0",
+          "alphaExtrema": [
+            0,
+            255
           ]
         }
       ],
-      "rendererKind": "storage-practice",
-      "caption": "free",
+      "sourceLoose": false,
+      "sourcePacked": true,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/object/ui/task/btn_free.img",
+      "supersededSha256": "1ce7c6b4b70cd55f4f03c1e92f88ec741ae2bca6b6f4740f2d252f442260d3f3",
+      "authoredHeroIdentities": [
+        "sun-wukong"
+      ],
+      "purpose": "task-practice-choice",
+      "sourceHeaderAndOffsetsPreserved": true,
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/object/ui/task/btn_greenHand.img",
-      "sha256": "3f16b60358c2fc0567339faa27581ace06410c2808dad7a94d404fcca4884210",
+      "file": "assets/native-client-ui/classics-task-portraits-v1/patch/object/ui/task/btn_greenHand.img",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-task-portraits-v1/patch/object/ui/task/btn_greenHand.img",
+      "sha256": "43d13c23e8991fb460dd70700e191477b961ad18eca8a95609f6ad322da0580e",
+      "bytes": 35668,
       "nativePath": "object/ui/task/btn_greenHand.img",
       "sourceSha256": "9840d1e2d3474de533b75a2a07b4002a73f20a39d9fbc9057c756621951b51d1",
-      "sourceLoose": false,
-      "sourcePacked": true,
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__task__btn_greenHand-00.png",
-          "sha256": "f534b138093b73df494dc6394586d41edbcaee4c9beceaa622e3c8d8dd3ff5ea",
+          "file": "assets/native-client-ui/classics-task-portraits-v1/decoded/object__ui__task__btn_greenHand-00.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-task-portraits-v1/decoded/object__ui__task__btn_greenHand-00.png",
+          "sha256": "b70a0dfcdf1ecc0847c20b9afb5f376a89bbf04a04a49ce09247181d99d93828",
+          "bytes": 16166,
           "index": 0,
           "width": 100,
           "height": 89,
@@ -265248,11 +265520,25 @@
           "frameOffset": [
             3,
             2
+          ],
+          "decodedRgbaSha256": "7bd9d4b7f83185877204941170c92bb4e411fd7e27e2407541f988e527727aa6",
+          "alphaExtrema": [
+            0,
+            255
           ]
         }
       ],
-      "rendererKind": "storage-practice",
-      "caption": "new",
+      "sourceLoose": false,
+      "sourcePacked": true,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/object/ui/task/btn_greenHand.img",
+      "supersededSha256": "3f16b60358c2fc0567339faa27581ace06410c2808dad7a94d404fcca4884210",
+      "authoredHeroIdentities": [
+        "lin-chong"
+      ],
+      "purpose": "task-practice-choice",
+      "sourceHeaderAndOffsetsPreserved": true,
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
@@ -265457,16 +265743,18 @@
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/object/ui/task/dlg_taskSelect.img",
-      "sha256": "1ebc03c4cb90b3820a6e7ffc55ff3efe2385072c276a2c3d5272f681aef0b1d5",
+      "file": "assets/native-client-ui/classics-task-portraits-v1/patch/object/ui/task/dlg_taskSelect.img",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-task-portraits-v1/patch/object/ui/task/dlg_taskSelect.img",
+      "sha256": "92ba145aaebdf277c9ab53bfe804302a3803cd4dfcd06ed566fa17fe06ea2034",
+      "bytes": 479940,
       "nativePath": "object/ui/task/dlg_taskSelect.img",
       "sourceSha256": "a538aa5fa6eb2785f91611f5c6eacbb307e5d4125e8d2caa75df05794bd29ad4",
-      "sourceLoose": false,
-      "sourcePacked": true,
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__task__dlg_taskSelect-00.png",
-          "sha256": "c14c26bbfbc7eb61ca4e5a391ec5a2c27eb161a313b2c15736ec3705f5b3a1a3",
+          "file": "assets/native-client-ui/classics-task-portraits-v1/decoded/object__ui__task__dlg_taskSelect-00.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-task-portraits-v1/decoded/object__ui__task__dlg_taskSelect-00.png",
+          "sha256": "1460ef230469598b3f98dbfa5c80e5204763c5057ddda59c5a083b99e98acd40",
+          "bytes": 90576,
           "index": 0,
           "width": 368,
           "height": 326,
@@ -265474,11 +265762,26 @@
           "frameOffset": [
             0,
             0
+          ],
+          "decodedRgbaSha256": "b2c5e21e67312bff57ca018b73b73c7e8391d5978274cb70e778dde46f3b383f",
+          "alphaExtrema": [
+            0,
+            255
           ]
         }
       ],
-      "rendererKind": "storage-task-select",
-      "caption": null,
+      "sourceLoose": false,
+      "sourcePacked": true,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/object/ui/task/dlg_taskSelect.img",
+      "supersededSha256": "1ebc03c4cb90b3820a6e7ffc55ff3efe2385072c276a2c3d5272f681aef0b1d5",
+      "authoredHeroIdentities": [
+        "lin-chong",
+        "sun-wukong"
+      ],
+      "purpose": "task-practice-selector",
+      "sourceHeaderAndOffsetsPreserved": true,
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
@@ -265911,16 +266214,24 @@
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/res/uiRes/avt_boy.gif",
-      "sha256": "0a54adf596d897e16072393abd0b74b8d583544d32d788bdff8127ee7b992218",
+      "file": "assets/native-client-ui/classics-promotions-v1/patch/res/uiRes/avt_boy.gif",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/patch/res/uiRes/avt_boy.gif",
+      "sha256": "e98e06becaec48be1d45d79843a9c81e69806bd9354efc847e04bef62400283a",
+      "bytes": 9459,
       "nativePath": "res/uiRes/avt_boy.gif",
       "sourceSha256": "673b8f1ad2fd3c9f7b3cd64d89d9589ee194901d6981b6849baa53cadd85ea5b",
       "sourceLoose": true,
       "sourcePacked": false,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/res/uiRes/avt_boy.gif",
+      "supersededSha256": "0a54adf596d897e16072393abd0b74b8d583544d32d788bdff8127ee7b992218",
+      "authoredHeroIdentity": "lin-chong",
+      "purpose": "default-profile-male",
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/res__uiRes__avt_boy.gif-00.png",
-          "sha256": "d8e07cedf3d3f55b3026ab290c4eddd6ff238330d6031a2b61659af0027459ac",
+          "file": "assets/native-client-ui/classics-promotions-v1/decoded/13.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/decoded/13.png",
+          "sha256": "ca8fda9b83acdc25e83fb09a5c2758e0c4ee4c058f78da437e724ff67553abdd",
+          "bytes": 19249,
           "index": 0,
           "width": 140,
           "height": 226,
@@ -265928,25 +266239,52 @@
           "frameOffset": [
             0,
             0
+          ],
+          "decodedRgbaSha256": "6071ffafed2a300c4046b7574ffba55daa1e41eed2a67b8bac27d264535b1f73",
+          "alphaExtrema": [
+            255,
+            255
           ]
         }
       ],
       "rendererKind": "promo-profile-boy",
       "caption": "",
+      "sourceHeaderAndOffsetsPreserved": true,
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
+      "nonPixelContract": {
+        "gifProperties": {
+          "duration": 500,
+          "loop": 0,
+          "disposal": 1,
+          "background": 0,
+          "interlace": false
+        },
+        "gifControlReservedBits": 192,
+        "note": "GIF palette, LZW stream, table flags and lengths can vary; exact pinned semantic fields retained."
+      },
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/res/uiRes/avt_girl.gif",
-      "sha256": "a42575c9d09dabefaf47a0eb33bcd10eb3e46c6a45b60d75782312c520c0ee9b",
+      "file": "assets/native-client-ui/classics-promotions-v1/patch/res/uiRes/avt_girl.gif",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/patch/res/uiRes/avt_girl.gif",
+      "sha256": "a4d53ae62dfe27af1c54c86862633f7b214bf5dfcaac752ab26f22a2acf53361",
+      "bytes": 11024,
       "nativePath": "res/uiRes/avt_girl.gif",
       "sourceSha256": "48498a0080baff52fc99860587b95ab8b888fdecd826226ecf6bf8b166692f6b",
       "sourceLoose": true,
       "sourcePacked": false,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/res/uiRes/avt_girl.gif",
+      "supersededSha256": "a42575c9d09dabefaf47a0eb33bcd10eb3e46c6a45b60d75782312c520c0ee9b",
+      "authoredHeroIdentity": "sun-shangxiang",
+      "purpose": "default-profile-female",
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/res__uiRes__avt_girl.gif-00.png",
-          "sha256": "be4b18c1396ef68a921848f36ce8ec0f671fc9df6dab6d3ad6b565cc61782cd4",
+          "file": "assets/native-client-ui/classics-promotions-v1/decoded/14.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/decoded/14.png",
+          "sha256": "96fb5fff4fbeb36460a40d017974dc67b6aac6bb42e884731b140b834dd552a3",
+          "bytes": 23370,
           "index": 0,
           "width": 140,
           "height": 226,
@@ -265954,11 +266292,30 @@
           "frameOffset": [
             0,
             0
+          ],
+          "decodedRgbaSha256": "d42572e29e728bc602b8485bad7247097d4ece3cec6ee11544587e51149b6986",
+          "alphaExtrema": [
+            255,
+            255
           ]
         }
       ],
       "rendererKind": "promo-profile-girl",
       "caption": "",
+      "sourceHeaderAndOffsetsPreserved": true,
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
+      "nonPixelContract": {
+        "gifProperties": {
+          "duration": 500,
+          "loop": 0,
+          "disposal": 1,
+          "background": 0,
+          "interlace": false
+        },
+        "gifControlReservedBits": 192,
+        "note": "GIF palette, LZW stream, table flags and lengths can vary; exact pinned semantic fields retained."
+      },
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
@@ -1049805,16 +1050162,24 @@
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/ui/pawnshop/pawnshopad.img",
-      "sha256": "e9eb9ccb9c167194734478c464a9a52836be043ea54a4db676b5aacdd8202ace",
+      "file": "assets/native-client-ui/classics-promotions-v1/patch/ui/pawnshop/pawnshopad.img",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/patch/ui/pawnshop/pawnshopad.img",
+      "sha256": "7654e7147f1f009350ce4963d355e6a24448b1e098cea4d752ba18a064b51b60",
+      "bytes": 220025,
       "nativePath": "ui/pawnshop/pawnshopad.img",
       "sourceSha256": "9a2ffb0704003e0c2b9b25593ee6500eec7be441b28d847a1d4e455cb5102af3",
       "sourceLoose": true,
       "sourcePacked": false,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/ui/pawnshop/pawnshopad.img",
+      "supersededSha256": "e9eb9ccb9c167194734478c464a9a52836be043ea54a4db676b5aacdd8202ace",
+      "authoredHeroIdentity": "guan-yu",
+      "purpose": "promotional-theme-card",
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/ui__pawnshop__pawnshopad-00.png",
-          "sha256": "f1d41766e6c4b897ff6eddc2a7c10e0d6973adaa9323d680abd34c8af06643eb",
+          "file": "assets/native-client-ui/classics-promotions-v1/decoded/00.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/decoded/00.png",
+          "sha256": "f05acc605d0f12eb8d6df8366f9cf97757917ca3c693c574a993213604dda9c9",
+          "bytes": 73267,
           "index": 0,
           "width": 157,
           "height": 467,
@@ -1049822,25 +1050187,48 @@
           "frameOffset": [
             0,
             0
+          ],
+          "decodedRgbaSha256": "c08536c54cd69293522a758d8a71c253cc6dd4382edb370dbcfb1d78e6096d68",
+          "alphaExtrema": [
+            255,
+            255
           ]
         }
       ],
       "rendererKind": "promo-treasure",
       "caption": "仙葫宝阁",
+      "sourceHeaderAndOffsetsPreserved": true,
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
+      "nonPixelContract": [
+        {
+          "offset": 0,
+          "bytes": 68,
+          "sha256": "00abf2a14bbc2a03c98f83bb84709fd9b144dd3c24f7b3cda1161829b4aae949"
+        }
+      ],
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0113_xinnian.img",
-      "sha256": "b949e824139913017e2ac2fb581519db30101e3038f74be9cb03ea2c972d35e8",
+      "file": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0113_xinnian.img",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0113_xinnian.img",
+      "sha256": "51bc99f45d0235ff405eb741e777304d9b3e93e3e0b1510c715e1adb3322a311",
+      "bytes": 163418,
       "nativePath": "ui/selSect/ad2_0113_xinnian.img",
       "sourceSha256": "98ed0ee8512ce506de58e9019bade28a6b9e02fc6c32e60ce670c40bca0b0675",
       "sourceLoose": true,
       "sourcePacked": false,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0113_xinnian.img",
+      "supersededSha256": "b949e824139913017e2ac2fb581519db30101e3038f74be9cb03ea2c972d35e8",
+      "authoredHeroIdentity": "liu-bei",
+      "purpose": "promotional-theme-card",
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/ui__selSect__ad2_0113_xinnian-00.png",
-          "sha256": "8dd9fbf205a0eb265bb734567d228ec9be62f2ca2cf2127c2e8af4f2cd41114b",
+          "file": "assets/native-client-ui/classics-promotions-v1/decoded/01.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/decoded/01.png",
+          "sha256": "60f983e21f42f723e2749b73254c4c4cb5bba69ba4ab533f3d2d4d4c04c6cd5f",
+          "bytes": 51992,
           "index": 0,
           "width": 330,
           "height": 165,
@@ -1049848,25 +1050236,48 @@
           "frameOffset": [
             0,
             0
+          ],
+          "decodedRgbaSha256": "6194a864961aee838d2f58ee8d5a1f574b5839046c4948c948656a1a4dd32cb0",
+          "alphaExtrema": [
+            255,
+            255
           ]
         }
       ],
       "rendererKind": "promo-newyear",
       "caption": "新岁纳福",
+      "sourceHeaderAndOffsetsPreserved": true,
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
+      "nonPixelContract": [
+        {
+          "offset": 0,
+          "bytes": 68,
+          "sha256": "2310a6c6b912f3490716bf6c49b767e9905de01af7623810cde12e3e5ecead7a"
+        }
+      ],
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0216_qingren.img",
-      "sha256": "fa1f32f78034ed23716890c5981154f078d96e7bdc05a05b0e8ea4a136954825",
+      "file": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0216_qingren.img",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0216_qingren.img",
+      "sha256": "844f420fd9b51e3d144663dcd8506eeca868d221c53c2a55daaf739ebe1e9e31",
+      "bytes": 163418,
       "nativePath": "ui/selSect/ad2_0216_qingren.img",
       "sourceSha256": "dc31452b38d59fed686260962af5b82650c53c857ec678f63cd4cff4ffdcd802",
       "sourceLoose": true,
       "sourcePacked": false,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0216_qingren.img",
+      "supersededSha256": "fa1f32f78034ed23716890c5981154f078d96e7bdc05a05b0e8ea4a136954825",
+      "authoredHeroIdentity": "xiao-qiao",
+      "purpose": "promotional-theme-card",
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/ui__selSect__ad2_0216_qingren-00.png",
-          "sha256": "0cc1ac8966effde9309afa4a7f0c6025a277eef951fadf64f977ddc4df856087",
+          "file": "assets/native-client-ui/classics-promotions-v1/decoded/02.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/decoded/02.png",
+          "sha256": "178238959fd30ed804fdb2a0ba2f52967f13718de86c2f45f066b006987d26a2",
+          "bytes": 52574,
           "index": 0,
           "width": 330,
           "height": 165,
@@ -1049874,25 +1050285,48 @@
           "frameOffset": [
             0,
             0
+          ],
+          "decodedRgbaSha256": "c1c842c75ca61afdb7c4ef2eb45f07d1987a33b5260037b42f137ffdb5fd6cd8",
+          "alphaExtrema": [
+            255,
+            255
           ]
         }
       ],
       "rendererKind": "promo-bond",
       "caption": "桃花结缘",
+      "sourceHeaderAndOffsetsPreserved": true,
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
+      "nonPixelContract": [
+        {
+          "offset": 0,
+          "bytes": 68,
+          "sha256": "2310a6c6b912f3490716bf6c49b767e9905de01af7623810cde12e3e5ecead7a"
+        }
+      ],
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0310_zhishu.img",
-      "sha256": "d51a1fa9e5780f73e9f47fd5f7ee36e83c5d18014d50af51afac24296ecd482d",
+      "file": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0310_zhishu.img",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0310_zhishu.img",
+      "sha256": "2c340c0e0da8a597bc1ce4545e0caeee3f594cf33497987d31f0bd443eebb700",
+      "bytes": 163418,
       "nativePath": "ui/selSect/ad2_0310_zhishu.img",
       "sourceSha256": "a474996e75dce644a6391ac02a9fa55b49979aeb9d0dc969e2df1f72519dba63",
       "sourceLoose": true,
       "sourcePacked": false,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0310_zhishu.img",
+      "supersededSha256": "d51a1fa9e5780f73e9f47fd5f7ee36e83c5d18014d50af51afac24296ecd482d",
+      "authoredHeroIdentity": "song-jiang",
+      "purpose": "promotional-theme-card",
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/ui__selSect__ad2_0310_zhishu-00.png",
-          "sha256": "4652e924e0aea625a5f55adc16789e66d7fe598dc5f23d0f668446c88bd8685d",
+          "file": "assets/native-client-ui/classics-promotions-v1/decoded/03.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/decoded/03.png",
+          "sha256": "3cdc27c35e8d2e1123c0a0fdebdccb816b3d81ffaa0eb953c79ef593159f0e30",
+          "bytes": 50695,
           "index": 0,
           "width": 330,
           "height": 165,
@@ -1049900,25 +1050334,48 @@
           "frameOffset": [
             0,
             0
+          ],
+          "decodedRgbaSha256": "1da3b3926b4af81ab6c29837d2a681ff014b1e29daf402bb3314c9298d22c5aa",
+          "alphaExtrema": [
+            255,
+            255
           ]
         }
       ],
       "rendererKind": "promo-wood",
       "caption": "青木生灵",
+      "sourceHeaderAndOffsetsPreserved": true,
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
+      "nonPixelContract": [
+        {
+          "offset": 0,
+          "bytes": 68,
+          "sha256": "2310a6c6b912f3490716bf6c49b767e9905de01af7623810cde12e3e5ecead7a"
+        }
+      ],
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0817_jianh.img",
-      "sha256": "fdae383e32f69953cda407e5b6da9fa9d2f85b0b110ddb7217844b8cd4bb822f",
+      "file": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0817_jianh.img",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0817_jianh.img",
+      "sha256": "6daf6e1d0c71fcc830129ad47c74339d663ecf0d4a00ed17040284f68e40576d",
+      "bytes": 163418,
       "nativePath": "ui/selSect/ad2_0817_jianh.img",
       "sourceSha256": "f6c96af0579dccaa393d825286c39c7b3f2a8063fd863a3cee3b883c66b31449",
       "sourceLoose": true,
       "sourcePacked": false,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0817_jianh.img",
+      "supersededSha256": "fdae383e32f69953cda407e5b6da9fa9d2f85b0b110ddb7217844b8cd4bb822f",
+      "authoredHeroIdentity": "zhao-yun",
+      "purpose": "promotional-theme-card",
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/ui__selSect__ad2_0817_jianh-00.png",
-          "sha256": "76971e3b51dd65540e9d465d7b049514749e69414b59c4642c849dd5669221d4",
+          "file": "assets/native-client-ui/classics-promotions-v1/decoded/04.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/decoded/04.png",
+          "sha256": "10c9c6934003ee7264cd93d73facfdf7589d25bcac6d25a6ac63bfd0dd096306",
+          "bytes": 56579,
           "index": 0,
           "width": 330,
           "height": 165,
@@ -1049926,25 +1050383,48 @@
           "frameOffset": [
             0,
             0
+          ],
+          "decodedRgbaSha256": "a7c586b56fc863f04a02b9bdf41c7339e1d011c4b11a82a1209e27ae7ae147fe",
+          "alphaExtrema": [
+            255,
+            255
           ]
         }
       ],
       "rendererKind": "promo-sword",
-      "caption": "剑鸣云海",
+      "caption": "云海英姿",
+      "sourceHeaderAndOffsetsPreserved": true,
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
+      "nonPixelContract": [
+        {
+          "offset": 0,
+          "bytes": 68,
+          "sha256": "2310a6c6b912f3490716bf6c49b767e9905de01af7623810cde12e3e5ecead7a"
+        }
+      ],
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0826_huanlegu.img",
-      "sha256": "cd0df6a919414daaee9bd03f7b287ad3b0b9761135088cf99df96d2dcffd52b0",
+      "file": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0826_huanlegu.img",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0826_huanlegu.img",
+      "sha256": "dbbd769e91526ccfcf397f279530065b58154e5cba7d67d36e7aa4901c415d4b",
+      "bytes": 226475,
       "nativePath": "ui/selSect/ad2_0826_huanlegu.img",
       "sourceSha256": "e41bc7d7b94a4d2ebebfbfd83c0845b1193c3217de599d6712ca5103ab9b258f",
       "sourceLoose": true,
       "sourcePacked": false,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0826_huanlegu.img",
+      "supersededSha256": "cd0df6a919414daaee9bd03f7b287ad3b0b9761135088cf99df96d2dcffd52b0",
+      "authoredHeroIdentity": "sun-wukong",
+      "purpose": "promotional-theme-card",
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/ui__selSect__ad2_0826_huanlegu-00.png",
-          "sha256": "2b3fdb2dc4f577f6585ceaab463ebad462d52b8f086f8ffabad0af5a4824d1ec",
+          "file": "assets/native-client-ui/classics-promotions-v1/decoded/05.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/decoded/05.png",
+          "sha256": "b6d01b14f4b66c6a89d2e5d6c808758cd53dfd3e9c5aae9d081f7b0d4b33b579",
+          "bytes": 74634,
           "index": 0,
           "width": 163,
           "height": 463,
@@ -1049952,25 +1050432,48 @@
           "frameOffset": [
             0,
             0
+          ],
+          "decodedRgbaSha256": "80140d93bcdfde8f8724376b32f46500ceedf0acf07b414921dc07c65d3d1b66",
+          "alphaExtrema": [
+            255,
+            255
           ]
         }
       ],
       "rendererKind": "promo-adventure",
       "caption": "灵葫奇游",
+      "sourceHeaderAndOffsetsPreserved": true,
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
+      "nonPixelContract": [
+        {
+          "offset": 0,
+          "bytes": 68,
+          "sha256": "6f233ed0f960f2156670786766fb0ee4387d6962f24fd21a7cea5755e6e21c41"
+        }
+      ],
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0831_aizxl.tga",
-      "sha256": "68b00870afc47a7ab55112c025dc96b9085d4f28a9a4ab57004a721f0b0a9230",
+      "file": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0831_aizxl.tga",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0831_aizxl.tga",
+      "sha256": "388aa68530c7d8857bb1813c413769d3accaa76f75174b245eb5b993e4fdc2f9",
+      "bytes": 163394,
       "nativePath": "ui/selSect/ad2_0831_aizxl.tga",
       "sourceSha256": "8465a53cd5097bac38c98fc786d79f23a060c461b81691c900223fb1cbcdf9fd",
       "sourceLoose": true,
       "sourcePacked": false,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0831_aizxl.tga",
+      "supersededSha256": "68b00870afc47a7ab55112c025dc96b9085d4f28a9a4ab57004a721f0b0a9230",
+      "authoredHeroIdentity": "zhuge-liang",
+      "purpose": "promotional-theme-card",
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/ui__selSect__ad2_0831_aizxl.tga-00.png",
-          "sha256": "5e4b4e7f9145c9c87e20eefc94083cbf80f586d01f3eb689063bc2e9a9eb9787",
+          "file": "assets/native-client-ui/classics-promotions-v1/decoded/06.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/decoded/06.png",
+          "sha256": "e81298904868bf0fd992d53800eb6cc00d980725cc05769dbc69e864c533cfcb",
+          "bytes": 70455,
           "index": 0,
           "width": 330,
           "height": 165,
@@ -1049978,25 +1050481,53 @@
           "frameOffset": [
             0,
             0
+          ],
+          "decodedRgbaSha256": "720a2c5074b8e1357b486ff73af0b6dc1265751bdd0a8b58170e987349346559",
+          "alphaExtrema": [
+            255,
+            255
           ]
         }
       ],
       "rendererKind": "promo-stars",
       "caption": "星阵初成",
+      "sourceHeaderAndOffsetsPreserved": true,
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
+      "nonPixelContract": [
+        {
+          "offset": 0,
+          "bytes": 18,
+          "sha256": "ae1ff4e60cf360beb313e3cf927692d86c00e18d6800204c6713773a02f6c781"
+        },
+        {
+          "offset": 163368,
+          "bytes": 26,
+          "sha256": "8a0a81cf15fc8ef752505552fc1bec8b37fa198d763bd2bd61f468d48fdc07ac"
+        }
+      ],
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0831_bianf.img",
-      "sha256": "5afbd092fa0757b0324c31d64efb27a6c29072f8f956b011665f1ba34fd22c8e",
+      "file": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0831_bianf.img",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0831_bianf.img",
+      "sha256": "57fd2d900de8451f4078e352482317fc6eceb11dba3f2813304db437a4c69418",
+      "bytes": 163418,
       "nativePath": "ui/selSect/ad2_0831_bianf.img",
       "sourceSha256": "95d433aa10ad61d6b528d4fd83366f5f7ae8b33905fde033ce480ad2c1d0c73c",
       "sourceLoose": true,
       "sourcePacked": false,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0831_bianf.img",
+      "supersededSha256": "5afbd092fa0757b0324c31d64efb27a6c29072f8f956b011665f1ba34fd22c8e",
+      "authoredHeroIdentity": "diao-chan",
+      "purpose": "promotional-theme-card",
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/ui__selSect__ad2_0831_bianf-00.png",
-          "sha256": "ab07c6176db56df62463d0faa48d90c65f596600f666c61a783c8d7eea69435d",
+          "file": "assets/native-client-ui/classics-promotions-v1/decoded/07.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/decoded/07.png",
+          "sha256": "4f77ec707a527e2726b7762007ce0c84de56931be19383fbb2be87fd62307394",
+          "bytes": 51209,
           "index": 0,
           "width": 330,
           "height": 165,
@@ -1050004,25 +1050535,48 @@
           "frameOffset": [
             0,
             0
+          ],
+          "decodedRgbaSha256": "667a98573c0d99155c7348b73090a1cd5ce849c9184c0f6dbf7082c5e5664b08",
+          "alphaExtrema": [
+            255,
+            255
           ]
         }
       ],
       "rendererKind": "promo-moonwalk",
-      "caption": "月影巡游",
+      "caption": "踏月云游",
+      "sourceHeaderAndOffsetsPreserved": true,
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
+      "nonPixelContract": [
+        {
+          "offset": 0,
+          "bytes": 68,
+          "sha256": "2310a6c6b912f3490716bf6c49b767e9905de01af7623810cde12e3e5ecead7a"
+        }
+      ],
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0831_kaixue.img",
-      "sha256": "ad14cc6994289574e340a5857f8b13fabc49578ac60d7260938d44064e4ab382",
+      "file": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0831_kaixue.img",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_0831_kaixue.img",
+      "sha256": "d33331258c4c15cfc5ce3811e0edce95aa59ea0b1c6c7636d9433add4c12ba50",
+      "bytes": 163418,
       "nativePath": "ui/selSect/ad2_0831_kaixue.img",
       "sourceSha256": "42b2155cc883edd66d0f2c3d695fd750ee8b8c6a3625447e06ca545e72b41976",
       "sourceLoose": true,
       "sourcePacked": false,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_0831_kaixue.img",
+      "supersededSha256": "ad14cc6994289574e340a5857f8b13fabc49578ac60d7260938d44064e4ab382",
+      "authoredHeroIdentity": "tang-seng",
+      "purpose": "promotional-theme-card",
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/ui__selSect__ad2_0831_kaixue-00.png",
-          "sha256": "ebfdaf1e79a3897bd82ea2ae343a19af936fb218e0f83f6756f8e179527f36d9",
+          "file": "assets/native-client-ui/classics-promotions-v1/decoded/08.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/decoded/08.png",
+          "sha256": "eeebe266acdece646d212e90d85f56e551212d234f60427e47941b95782caf13",
+          "bytes": 54095,
           "index": 0,
           "width": 330,
           "height": 165,
@@ -1050030,25 +1050584,48 @@
           "frameOffset": [
             0,
             0
+          ],
+          "decodedRgbaSha256": "0ad40433a72fc4dbf5a3e029de3d82ee4efd89a405e4ea01eeeebe40037de44b",
+          "alphaExtrema": [
+            255,
+            255
           ]
         }
       ],
       "rendererKind": "promo-initiation",
-      "caption": "道童入门",
+      "caption": "仙途启程",
+      "sourceHeaderAndOffsetsPreserved": true,
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
+      "nonPixelContract": [
+        {
+          "offset": 0,
+          "bytes": 68,
+          "sha256": "2310a6c6b912f3490716bf6c49b767e9905de01af7623810cde12e3e5ecead7a"
+        }
+      ],
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_1110_boss.img",
-      "sha256": "264bc77806c5130de20704247d4e80fbabee25c5d362382a3c559e0413ba1a9e",
+      "file": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_1110_boss.img",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_1110_boss.img",
+      "sha256": "b1b6653444c927f8433825954863de28cca9be22cd18811cdd65a894dff39a30",
+      "bytes": 163418,
       "nativePath": "ui/selSect/ad2_1110_boss.img",
       "sourceSha256": "a483639eb9135f4b4f590b5f266914b1ed296b54ef758d800c433762b1d7acb6",
       "sourceLoose": true,
       "sourcePacked": false,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_1110_boss.img",
+      "supersededSha256": "264bc77806c5130de20704247d4e80fbabee25c5d362382a3c559e0413ba1a9e",
+      "authoredHeroIdentity": "wu-song",
+      "purpose": "promotional-theme-card",
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/ui__selSect__ad2_1110_boss-00.png",
-          "sha256": "633de1173d2190487ded92438340f56d7ffaf51022ff752b7513759ff64e9c0d",
+          "file": "assets/native-client-ui/classics-promotions-v1/decoded/09.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/decoded/09.png",
+          "sha256": "d1fba92a75730c73c07fa12a1ad9ca72a04b3ee7c53f0cd990e6fce6bc4a66d0",
+          "bytes": 56650,
           "index": 0,
           "width": 330,
           "height": 165,
@@ -1050056,25 +1050633,48 @@
           "frameOffset": [
             0,
             0
+          ],
+          "decodedRgbaSha256": "23b86eb69ccf68e587f5976648c759472c62c4dc665975cce3e4372e0b480686",
+          "alphaExtrema": [
+            255,
+            255
           ]
         }
       ],
       "rendererKind": "promo-mountains",
       "caption": "山海试炼",
+      "sourceHeaderAndOffsetsPreserved": true,
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
+      "nonPixelContract": [
+        {
+          "offset": 0,
+          "bytes": 68,
+          "sha256": "2310a6c6b912f3490716bf6c49b767e9905de01af7623810cde12e3e5ecead7a"
+        }
+      ],
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_1216_sdj.img",
-      "sha256": "3c646db4aea9fbc53bc29fe21f6043305ac8c8c60e6e2059d3388f1cb2baa288",
+      "file": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_1216_sdj.img",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad2_1216_sdj.img",
+      "sha256": "13523e970629dfc17e163fd25ec73aaff6e7b8e04cfc5dd2b2f7379b7e237a69",
+      "bytes": 163418,
       "nativePath": "ui/selSect/ad2_1216_sdj.img",
       "sourceSha256": "5e60b1c063f6dcdb9ce5d0b08b3d0ce4cf7e9e1258bb47cd0fa5eaaa0b932e1e",
       "sourceLoose": true,
       "sourcePacked": false,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad2_1216_sdj.img",
+      "supersededSha256": "3c646db4aea9fbc53bc29fe21f6043305ac8c8c60e6e2059d3388f1cb2baa288",
+      "authoredHeroIdentity": "sun-er-niang",
+      "purpose": "promotional-theme-card",
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/ui__selSect__ad2_1216_sdj-00.png",
-          "sha256": "1cc863dec799661b8802e22dd5909414adf0a6cb13f59edb7218960fe527e8c6",
+          "file": "assets/native-client-ui/classics-promotions-v1/decoded/10.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/decoded/10.png",
+          "sha256": "32c00ad1d3b1b3c90d96f7ce6666fa80026c8e04a2c046d589c7002677a330f4",
+          "bytes": 51219,
           "index": 0,
           "width": 330,
           "height": 165,
@@ -1050082,25 +1050682,48 @@
           "frameOffset": [
             0,
             0
+          ],
+          "decodedRgbaSha256": "98f167fa73efe5cdf90e04f0b20a01e89677757a9101a083ceff93accc3d2a31",
+          "alphaExtrema": [
+            255,
+            255
           ]
         }
       ],
       "rendererKind": "promo-lanterns",
       "caption": "冬夜灯会",
+      "sourceHeaderAndOffsetsPreserved": true,
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
+      "nonPixelContract": [
+        {
+          "offset": 0,
+          "bytes": 68,
+          "sha256": "2310a6c6b912f3490716bf6c49b767e9905de01af7623810cde12e3e5ecead7a"
+        }
+      ],
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/ui/selSect/ad_0910_girl.img",
-      "sha256": "d9a9a2f3f2590e5ca47ee7676df0379e61643b088f41362366af4f6451c20f1a",
+      "file": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad_0910_girl.img",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad_0910_girl.img",
+      "sha256": "681067162eccd99fee691ddc8feb0680ac0ed7a034b6a8db313a59fff79b8283",
+      "bytes": 112586,
       "nativePath": "ui/selSect/ad_0910_girl.img",
       "sourceSha256": "0bcdc279953bca89ea6ba517a5d868070ddcea2343cfb0be1613b1ebb21bf248",
       "sourceLoose": true,
       "sourcePacked": false,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad_0910_girl.img",
+      "supersededSha256": "d9a9a2f3f2590e5ca47ee7676df0379e61643b088f41362366af4f6451c20f1a",
+      "authoredHeroIdentity": "nu-er-guo-wang",
+      "purpose": "promotional-theme-card",
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/ui__selSect__ad_0910_girl-00.png",
-          "sha256": "86be0652f2345a915b8d89e2bb8c95d6e06a02b3245de835ea07ea243eb4d679",
+          "file": "assets/native-client-ui/classics-promotions-v1/decoded/11.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/decoded/11.png",
+          "sha256": "96819fbd955c6587a1d8d9dc8b441dec4e54e826edc7000c7becd4013c13df0e",
+          "bytes": 37118,
           "index": 0,
           "width": 329,
           "height": 114,
@@ -1050108,25 +1050731,48 @@
           "frameOffset": [
             0,
             0
+          ],
+          "decodedRgbaSha256": "2120b2c14e926de8c06731788d24be67405a47363b9df5da27e3fe428ddbae1f",
+          "alphaExtrema": [
+            255,
+            255
           ]
         }
       ],
       "rendererKind": "promo-lotus",
       "caption": "莲灯照路",
+      "sourceHeaderAndOffsetsPreserved": true,
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
+      "nonPixelContract": [
+        {
+          "offset": 0,
+          "bytes": 68,
+          "sha256": "710e399218ba36ba3c467f0aaa7b38a4dd9acaaacfafc48c07d3b66d18a557da"
+        }
+      ],
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/ui/selSect/ad_1007_icetea.img",
-      "sha256": "e129aa33af4391617d3c3cb0b932e961c23ebf1d397ce85cc5f1b4273b895212",
+      "file": "assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad_1007_icetea.img",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/patch/ui/selSect/ad_1007_icetea.img",
+      "sha256": "72974020ded79951b1cf5aa0e3dd526cad7b1801be46a4cc174ad89e0f95ad19",
+      "bytes": 112586,
       "nativePath": "ui/selSect/ad_1007_icetea.img",
       "sourceSha256": "a6377bed731150987c256c7a92e591bf11f5cf9c252fba0490f815e62507e712",
       "sourceLoose": true,
       "sourcePacked": false,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/ui/selSect/ad_1007_icetea.img",
+      "supersededSha256": "e129aa33af4391617d3c3cb0b932e961c23ebf1d397ce85cc5f1b4273b895212",
+      "authoredHeroIdentity": "lin-chong",
+      "purpose": "promotional-theme-card",
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/ui__selSect__ad_1007_icetea-00.png",
-          "sha256": "169bea811bdc4f1f24bbab2a954b1aa895a23fb2e57edd0e151bb5f109b87a3b",
+          "file": "assets/native-client-ui/classics-promotions-v1/decoded/12.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/classics-promotions-v1/decoded/12.png",
+          "sha256": "aa807209b7a8884e92270885c79f31d7b84f93826b3b96da566ac0037bbcec44",
+          "bytes": 37797,
           "index": 0,
           "width": 329,
           "height": 114,
@@ -1050134,11 +1050780,26 @@
           "frameOffset": [
             0,
             0
+          ],
+          "decodedRgbaSha256": "38069234806f624ec6dec03b85fdb6939c02ce7ccccc1ed36a73dc484e8bf032",
+          "alphaExtrema": [
+            255,
+            255
           ]
         }
       ],
       "rendererKind": "promo-tea",
       "caption": "清风竹影",
+      "sourceHeaderAndOffsetsPreserved": true,
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
+      "nonPixelContract": [
+        {
+          "offset": 0,
+          "bytes": 68,
+          "sha256": "710e399218ba36ba3c467f0aaa7b38a4dd9acaaacfafc48c07d3b66d18a557da"
+        }
+      ],
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
@@ -1050175,7 +1050836,7 @@
   "sourcePositionsMeaning": "Declared frame records; nonemptyPositions excludes original structural empty records.",
   "builder": {
     "file": "scripts/build-native-art-bundle.py",
-    "sha256": "278caf4e24084dbfc32261d36cc387a4d81cfbabaaed495b1fe68e3b93858f16"
+    "sha256": "9b73df78d21c4839076e67fc1f4e89e16e83779aa8de85469bc7f39849381632"
   },
   "newModelGeneration": false,
   "nativeBuildInvokesImageModel": false,
