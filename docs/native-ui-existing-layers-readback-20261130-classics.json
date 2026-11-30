@@ -1,0 +1,299 @@
+{
+  "verifiedOn": "2026-11-30",
+  "scope": "Readonly brand/color/catalog layer checks and own Loading byte preservation after classic UI upgrade",
+  "reports": [
+    {
+      "schemaVersion": 1,
+      "id": "native-ui-brand-text-v1",
+      "clientRootAlias": "selected-client-db6688ccd485b1bb",
+      "action": "verify",
+      "state": "after",
+      "manifestSha256": "780f4e37a59c88d273654af66406246b64d5dd7c3c336246fb83cb99ff28ddcd",
+      "files": [
+        {
+          "module": "levelCFG",
+          "nativePath": "res/uiRes/levelCFG.pyc",
+          "actualSha256": "af7b740165336a93686fee7d8ea8d7bd22668ee261698fb23f01780a945fec9a",
+          "beforeSha256": "9170cd4c0e9b686c14e131290be67a2a906974d6828ef69ef669252016022656",
+          "afterSha256": "af7b740165336a93686fee7d8ea8d7bd22668ee261698fb23f01780a945fec9a",
+          "state": "after",
+          "fullInertTreeProofVerified": true,
+          "allCoCodeAndUrlsUnchanged": true
+        },
+        {
+          "module": "uiMain",
+          "nativePath": "res/uiRes/uiMain.pyc",
+          "actualSha256": "132ffe6179118c04c74a78c128acad027853eb4c65704e8b3ce20b09faf66d38",
+          "beforeSha256": "54b1bc67712edcf6ee4649effa9adf1e1d7b66174bd9bb637cbf3f90b02b9bf6",
+          "afterSha256": "132ffe6179118c04c74a78c128acad027853eb4c65704e8b3ce20b09faf66d38",
+          "state": "after",
+          "fullInertTreeProofVerified": true,
+          "allCoCodeAndUrlsUnchanged": true
+        },
+        {
+          "module": "uiRoom",
+          "nativePath": "res/uiRes/uiRoom.pyc",
+          "actualSha256": "72a15897c00ee5e7b0bd4fc2e90da9b320790eab25b9ef93a7f6eae34300e73b",
+          "beforeSha256": "ce34a19a8924595fb3659ef3938216ad1fc8a21f4d8dee5c52ce5234d3239064",
+          "afterSha256": "72a15897c00ee5e7b0bd4fc2e90da9b320790eab25b9ef93a7f6eae34300e73b",
+          "state": "after",
+          "fullInertTreeProofVerified": true,
+          "allCoCodeAndUrlsUnchanged": true
+        },
+        {
+          "module": "uiSelSect",
+          "nativePath": "res/uiRes/uiSelSect.pyc",
+          "actualSha256": "e5600e23b3884f01d23487ac841e08f688e57fc2c9f91b6595d64b69edbb67e5",
+          "beforeSha256": "f2d66e23622f9adabc33ecde4dd7a5c9c1170c96fa02273ddc6517fb8f968118",
+          "afterSha256": "e5600e23b3884f01d23487ac841e08f688e57fc2c9f91b6595d64b69edbb67e5",
+          "state": "after",
+          "fullInertTreeProofVerified": true,
+          "allCoCodeAndUrlsUnchanged": true
+        },
+        {
+          "module": "uiShop",
+          "nativePath": "res/uiRes/uiShop.pyc",
+          "actualSha256": "fec1dd8a7500301437236ad145c68344c566b6522a0194f6c2975d77f20ba8f9",
+          "beforeSha256": "a81d44cbaf696ee8ed4e51a0e97d45678dafea74d4be9282abcc96d8ec4bb406",
+          "afterSha256": "fec1dd8a7500301437236ad145c68344c566b6522a0194f6c2975d77f20ba8f9",
+          "state": "after",
+          "fullInertTreeProofVerified": true,
+          "allCoCodeAndUrlsUnchanged": true
+        }
+      ],
+      "verifiedFileCount": 5,
+      "verifiedUnchangedCodeScopeCount": 2257,
+      "displayConstantCount": 9,
+      "verifiedUnchangedUrlConstantCount": 10,
+      "changedFileCount": 0,
+      "changed": false,
+      "backupVerified": false,
+      "brandTextPresent": true,
+      "actualUiMainSha256": "132ffe6179118c04c74a78c128acad027853eb4c65704e8b3ce20b09faf66d38",
+      "uiMainColorIntermediateBaselineSha256": "54b1bc67712edcf6ee4649effa9adf1e1d7b66174bd9bb637cbf3f90b02b9bf6",
+      "upstreamColorPatchPreserved": true,
+      "nativeRuntimeVerified": false,
+      "textWidthVerified": false,
+      "visualAccepted": false,
+      "clientCodeExecuted": false
+    },
+    {
+      "clientRootAlias": "selected-client-db6688ccd485b1bb",
+      "nativePath": "res/uiRes/uiMain.pyc",
+      "action": "verify",
+      "state": "patched-with-brand-text",
+      "actualUiMainSha256": "132ffe6179118c04c74a78c128acad027853eb4c65704e8b3ce20b09faf66d38",
+      "colorIntermediateBaselineSha256": "54b1bc67712edcf6ee4649effa9adf1e1d7b66174bd9bb637cbf3f90b02b9bf6",
+      "upstreamBrandTextVerified": true,
+      "brandManifestSha256": "780f4e37a59c88d273654af66406246b64d5dd7c3c336246fb83cb99ff28ddcd",
+      "proof": {
+        "sourceSha256": "18074d6e8e0e6cd0fdcb0d70eba6e94d3b512359c191b8a37030e017b2839411",
+        "targetSha256": "54b1bc67712edcf6ee4649effa9adf1e1d7b66174bd9bb637cbf3f90b02b9bf6",
+        "fileBytes": 301556,
+        "completeByteConsumption": true,
+        "parsedObjects": 20766,
+        "scopeCount": 830,
+        "allCoCodeUnchanged": true,
+        "allOtherCodeFieldsUnchanged": true,
+        "URLCaptionCallbacksAndNonColorLiteralsUnchanged": true,
+        "scopeBytecodeHashListSha256": "cac8abb6c87c28146abff1cdff3e270624d165f3969958d03d248b72f7ca4d05",
+        "literalAssignmentChanges": [
+          {
+            "scope": "?.UI.children.SysMsgbox.children.hyPerLink1",
+            "attribute": "drawcolor",
+            "before": [
+              0,
+              0,
+              255,
+              255
+            ],
+            "after": [
+              200,
+              200,
+              255,
+              255
+            ]
+          },
+          {
+            "scope": "?.UI.children.SysMsgbox.children.hyPerLink1",
+            "attribute": "textEdgeColor",
+            "before": [
+              255,
+              0,
+              0,
+              0
+            ],
+            "after": [
+              255,
+              200,
+              200,
+              200
+            ]
+          }
+        ],
+        "constant6LoadOffsets": [
+          30,
+          33,
+          51,
+          54,
+          57
+        ],
+        "changedByteOffsets": [
+          63481
+        ],
+        "thirdPartyCodeExecuted": false
+      },
+      "upstreamBrandTextProof": {
+        "beforeSha256": "54b1bc67712edcf6ee4649effa9adf1e1d7b66174bd9bb637cbf3f90b02b9bf6",
+        "afterSha256": "132ffe6179118c04c74a78c128acad027853eb4c65704e8b3ce20b09faf66d38",
+        "beforeByteLength": 301556,
+        "afterByteLength": 301553,
+        "headerHex": "3bf20d0a029f924d",
+        "completeByteConsumption": true,
+        "parsedObjects": 20766,
+        "scopeCount": 830,
+        "changedDisplayConstants": 2,
+        "reversibleStringFields": [
+          {
+            "scope": "?.PlayerWord",
+            "constantIndex": 12,
+            "encoding": "GBK",
+            "beforeText": "恭喜你们已经成为QQ堂合法夫妻!",
+            "afterText": "恭喜你们已在灵葫仙境结为道侣!",
+            "beforeStart": 49559,
+            "beforeEnd": 49593,
+            "afterStart": 49559,
+            "afterEnd": 49593,
+            "beforePayloadByteLength": 29,
+            "afterPayloadByteLength": 29,
+            "beforeSerializedFieldHex": "731d000000b9a7cfb2c4e3c3c7d2d1beadb3c9ceaa5151ccc3bacfb7a8b7f2c6de21",
+            "afterSerializedFieldHex": "731d000000b9a7cfb2c4e3c3c7d2d1d4dac1e9baf9cfc9beb3bde1ceaab5c0c2c221",
+            "sourceBytecodeSha256": "1a320be44018f14c418d82932c72e0baa082a8b7ef2ca3fd49152588c864c099"
+          },
+          {
+            "scope": "?.UI.children.C2CDealDlg.children.NegotiateBtn.OnClick",
+            "constantIndex": 5,
+            "encoding": "GBK",
+            "beforeText": "您的酷比宝石不足,本次出价没有成功",
+            "afterText": "您的灵玉不足，本次出价未成功。",
+            "beforeStart": 273206,
+            "beforeEnd": 273244,
+            "afterStart": 273206,
+            "afterEnd": 273241,
+            "beforePayloadByteLength": 33,
+            "afterPayloadByteLength": 30,
+            "beforeSerializedFieldHex": "7321000000c4fab5c4bfe1b1c8b1a6caafb2bbd7e32cb1beb4ceb3f6bcdbc3bbd3d0b3c9b9a6",
+            "afterSerializedFieldHex": "731e000000c4fab5c4c1e9d3f1b2bbd7e3a3acb1beb4ceb3f6bcdbceb4b3c9b9a6a1a3",
+            "sourceBytecodeSha256": "5962f553c10341eff7765442ec60073d0e980a6a2284e6d72635b9199f5592a4"
+          }
+        ],
+        "allCoCodeUnchanged": true,
+        "allOtherInertFieldsUnchanged": true,
+        "afterTreeWithOnlyAuthorizedTextRestoredEqualsBeforeTree": true,
+        "serializedBytesOutsideTargetFieldsIdentical": true,
+        "serializedOutsideFieldsSha256": "3d438ffafc9e9267f08592660fcdcdb914e5fc9e450ef9afbf239114e095c9d0",
+        "scopeBytecodeHashListSha256": "cac8abb6c87c28146abff1cdff3e270624d165f3969958d03d248b72f7ca4d05",
+        "urlConstantCount": 5,
+        "urlConstants": [
+          {
+            "scope": "?.UI.children.SysMsgbox.children.hyPerLink1",
+            "constantIndexPath": [
+              8
+            ],
+            "sha256": "9640475b33067fd388dc833428da956fcbf506649a02bc25f474905ed5531006",
+            "byteLength": 19
+          },
+          {
+            "scope": "?.UI.children.guideBar.children.socialityBtn.OnClick",
+            "constantIndexPath": [
+              8
+            ],
+            "sha256": "ebfae27b5377821e76467f9ae84b12afefbc4e63e4ac9079906204a6c68ed286",
+            "byteLength": 77
+          },
+          {
+            "scope": "?.UI.children.guideBar.children.socialityBtn.OnClick",
+            "constantIndexPath": [
+              10
+            ],
+            "sha256": "24e6269182e341c295fd0c5fc90d5e3ccb8772e5a6632e00dd247b250ab560fa",
+            "byteLength": 70
+          },
+          {
+            "scope": "?.UI.children.socialityDlg.children.kinMatchTab.OnClick",
+            "constantIndexPath": [
+              9
+            ],
+            "sha256": "ebfae27b5377821e76467f9ae84b12afefbc4e63e4ac9079906204a6c68ed286",
+            "byteLength": 77
+          },
+          {
+            "scope": "?.UI.children.socialityDlg.children.teamTab.OnClick",
+            "constantIndexPath": [
+              9
+            ],
+            "sha256": "24e6269182e341c295fd0c5fc90d5e3ccb8772e5a6632e00dd247b250ab560fa",
+            "byteLength": 70
+          }
+        ],
+        "allUrlsUnchanged": true,
+        "reverseRangesRestoreExactBeforeBytes": true,
+        "uiMainColorVersionPreserved": true,
+        "thirdPartyCodeExecuted": false,
+        "nativeRuntimeVerified": false,
+        "textWidthVerified": false
+      },
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false
+    },
+    {
+      "schemaVersion": 1,
+      "id": "native-ui-catalog-brand-v1",
+      "clientRootAlias": "selected-client-db6688ccd485b1bb",
+      "action": "verify",
+      "state": "after",
+      "changedFileCount": 0,
+      "backupVerified": false,
+      "manifestSha256": "e4ded03bdb7002023d79efbe1852d60fa89e77f34c256ad479a05a52bf24743d",
+      "proofSha256": "21af71c139c7b962a475d3c14b804f517ea7f823a859606bae341a2299e3ba25",
+      "verifiedFileCount": 4,
+      "displayConstantCount": 255,
+      "sourceDisplayTokenCount": 469,
+      "verifiedUnchangedWholeUrlLiteralCount": 14,
+      "upstreamBrandAndColorPreserved": true,
+      "files": [
+        {
+          "nativePath": "object/itemCFG.pyc",
+          "state": "after",
+          "actualSha256": "d9089fdab8024cf07d54ae9975ed270be2832d8f985462794aa8aecb90bf7c7a"
+        },
+        {
+          "nativePath": "object/commodityCFG.pyc",
+          "state": "after",
+          "actualSha256": "e71e6aefa2f8fa2d8fc099c13e4ea88eb323dee9e6e69f43e4be43e8ecd75f2b"
+        },
+        {
+          "nativePath": "object/itemCFG.py",
+          "state": "after",
+          "actualSha256": "ce79c60bfc1bf404b9936a73856a7f0c66631e4f80579f893cd38766060cdd7d"
+        },
+        {
+          "nativePath": "object/commodityCFG.py",
+          "state": "after",
+          "actualSha256": "117e4e7496e8c2900db0ebf142aa23dcd8cbfba594576658feecaac52843ac59"
+        }
+      ],
+      "allCoCodeAndNonselectedFieldsUnchanged": true,
+      "nativeRuntimeVerified": false,
+      "actualLoaderVersionVerified": false,
+      "textWidthVerified": false,
+      "visualAccepted": false,
+      "clientCodeExecuted": false,
+      "fullUiComplete": false
+    }
+  ],
+  "ownLoadingSwfSha256": "6834a387754187bb35b2f0e8e1f651a04c6b2ab215fa7a8cbf856374ed2ed1f6",
+  "sourceProgramsExecuted": false,
+  "nativeRuntimeVerified": false,
+  "fullUiComplete": false
+}

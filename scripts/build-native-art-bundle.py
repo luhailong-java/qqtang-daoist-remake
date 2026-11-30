@@ -6,8 +6,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 HERE = ROOT/'assets/native-client-bundle/review-v1'
+CLASSIC_GROUP = 'classics-ui'
+CLASSIC_MANIFEST = 'assets/native-client-ui/classics-character-portraits-v1/manifest.json'
+CLASSIC_SELECTION = HERE/'classics-ui-selection-20261129.json'
 INPUTS = (
     ('ui','assets/native-client-ui/login-v1/manifest.json'),
+    (CLASSIC_GROUP,CLASSIC_MANIFEST),
     ('inventory','assets/native-client-ui/inventory-v1/manifest.json'),
     ('inventory-phases','assets/native-client-ui/inventory-phases-v1/manifest.json'),
     ('extra-icons','assets/native-client-ui/extra-icons-v1/manifest.json'),
@@ -69,6 +73,20 @@ def write_json(path,data,check):
         path.write_bytes((json.dumps(data,ensure_ascii=False,indent=2)+'\n').encode())
 
 
+def validate_classic_override(selection, previous, replacement, previous_group):
+    """Only a reviewed exact old/new own-art pair may replace an occupied path."""
+    expected = {'nativePath':replacement['nativePath'],'sourceSha256':replacement['sourceSha256'],
+                'previousOwnerGroup':'ui','previousFile':previous['file'],'previousSha256':previous['sha256'],
+                'replacementFile':replacement['file'],'replacementSha256':replacement['sha256'],
+                'sourceRoleId':replacement['sourceRoleId'],'identityId':replacement['identityId']}
+    if (selection != expected or previous_group != 'ui'
+            or previous['sourceSha256'] != replacement['sourceSha256']
+            or replacement.get('supersededFile') != previous['file']
+            or replacement.get('supersededSha256') != previous['sha256']
+            or not replacement['file'].startswith('assets/native-client-ui/classics-character-portraits-v1/patch/')):
+        raise ValueError('Classic UI replacement was not selected as this exact old/new pair')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--maps-manifest',type=Path,
@@ -79,7 +97,8 @@ def main():
     inputs = list(INPUTS)
     if args.maps_manifest:
         inputs.append(('maps',args.maps_manifest.as_posix()))
-    items, sources, manifests, contracts, groups = {}, {}, [], [], []
+    items, sources, manifests, contracts, groups, owners = {}, {}, [], [], [], {}
+    override_records = []
     baseline = None
     source_archive = None
     for group,filename in inputs:
@@ -97,7 +116,20 @@ def main():
         for key in ('sourcePackage','sourceIndex'):
             if key in contract and contract[key]['sha256'] != baseline[key]['sha256']:
                 raise ValueError('Native package baselines disagree')
-        originals = {e['nativePath'].casefold():e for e in contract['items']}
+        original_rows = contract['resources'] if group == CLASSIC_GROUP else contract['items']
+        originals = {e['nativePath'].casefold():e for e in original_rows}
+        overrides = None
+        if group == CLASSIC_GROUP:
+            explicit = json.loads(CLASSIC_SELECTION.read_bytes())
+            if (filename != CLASSIC_MANIFEST or explicit['previousManifest'] != manifests[0]
+                    or explicit['replacementManifest'] != record(manifest_path)
+                    or explicit['replacementSourceContract'] != record(contract_path)):
+                raise ValueError('Classic UI selection is bound to another input snapshot')
+            checked(explicit['classicRoster'])
+            overrides = {e['nativePath'].casefold():e for e in explicit['items']}
+            if (len(overrides) != len(explicit['items']) or explicit['resources'] != len(overrides)
+                    or set(overrides) != {e['nativePath'].casefold() for e in manifest['items']}):
+                raise ValueError('Classic UI selection differs from exact replacement paths')
         selection = None
         if group == 'maps':
             selection = {name.casefold() for name in manifest['defaultInstallNativePaths']}
@@ -116,11 +148,21 @@ def main():
                     checked(frame)
             previous = items.get(key)
             if previous:
+                if overrides is not None:
+                    validate_classic_override(overrides[key],previous,item,owners[key])
+                    items[key] = item
+                    owners[key] = group
+                    selected.append(key)
+                    override_records.append(overrides[key])
+                    continue
                 if (previous['sha256'],previous['sourceSha256']) != (item['sha256'],item['sourceSha256']):
                     raise ValueError('Conflicting native destinations on Windows')
                 continue
+            if overrides is not None:
+                raise ValueError('Classic UI overrides require an existing old own UI destination')
             items[key] = item
             sources[key] = originals[key]
+            owners[key] = group
             selected.append(key)
         if selection is not None and set(selected) != selection:
             raise ValueError('Default map selection has missing or overlapping resources')
@@ -130,11 +172,21 @@ def main():
                        'selection':'defaultInstallNativePaths' if selection is not None else 'all prepared items'})
         manifests.append(record(manifest_path))
         contracts.append(record(contract_path))
+    # Ownership counts describe the selected result. Superseded UI paths must not
+    # remain counted in the original group as if both versions were installed.
+    for entry in groups:
+        keys = [key for key in items if owners[key] == entry['group']]
+        entry.update(nativeResources=len(keys),sourcePositions=sum(len(items[key]['frames']) for key in keys),
+                     nonemptyPositions=sum(not f.get('empty',False) for key in keys for f in items[key]['frames']))
+        if entry['group'] == 'ui':
+            entry['supersededOwnResources'] = len(override_records)
+            entry['selection'] = 'Remaining UI items after exact classic UI replacement selection'
     contract_output = {'schemaVersion':1,'sourceArchiveSha256':source_archive,**baseline,
                        'inputSourceContracts':contracts,'items':[sources[key] for key in sorted(sources)]}
     write_json(HERE/'source-contract.json',contract_output,args.check)
     result = {'schemaVersion':1,'scope':'Selected Daoist native graphics installation bundle',
               'sourceContract':record(HERE/'source-contract.json'),'inputManifests':manifests,'groups':groups,
+              'explicitOwnUiReplacements':{'selection':record(CLASSIC_SELECTION),'items':override_records},
               'items':[items[key] for key in sorted(items)],'nativeResources':len(items),
               'sourcePositions':sum(len(item['frames']) for item in items.values()),
               'nonemptyPositions':sum(not frame.get('empty',False) for item in items.values() for frame in item['frames']),

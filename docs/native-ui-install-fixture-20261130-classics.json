@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "verifiedOn": "2026-11-30",
+  "scope": "Isolated nonexecuting fixture install/repeat/readback/restore",
+  "fixtureRoot": ".artifacts/native-ui-install-smoke/runtime/client-patched",
+  "manifest": {
+    "file": "assets/native-client-bundle/review-v1/manifest.json",
+    "sha256": "b986f1026945eb43b9cb17f2d6a827c4c1af56eda0181c3bc027fcc746aae5c6"
+  },
+  "sourceContract": {
+    "file": "assets/native-client-bundle/review-v1/source-contract.json",
+    "sha256": "f2c1df01ba3fc4ca0ea66264e5af57358b0fe778bdd25f88e85c93f8d4aa5a2b"
+  },
+  "sourceInputs": [
+    {
+      "file": ".artifacts/reference-inputs/object.pkg",
+      "sha256": "3f5a8dfe0f629bd8bbd02ea81226f69be968e1e4c5d737ac78439a7221c1188a"
+    },
+    {
+      "file": ".artifacts/reference-inputs/object.idx",
+      "sha256": "7f26487ceef121ab4352fab8d26051ddb88c8db8fc591c4ac4f267ac5c6e355e"
+    },
+    {
+      "file": ".artifacts/reference-inputs/QQTang-Local-v1.3.4.zip",
+      "sha256": "fd9d80320605bebbe6c5d42fa182dfbe74486405fa3718093513b10969fabec7"
+    }
+  ],
+  "hydratedMissingLooseSources": [],
+  "pillowVersion": "13.0.0",
+  "verifier": {
+    "file": "scripts/verify-native-install-fixture.py",
+    "sha256": "9df7f14ff8eb62eaa61ef7da47c5af5261e568fa0d2fd317548c8d39911410c2"
+  },
+  "installer": {
+    "file": "scripts/install-native-ui.py",
+    "sha256": "bb2bbb459f91d96feb43bfa0c613c6af26caf34efd643ebad56ede9796b72112"
+  },
+  "codec": {
+    "file": "scripts/native-ui-format.py",
+    "sha256": "44c2643eb25b28daaaa4c0f914072bf249b8bf22c4161a5ee4e4c1d46d138508"
+  },
+  "nativeResourcesReadBack": 4604,
+  "nonemptyPositionsReadBack": 6965,
+  "packedReplacements": 1109,
+  "looseReplacements": 3495,
+  "unchangedPackedEntries": 2373,
+  "unconvertedEmotionFilesStillSource": 0,
+  "originalPackagePrefixPreserved": true,
+  "unrelatedFixtureFilesUnchanged": true,
+  "installedPackageSha256": "329648331a6125eff4b32d0520e9d39d0169d7c94f48d112db4ffcbfe512b054",
+  "installedIndexSha256": "87cb06c23d893ea2af8e7a37da865490a512f12b47a3511337e4648396fce475",
+  "repeatApplyAlreadyInstalled": true,
+  "fullDecodedReadbacks": 2,
+  "fixtureClientExeBytes": 35,
+  "fixtureClientExeSha256": "a0133388881d054aee5b3853eaf40cc92a897a5e1c214c65f74724da87aead5b",
+  "fixtureExeIsNonexecutingStub": true,
+  "sourceProgramsExecuted": false,
+  "sourceInputsUnchanged": true,
+  "nativeRuntimeVerified": false,
+  "restoreVerified": true,
+  "restoredFiles": 3497
+}

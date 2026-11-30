@@ -2,9 +2,9 @@
 
 按固定源归档路径、当前候选字节和所给静态安装回执核对。此脚本未读取实际客户端目录、未运行原程序，报告不是运行时或用户视觉验收。
 
-清单：`assets/native-client-bundle/review-v1/manifest.json`，SHA `c3cf58ba9a73f3854e2acd82fca7fdef09859459fff72c62494cbb4b7f01b9c8`。
+清单：`assets/native-client-bundle/review-v1/manifest.json`，SHA `b986f1026945eb43b9cb17f2d6a827c4c1af56eda0181c3bc027fcc746aae5c6`。
 
-回执：`docs/native-client-installation-20261129-inventory.json`，SHA `dd9d7e5c1989b11260b7d61151269ba29c687594493c7c6c5693b6440c1fb028`，捕获日期2026-11-29。
+回执：`docs/native-client-installation-20261130-classics.json`，SHA `8747811e639ca80cd70776ff54984b5baa723338cd9402b1d7e973676dd02127`，捕获日期2026-11-30。
 
 当前清单的完整路径／源SHA／安装SHA及可用帧计数与所给回执绑定。下列已装数仅证明该回执捕获时的快照。
 

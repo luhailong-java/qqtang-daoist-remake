@@ -112,3 +112,5 @@ PE资源版本和本机Windows Authenticode静态检查：
 原程序未启动，Client.exe仍为上述社区样本字节。1005条非库存UI、3205条库存图像路径覆盖与全部启动媒体、动态文案、PE内嵌图标、所有页面运行验收分开；独立icon/jade.ico替换也不证明PE图标已换。原始实速、挂点及完整游戏美术完成继续待证。
 
 Loading.swf随后按该精确源SHA另行替换为自有字标/玉葫芦加载动画，保留CWS6、原RECT400×350、raw1536和15帧结构。仅被动图形tag，无源logo/像素或动作脚本；[独立可逆安装及实际静态回读](native-loading-readback-20261129.json)与统一IMG清单分记。此举不证明其他启动媒体、原宿主速度/播放控制或原客户端运行已验。
+
+2026-11-30人物方向接续：同一固定ZIP只用来确认原RoleID/别名消费者、92条人物UI路径与110帧原尺寸/偏移；经典姓名与角色外观属于本项目新分配，不从源人物姓名推导。三国8、水浒6、西游6的20张原创道家Q版透明母版已齐，《三国志11》游戏立绘及专有设计不作为参考，也不改动其独立项目。92条人物UI已实际替换并回读；全统一包仍为4604资源，因为替换的是既有目标。源合同、不可变派生任务与[逐图参考清单](../assets/native-client-ui/classics-character-portraits-v1/REFERENCE_IMAGES.md)、[实际目录回读](native-client-installation-20261130-classics.json)、[人物总览](CLASSICS_CHARACTER_DELIVERY_20261129.md)分开保留。连续人物动作、其他宣传人物依赖和全部UI运行终验继续待完成。

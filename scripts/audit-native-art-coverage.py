@@ -194,8 +194,16 @@ def collect_candidates(snapshot, source_by_path, selected_path, extra_paths):
             contract = snapshot.json(contract_ref['file'], contract_ref['sha256'])
             if contract.get('sourceArchiveSha256') != SOURCE_ARCHIVE_SHA:
                 raise ValueError('Candidate source archive differs from fixed coverage census')
-            originals = {native_key(row['nativePath']): row for row in contract['items']}
-            if len(originals) != len(contract['items']):
+            if path == ROOT/'assets/native-client-ui/classics-character-portraits-v1/manifest.json':
+                if (contract_ref['sha256'] != '4649b0527560499ed406bdd9d8118bf3716f9b14c7d20b4f2e68296fb5ba517b'
+                        or contract['counts']['nativePaths'] != 92
+                        or contract['counts']['sourceNonemptyFrames'] != 110):
+                    raise ValueError('Classic portrait source contract is not the exact bounded92-path snapshot')
+                original_rows = contract['resources']
+            else:
+                original_rows = contract['items']
+            originals = {native_key(row['nativePath']): row for row in original_rows}
+            if len(originals) != len(original_rows):
                 raise ValueError('Duplicate Windows source paths in candidate contract')
             default = manifest.get('defaultInstallNativePaths')
             eligible = None if default is None else {native_key(value) for value in default}
