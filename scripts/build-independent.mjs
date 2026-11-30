@@ -1,0 +1,141 @@
+import {createHash} from 'node:crypto';
+import {lstat,mkdir,mkdtemp,readFile,realpath,rename,rm,writeFile} from 'node:fs/promises';
+import path from 'node:path';
+
+const root=await realpath(path.resolve(import.meta.dirname,'..'));
+const output=path.join(root,'dist-independent');
+const listFile='release-file-list.json';
+const {files}=JSON.parse(await readFile(path.join(root,listFile),'utf8'));
+const allowed=new Set(Array.isArray(files)?files:[]);
+const fixedFiles=new Set(['index.html','package.json',listFile,'scripts/serve-independent.mjs',
+  'server/app.mjs','server/independent-map-catalog.mjs']);
+const runtimeJson=new Set(['assets/art.json','assets/audio/original-v1/manifest.json',
+  'assets/effects/bubbles/manifest.json','assets/effects/flames/manifest.json',
+  'assets/effects/states/manifest.json','assets/items/battlefield/art.json',
+  'assets/maps/exploration/creatures/art.json','assets/runtime/battle-props-20261112/manifest.json']);
+const forbidden=/qqtang|native-client|provenance|references?|candidates?|source-(?:decoded|preview)|\b(?:native|legacy|backup|history)\b/i;
+const isRuntimeFile=file=>typeof file==='string' && !forbidden.test(file)
+  && (fixedFiles.has(file) || runtimeJson.has(file) || /^src\/[a-z0-9-]+\.(?:js|css)$/.test(file)
+    || /^assets\/(?:[a-z0-9-]+\/)+[a-z0-9][a-z0-9-]*\.(?:png|wav)$/.test(file));
+if(!Array.isArray(files)||allowed.size!==files.length||!files.every(isRuntimeFile)
+    ||[...fixedFiles,...runtimeJson].some(file=>!allowed.has(file))){
+  throw new Error('Invalid independent runtime file list');
+}
+
+async function readSource(file){
+  const target=path.join(root,file);
+  if(!(await lstat(target)).isFile()||await realpath(target)!==target)throw new Error('Invalid input file: '+file);
+  return readFile(target);
+}
+
+const readJson=async file=>JSON.parse((await readSource(file)).toString('utf8'));
+const hashChecks=new Map();
+function trackAsset(file,sha256){
+  if(!allowed.has(file)||!/^[a-f0-9]{64}$/.test(sha256))throw new Error('Unlisted or invalid runtime asset: '+file);
+  if(hashChecks.has(file)&&hashChecks.get(file)!==sha256)throw new Error('Conflicting asset hashes: '+file);
+  hashChecks.set(file,sha256);
+  return file;
+}
+function select(items,key,value){
+  const matches=items.filter(item=>item[key]===value);
+  if(matches.length!==1)throw new Error('Expected one runtime entry for '+key+' '+value);
+  return matches[0];
+}
+function imageFields(entry){
+  const {file,sha256,width,height}=entry;
+  return {file:trackAsset(file,sha256),sha256,width,height};
+}
+async function selectedImages(file,key,idField,ids,entryFields=[]){
+  const source=await readJson(file);
+  const entries=ids.map(id=>{
+    const entry=select(source[key],idField,id);
+    return {...imageFields(entry),[idField]:id,...Object.fromEntries(entryFields.map(field=>[field,entry[field]]))};
+  });
+  return {schemaVersion:1,[key]:entries};
+}
+async function selectedFrames(file,key,entries){
+  const source=await readJson(file);
+  const selected=entries.map(([sourceResource,frameIndex])=>{
+    const resource=select(source[key],'sourceResource',sourceResource);
+    const frame=select(resource.frames,'frameIndex',frameIndex);
+    if(frame.empty)throw new Error('Unexpected empty runtime frame: '+sourceResource);
+    return {sourceResource,frames:[{...imageFields(frame),frameIndex}]};
+  });
+  return {schemaVersion:1,[key]:selected};
+}
+async function selectedAudio(file){
+  const source=await readJson(file);
+  return {schemaVersion:1,pieces:source.pieces.map(({cue,file,sha256})=>({cue,file:trackAsset(file,sha256),sha256}))};
+}
+function validateBytes(file,bytes){
+  if(file.endsWith('.png')&&!bytes.subarray(0,8).equals(Buffer.from('89504e470d0a1a0a','hex')))throw new Error('Expected a local PNG, not a pointer: '+file);
+  if(file.endsWith('.wav')&&(bytes.toString('ascii',0,4)!=='RIFF'||bytes.toString('ascii',8,12)!=='WAVE'))throw new Error('Expected a local WAV, not a pointer: '+file);
+  if(hashChecks.has(file)&&createHash('sha256').update(bytes).digest('hex')!==hashChecks.get(file))throw new Error('Runtime asset hash mismatch: '+file);
+  if(file.endsWith('.css')){
+    for(const [,relative] of bytes.toString('utf8').matchAll(/url\(\s*['"]?(\.\.\/assets\/[a-z0-9_./-]+)/gi)){
+      const asset=path.posix.join(path.posix.dirname(file),relative);
+      if(!allowed.has(asset))throw new Error('CSS uses an unlisted runtime file: '+asset);
+    }
+  }
+}
+async function removeBuildDirectory(directory){
+  const info=await lstat(directory).catch(error=>{
+    if(error.code==='ENOENT')return null;
+    throw error;
+  });
+  if(!info)return;
+  if(path.dirname(directory)!==root||!info.isDirectory()||await realpath(directory)!==directory
+      ||(directory!==output&&!/^\.dist-independent-[a-z0-9]+$/i.test(path.basename(directory)))){
+    throw new Error('Invalid independent output directory: '+directory);
+  }
+  await rm(directory,{recursive:true,force:true});
+}
+
+const index=(await readSource('index.html')).toString('utf8');
+if(!index.includes('</head>')||index.includes('name="linghu-build"'))throw new Error('Invalid independent preview entry');
+const art=await readJson('assets/art.json');
+for(const key of ['characters','tiles','pickups','effects']){
+  for(const entry of art[key].assets.filter(Boolean))trackAsset(entry.file.replace(/^\.\//,''),entry.sha256);
+}
+const spring=await readJson('assets/ui/spring-festival-v1/manifest.json');
+const arenaFloor=await readJson('assets/ui/spring-festival-v1/arena/master-v1.png.generation.json');
+for(const {file,sha256} of [spring.courtyard.master,...spring.exports,arenaFloor])trackAsset(file,sha256);
+const generated=new Map([
+  ['index.html',index.replace('</head>','<meta name="linghu-build" content="independent"></head>')],
+  ['package.json',{name:'linghu-independent-preview',private:true,type:'module',
+    scripts:{start:'node scripts/serve-independent.mjs'},engines:{node:'>=22'}}],
+  ['assets/audio/original-v1/manifest.json',await selectedAudio('assets/audio/original-v1/manifest.json')],
+  ['assets/items/battlefield/art.json',await selectedImages('assets/items/battlefield/art.json','pieces','sceneId',[1,2,3])],
+  ['assets/maps/exploration/creatures/art.json',await selectedImages('assets/maps/exploration/creatures/art.json',
+    'masters','entityId',[30000,30006],['projectOriginalChineseIdentityName'])],
+  ['assets/effects/bubbles/manifest.json',await selectedFrames('assets/effects/bubbles/manifest.json','clips',[['bomb1_stand',0]])],
+  ['assets/effects/flames/manifest.json',await selectedFrames('assets/effects/flames/manifest.json','resources',[['flame10_stand',0]])],
+  ['assets/effects/states/manifest.json',await selectedFrames('assets/effects/states/manifest.json','resources',
+    [['magic3',2],['magic40',0],['magic41',0]])],
+  ['assets/runtime/battle-props-20261112/manifest.json',await selectedImages('assets/runtime/battle-props-20261112/manifest.json',
+    'pieces','slot',['needle','shield','bun'])],
+]);
+
+const temporary=await mkdtemp(path.join(root,'.dist-independent-'));
+try{
+  const writes=await Promise.allSettled(files.map(async file=>{
+    const target=path.join(temporary,file);
+    let bytes;
+    if(generated.has(file)){
+      const content=generated.get(file);
+      bytes=typeof content==='string'?content:JSON.stringify(content,null,2)+'\n';
+    }else{
+      bytes=await readSource(file);
+      validateBytes(file,bytes);
+    }
+    await mkdir(path.dirname(target),{recursive:true});
+    await writeFile(target,bytes);
+  }));
+  const failure=writes.find(result=>result.status==='rejected');
+  if(failure)throw failure.reason;
+  await removeBuildDirectory(output);
+  await rename(temporary,output);
+}finally{
+  await removeBuildDirectory(temporary);
+}
+console.log('独立预览包已生成 '+output+'（'+files.length+' 个文件）');

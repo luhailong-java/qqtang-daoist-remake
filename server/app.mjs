@@ -3,7 +3,7 @@ import {readFile, stat, realpath} from 'node:fs/promises';
 import path from 'node:path';
 import {randomBytes, randomUUID} from 'node:crypto';
 import * as engine from '../src/game.js';
-import {loadMapCatalog} from './map-catalog.mjs';
+import {independentMapCatalog} from './independent-map-catalog.mjs';
 
 const ROOT=path.resolve(import.meta.dirname,'..');
 const MAX_BODY=8192, MAX_ROOMS=30, MAX_SESSIONS=100;
@@ -19,11 +19,33 @@ const cleanText=(value,max)=>String(value??'').replace(/[\u0000-\u001f\u007f]/g,
 const publicSession=s=>({id:s.id,name:s.name,character:s.character});
 const publicMember=m=>({id:m.id,name:m.name,character:m.character,team:m.team,isBot:m.isBot,ready:m.ready,seat:m.seat});
 const copyGame=g=>g?JSON.parse(JSON.stringify(g,(k,v)=>k.startsWith('_')?undefined:v)):null;
+const developmentTemplates=[
+  {name:'中国城01 · 源数据候选',mode:'classic',map:'source-201'},
+  {name:'抢包山 · 自定义技术试稿',mode:'bun',map:'town'},
+  {name:'合作探险 · 自定义技术试稿',mode:'adventure',map:'factory'},
+];
+
+async function loadPublicFiles(root){
+  const manifest=JSON.parse(await readFile(path.join(root,'release-file-list.json'),'utf8'));
+  if(!Array.isArray(manifest?.files)||!manifest.files.every(file=>typeof file==='string')){
+    throw new Error('独立预览文件清单格式无效。');
+  }
+  const files=new Set(manifest.files.filter(file=>{
+    if(file==='index.html')return true;
+    if(!/^(src|assets)\//.test(file)||/^assets\/native-client-/i.test(file))return false;
+    return file.split('/').every(part=>part&&!part.startsWith('.')&&!/[\\:\u0000-\u001f]/.test(part));
+  }));
+  if(!files.has('index.html'))throw new Error('独立预览文件清单缺少 index.html。');
+  return files;
+}
 
 /** Original reconstruction transport; this is not Tencent's historic wire protocol. */
-export function createAppServer({port=4387,host='127.0.0.1',tickMs=50}={}){
+export function createAppServer({port=4387,host='127.0.0.1',tickMs=50,independent=false}={}){
   const sessions=new Map(),rooms=new Map(),streams=new Map();
   let loop,heartbeat,cleanup,startedAt=null,closed=false,lastBroadcast=0,gameCache=new Map(),mapCatalog=null;
+  let releaseRoot,publicFiles;
+  const defaultMap=independent?independentMapCatalog.defaultMap:developmentTemplates[0].map;
+  const templates=independent?[{name:'春灯道场 · 练习房',mode:'classic',map:defaultMap}]:developmentTemplates;
   const characters=()=>engine.CHARACTERS,modes=()=>engine.MODES;
   const validCharacter=id=>characters().some(c=>c.id===id),validMode=id=>modes().some(m=>m.id===id);
   const roomStatus=r=>r.game?r.game.status:'waiting';
@@ -39,9 +61,10 @@ export function createAppServer({port=4387,host='127.0.0.1',tickMs=50}={}){
         chat:r.chat.map(m=>({...m})),game:gameCache.get(r.id),paused:r.paused};
     }
     return {session:publicSession(session),rooms:roomList(),currentRoom,characters:characters(),modes:modes(),
-      mapDirectory:{url:'/api/maps',sourceMapCount:mapCatalog.maps.length,candidatePlayableCount:mapCatalog.maps.filter(m=>m.playable).length,defaultMap:'source-201'},
+      mapDirectory:{url:'/api/maps',sourceMapCount:mapCatalog.maps.length,
+        candidatePlayableCount:(independent?mapCatalog.draftMaps:mapCatalog.maps).filter(m=>m.playable).length,defaultMap,independent},
       server:{name:'灵葫大作战本地服务',version:'0.2.0',transport:'HTTP + SSE',authoritative:true,startedAt,
-        note:'独立重制开发服务，不连接腾讯原运营服务器'}};
+        note:independent?'《灵葫大作战》独立预览':'独立重制开发服务，不连接腾讯原运营服务器'}};
   }
   function event(res,data){if(!res.destroyed&&!res.writableEnded)res.write(`event: data\ndata: ${JSON.stringify(data)}\n\n`);}
   function broadcast(){
@@ -80,7 +103,7 @@ export function createAppServer({port=4387,host='127.0.0.1',tickMs=50}={}){
         team:seat%2?'blue':'red',isBot:true,ready:true,seat};
     })].sort((a,b)=>a.seat-b.seat);
   }
-  function makeRoom({name,mode='classic',map='source-201',bots=3,duration=180,channel='free',template=false},session=null){
+  function makeRoom({name,mode='classic',map=defaultMap,bots=3,duration=180,channel='free',template=false},session=null){
     requireValue(rooms.size<MAX_ROOMS,429,'本地房间数量已达上限。','ROOM_LIMIT');
     requireValue(validMode(mode),400,'未知游戏模式。');
     const selectedMap=chooseMap(map,mode);
@@ -187,10 +210,19 @@ export function createAppServer({port=4387,host='127.0.0.1',tickMs=50}={}){
   async function staticFile(req,res,url){
     let rel;try{rel=decodeURIComponent(url.pathname);}catch{throw new ApiError(400,'路径编码不正确。');}
     requireValue(!rel.split('/').some(p=>p.startsWith('.')&&p!==''),403,'不可读取此路径。');
-    let file=path.resolve(ROOT,'.'+rel);requireValue(file===ROOT||file.startsWith(ROOT+path.sep),403,'不可读取此路径。');
-    requireValue(!['server','tests','scripts'].includes(path.relative(ROOT,file).split(path.sep)[0].toLowerCase()),403,'此目录不是网页资源。');
-    if((await stat(file)).isDirectory())file=path.join(file,'index.html');const resolved=await realpath(file);
-    requireValue(resolved.toLowerCase().startsWith((ROOT+path.sep).toLowerCase()),403,'不可读取外部资源。');
+    let file,resolved;
+    if(independent){
+      const name=rel==='/'?'index.html':rel.slice(1);
+      requireValue(publicFiles.has(name),404,'文件未列入独立预览。','NOT_FOUND');
+      file=path.join(releaseRoot,name);
+      resolved=await realpath(file);
+      requireValue(resolved===file,403,'不可读取重定向的资源路径。');
+    }else{
+      file=path.resolve(ROOT,'.'+rel);requireValue(file===ROOT||file.startsWith(ROOT+path.sep),403,'不可读取此路径。');
+      requireValue(!['server','tests','scripts'].includes(path.relative(ROOT,file).split(path.sep)[0].toLowerCase()),403,'此目录不是网页资源。');
+      if((await stat(file)).isDirectory())file=path.join(file,'index.html');resolved=await realpath(file);
+      requireValue(resolved.toLowerCase().startsWith((ROOT+path.sep).toLowerCase()),403,'不可读取外部资源。');
+    }
     const bytes=await readFile(resolved);res.writeHead(200,{'Content-Type':MIME[path.extname(file).toLowerCase()]||'application/octet-stream',
       'Content-Length':bytes.length,'Cache-Control':'no-cache','X-Content-Type-Options':'nosniff'});res.end(req.method==='HEAD'?undefined:bytes);
   }
@@ -205,11 +237,11 @@ export function createAppServer({port=4387,host='127.0.0.1',tickMs=50}={}){
       }
       if(req.method==='POST'&&req.headers.origin){let origin;try{origin=new URL(req.headers.origin);}catch{}
         requireValue(origin&&origin.host===req.headers.host&&['http:','https:'].includes(origin.protocol),403,'请求来源不匹配。','ORIGIN_REJECTED');}
-      if(req.method==='GET'&&url.pathname==='/api/health'){json(res,200,{ok:true,name:'QQ堂重制本地服务',version:'0.2.0',authoritative:true});return;}
-      if(req.method==='GET'&&url.pathname==='/api/maps'){json(res,200,{ok:true,...mapCatalog.publicDirectory()});return;}
+      if(req.method==='GET'&&url.pathname==='/api/health'){json(res,200,{ok:true,name:independent?'灵葫大作战本地服务':'QQ堂重制本地服务',version:'0.2.0',authoritative:true});return;}
+      if(req.method==='GET'&&url.pathname==='/api/maps'){json(res,200,{ok:true,defaultMap,independent,...mapCatalog.publicDirectory()});return;}
       if(req.method==='GET'&&/^\/api\/maps\/[^/]+$/.test(url.pathname)){
         const id=url.pathname.split('/')[3],descriptor=mapCatalog.get(id);requireValue(descriptor,404,'地图目录中不存在此标识。','UNKNOWN_MAP');
-        json(res,200,{ok:true,map:descriptor,sourceMap:mapCatalog.getRuntime(id)});return;
+        json(res,200,{ok:true,map:descriptor,...(independent?{}:{sourceMap:mapCatalog.getRuntime(id)})});return;
       }
       if(req.method==='POST'&&url.pathname==='/api/session'){
         const body=await bodyJSON(req);requireValue(sessions.size<MAX_SESSIONS,429,'本地身份数量已达上限。','SESSION_LIMIT');
@@ -245,9 +277,15 @@ export function createAppServer({port=4387,host='127.0.0.1',tickMs=50}={}){
     for(const name of ['createGame','movePlayer','placeBomb','useItem','tick'])requireValue(typeof engine[name]==='function',500,`游戏引擎缺少${name}接口。`);
     requireValue(Array.isArray(characters())&&characters().length&&Array.isArray(modes())&&modes().length,500,'游戏引擎目录尚未就绪。');
     if(server.listening)return server.address();
-    mapCatalog??=await loadMapCatalog();
-    if(!rooms.size)for(const template of [{name:'中国城01 · 源数据候选',mode:'classic',map:'source-201'},
-      {name:'抢包山 · 自定义技术试稿',mode:'bun',map:'town'},{name:'合作探险 · 自定义技术试稿',mode:'adventure',map:'factory'}]){
+    if(independent){
+      releaseRoot=await realpath(ROOT);
+      publicFiles=await loadPublicFiles(releaseRoot);
+      mapCatalog=independentMapCatalog;
+    }else if(!mapCatalog){
+      const {loadMapCatalog}=await import('./map-catalog.mjs');
+      mapCatalog=await loadMapCatalog();
+    }
+    if(!rooms.size)for(const template of templates){
       if(validMode(template.mode))makeRoom({...template,template:true,bots:3,duration:180});}
     await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(port,host,()=>{server.off('error',reject);resolve();});});startedAt=new Date().toISOString();
     loop=setInterval(()=>{for(const room of rooms.values())if(room.game?.status==='playing'&&!room.paused)engine.tick(room.game,Math.min(100,Math.max(10,tickMs)));

@@ -162,3 +162,45 @@ input[type=range]::-webkit-slider-thumb{background:url('../assets/ui/controls/sl
   .login-panel,.modal{border-image-width:18px 19px}
   .btn.primary,.btn.secondary,.filter,.nav-tab{min-height:44px}
 }
+
+/* Festival accents sit outside the controls' text and hit areas. */
+.login-art{background-position:64% center}
+.login-world-title{
+  display:inline-flex;align-items:center;gap:8px;
+  border:1px solid #bb9458;
+  background:#fbf1dc var(--linghu-paper) center / cover;
+  color:#783a30;
+  font-family:var(--linghu-label);
+  letter-spacing:1px;
+}
+.login-world-title::before{
+  content:'';width:20px;height:29px;flex:none;
+  background:url('../assets/ui/spring-festival-v1/ornaments/lantern.png') center / contain no-repeat;
+}
+.login-quote h2{font-family:var(--linghu-label);color:#284e3e}
+.login-panel::after{
+  content:'';position:absolute;top:12px;right:12px;width:36px;height:32px;pointer-events:none;
+  background:url('../assets/ui/spring-festival-v1/ornaments/plum-blossom.png') center / contain no-repeat;
+}
+.titlebar .edition-tag{
+  border-color:#d4b378;
+  background:#65382e;
+  color:#fff2d0;
+}
+.titlebar .edition-tag::before{
+  content:'';display:inline-block;width:12px;height:20px;margin-right:5px;vertical-align:middle;
+  background:url('../assets/ui/spring-festival-v1/ornaments/knot.png') center / contain no-repeat;
+}
+.game-shell:not(.playing) .main-nav{
+  background:
+    url('../assets/ui/spring-festival-v1/ornaments/paper-cut.png') right 14px center / 37px no-repeat,
+    var(--linghu-paper) center / cover #f6edd8;
+}
+@media(max-width:900px){
+  .game-shell:not(.playing) .main-nav{background:var(--linghu-paper) center / cover #f6edd8}
+}
+@media(max-width:650px){
+  .login-art{background-position:68% 45%}
+  .login-world-title::before{width:16px;height:23px}
+  .login-panel::after{width:27px;height:24px;right:9px}
+}

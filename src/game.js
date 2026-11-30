@@ -24,6 +24,40 @@ export const MODES=[
   {id:'adventure',name:'合作探险',description:'全员合作迎战3波怪物及Boss，清关获胜，全员离场失败。'},
 ];
 const DRAFT_WIDTH=15,DRAFT_HEIGHT=13,DIRS=[[0,-1],[1,0],[0,1],[-1,0]];
+// Hand-authored two-team courtyard. Walkable arcades wrap an open ritual plaza,
+// with paired crate shortcuts at the inner gardens and staggered stone gates.
+const SPRING_LANTERN_ROWS = [
+  '#################',
+  '###....###....###',
+  '##.............##',
+  '#...###....##...#',
+  '#..+##.....##...#',
+  '#...+......+....#',
+  '##.............##',
+  '#....+......+...#',
+  '#...##.....##+..#',
+  '#...##....###...#',
+  '##.............##',
+  '###....###....###',
+  '#################',
+];
+const SPRING_LANTERN_SPAWNS = {
+  red: [[2,3],[2,9],[3,5],[3,7]],
+  blue: [[14,9],[14,3],[13,7],[13,5]],
+};
+const SPRING_LANTERN_WAVES = [{x:8,y:6},{x:8,y:4},{x:8,y:8}];
+const DRAFT_SPAWNS = {red:[[1,1],[1,11],[1,5],[5,1]],blue:[[13,11],[13,1],[13,7],[9,11]]};
+export const SPRING_LANTERN_COURT = Object.freeze({
+  id: 'spring-lantern-court',
+  name: '春灯道场',
+  width: SPRING_LANTERN_ROWS[0].length,
+  height: SPRING_LANTERN_ROWS.length,
+  maxSeats: 8,
+  kind: 'draft-map',
+  playableModes: Object.freeze(MODES.map(({id})=>id)),
+  geometryStatus: 'authored-prototype',
+  playable: true,
+});
 const key=(x,y)=>`${x},${y}`,distance=(a,b)=>Math.abs(a.x-b.x)+Math.abs(a.y-b.y);
 const byId=(g,id)=>g.players.find(p=>p.id===id),active=(g,p)=>g.status==='playing'&&p?.alive;
 const specFor=id=>CHARACTERS.find(c=>c.id===id)||CHARACTERS[0];
@@ -55,6 +89,7 @@ const escape=(g,p,danger,max=10)=>route(g,p,n=>!danger.has(key(n.x,n.y)),{max});
 
 export function createGame({mode='classic',map='courtyard',duration=180,seed=42,participants,sourceMap=null}={}){
   const chosenMode=MODES.some(m=>m.id===mode)?mode:'classic';
+  const authoredCourt=!sourceMap&&map===SPRING_LANTERN_COURT.id?SPRING_LANTERN_COURT:null;
   if(String(map).startsWith('source-')&&!sourceMap)throw new SourceMapError('SOURCE_DATA_REQUIRED','源地图必须由本地目录加载，不能退回随机试稿。');
   if(sourceMap&&(!sourceMap.playableModes?.includes(chosenMode)||sourceMap.kind!=='source-map'))throw new SourceMapError('SOURCE_RULE_UNSUPPORTED','此源地图未核验支持所选模式，不能编造目标点或关卡。');
   if(sourceMap&&Array.isArray(participants)&&participants.length>sourceMap.playerLimit)throw new SourceMapError('SOURCE_PLAYER_LIMIT',`此图最多${sourceMap.playerLimit}人。`);
@@ -63,23 +98,30 @@ export function createGame({mode='classic',map='courtyard',duration=180,seed=42,
     {id:'bot-2',name:CLASSIC_CHARACTER_APPEARANCES.wukong.name+' · AI',character:'wukong',team:'red',isBot:true},{id:'bot-3',name:CLASSIC_CHARACTER_APPEARANCES.titan.name+' · AI',character:'titan',team:'blue',isBot:true},
   ];
   if(sourceMap&&source.length>sourceMap.playerLimit)throw new SourceMapError('SOURCE_PLAYER_LIMIT',`此图最多${sourceMap.playerLimit}人。`);
-  const g={id:`qqt-${chosenMode}-${(Number(seed)>>>0).toString(36)}`,width:sourceMap?.width??DRAFT_WIDTH,height:sourceMap?.height??DRAFT_HEIGHT,grid:[],time:0,
+  const g={id:`${authoredCourt?'linghu':'qqt'}-${chosenMode}-${(Number(seed)>>>0).toString(36)}`,
+    width:sourceMap?.width??authoredCourt?.width??DRAFT_WIDTH,height:sourceMap?.height??authoredCourt?.height??DRAFT_HEIGHT,grid:[],time:0,
     duration:Number.isFinite(duration)?Math.max(1,duration):180,status:'playing',winnerTeam:null,mode:chosenMode,map:String(map),
-    players:[],bombs:[],blasts:[],pickups:[],objectives:{red:{x:1,y:6,buns:3},blue:{x:13,y:6,buns:3}},monsters:[],scores:{red:0,blue:0},events:[],
+    players:[],bombs:[],blasts:[],pickups:[],objectives:{red:{x:authoredCourt?2:1,y:6,buns:3},blue:{x:authoredCourt?14:13,y:6,buns:3}},monsters:[],scores:{red:0,blue:0},events:[],
     wave:chosenMode==='adventure'?1:0,totalWaves:3,targetScore:chosenMode==='bun'?3:10,endReason:null,
     _randomState:(Number(seed)>>>0)||42,_bombId:0,_eventId:0,_nextSkyAt:800,_nextFireAt:8000,_waveReadyAt:null};
-  g.mapKind=sourceMap?'source-map':'draft-map';g.geometryStatus=sourceMap?.geometryStatus||'unaccepted-custom-draft';g.maxSeats=sourceMap?.playerLimit??8;
-  const spawn={red:[[1,1],[1,11],[1,5],[5,1]],blue:[[13,11],[13,1],[13,7],[9,11]]},all=[...spawn.red,...spawn.blue],protectedCells=new Set();
-  for(const[x,y]of all)for(const[dx,dy]of[[0,0],...DIRS])protectedCells.add(key(x+dx,y+dy));
-  const density=chosenMode==='push'?0.48:map==='town'?0.46:map==='factory'?0.28:0.35;
+  g.mapKind=sourceMap?'source-map':'draft-map';g.geometryStatus=sourceMap?.geometryStatus||authoredCourt?.geometryStatus||'unaccepted-custom-draft';g.maxSeats=sourceMap?.playerLimit??authoredCourt?.maxSeats??8;
+  const spawn=authoredCourt?SPRING_LANTERN_SPAWNS:DRAFT_SPAWNS,all=[...spawn.red,...spawn.blue];
   if(sourceMap){
     g.sourceMap=structuredClone(sourceMap);g.map=sourceMap.id;g.grid=g.sourceMap.grid.map(row=>[...row]);
     g.objectives={red:null,blue:null};g.originalTargets=structuredClone(sourceMap.targets);
     g.originalSpawnGroups=structuredClone(sourceMap.spawnGroups);
-  }else for(let y=0;y<g.height;y++){const row=[];for(let x=0;x<g.width;x++){
-    const wall=x===0||y===0||x===g.width-1||y===g.height-1||(x%2===0&&y%2===0),corridor=x===1||x===13||y===1||y===11||x===7||y===5||y===7;
-    row.push(wall?1:!corridor&&!protectedCells.has(key(x,y))&&random(g)<density?2:0);
-  }g.grid.push(row);}
+  }else if(authoredCourt){
+    const tile = {'.':0,'#':1,'+':2};
+    g.grid=SPRING_LANTERN_ROWS.map(row=>Array.from(row,cell=>tile[cell]));
+  }else{
+    const protectedCells=new Set();
+    for(const[x,y]of all)for(const[dx,dy]of[[0,0],...DIRS])protectedCells.add(key(x+dx,y+dy));
+    const density=chosenMode==='push'?0.48:map==='town'?0.46:map==='factory'?0.28:0.35;
+    for(let y=0;y<g.height;y++){const row=[];for(let x=0;x<g.width;x++){
+      const wall=x===0||y===0||x===g.width-1||y===g.height-1||(x%2===0&&y%2===0),corridor=x===1||x===13||y===1||y===11||x===7||y===5||y===7;
+      row.push(wall?1:!corridor&&!protectedCells.has(key(x,y))&&random(g)<density?2:0);
+    }g.grid.push(row);}
+  }
   const ids=new Set(),usedSpawns=new Set(),indices={red:0,blue:0};
   const sourceSpawns=sourceMap?[...sourceMap.spawnGroups.A,...sourceMap.spawnGroups.B].filter((point,index,list)=>list.findIndex(other=>other.x===point.x&&other.y===point.y)===index):null;
   source.forEach((entry,i)=>{
@@ -191,7 +233,8 @@ function respawn(g,p){
   p.x=point.x;p.y=point.y;p.alive=true;p.trappedUntil=null;p.respawnAt=null;p.invulnerableUntil=g.time+2000;p.hp=1;p._moveAt=g.time;emit(g,'respawn',{playerId:p.id});
 }
 function spawnWave(g){
-  const count=g.wave===1?2:3,cells=[{x:7,y:6},{x:7,y:3},{x:7,y:9}],monsters=[];
+  const count=g.wave===1?2:3,monsters=[];
+  const cells=g.map===SPRING_LANTERN_COURT.id?SPRING_LANTERN_WAVES:[{x:7,y:6},{x:7,y:3},{x:7,y:9}];
   for(let i=0;i<count;i++){const boss=g.wave===3&&i===0,hp=boss?6:g.wave===1?1:2,point=cells[i];g.grid[point.y][point.x]=0;monsters.push({id:`wave-${g.wave}-monster-${i+1}`,...point,hp,maxHp:hp,boss,alive:true,_nextMove:g.time+700+i*130,_attackAt:g.time+1500,_blastHits:[]});}
   g.monsters=monsters;g._waveReadyAt=null;emit(g,'wave',{wave:g.wave,monsters:count});
 }
