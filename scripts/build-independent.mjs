@@ -101,14 +101,16 @@ const spring=await readJson('assets/ui/spring-festival-v1/manifest.json');
 const arenaFloor=await readJson('assets/ui/spring-festival-v1/arena/master-v1.png.generation.json');
 for(const {file,sha256} of [spring.courtyard.master,...spring.exports,arenaFloor])trackAsset(file,sha256);
 const springUi='assets/ui/spring-festival-v2';
-const [springControls,springHud,springResults,...springScenes]=await Promise.all([
+const [springControls,springHud,springResults,springRoomStates,...springScenes]=await Promise.all([
   readJson(springUi+'/controls/manifest.json'),
   readJson(springUi+'/hud/manifest.json'),
   readJson(springUi+'/results/manifest.json'),
+  readJson(springUi+'/room-states/manifest.json'),
   ...['lobby','room','shop'].map(scene=>readJson(springUi+'/scenes/'+scene+'/master-v1.png.generation.json')),
 ]);
 for(const {file,sha256} of [...springControls.controls,...springResults.exports,...springScenes])trackAsset(file,sha256);
 for(const {file,sha256} of springHud.exports)trackAsset(springUi+'/hud/'+file,sha256);
+for(const {file,sha256} of springRoomStates.exports)trackAsset(springUi+'/room-states/'+file,sha256);
 const generated=new Map([
   ['index.html',index.replace('</head>','<meta name="linghu-build" content="independent"></head>')],
   ['package.json',{name:'linghu-independent-preview',private:true,type:'module',

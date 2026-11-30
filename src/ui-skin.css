@@ -272,10 +272,15 @@ input[type=range]::-webkit-slider-thumb{background:url('../assets/ui/controls/sl
   height:28px;
   flex-basis:28px;
 }
+.empty-state>.painted-icon{width:80px;height:80px}
+.seat-art>.painted-icon{width:52px;height:52px}
+.seat-top .tag .painted-icon{width:23px;height:23px;flex-basis:23px;margin-right:3px}
 @media(max-width:650px){
   .spring-lobby-heading,.spring-room-heading{
     background-image:linear-gradient(90deg,#faf0dcf7 0%,#faf0dcdb 56%,#faf0dc33),var(--spring-heading-scene);
     background-position:center,65% center;
   }
   .wardrobe-display{grid-column:1;grid-row:1/5;min-height:132px;padding:7px}
+  .seat-art>.painted-icon{width:44px;height:44px}
+  .seat-top .tag .painted-icon{width:20px;height:20px;flex-basis:20px;margin-right:2px}
 }
