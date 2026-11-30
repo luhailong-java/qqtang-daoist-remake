@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "verifiedOn": "2026-11-30",
+  "scope": "In-memory negative checks of exact split-page admission",
+  "pageRepairSelection": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/page-repairs.json",
+    "sha256": "ad2729cc703a894dbf659e11024cad5568e9b5ae353239bff838d23dce483cc7"
+  },
+  "converter": {
+    "file": "scripts/build-native-map-elements-extra.py",
+    "sha256": "20c9e4d32e7590d5003155d89d2b82603039d756e32c82c28dd3c02b546dc6ec"
+  },
+  "checks": [
+    {
+      "case": "missing-class",
+      "rejected": true,
+      "guard": "Split page repair did not preserve the exact whole original source class/alias set"
+    },
+    {
+      "case": "duplicate-class",
+      "rejected": true,
+      "guard": "Split repair selected a class outside its exact returned page"
+    },
+    {
+      "case": "source-size",
+      "rejected": true,
+      "guard": "Split repair changed complete source frames/aliases/render roles"
+    },
+    {
+      "case": "source-alias-offset",
+      "rejected": true,
+      "guard": "Split repair changed complete source frames/aliases/render roles"
+    },
+    {
+      "case": "unused-slot",
+      "rejected": true,
+      "guard": "Split replacement pages must contain every occupied cell and no unused cells"
+    },
+    {
+      "case": "unrelated-edit-target",
+      "rejected": true,
+      "guard": "Split page repair lacks its exact actual image/source binding"
+    },
+    {
+      "case": "missing-real-prior",
+      "rejected": true,
+      "guard": "Split repair revision changed its prior fixed frame/cell registration"
+    },
+    {
+      "case": "changed-registered-window",
+      "rejected": true,
+      "guard": "Split repair revision changed its prior fixed frame/cell registration"
+    },
+    {
+      "case": "cropped-source-proof",
+      "rejected": true,
+      "guard": "Split repair viewport cropped or rebound an original complete source frame"
+    },
+    {
+      "case": "selection-other-sha",
+      "rejected": true,
+      "guard": "Split repair class selection belongs to another returned master SHA"
+    },
+    {
+      "case": "selection-overlap",
+      "rejected": true,
+      "guard": "Split repair changed or duplicated original source class identities"
+    },
+    {
+      "case": "selection-missing-class",
+      "rejected": true,
+      "guard": "Split page repair did not preserve the exact whole original source class/alias set"
+    },
+    {
+      "case": "selection-foreign-class",
+      "rejected": true,
+      "guard": "Split repair selected a class outside its exact returned page"
+    }
+  ],
+  "passed": true,
+  "inputFilesMutated": false,
+  "sourceProgramsExecuted": false,
+  "imageGenerationInvoked": false,
+  "nativeRuntimeVerified": false
+}

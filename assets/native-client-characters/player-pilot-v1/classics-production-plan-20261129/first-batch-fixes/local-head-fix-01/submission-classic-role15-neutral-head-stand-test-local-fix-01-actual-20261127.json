@@ -1,0 +1,14 @@
+{
+  "tool": "image_gen.imagegen",
+  "input": {
+    "prompt": "真实编辑第2张失败稿。第1张是已在调用前固定的共同局部取景窗，四格均为36×36逻辑像素，对应演员100坐标中的固定原点[32, 27]；四向同倍率、同一逆变换，不看任何生成包围盒。输出正方形透明RGBA、恰好2列2行，每格是等大的36:36矩形。四格依次右、背、左、前。严格在第1张绿色矩形内画本格的新部件，去掉纸底/绿线/文字；不要在外面补画任何实体。仅画通用暖肤色圆头壳和耳，不画眼眉鼻嘴、胡须、头发、冠巾、衣服或任何个人特征。侧面为源近侧耳轮与头壳，背面/正面为无五官皮肤面，四向分别按源原形。材质和手绘完成度参照第3张新林冲和第4张已批准板；源只定坐标/姿态，不照抄旧像素方块高光。第5张仅看原8层分工。保持第2张已正确的温润肤色/林冲身份要素，修正尺寸和注册；不把它整图缩小当成修稿。\n格1源f0，此格局部允许rect[1, 2, 34, 35]，对应actor原rect[33, 29, 66, 62]。\n格2源f1，此格局部允许rect[0, 1, 36, 35]，对应actor原rect[32, 28, 68, 62]。\n格3源f2，此格局部允许rect[2, 2, 35, 35]，对应actor原rect[34, 29, 67, 62]。\n格4源f3，此格局部允许rect[0, 1, 36, 35]，对应actor原rect[32, 28, 68, 62]。\n只画部件，不画全身人物、额外肢体、UI、底盘、光雾、网格或字；图像外侧真正Alpha0。原生窗之外留白，不能先扩画后裁掉。",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-characters\\player-pilot-v1\\classics-production-plan-20261129\\first-batch-fixes\\local-head-fix-01\\source-common-viewport-guide.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-characters\\player-pilot-v1\\classics-production-plan-20261129\\future-mothers\\neutral-head-stand-test-v1.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\characters\\classics-masters-v1\\lin-chong\\master-rgba.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\characters\\classics-preview-v1\\preview-three-heroes-v1.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-characters\\player-pilot-v1\\classics-production-plan-20261129\\source-role15\\guides\\role15-eight-stand-layers.png"
+    ],
+    "transparent_background": true
+  }
+}

@@ -1,0 +1,1002 @@
+{
+  "schemaVersion": 1,
+  "id": "map-elements-08",
+  "sourceJob": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/image-jobs/map-elements-08.json",
+    "sha256": "d4ab1414cebd757e08fe92fc3f957ceec0314be05c5163ba1ba88b251ff5928a"
+  },
+  "motherFile": "assets/native-client-maps/map-elements-extra-v1/mother-08.png",
+  "input": {
+    "prompt": "为《灵葫大作战》绘制可拆分的原创道家Q版地图图元完整状态图集。\n画布1536×1024，严格6列×4行，行优先顺序，固定等大格。只画本页列出的对象/破坏残片/触发状态。\n第1参考为用户当前地图：沿用温润青玉、朱砂漆木、象牙白石、少量暖金和清透湖蓝，圆润Q版体块，精细但小尺寸可辨的描边及柔和手绘明暗。不可复制地图UI、标签或完整场景。自有同类接触表只用于同一物体静态外观与材质连续，未获用户动画验收；最后的源图接触表只参考每格的物件用途、前后左右、阶段和完整原生框比例，必须重绘成我们的原创道家Q版，不保留原像素。\n相机固定为原图正面偏俯视的地图图元视角，无透视镜头变化；一组连续阶段必须是同一物体相同材质同一尺度，破碎由完整裂开到碎屑扩散，触发依次下压/爆裂/降层。各阶段不能简单复制同一帧，也不能仅换色。保留每个完整原生框内的相对构图和基座位置，原生框大小/偏移不同的阶段依源接触表形变演进；不以可见物的中心替代原框注册。输出完整对象和全部飞散碎片、烟尘/火花，不裁尖、不掉零件。\n本页所有独立物件及残片之外必须为真实RGBA透明Alpha0，不画地面、投影底板、纸卡、棋盘格、背景色、发光矩形、画框、文字、编号、格线或水印。形体与所有粒子距离所在格边至少24px，格间保留至少48px清晰透明隔离带，不得跨格。冰晶/火焰/白烟仍需有可见非透明颜色和体积，不能把整个阶段擦空。\n第1格，第1行第1列，C134，elem2_die 原帧0，完整原生框[40, 44]：1002暖金砂石砌块，大小错缝的圆润金黄石砖与暖棕底座：上部砌砖破裂初期，左上与右下白青尘团，保留多块完整砖。\n第2格，第1行第2列，C135，elem2_die 原帧1，完整原生框[44, 53]：1002暖金砂石砌块，大小错缝的圆润金黄石砖与暖棕底座：中部金砖向外移开，裂缝更宽，尘团在上左和低右，底座半碎。\n第3格，第1行第3列，C136，elem2_die 原帧2，完整原生框[46, 54]：1002暖金砂石砌块，大小错缝的圆润金黄石砖与暖棕底座：低矮金黄石砖残堆，几片小屑悬空，白尘基本散开，原生框稍扩大。\n第4格，第1行第4列，C137，elem3_die 原帧0，完整原生框[40, 44]：1003朱砂砂岩砌块，橙红暖岩石错缝结构与深红棕底座：橙红石面初裂，上左与低右出现青白尘团，底座尚完整。\n第5格，第1行第5列，C138，elem3_die 原帧1，完整原生框[44, 53]：1003朱砂砂岩砌块，橙红暖岩石错缝结构与深红棕底座：红砂岩大块向外分离，中部开暗缝，左上、右侧白青石尘。\n第6格，第1行第6列，C139，elem3_die 原帧2，完整原生框[46, 54]：1003朱砂砂岩砌块，橙红暖岩石错缝结构与深红棕底座：低矮朱砂岩碎石堆，顶部稀疏橙红小石片和白青尘团，不能变成金黄同格。\n第7格，第2行第1列，C140，elem6_die 原帧0，完整原生框[44, 58]：1006朱砂云纹小圆鼓，暖金鼓面与金属包边、红漆圆腹：鼓面中央裂成几块，鼓圈完整，红漆圆腹出现细裂。\n第8格，第2行第2列，C141，elem6_die 原帧1，完整原生框[44, 53]：1006朱砂云纹小圆鼓，暖金鼓面与金属包边、红漆圆腹：鼓面块略上翘并错位，鼓圈向外裂开，红漆鼓腹裂缝加深。\n第9格，第2行第3列，C142，elem6_die 原帧2，完整原生框[43, 47]：1006朱砂云纹小圆鼓，暖金鼓面与金属包边、红漆圆腹：鼓面大块向上飞离，红鼓腹压扁塌陷成残片，金属短边与木屑分散。\n第10格，第2行第4列，C143，elem8_trigger 原帧0，完整原生框[48, 65]：1008朱砂双坡小檐花龛，象牙白金边山形屋顶、红色横带、下方红花与深绿叶：完整花龛触发左抖相位，左侧有细暖金尘星，红花数量和龛体稳定。\n第11格，第2行第5列，C144，elem8_trigger 原帧1，完整原生框[40, 64]：1008朱砂双坡小檐花龛，象牙白金边山形屋顶、红色横带、下方红花与深绿叶：同一花龛收窄的中间相位，几乎无外星屑，顶部与低部保持原完整框注册。\n第12格，第2行第6列，C145，elem8_trigger 原帧2，完整原生框[48, 65]：1008朱砂双坡小檐花龛，象牙白金边山形屋顶、红色横带、下方红花与深绿叶：同一花龛向右舒展相位，右侧金星多于左侧，屋檐和花盆不改变。\n第13格，第3行第1列，C146，elem10_trigger 原帧0，完整原生框[49, 65]：1010暖金双坡小檐花龛，象牙白暖金边屋顶、金黄色横带、黄色小花与深绿叶：花龛左轻抖相位，左下暖金细星，黄色花瓣清楚。\n第14格，第3行第2列，C147，elem10_trigger 原帧1，完整原生框[40, 64]：1010暖金双坡小檐花龛，象牙白暖金边屋顶、金黄色横带、黄色小花与深绿叶：花龛收窄中间相位，顶部不变、金色横带和黄色花盘稳定，无大尘团。\n第15格，第3行第3列，C148，elem10_trigger 原帧2，完整原生框[49, 64]：1010暖金双坡小檐花龛，象牙白暖金边屋顶、金黄色横带、黄色小花与深绿叶：花龛右舒展相位，右下有少量金星，黄花和深绿叶保持独立细节。\n未使用格（按1开始编号）16,17,18,19,20,21,22,23,24整格必须真实Alpha0，不生成任何图形。\n只返回单张真实透明图集。不能用文字说明或接触表截图替代成图。",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\style-reference-world-map.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\own-peer-contact-08.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-contact-08.png"
+    ],
+    "transparent_background": true
+  },
+  "grid": {
+    "columns": 6,
+    "rows": 4
+  },
+  "cells": [
+    {
+      "cellIndex": 0,
+      "row": 0,
+      "column": 0,
+      "classIndex": 134,
+      "sourceNativeSize": [
+        40,
+        44
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/desert/elem2_die.img",
+          "resourceKey": "elem2_die",
+          "resourceNumber": 2,
+          "family": "desert",
+          "stateSuffix": "die",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            2,
+            9
+          ],
+          "classIndex": 134
+        }
+      ],
+      "individualDesign": "1002暖金砂石砌块，大小错缝的圆润金黄石砖与暖棕底座：上部砌砖破裂初期，左上与右下白青尘团，保留多块完整砖。"
+    },
+    {
+      "cellIndex": 1,
+      "row": 0,
+      "column": 1,
+      "classIndex": 135,
+      "sourceNativeSize": [
+        44,
+        53
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/desert/elem2_die.img",
+          "resourceKey": "elem2_die",
+          "resourceNumber": 2,
+          "family": "desert",
+          "stateSuffix": "die",
+          "frameIndex": 1,
+          "empty": false,
+          "frameOffset": [
+            1,
+            1
+          ],
+          "classIndex": 135
+        }
+      ],
+      "individualDesign": "1002暖金砂石砌块，大小错缝的圆润金黄石砖与暖棕底座：中部金砖向外移开，裂缝更宽，尘团在上左和低右，底座半碎。"
+    },
+    {
+      "cellIndex": 2,
+      "row": 0,
+      "column": 2,
+      "classIndex": 136,
+      "sourceNativeSize": [
+        46,
+        54
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/desert/elem2_die.img",
+          "resourceKey": "elem2_die",
+          "resourceNumber": 2,
+          "family": "desert",
+          "stateSuffix": "die",
+          "frameIndex": 2,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 136
+        }
+      ],
+      "individualDesign": "1002暖金砂石砌块，大小错缝的圆润金黄石砖与暖棕底座：低矮金黄石砖残堆，几片小屑悬空，白尘基本散开，原生框稍扩大。"
+    },
+    {
+      "cellIndex": 3,
+      "row": 0,
+      "column": 3,
+      "classIndex": 137,
+      "sourceNativeSize": [
+        40,
+        44
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/desert/elem3_die.img",
+          "resourceKey": "elem3_die",
+          "resourceNumber": 3,
+          "family": "desert",
+          "stateSuffix": "die",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            2,
+            9
+          ],
+          "classIndex": 137
+        }
+      ],
+      "individualDesign": "1003朱砂砂岩砌块，橙红暖岩石错缝结构与深红棕底座：橙红石面初裂，上左与低右出现青白尘团，底座尚完整。"
+    },
+    {
+      "cellIndex": 4,
+      "row": 0,
+      "column": 4,
+      "classIndex": 138,
+      "sourceNativeSize": [
+        44,
+        53
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/desert/elem3_die.img",
+          "resourceKey": "elem3_die",
+          "resourceNumber": 3,
+          "family": "desert",
+          "stateSuffix": "die",
+          "frameIndex": 1,
+          "empty": false,
+          "frameOffset": [
+            1,
+            1
+          ],
+          "classIndex": 138
+        }
+      ],
+      "individualDesign": "1003朱砂砂岩砌块，橙红暖岩石错缝结构与深红棕底座：红砂岩大块向外分离，中部开暗缝，左上、右侧白青石尘。"
+    },
+    {
+      "cellIndex": 5,
+      "row": 0,
+      "column": 5,
+      "classIndex": 139,
+      "sourceNativeSize": [
+        46,
+        54
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/desert/elem3_die.img",
+          "resourceKey": "elem3_die",
+          "resourceNumber": 3,
+          "family": "desert",
+          "stateSuffix": "die",
+          "frameIndex": 2,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 139
+        }
+      ],
+      "individualDesign": "1003朱砂砂岩砌块，橙红暖岩石错缝结构与深红棕底座：低矮朱砂岩碎石堆，顶部稀疏橙红小石片和白青尘团，不能变成金黄同格。"
+    },
+    {
+      "cellIndex": 6,
+      "row": 1,
+      "column": 0,
+      "classIndex": 140,
+      "sourceNativeSize": [
+        44,
+        58
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/desert/elem6_die.img",
+          "resourceKey": "elem6_die",
+          "resourceNumber": 6,
+          "family": "desert",
+          "stateSuffix": "die",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 140
+        }
+      ],
+      "individualDesign": "1006朱砂云纹小圆鼓，暖金鼓面与金属包边、红漆圆腹：鼓面中央裂成几块，鼓圈完整，红漆圆腹出现细裂。"
+    },
+    {
+      "cellIndex": 7,
+      "row": 1,
+      "column": 1,
+      "classIndex": 141,
+      "sourceNativeSize": [
+        44,
+        53
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/desert/elem6_die.img",
+          "resourceKey": "elem6_die",
+          "resourceNumber": 6,
+          "family": "desert",
+          "stateSuffix": "die",
+          "frameIndex": 1,
+          "empty": false,
+          "frameOffset": [
+            0,
+            5
+          ],
+          "classIndex": 141
+        }
+      ],
+      "individualDesign": "1006朱砂云纹小圆鼓，暖金鼓面与金属包边、红漆圆腹：鼓面块略上翘并错位，鼓圈向外裂开，红漆鼓腹裂缝加深。"
+    },
+    {
+      "cellIndex": 8,
+      "row": 1,
+      "column": 2,
+      "classIndex": 142,
+      "sourceNativeSize": [
+        43,
+        47
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/desert/elem6_die.img",
+          "resourceKey": "elem6_die",
+          "resourceNumber": 6,
+          "family": "desert",
+          "stateSuffix": "die",
+          "frameIndex": 2,
+          "empty": false,
+          "frameOffset": [
+            0,
+            11
+          ],
+          "classIndex": 142
+        }
+      ],
+      "individualDesign": "1006朱砂云纹小圆鼓，暖金鼓面与金属包边、红漆圆腹：鼓面大块向上飞离，红鼓腹压扁塌陷成残片，金属短边与木屑分散。"
+    },
+    {
+      "cellIndex": 9,
+      "row": 1,
+      "column": 3,
+      "classIndex": 143,
+      "sourceNativeSize": [
+        48,
+        65
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/desert/elem8_trigger.img",
+          "resourceKey": "elem8_trigger",
+          "resourceNumber": 8,
+          "family": "desert",
+          "stateSuffix": "trigger",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 143
+        }
+      ],
+      "individualDesign": "1008朱砂双坡小檐花龛，象牙白金边山形屋顶、红色横带、下方红花与深绿叶：完整花龛触发左抖相位，左侧有细暖金尘星，红花数量和龛体稳定。"
+    },
+    {
+      "cellIndex": 10,
+      "row": 1,
+      "column": 4,
+      "classIndex": 144,
+      "sourceNativeSize": [
+        40,
+        64
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/desert/elem8_trigger.img",
+          "resourceKey": "elem8_trigger",
+          "resourceNumber": 8,
+          "family": "desert",
+          "stateSuffix": "trigger",
+          "frameIndex": 1,
+          "empty": false,
+          "frameOffset": [
+            8,
+            1
+          ],
+          "classIndex": 144
+        }
+      ],
+      "individualDesign": "1008朱砂双坡小檐花龛，象牙白金边山形屋顶、红色横带、下方红花与深绿叶：同一花龛收窄的中间相位，几乎无外星屑，顶部与低部保持原完整框注册。"
+    },
+    {
+      "cellIndex": 11,
+      "row": 1,
+      "column": 5,
+      "classIndex": 145,
+      "sourceNativeSize": [
+        48,
+        65
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/desert/elem8_trigger.img",
+          "resourceKey": "elem8_trigger",
+          "resourceNumber": 8,
+          "family": "desert",
+          "stateSuffix": "trigger",
+          "frameIndex": 2,
+          "empty": false,
+          "frameOffset": [
+            8,
+            0
+          ],
+          "classIndex": 145
+        }
+      ],
+      "individualDesign": "1008朱砂双坡小檐花龛，象牙白金边山形屋顶、红色横带、下方红花与深绿叶：同一花龛向右舒展相位，右侧金星多于左侧，屋檐和花盆不改变。"
+    },
+    {
+      "cellIndex": 12,
+      "row": 2,
+      "column": 0,
+      "classIndex": 146,
+      "sourceNativeSize": [
+        49,
+        65
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/desert/elem10_trigger.img",
+          "resourceKey": "elem10_trigger",
+          "resourceNumber": 10,
+          "family": "desert",
+          "stateSuffix": "trigger",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 146
+        }
+      ],
+      "individualDesign": "1010暖金双坡小檐花龛，象牙白暖金边屋顶、金黄色横带、黄色小花与深绿叶：花龛左轻抖相位，左下暖金细星，黄色花瓣清楚。"
+    },
+    {
+      "cellIndex": 13,
+      "row": 2,
+      "column": 1,
+      "classIndex": 147,
+      "sourceNativeSize": [
+        40,
+        64
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/desert/elem10_trigger.img",
+          "resourceKey": "elem10_trigger",
+          "resourceNumber": 10,
+          "family": "desert",
+          "stateSuffix": "trigger",
+          "frameIndex": 1,
+          "empty": false,
+          "frameOffset": [
+            9,
+            1
+          ],
+          "classIndex": 147
+        }
+      ],
+      "individualDesign": "1010暖金双坡小檐花龛，象牙白暖金边屋顶、金黄色横带、黄色小花与深绿叶：花龛收窄中间相位，顶部不变、金色横带和黄色花盘稳定，无大尘团。"
+    },
+    {
+      "cellIndex": 14,
+      "row": 2,
+      "column": 2,
+      "classIndex": 148,
+      "sourceNativeSize": [
+        49,
+        64
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/desert/elem10_trigger.img",
+          "resourceKey": "elem10_trigger",
+          "resourceNumber": 10,
+          "family": "desert",
+          "stateSuffix": "trigger",
+          "frameIndex": 2,
+          "empty": false,
+          "frameOffset": [
+            9,
+            1
+          ],
+          "classIndex": 148
+        }
+      ],
+      "individualDesign": "1010暖金双坡小檐花龛，象牙白暖金边屋顶、金黄色横带、黄色小花与深绿叶：花龛右舒展相位，右下有少量金星，黄花和深绿叶保持独立细节。"
+    }
+  ],
+  "emptyCellIndices": [
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "sourceContract": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/source-contract.json",
+    "sha256": "aa5fbd5a9ed9741d29d38c7bdc18e596f1ea1832394a5eebf2f92977af415885"
+  },
+  "newImageGenerationPerformed": false,
+  "allSelectedReferenceImagesActuallyViewed": true,
+  "referenceList": [
+    {
+      "file": "assets/native-client-maps/map-elements-extra-v1/style-reference-world-map.png",
+      "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\style-reference-world-map.png",
+      "purpose": "Primary map drawing, Daoist architecture/rocks/plants, environment palette, round Q proportions and painted materials; UI text/layout excluded",
+      "referenceProvenance": {
+        "file": "assets/native-client-maps/map-elements-extra-v1/style-reference-world-map.png.source.json",
+        "sha256": "bd4e42537f9c80580300a3d2d2845abc56b7c5537c193c07c2c3a56042d51132"
+      },
+      "allCompositeMembers": [],
+      "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+    },
+    {
+      "file": "assets/native-client-maps/map-elements-extra-v1/own-peer-contact-08.png",
+      "sha256": "7f7d6c7cd9d59cfda25ce34567fdc3fb50dc1449c1874083256992377e475771",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\own-peer-contact-08.png",
+      "purpose": "Matching own Daoist Q stand candidates; continuity reference only. Every source member is explicitly listed.",
+      "referenceProvenance": {
+        "file": "assets/native-client-maps/map-elements-extra-v1/own-peer-contact-08.png.source.json",
+        "sha256": "ec4e7106e43a01d01699876e16cb84b32c0e06f71c9f6bd0bb60716840c616c8"
+      },
+      "allCompositeMembers": [
+        {
+          "elementId": 1002,
+          "file": "assets/maps/desert/pieces/1002-gold-brick.png",
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\maps\\desert\\pieces\\1002-gold-brick.png",
+          "sha256": "a5822fc44da616d69d232015189bda8bddb6abdfe0cbeb7f392002e55971e44d",
+          "purpose": "Existing project stand identity/material reference for corresponding die/trigger sequence; static candidate is not accepted animation",
+          "sourceArtworkRecord": {
+            "file": "assets/maps/desert/pieces/1002-gold-brick.png",
+            "sha256": "a5822fc44da616d69d232015189bda8bddb6abdfe0cbeb7f392002e55971e44d",
+            "generationRecord": "assets/maps/desert/props-a-v1.png.generation.json",
+            "generationRecords": [
+              "assets/maps/desert/props-a-v1.png.generation.json"
+            ],
+            "origins": [
+              {
+                "file": "assets/maps/desert/props-a-v1.png",
+                "sha256": "c9037b8e1e0ca408c4875d7350380761672941a6cadc11c021896ecb46692ee8",
+                "generationRecord": "assets/maps/desert/props-a-v1.png.generation.json"
+              }
+            ],
+            "provenanceRecord": "assets/maps/desert/pieces/1002-gold-brick.png.provenance.json",
+            "provenanceSha256": "8f21e10cd2fcebf0c3f824e3991dd070cda55d406484d19a1d9c9cd3e5bb50ed",
+            "artManifest": "assets/maps/desert/art.json",
+            "status": "painted-candidate-awaiting-source-lookup-anchor-and-in-game-validation",
+            "geometryAccepted": false,
+            "accepted": false
+          }
+        },
+        {
+          "elementId": 1003,
+          "file": "assets/maps/desert/pieces/1003-cinnabar-brick.png",
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\maps\\desert\\pieces\\1003-cinnabar-brick.png",
+          "sha256": "0b4ea458eedfa5f3d2bb3a94cf9a4be5f53e22b7ef3c04998f743ddd22d82e4c",
+          "purpose": "Existing project stand identity/material reference for corresponding die/trigger sequence; static candidate is not accepted animation",
+          "sourceArtworkRecord": {
+            "file": "assets/maps/desert/pieces/1003-cinnabar-brick.png",
+            "sha256": "0b4ea458eedfa5f3d2bb3a94cf9a4be5f53e22b7ef3c04998f743ddd22d82e4c",
+            "generationRecord": "assets/maps/desert/props-a-v1.png.generation.json",
+            "generationRecords": [
+              "assets/maps/desert/props-a-v1.png.generation.json"
+            ],
+            "origins": [
+              {
+                "file": "assets/maps/desert/props-a-v1.png",
+                "sha256": "c9037b8e1e0ca408c4875d7350380761672941a6cadc11c021896ecb46692ee8",
+                "generationRecord": "assets/maps/desert/props-a-v1.png.generation.json"
+              }
+            ],
+            "provenanceRecord": "assets/maps/desert/pieces/1003-cinnabar-brick.png.provenance.json",
+            "provenanceSha256": "7e880c23c18d6475260d5fe1d2ab5b939678836f1c320a8cfd972270036dfa2d",
+            "artManifest": "assets/maps/desert/art.json",
+            "status": "painted-candidate-awaiting-source-lookup-anchor-and-in-game-validation",
+            "geometryAccepted": false,
+            "accepted": false
+          }
+        },
+        {
+          "elementId": 1006,
+          "file": "assets/maps/desert/pieces/1006-cinnabar-drum.png",
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\maps\\desert\\pieces\\1006-cinnabar-drum.png",
+          "sha256": "8a0357b09b9789e1269af0573c23fba1b05c9f1bf2c862954d5e26bb9d97281f",
+          "purpose": "Existing project stand identity/material reference for corresponding die/trigger sequence; static candidate is not accepted animation",
+          "sourceArtworkRecord": {
+            "file": "assets/maps/desert/pieces/1006-cinnabar-drum.png",
+            "sha256": "8a0357b09b9789e1269af0573c23fba1b05c9f1bf2c862954d5e26bb9d97281f",
+            "generationRecord": "assets/maps/desert/props-a-v1.png.generation.json",
+            "generationRecords": [
+              "assets/maps/desert/props-a-v1.png.generation.json"
+            ],
+            "origins": [
+              {
+                "file": "assets/maps/desert/props-a-v1.png",
+                "sha256": "c9037b8e1e0ca408c4875d7350380761672941a6cadc11c021896ecb46692ee8",
+                "generationRecord": "assets/maps/desert/props-a-v1.png.generation.json"
+              }
+            ],
+            "provenanceRecord": "assets/maps/desert/pieces/1006-cinnabar-drum.png.provenance.json",
+            "provenanceSha256": "8264c11783b6d90e5ace1d25c760aeb838d7753135e74887fdaa46e7de12d426",
+            "artManifest": "assets/maps/desert/art.json",
+            "status": "painted-candidate-awaiting-source-lookup-anchor-and-in-game-validation",
+            "geometryAccepted": false,
+            "accepted": false
+          }
+        },
+        {
+          "elementId": 1008,
+          "file": "assets/maps/desert/pieces/1008-desert-v1.png",
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\maps\\desert\\pieces\\1008-desert-v1.png",
+          "sha256": "e994f13b4afee59f18d8f711b3495155bb6b0728ba2e19e89ea8b9b289b7fd8a",
+          "purpose": "Existing project stand identity/material reference for corresponding die/trigger sequence; static candidate is not accepted animation",
+          "sourceArtworkRecord": {
+            "file": "assets/maps/desert/pieces/1008-desert-v1.png",
+            "sha256": "e994f13b4afee59f18d8f711b3495155bb6b0728ba2e19e89ea8b9b289b7fd8a",
+            "generationRecord": "assets/maps/desert/props-b-v1.png.generation.json",
+            "generationRecords": [
+              "assets/maps/desert/props-b-v1.png.generation.json"
+            ],
+            "origins": [
+              {
+                "file": "assets/maps/desert/props-b-v1.png",
+                "sha256": "8cdae79fc3b40d09989bfec6e4b7143b6f4e0900575917e81fb40a9dc8a7b4fe",
+                "generationRecord": "assets/maps/desert/props-b-v1.png.generation.json"
+              }
+            ],
+            "provenanceRecord": "assets/maps/desert/pieces/1008-desert-v1.png.provenance.json",
+            "provenanceSha256": "075e0e6d7599d83707125674f2cca980f9ac56acce1f5834e9a6a1c7b6cc810b",
+            "artManifest": "assets/maps/desert/art.json",
+            "status": "painted-candidate-awaiting-source-lookup-anchor-and-in-game-validation",
+            "geometryAccepted": false,
+            "accepted": false
+          }
+        },
+        {
+          "elementId": 1010,
+          "file": "assets/maps/desert/pieces/1010-desert-v1.png",
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\maps\\desert\\pieces\\1010-desert-v1.png",
+          "sha256": "a8eff5a381f25dc7480991179a83441542a3c7a2acecbe452807f6f1628ad0b2",
+          "purpose": "Existing project stand identity/material reference for corresponding die/trigger sequence; static candidate is not accepted animation",
+          "sourceArtworkRecord": {
+            "file": "assets/maps/desert/pieces/1010-desert-v1.png",
+            "sha256": "a8eff5a381f25dc7480991179a83441542a3c7a2acecbe452807f6f1628ad0b2",
+            "generationRecord": "assets/maps/desert/props-b-v1.png.generation.json",
+            "generationRecords": [
+              "assets/maps/desert/props-b-v1.png.generation.json"
+            ],
+            "origins": [
+              {
+                "file": "assets/maps/desert/props-b-v1.png",
+                "sha256": "8cdae79fc3b40d09989bfec6e4b7143b6f4e0900575917e81fb40a9dc8a7b4fe",
+                "generationRecord": "assets/maps/desert/props-b-v1.png.generation.json"
+              }
+            ],
+            "provenanceRecord": "assets/maps/desert/pieces/1010-desert-v1.png.provenance.json",
+            "provenanceSha256": "43bafac89ab278ad6f6e090e2682a0dbb02da8983a382fc1382fedb1ea70c1ce",
+            "artManifest": "assets/maps/desert/art.json",
+            "status": "painted-candidate-awaiting-source-lookup-anchor-and-in-game-validation",
+            "geometryAccepted": false,
+            "accepted": false
+          }
+        }
+      ],
+      "originalAbsolutePath": null
+    },
+    {
+      "file": "assets/native-client-maps/map-elements-extra-v1/source-contact-08.png",
+      "sha256": "e3b2893856729ec145bca1ae659059e4be07fb8b7b23fbfb327724e917e99a13",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-contact-08.png",
+      "purpose": "Complete sourceRGBA, all ordered frame positions, facing/state and native geometry reference only; no source pixels/Alpha in own art",
+      "referenceProvenance": {
+        "file": "assets/native-client-maps/map-elements-extra-v1/source-contact-08.png.source.json",
+        "sha256": "465b29db4c27ec0e8bf0b1cdd8d7cbda007054aec155ac34cecfa2c0ba86a57f"
+      },
+      "allCompositeMembers": [
+        {
+          "classIndex": 134,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-134.png",
+            "sha256": "fef73262eb23d2be21640c4429fdbef142b441d18d183006533dfcf925ddf15a"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-134.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/desert/elem2_die.img",
+              "resourceKey": "elem2_die",
+              "resourceNumber": 2,
+              "family": "desert",
+              "stateSuffix": "die",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                2,
+                9
+              ],
+              "classIndex": 134
+            }
+          ]
+        },
+        {
+          "classIndex": 135,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-135.png",
+            "sha256": "42485f83309f5fbc6d7649ebf1a76aa7b99ac37b96dad58c4113b67a476bf6d3"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-135.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/desert/elem2_die.img",
+              "resourceKey": "elem2_die",
+              "resourceNumber": 2,
+              "family": "desert",
+              "stateSuffix": "die",
+              "frameIndex": 1,
+              "empty": false,
+              "frameOffset": [
+                1,
+                1
+              ],
+              "classIndex": 135
+            }
+          ]
+        },
+        {
+          "classIndex": 136,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-136.png",
+            "sha256": "f48bcee8e5cab015972104d44ded8bea8142b45c96cd29492184f910acb35d2e"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-136.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/desert/elem2_die.img",
+              "resourceKey": "elem2_die",
+              "resourceNumber": 2,
+              "family": "desert",
+              "stateSuffix": "die",
+              "frameIndex": 2,
+              "empty": false,
+              "frameOffset": [
+                0,
+                0
+              ],
+              "classIndex": 136
+            }
+          ]
+        },
+        {
+          "classIndex": 137,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-137.png",
+            "sha256": "b9d05bd57a1874a38dd1c079eb52b77983fe05c6f5c7fe994d545995f27a5651"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-137.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/desert/elem3_die.img",
+              "resourceKey": "elem3_die",
+              "resourceNumber": 3,
+              "family": "desert",
+              "stateSuffix": "die",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                2,
+                9
+              ],
+              "classIndex": 137
+            }
+          ]
+        },
+        {
+          "classIndex": 138,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-138.png",
+            "sha256": "dfa068d48d0ed31b0c807ca1379560964f30baf9fcae695b9dfb308a64989153"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-138.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/desert/elem3_die.img",
+              "resourceKey": "elem3_die",
+              "resourceNumber": 3,
+              "family": "desert",
+              "stateSuffix": "die",
+              "frameIndex": 1,
+              "empty": false,
+              "frameOffset": [
+                1,
+                1
+              ],
+              "classIndex": 138
+            }
+          ]
+        },
+        {
+          "classIndex": 139,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-139.png",
+            "sha256": "fcce2cc93bd5ebd50bbdb69f2c1a7e36874bcd4bb21b26540f440abb6f9d192f"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-139.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/desert/elem3_die.img",
+              "resourceKey": "elem3_die",
+              "resourceNumber": 3,
+              "family": "desert",
+              "stateSuffix": "die",
+              "frameIndex": 2,
+              "empty": false,
+              "frameOffset": [
+                0,
+                0
+              ],
+              "classIndex": 139
+            }
+          ]
+        },
+        {
+          "classIndex": 140,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-140.png",
+            "sha256": "9e0e3a1613d8ec67ba0f91b9f3e9dae13cbc763a23d0e0c52e5397f4b5756ace"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-140.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/desert/elem6_die.img",
+              "resourceKey": "elem6_die",
+              "resourceNumber": 6,
+              "family": "desert",
+              "stateSuffix": "die",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                0,
+                0
+              ],
+              "classIndex": 140
+            }
+          ]
+        },
+        {
+          "classIndex": 141,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-141.png",
+            "sha256": "b8524cc89b933e4642d30adfef1f7f6dd7b05c5c13af8e223fdddf81b03bd86c"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-141.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/desert/elem6_die.img",
+              "resourceKey": "elem6_die",
+              "resourceNumber": 6,
+              "family": "desert",
+              "stateSuffix": "die",
+              "frameIndex": 1,
+              "empty": false,
+              "frameOffset": [
+                0,
+                5
+              ],
+              "classIndex": 141
+            }
+          ]
+        },
+        {
+          "classIndex": 142,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-142.png",
+            "sha256": "08e2bbb9d020af8138584ebc3894927abfa51e8d30656c74fc401c9ce9d2b60f"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-142.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/desert/elem6_die.img",
+              "resourceKey": "elem6_die",
+              "resourceNumber": 6,
+              "family": "desert",
+              "stateSuffix": "die",
+              "frameIndex": 2,
+              "empty": false,
+              "frameOffset": [
+                0,
+                11
+              ],
+              "classIndex": 142
+            }
+          ]
+        },
+        {
+          "classIndex": 143,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-143.png",
+            "sha256": "9c9917f62c187dc5e1892c6a4893b8f406c7d943e867a93b6f83552834282d71"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-143.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/desert/elem8_trigger.img",
+              "resourceKey": "elem8_trigger",
+              "resourceNumber": 8,
+              "family": "desert",
+              "stateSuffix": "trigger",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                0,
+                0
+              ],
+              "classIndex": 143
+            }
+          ]
+        },
+        {
+          "classIndex": 144,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-144.png",
+            "sha256": "f0f7a2726271ea448c028a6f1f7075d5372b742bddf281b0e9df8db01425abd8"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-144.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/desert/elem8_trigger.img",
+              "resourceKey": "elem8_trigger",
+              "resourceNumber": 8,
+              "family": "desert",
+              "stateSuffix": "trigger",
+              "frameIndex": 1,
+              "empty": false,
+              "frameOffset": [
+                8,
+                1
+              ],
+              "classIndex": 144
+            }
+          ]
+        },
+        {
+          "classIndex": 145,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-145.png",
+            "sha256": "c954d011e8cade6a55f26b9fb126d2d06ff6175fb1578f382e046255fc342739"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-145.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/desert/elem8_trigger.img",
+              "resourceKey": "elem8_trigger",
+              "resourceNumber": 8,
+              "family": "desert",
+              "stateSuffix": "trigger",
+              "frameIndex": 2,
+              "empty": false,
+              "frameOffset": [
+                8,
+                0
+              ],
+              "classIndex": 145
+            }
+          ]
+        },
+        {
+          "classIndex": 146,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-146.png",
+            "sha256": "8e06569477e57825640ec0308e998059471b6e5a8802411d167db4bbac7afac1"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-146.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/desert/elem10_trigger.img",
+              "resourceKey": "elem10_trigger",
+              "resourceNumber": 10,
+              "family": "desert",
+              "stateSuffix": "trigger",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                0,
+                0
+              ],
+              "classIndex": 146
+            }
+          ]
+        },
+        {
+          "classIndex": 147,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-147.png",
+            "sha256": "28ebe1a77b868a04276c0cc7e6f21dd25bad5ed641b683382f644fe9dae460dd"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-147.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/desert/elem10_trigger.img",
+              "resourceKey": "elem10_trigger",
+              "resourceNumber": 10,
+              "family": "desert",
+              "stateSuffix": "trigger",
+              "frameIndex": 1,
+              "empty": false,
+              "frameOffset": [
+                9,
+                1
+              ],
+              "classIndex": 147
+            }
+          ]
+        },
+        {
+          "classIndex": 148,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-148.png",
+            "sha256": "4f60d4e5f049bc3cc09a50e043e0d2a6c7d22996f4a08a9cd072d2f59323e835"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-148.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/desert/elem10_trigger.img",
+              "resourceKey": "elem10_trigger",
+              "resourceNumber": 10,
+              "family": "desert",
+              "stateSuffix": "trigger",
+              "frameIndex": 2,
+              "empty": false,
+              "frameOffset": [
+                9,
+                1
+              ],
+              "classIndex": 148
+            }
+          ]
+        }
+      ],
+      "originalAbsolutePath": null
+    }
+  ],
+  "technicalBoundary": "Generation preparation only; actual output/model/quality/count recorded only on real returned image."
+}

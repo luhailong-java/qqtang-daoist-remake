@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "jobId": "map-elements-02-fix-split-a-v1",
+  "master": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/mother-02-split-a-v1.png",
+    "sha256": "72b663e3cbcef2618039fcaf5f7156b98bfd8b63eb4691e11dd583e9f047eb74"
+  },
+  "actualSize": [
+    1536,
+    1024
+  ],
+  "cutsX": [
+    0,
+    256,
+    512,
+    768,
+    1024,
+    1280,
+    1536
+  ],
+  "cutsY": [
+    0,
+    512,
+    1024
+  ],
+  "rowCutsX": [
+    [
+      0,
+      256,
+      513,
+      768,
+      1024,
+      1275,
+      1536
+    ],
+    [
+      0,
+      260,
+      512,
+      768,
+      1022,
+      1273,
+      1536
+    ]
+  ],
+  "frameRectangles": {},
+  "operation": "Choose nearest actualAlpha>=8-clear5px band within48px of nominal border, preserving every rawRGBA rectangle; not editing pixels. Unresolved borders stay nominal and fail strict gate.",
+  "visibleThreshold": 8,
+  "sourceAlphaUsed": false,
+  "originalFullRgbaPreserved": true
+}

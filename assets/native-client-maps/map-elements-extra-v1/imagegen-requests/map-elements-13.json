@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "id": "map-elements-13",
+  "sourceJob": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/image-jobs/map-elements-13.json",
+    "sha256": "7054adb0a3cd60ee76b4383b35a0c41bd2c6b5b06a2824f0b6522b201d0c8872"
+  },
+  "motherFile": "assets/native-client-maps/map-elements-extra-v1/mother-13.png",
+  "input": {
+    "prompt": "为《灵葫大作战》绘制原创道家Q版地图连续地块图集，单图1536×1024，严格2列×3行、行优先固定等大格。\n第一参考为当前用户地图画法与环境色：清透湖蓝、温润青灰/象牙白岩石、浅玉青苔、少量暖金青铜，圆润体块、柔和手绘明暗，无像素马赛克。末张接触表仅参考原完整框的地面区域、岸线/轨道/连边方向与全部相位，不复制原像素。\n这是一组可拼接的平面/立壁地块，不是透明独立物件。每格在下列明确矩形内绘制完整画面并彻底铺满，所有矩形内像素Alpha至少252、原生编码后整块不透明；矩形外和格间必须真实Alpha0。不得自动给地块留圆角透明边、投影、卡片/纸底或景框。不要把所有地块画成一座山、一张全景图或孤岛。\n保留矩形本身的长宽比与朝向。相邻地块的岸线、墙线、轨道或水纹在相同原生40px节奏处相接，不得擅自翻转、改高低、补台阶或把未知连边改成道路。连续相位只改变相应内部纹理，固定边框必须稳定。\n第1格C157必须铺满的原框矩形（画布像素left,top,right,bottom）=[24.0, 80.6667, 744.0, 260.6667]，整块尺寸比例=[320, 80]\n第1格，第1行第1列，C157，elem111_stand 原帧0，完整原生框[320, 80]：原创青玉石岸连续地图拼片，320×80横向直岸，上浅玉青地表、中央青灰壁、下方浅蓝水带，左右均可延展。仅借用户地图中的清透水色与温润岩石画法，壁面画短而圆的青灰层岩，陆地细绿苔，水边少量白色细浪。严格按原框长宽与每40px格节奏保持岸线、陆水区域和转折，铺满整个矩形且不透明；不加天空、山峰、建筑、人物、圆角边框或投影。\n其余未使用格2,3,4,5,6整格Alpha0，无任何内容。\n不画标签、数字、文字、格线、水印；只返回一张真实RGBA图集。",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\style-reference-world-map.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-contact-13.png"
+    ],
+    "transparent_background": true
+  },
+  "grid": {
+    "columns": 2,
+    "rows": 3
+  },
+  "cells": [
+    {
+      "cellIndex": 0,
+      "row": 0,
+      "column": 0,
+      "classIndex": 157,
+      "sourceNativeSize": [
+        320,
+        80
+      ],
+      "sourceFullyOpaque": true,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/desert/elem111_stand.img",
+          "resourceKey": "elem111_stand",
+          "resourceNumber": 111,
+          "family": "desert",
+          "stateSuffix": "stand",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 157
+        }
+      ],
+      "individualDesign": "原创青玉石岸连续地图拼片，320×80横向直岸，上浅玉青地表、中央青灰壁、下方浅蓝水带，左右均可延展。仅借用户地图中的清透水色与温润岩石画法，壁面画短而圆的青灰层岩，陆地细绿苔，水边少量白色细浪。严格按原框长宽与每40px格节奏保持岸线、陆水区域和转折，铺满整个矩形且不透明；不加天空、山峰、建筑、人物、圆角边框或投影。",
+      "renderRole": {
+        "role": "opaque-joined-shore-strip",
+        "nativeSize": [
+          320,
+          80
+        ],
+        "edgeLocks": "320×80横向直岸，上浅玉青地表、中央青灰壁、下方浅蓝水带，左右均可延展",
+        "gridPitchPixels": 40,
+        "originalGeometryBindingUnknown": true
+      },
+      "requestedRegisteredFullFrameRectangle": [
+        24.0,
+        80.6667,
+        744.0,
+        260.6667
+      ]
+    }
+  ],
+  "emptyCellIndices": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "sourceContract": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/source-contract.json",
+    "sha256": "aa5fbd5a9ed9741d29d38c7bdc18e596f1ea1832394a5eebf2f92977af415885"
+  },
+  "newImageGenerationPerformed": false,
+  "allSelectedReferenceImagesActuallyViewed": true,
+  "referenceList": [
+    {
+      "file": "assets/native-client-maps/map-elements-extra-v1/style-reference-world-map.png",
+      "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\style-reference-world-map.png",
+      "purpose": "Primary map drawing, Daoist architecture/rocks/plants, environment palette, round Q proportions and painted materials; UI text/layout excluded",
+      "referenceProvenance": {
+        "file": "assets/native-client-maps/map-elements-extra-v1/style-reference-world-map.png.source.json",
+        "sha256": "bd4e42537f9c80580300a3d2d2845abc56b7c5537c193c07c2c3a56042d51132"
+      },
+      "allCompositeMembers": [],
+      "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+    },
+    {
+      "file": "assets/native-client-maps/map-elements-extra-v1/source-contact-13.png",
+      "sha256": "66b64c9aa6e4f3f120b1f0a7d140f453effd4f9a52caa4eb4765fc1ac83d7803",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-contact-13.png",
+      "purpose": "Complete sourceRGBA, all ordered frame positions, facing/state and native geometry reference only; no source pixels/Alpha in own art",
+      "referenceProvenance": {
+        "file": "assets/native-client-maps/map-elements-extra-v1/source-contact-13.png.source.json",
+        "sha256": "e8e0127dd2f372f753f5a0e9bfe3695c63e3d334c881a8a88de49bb9bd21fb08"
+      },
+      "allCompositeMembers": [
+        {
+          "classIndex": 157,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-157.png",
+            "sha256": "80f58fa2a94619c18292614efb705366cf5092de6f5734855656b4403cb6047a"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-157.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/desert/elem111_stand.img",
+              "resourceKey": "elem111_stand",
+              "resourceNumber": 111,
+              "family": "desert",
+              "stateSuffix": "stand",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                0,
+                0
+              ],
+              "classIndex": 157
+            }
+          ]
+        }
+      ],
+      "originalAbsolutePath": null
+    }
+  ],
+  "technicalBoundary": "Generation preparation only; actual output/model/quality/count recorded only on real returned image."
+}

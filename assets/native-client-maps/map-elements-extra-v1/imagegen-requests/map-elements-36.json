@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "id": "map-elements-36",
+  "sourceJob": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/image-jobs/map-elements-36.json",
+    "sha256": "7b9c2c9c1b1e55e36a5a1442a1f7365a23471cfc83f6369551aa27e429212e23"
+  },
+  "motherFile": "assets/native-client-maps/map-elements-extra-v1/mother-36.png",
+  "input": {
+    "prompt": "为《灵葫大作战》绘制原创道家Q版地图图元的注册完整帧图集。1536×1024，严格6列×4行，行优先固定等大格。第一参考为当前用户地图环境画法：清透湖蓝、温润青灰/象牙白岩石、浅玉青苔、朱砂漆木与少量暖金青铜，圆润Q版体块、柔和手绘明暗。自有同类接触表若有只用于相同器物材质连续，未获用户动画验收。最后源接触表只用于完整框比例、用途与状态/连边位置，必须原创重绘。\n本页同时明确区分独立器物、带透明岸外的水边拼片、或完整注册复合图元，逐格Alpha规则优先，不能一律画成独立卡片或一律铺不透明底。地块和复合毯墙允许沿注册矩形边延续，不加额外透明缩边；非实体区域必须真正Alpha0。格间均真实透明，不跨格，不画纸底、地面投影、天空或完整风景。\n保持原生40px格的岸线/墙线/毯线分布，不擅自翻转连接方向、改变高低或重心。不把未知占地当成已证明的碰撞。空心拱门、物件间隙、岸外与复合庭院未覆盖区域保留真实透明。无可识别人名/英雄或固定原创人物身份；无主灵甲、灯架只作器物。\n第1格C373原框注册矩形（left,top,right,bottom）=[24.0, 39.4894, 232.0, 216.5106]，比例=[47, 40]，规则=按逐格说明画水/岸/物件，非物件与岸外真实Alpha0；完整形状在注册框内，允许需要拼接的水/墙/毯触及注册框边\n第2格C374原框注册矩形（left,top,right,bottom）=[280.0, 26.08, 488.0, 229.92]，比例=[50, 49]，规则=按逐格说明画水/岸/物件，非物件与岸外真实Alpha0；完整形状在注册框内，允许需要拼接的水/墙/毯触及注册框边\n第3格C375原框注册矩形（left,top,right,bottom）=[551.4894, 24.0, 728.5106, 232.0]，比例=[40, 47]，规则=按逐格说明画水/岸/物件，非物件与岸外真实Alpha0；完整形状在注册框内，允许需要拼接的水/墙/毯触及注册框边\n第1格，第1行第1列，C373，elem406_stand 原帧0，完整原生框[47, 40]：清透青蓝灵池边角铺片，左岸直段：蓝水在右方，青灰石岸竖在左侧，岸外左边小水花与透明边。统一青蓝水面与柔白细波，不画深海、船或岛；岸线按源完整框/40px格对齐，蓝水区持续铺满而岸外必须真实Alpha0，不能把整个矩形设为透明或不透明。\n第2格，第1行第2列，C374，elem407_stand 原帧0，完整原生框[50, 49]：清透青蓝灵池边角铺片，右上外凸圆角：蓝水占左下与中央，右上青灰石岸弧线，岸外右上透明。统一青蓝水面与柔白细波，不画深海、船或岛；岸线按源完整框/40px格对齐，蓝水区持续铺满而岸外必须真实Alpha0，不能把整个矩形设为透明或不透明。\n第3格，第1行第3列，C375，elem408_stand 原帧0，完整原生框[40, 47]：清透青蓝灵池边角铺片，顶部直边：蓝水在下方，顶侧青灰石岸横贯，岸外上方细小白青浪花与透明边。统一青蓝水面与柔白细波，不画深海、船或岛；岸线按源完整框/40px格对齐，蓝水区持续铺满而岸外必须真实Alpha0，不能把整个矩形设为透明或不透明。\n未使用格4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24必须整格Alpha0，无任何图形。\n不画文字、编号、格线、水印。只返回单张真实RGBA图集。",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\style-reference-world-map.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-contact-36.png"
+    ],
+    "transparent_background": true
+  },
+  "grid": {
+    "columns": 6,
+    "rows": 4
+  },
+  "cells": [
+    {
+      "cellIndex": 0,
+      "row": 0,
+      "column": 0,
+      "classIndex": 373,
+      "sourceNativeSize": [
+        47,
+        40
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/pve/elem406_stand.img",
+          "resourceKey": "elem406_stand",
+          "resourceNumber": 406,
+          "family": "pve",
+          "stateSuffix": "stand",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 373
+        }
+      ],
+      "individualDesign": "清透青蓝灵池边角铺片，左岸直段：蓝水在右方，青灰石岸竖在左侧，岸外左边小水花与透明边。统一青蓝水面与柔白细波，不画深海、船或岛；岸线按源完整框/40px格对齐，蓝水区持续铺满而岸外必须真实Alpha0，不能把整个矩形设为透明或不透明。",
+      "renderRole": {
+        "role": "alpha-edge-joined-terrain",
+        "nativeSize": [
+          47,
+          40
+        ],
+        "edgeLocks": "Preserve explicit source edge direction and40px grid correspondence",
+        "fullRectangleOpaque": false,
+        "gridPitchPixels": 40,
+        "nativeEdgeMeaningVerified": false
+      },
+      "requestedRegisteredFullFrameRectangle": [
+        24.0,
+        39.4894,
+        232.0,
+        216.5106
+      ]
+    },
+    {
+      "cellIndex": 1,
+      "row": 0,
+      "column": 1,
+      "classIndex": 374,
+      "sourceNativeSize": [
+        50,
+        49
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/pve/elem407_stand.img",
+          "resourceKey": "elem407_stand",
+          "resourceNumber": 407,
+          "family": "pve",
+          "stateSuffix": "stand",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 374
+        }
+      ],
+      "individualDesign": "清透青蓝灵池边角铺片，右上外凸圆角：蓝水占左下与中央，右上青灰石岸弧线，岸外右上透明。统一青蓝水面与柔白细波，不画深海、船或岛；岸线按源完整框/40px格对齐，蓝水区持续铺满而岸外必须真实Alpha0，不能把整个矩形设为透明或不透明。",
+      "renderRole": {
+        "role": "alpha-edge-joined-terrain",
+        "nativeSize": [
+          50,
+          49
+        ],
+        "edgeLocks": "Preserve explicit source edge direction and40px grid correspondence",
+        "fullRectangleOpaque": false,
+        "gridPitchPixels": 40,
+        "nativeEdgeMeaningVerified": false
+      },
+      "requestedRegisteredFullFrameRectangle": [
+        280.0,
+        26.08,
+        488.0,
+        229.92
+      ]
+    },
+    {
+      "cellIndex": 2,
+      "row": 0,
+      "column": 2,
+      "classIndex": 375,
+      "sourceNativeSize": [
+        40,
+        47
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/pve/elem408_stand.img",
+          "resourceKey": "elem408_stand",
+          "resourceNumber": 408,
+          "family": "pve",
+          "stateSuffix": "stand",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 375
+        }
+      ],
+      "individualDesign": "清透青蓝灵池边角铺片，顶部直边：蓝水在下方，顶侧青灰石岸横贯，岸外上方细小白青浪花与透明边。统一青蓝水面与柔白细波，不画深海、船或岛；岸线按源完整框/40px格对齐，蓝水区持续铺满而岸外必须真实Alpha0，不能把整个矩形设为透明或不透明。",
+      "renderRole": {
+        "role": "alpha-edge-joined-terrain",
+        "nativeSize": [
+          40,
+          47
+        ],
+        "edgeLocks": "Preserve explicit source edge direction and40px grid correspondence",
+        "fullRectangleOpaque": false,
+        "gridPitchPixels": 40,
+        "nativeEdgeMeaningVerified": false
+      },
+      "requestedRegisteredFullFrameRectangle": [
+        551.4894,
+        24.0,
+        728.5106,
+        232.0
+      ]
+    }
+  ],
+  "emptyCellIndices": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "sourceContract": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/source-contract.json",
+    "sha256": "aa5fbd5a9ed9741d29d38c7bdc18e596f1ea1832394a5eebf2f92977af415885"
+  },
+  "newImageGenerationPerformed": false,
+  "allSelectedReferenceImagesActuallyViewed": true,
+  "referenceList": [
+    {
+      "file": "assets/native-client-maps/map-elements-extra-v1/style-reference-world-map.png",
+      "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\style-reference-world-map.png",
+      "purpose": "Primary map drawing, Daoist architecture/rocks/plants, environment palette, round Q proportions and painted materials; UI text/layout excluded",
+      "referenceProvenance": {
+        "file": "assets/native-client-maps/map-elements-extra-v1/style-reference-world-map.png.source.json",
+        "sha256": "bd4e42537f9c80580300a3d2d2845abc56b7c5537c193c07c2c3a56042d51132"
+      },
+      "allCompositeMembers": [],
+      "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+    },
+    {
+      "file": "assets/native-client-maps/map-elements-extra-v1/source-contact-36.png",
+      "sha256": "d8ec5926df4719e9961aa6aa3cd98b810df53a4110e6b74090e458c493a71aa1",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-contact-36.png",
+      "purpose": "Complete sourceRGBA, all ordered frame positions, facing/state and native geometry reference only; no source pixels/Alpha in own art",
+      "referenceProvenance": {
+        "file": "assets/native-client-maps/map-elements-extra-v1/source-contact-36.png.source.json",
+        "sha256": "34a243bcaf8b621bd765a1e4e4d3aaf9e03cf212b73eda6b93684b8d41bc2e07"
+      },
+      "allCompositeMembers": [
+        {
+          "classIndex": 373,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-373.png",
+            "sha256": "4e88d2d72575998f61b5d3e2c5f8219780d630cb2fae2a8a159099808e1bb1cb"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-373.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/pve/elem406_stand.img",
+              "resourceKey": "elem406_stand",
+              "resourceNumber": 406,
+              "family": "pve",
+              "stateSuffix": "stand",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                0,
+                0
+              ],
+              "classIndex": 373
+            }
+          ]
+        },
+        {
+          "classIndex": 374,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-374.png",
+            "sha256": "1180511a320b3036b0ccaaac188482374003550b1f870aaba7cfb22abf04656d"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-374.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/pve/elem407_stand.img",
+              "resourceKey": "elem407_stand",
+              "resourceNumber": 407,
+              "family": "pve",
+              "stateSuffix": "stand",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                0,
+                0
+              ],
+              "classIndex": 374
+            }
+          ]
+        },
+        {
+          "classIndex": 375,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-375.png",
+            "sha256": "835279a39a0f90d96b00a674c5f9cffa5812badc42aba32c09e5b762cd3cde90"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-375.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/pve/elem408_stand.img",
+              "resourceKey": "elem408_stand",
+              "resourceNumber": 408,
+              "family": "pve",
+              "stateSuffix": "stand",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                0,
+                0
+              ],
+              "classIndex": 375
+            }
+          ]
+        }
+      ],
+      "originalAbsolutePath": null
+    }
+  ],
+  "technicalBoundary": "Generation preparation only; actual output/model/quality/count recorded only on real returned image."
+}

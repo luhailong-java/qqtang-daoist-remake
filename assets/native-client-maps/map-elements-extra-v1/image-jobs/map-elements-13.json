@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "id": "map-elements-13",
+  "state": "ready-not-generated",
+  "art_source": "host_image",
+  "tool": "image_gen.imagegen via root agent",
+  "transparent_background": true,
+  "requestedSize": [
+    1536,
+    1024
+  ],
+  "pageSpec": {
+    "id": "map-elements-13",
+    "family": "desert",
+    "kind": "strip",
+    "columns": 2,
+    "rows": 3,
+    "classIndices": [
+      157
+    ],
+    "requestedSize": [
+      1536,
+      1024
+    ]
+  },
+  "sourceContract": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/source-contract.json",
+    "sha256": "aa5fbd5a9ed9741d29d38c7bdc18e596f1ea1832394a5eebf2f92977af415885"
+  },
+  "sourceRecords": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/source-records.json",
+    "sha256": "ce9ca6543814ccb6d6091a2a2193992524510db762f1543c338df05c7064e38e"
+  },
+  "promptFile": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/image-jobs/map-elements-13.txt",
+    "sha256": "bda0ef2348d56b86972463b44a3cfa8803fad00874f6a80e1a7ae5803c01bec3"
+  },
+  "promptAbsolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\image-jobs\\map-elements-13.txt",
+  "references": [
+    {
+      "file": "assets/native-client-maps/map-elements-extra-v1/style-reference-world-map.png",
+      "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\style-reference-world-map.png",
+      "purpose": "Primary map drawing, Daoist architecture/rocks/plants, environment palette, round Q proportions and painted materials; UI text/layout excluded",
+      "referenceProvenance": {
+        "file": "assets/native-client-maps/map-elements-extra-v1/style-reference-world-map.png.source.json",
+        "sha256": "bd4e42537f9c80580300a3d2d2845abc56b7c5537c193c07c2c3a56042d51132"
+      },
+      "allCompositeMembers": [],
+      "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+    },
+    {
+      "file": "assets/native-client-maps/map-elements-extra-v1/source-contact-13.png",
+      "sha256": "66b64c9aa6e4f3f120b1f0a7d140f453effd4f9a52caa4eb4765fc1ac83d7803",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-contact-13.png",
+      "purpose": "Complete sourceRGBA, all ordered frame positions, facing/state and native geometry reference only; no source pixels/Alpha in own art",
+      "referenceProvenance": {
+        "file": "assets/native-client-maps/map-elements-extra-v1/source-contact-13.png.source.json",
+        "sha256": "e8e0127dd2f372f753f5a0e9bfe3695c63e3d334c881a8a88de49bb9bd21fb08"
+      },
+      "allCompositeMembers": [
+        {
+          "classIndex": 157,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-157.png",
+            "sha256": "80f58fa2a94619c18292614efb705366cf5092de6f5734855656b4403cb6047a"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-157.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/desert/elem111_stand.img",
+              "resourceKey": "elem111_stand",
+              "resourceNumber": 111,
+              "family": "desert",
+              "stateSuffix": "stand",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                0,
+                0
+              ],
+              "classIndex": 157
+            }
+          ]
+        }
+      ],
+      "originalAbsolutePath": null
+    }
+  ],
+  "referenced_image_paths": [
+    "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\style-reference-world-map.png",
+    "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-contact-13.png"
+  ],
+  "cells": [
+    {
+      "cellIndex": 0,
+      "row": 0,
+      "column": 0,
+      "classIndex": 157,
+      "sourceNativeSize": [
+        320,
+        80
+      ],
+      "sourceFullyOpaque": true,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/desert/elem111_stand.img",
+          "resourceKey": "elem111_stand",
+          "resourceNumber": 111,
+          "family": "desert",
+          "stateSuffix": "stand",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 157
+        }
+      ],
+      "individualDesign": "原创青玉石岸连续地图拼片，320×80横向直岸，上浅玉青地表、中央青灰壁、下方浅蓝水带，左右均可延展。仅借用户地图中的清透水色与温润岩石画法，壁面画短而圆的青灰层岩，陆地细绿苔，水边少量白色细浪。严格按原框长宽与每40px格节奏保持岸线、陆水区域和转折，铺满整个矩形且不透明；不加天空、山峰、建筑、人物、圆角边框或投影。",
+      "renderRole": {
+        "role": "opaque-joined-shore-strip",
+        "nativeSize": [
+          320,
+          80
+        ],
+        "edgeLocks": "320×80横向直岸，上浅玉青地表、中央青灰壁、下方浅蓝水带，左右均可延展",
+        "gridPitchPixels": 40,
+        "originalGeometryBindingUnknown": true
+      },
+      "requestedRegisteredFullFrameRectangle": [
+        24.0,
+        80.6667,
+        744.0,
+        260.6667
+      ]
+    }
+  ],
+  "unusedCellIndices": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "outputPngAbsolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\mother-13.png",
+  "allReferencesActuallyViewedOn": "2026-11-29",
+  "newImageGenerationPerformed": false,
+  "visualAccepted": false,
+  "nativeRuntimeVerified": false,
+  "sourceTimingVerified": false,
+  "allMapArtComplete": false
+}

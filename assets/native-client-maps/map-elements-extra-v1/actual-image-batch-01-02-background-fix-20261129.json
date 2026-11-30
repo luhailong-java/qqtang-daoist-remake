@@ -1,0 +1,36 @@
+[
+  {
+    "name": "map-elements-01-fix-background-v1",
+    "request": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\imagegen-requests\\map-elements-01-fix-background-v1.json",
+    "input": {
+      "prompt": "精确编辑第1图这张已经生成的道家Q版地图图元图集，只修它不合格的背景透明与格间隔离。必须仍为1536×1024、6列×4行、原行优先顺序。\n第1图是实际编辑目标；第2图仅确认当前用户地图的手绘材质，不复制它的背景、山水或UI。第1图物件的颜色、材质、身份、连续阶段、裂纹/碎片和各格顺序全部保留，不能重排或增删格。\n彻底去掉整张图的白/灰/彩色渐变背景、每个物件背后的阴影、背景光晕、台面与大范围雾状底。所有不属于物件本体/独立烟尘团/火焰丝/冰晶星屑/飞散碎片的像素必须真正Alpha=0。不能用均匀Alpha1/2、浅色底、黑底、棋盘格或半透明渐变代替。\n特别保留火焰丝本体、冰晶本体和象牙白烟团本体的可见颜色，但所有火环内部空白、星屑间隙、碎片之间、烟团之间必须真正Alpha0。不要保留大块黄/蓝/红柔光底；边缘抗锯齿只在紧贴轮廓1~2px，不能延伸到格边。物件实心区域要饱满可见，不可把整格前景变半透明。\n严格每格四边至少24px全透明空隙，格间至少48px全透明隔离带。下列区域之外绝对不能有任何有色背景或羽化光晕。需要压缩空间时对该格所有前景（包括碎片、烟、火星）作同一比例缩小并放回原格，不能截切物件。\n第1格C000所有物件/烟/火/碎片必须在画布像素矩形[34.0,24,222.0,232]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第2格C001所有物件/烟/火/碎片必须在画布像素矩形[280,24,488,232]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第3格C002所有物件/烟/火/碎片必须在画布像素矩形[536,24,744,232]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第4格C003所有物件/烟/火/碎片必须在画布像素矩形[792,24,1000,232]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第5格C004所有物件/烟/火/碎片必须在画布像素矩形[1048,43.2,1256,212.8]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第6格C005所有物件/烟/火/碎片必须在画布像素矩形[1304,65.9,1512,190.1]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第7格C006所有物件/烟/火/碎片必须在画布像素矩形[24,350.6,232,417.4]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第8格C007所有物件/烟/火/碎片必须在画布像素矩形[280,280,488,488]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第9格C008所有物件/烟/火/碎片必须在画布像素矩形[536,280,744,488]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第10格C009所有物件/烟/火/碎片必须在画布像素矩形[792,280,1000,488]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第11格C010所有物件/烟/火/碎片必须在画布像素矩形[1048,280,1256,488]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第12格C011所有物件/烟/火/碎片必须在画布像素矩形[1328.6,280,1487.4,488]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第13格C012所有物件/烟/火/碎片必须在画布像素矩形[30.3,536,225.7,744]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第14格C013所有物件/烟/火/碎片必须在画布像素矩形[295.0,536,473.0,744]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第15格C014所有物件/烟/火/碎片必须在画布像素矩形[536.5,536,743.5,744]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第16格C015所有物件/烟/火/碎片必须在画布像素矩形[792,536,1000,744]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第17格C016所有物件/烟/火/碎片必须在画布像素矩形[1048.5,536,1255.5,744]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第18格C017所有物件/烟/火/碎片必须在画布像素矩形[1304,536,1512,744]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第19格C018所有物件/烟/火/碎片必须在画布像素矩形[24.5,792,231.5,1000]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第20格C019所有物件/烟/火/碎片必须在画布像素矩形[280,792,488,1000]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第21格C020所有物件/烟/火/碎片必须在画布像素矩形[536.5,792,743.5,1000]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第22格C021所有物件/烟/火/碎片必须在画布像素矩形[792,792,1000,1000]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第23格C022所有物件/烟/火/碎片必须在画布像素矩形[1048.5,792,1255.5,1000]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第24格C023所有物件/烟/火/碎片必须在画布像素矩形[1304,792,1512,1000]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n24格都有指定前景，任何一格不能整体擦空。\n不加文字、编号、格线、投影或底板。只返回修好的单张真实透明RGBA图集。",
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\mother-01.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\style-reference-world-map.png"
+      ],
+      "transparent_background": true
+    },
+    "submission": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\imagegen-requests\\submission-map-elements-01-fix-background-v1-actual-20261127.json",
+    "prompt": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\imagegen-requests\\actual-prompt-map-elements-01-fix-background-v1-20261127.txt",
+    "output": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\mother-01-fix-background-v1.png",
+    "result": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\imagegen-requests\\result-map-elements-01-fix-background-v1-actual-20261127.json",
+    "editSource": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\mother-01.png"
+  },
+  {
+    "name": "map-elements-02-fix-background-v1",
+    "request": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\imagegen-requests\\map-elements-02-fix-background-v1.json",
+    "input": {
+      "prompt": "精确编辑第1图这张已经生成的道家Q版地图图元图集，只修它不合格的背景透明与格间隔离。必须仍为1536×1024、6列×4行、原行优先顺序。\n第1图是实际编辑目标；第2图仅确认当前用户地图的手绘材质，不复制它的背景、山水或UI。第1图物件的颜色、材质、身份、连续阶段、裂纹/碎片和各格顺序全部保留，不能重排或增删格。\n彻底去掉整张图的白/灰/彩色渐变背景、每个物件背后的阴影、背景光晕、台面与大范围雾状底。所有不属于物件本体/独立烟尘团/火焰丝/冰晶星屑/飞散碎片的像素必须真正Alpha=0。不能用均匀Alpha1/2、浅色底、黑底、棋盘格或半透明渐变代替。\n特别保留火焰丝本体、冰晶本体和象牙白烟团本体的可见颜色，但所有火环内部空白、星屑间隙、碎片之间、烟团之间必须真正Alpha0。不要保留大块黄/蓝/红柔光底；边缘抗锯齿只在紧贴轮廓1~2px，不能延伸到格边。物件实心区域要饱满可见，不可把整格前景变半透明。\n严格每格四边至少24px全透明空隙，格间至少48px全透明隔离带。下列区域之外绝对不能有任何有色背景或羽化光晕。需要压缩空间时对该格所有前景（包括碎片、烟、火星）作同一比例缩小并放回原格，不能截切物件。\n第1格C024所有物件/烟/火/碎片必须在画布像素矩形[24.5,24,231.5,232]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第2格C025所有物件/烟/火/碎片必须在画布像素矩形[280,24,488,232]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第3格C026所有物件/烟/火/碎片必须在画布像素矩形[544.2,24,735.8,232]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第4格C027所有物件/烟/火/碎片必须在画布像素矩形[814.9,24,977.1,232]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第5格C028所有物件/烟/火/碎片必须在画布像素矩形[1048,24,1256,232]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第6格C029所有物件/烟/火/碎片必须在画布像素矩形[1304,24,1512,232]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第7格C030所有物件/烟/火/碎片必须在画布像素矩形[24,280,232,488]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第8格C031所有物件/烟/火/碎片必须在画布像素矩形[280,280,488,488]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第9格C032所有物件/烟/火/碎片必须在画布像素矩形[536,280,744,488]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第10格C033所有物件/烟/火/碎片必须在画布像素矩形[792,280,1000,488]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第11格C034所有物件/烟/火/碎片必须在画布像素矩形[1048,280,1256,488]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第12格C035所有物件/烟/火/碎片必须在画布像素矩形[1304,280,1512,488]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第13格C036所有物件/烟/火/碎片必须在画布像素矩形[24,536,232,778]内；必要时把该格完整前景统一缩小，不能裁掉碎片。\n第14到第24格是未使用格，整格必须Alpha0，连Alpha1尾、阴影、渐变也不能有。\n不加文字、编号、格线、投影或底板。只返回修好的单张真实透明RGBA图集。",
+      "referenced_image_paths": [
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\mother-02.png",
+        "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\style-reference-world-map.png"
+      ],
+      "transparent_background": true
+    },
+    "submission": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\imagegen-requests\\submission-map-elements-02-fix-background-v1-actual-20261127.json",
+    "prompt": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\imagegen-requests\\actual-prompt-map-elements-02-fix-background-v1-20261127.txt",
+    "output": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\mother-02-fix-background-v1.png",
+    "result": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\imagegen-requests\\result-map-elements-02-fix-background-v1-actual-20261127.json",
+    "editSource": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\mother-02.png"
+  }
+]

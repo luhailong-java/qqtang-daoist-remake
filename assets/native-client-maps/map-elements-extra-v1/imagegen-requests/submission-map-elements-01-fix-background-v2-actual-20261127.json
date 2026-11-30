@@ -1,0 +1,11 @@
+{
+  "tool": "image_gen.imagegen",
+  "input": {
+    "prompt": "精确编辑第1张实际母图，只修第二行第6格红顶金边小屋(C011)、第三行第1格红屋(C012)、第三行第2格红屋(C013)。保持1536×1024、6列×4行，原行优先顺序与其余21格物件/火焰/冰晶/碎片完全不动，真正RGBA透明。对上述3格各自的整个前景（包含火星碎屑）统一缩小15%左右，放回原格中央；不得裁掉任何物件或改变其身份。C011全部前景须严格位于[1340,292,1476,476]；C012全部前景严格位于[44,552,212,728]；C013全部前景严格位于[308,552,460,728]，四周必须完全透明。透明不是白底、渐变、黑底或棋盘格，不能出现任何背景/大范围光晕/投影。其余21格保留原图画法、颜色、形状、所有碎片；不能增加/重排/擦空格子。第2张仅为用户地图画法参考，不复制其场景背景/UI/山水。返回一张完整透明图集，无文字编号格线。",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\mother-01-fix-background-v1.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\style-reference-world-map.png"
+    ],
+    "transparent_background": true
+  }
+}

@@ -1,0 +1,1499 @@
+{
+  "schemaVersion": 1,
+  "id": "map-elements-41",
+  "sourceJob": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/image-jobs/map-elements-41.json",
+    "sha256": "850c8c165a5904dce381d479a44e2366439f0130e09757a3f6b6b73bf0af78ce"
+  },
+  "motherFile": "assets/native-client-maps/map-elements-extra-v1/mother-41.png",
+  "input": {
+    "prompt": "为《灵葫大作战》绘制可拆分的原创道家Q版地图图元完整状态图集。\n画布1536×1024，严格6列×4行，行优先顺序，固定等大格。只画本页列出的对象/破坏残片/触发状态。\n第1参考为用户当前地图：沿用温润青玉、朱砂漆木、象牙白石、少量暖金和清透湖蓝，圆润Q版体块，精细但小尺寸可辨的描边及柔和手绘明暗。不可复制地图UI、标签或完整场景。自有同类接触表只用于同一物体静态外观与材质连续，未获用户动画验收；最后的源图接触表只参考每格的物件用途、前后左右、阶段和完整原生框比例，必须重绘成我们的原创道家Q版，不保留原像素。\n相机固定为原图正面偏俯视的地图图元视角，无透视镜头变化；一组连续阶段必须是同一物体相同材质同一尺度，破碎由完整裂开到碎屑扩散，触发依次下压/爆裂/降层。各阶段不能简单复制同一帧，也不能仅换色。保留每个完整原生框内的相对构图和基座位置，原生框大小/偏移不同的阶段依源接触表形变演进；不以可见物的中心替代原框注册。输出完整对象和全部飞散碎片、烟尘/火花，不裁尖、不掉零件。\n本页所有独立物件及残片之外必须为真实RGBA透明Alpha0，不画地面、投影底板、纸卡、棋盘格、背景色、发光矩形、画框、文字、编号、格线或水印。形体与所有粒子距离所在格边至少24px，格间保留至少48px清晰透明隔离带，不得跨格。冰晶/火焰/白烟仍需有可见非透明颜色和体积，不能把整个阶段擦空。\n第1格，第1行第1列，C417，elem32_trigger 原帧0，完整原生框[43, 58]：19032翠玉色野营小篷，三角尖顶、金绳横扣与敞开深色三角门口：完整小篷平稳相位，两侧帘角向外翻，真实门洞负形清楚。\n第2格，第1行第2列，C418，elem32_trigger 原帧1，完整原生框[45, 57]：19032翠玉色野营小篷，三角尖顶、金绳横扣与敞开深色三角门口：小篷顶尖向左微动、左帘轻收、右帘略展开，底部金扣和门口基线固定。\n第3格，第1行第3列，C419，elem33_die 原帧0，完整原生框[46, 67]：19033暖金木弹匣器物，四枚长圆银灰/青玉灵机弹头竖置箱内、前垂金绳结，无文字：匣与弹头整体已裂，青玉长弹和三枚银灰弹仍大致直立。\n第4格，第1行第4列，C420，elem33_die 原帧1，完整原生框[54, 63]：19033暖金木弹匣器物，四枚长圆银灰/青玉灵机弹头竖置箱内、前垂金绳结，无文字：木匣裂成数片大木板、弹头分段向两侧倒开，白烟团从中央升起。\n第5格，第1行第5列，C421，elem33_die 原帧2，完整原生框[57, 63]：19033暖金木弹匣器物，四枚长圆银灰/青玉灵机弹头竖置箱内、前垂金绳结，无文字：只剩悬空分散的银灰/青玉弹头短段、暖金木片与白烟，中央和低部大部分通透，不保留完整匣。\n第6格，第1行第6列，C422，elem34_die 原帧0，完整原生框[44, 63]：19034暖金木灵机弹匣，四枚银灰长圆灵机弹头、前垂金绳结，器物无文字：银灰弹头仍竖置但箱体已有大裂纹，前金绳结构清楚。\n第7格，第2行第1列，C423，elem34_die 原帧1，完整原生框[54, 60]：19034暖金木灵机弹匣，四枚银灰长圆灵机弹头、前垂金绳结，器物无文字：匣木与弹头外散，银灰段片向左右翻裂，白烟团穿过裂口。\n第8格，第2行第2列，C424，elem34_die 原帧2，完整原生框[57, 63]：19034暖金木灵机弹匣，四枚银灰长圆灵机弹头、前垂金绳结，器物无文字：悬空稀疏银灰短段和棕金木片、极少白烟，低部无完整匣体，不能只换前格青玉颜色。\n第9格，第2行第3列，C425，elem38_die 原帧0，完整原生框[47, 49]：19038金黄灵谷麻袋堆，六只圆鼓布袋以两列三层压叠、布结与麻纹清楚：完整袋堆中间已有裂缝，麻袋边角圆润，底部较宽。\n第10格，第2行第4列，C426，elem38_die 原帧1，完整原生框[45, 49]：19038金黄灵谷麻袋堆，六只圆鼓布袋以两列三层压叠、布结与麻纹清楚：六袋裂开并塌散，金黄布片与白谷尘团外扬，袋体不再完整。\n第11格，第2行第5列，C427，elem38_die 原帧2，完整原生框[46, 46]：19038金黄灵谷麻袋堆，六只圆鼓布袋以两列三层压叠、布结与麻纹清楚：袋堆消散成少量棕金麻布片、白谷尘和细谷粒，中央通透，不留下完整堆。\n第12格，第2行第6列，C428，elem41_die 原帧0，完整原生框[42, 52]：19041蓝灰石砌方墩，上部大块不规则蓝灰岩、下部错缝暗砖：完整砌石方墩，中央已有贯穿细裂纹。\n第13格，第3行第1列，C429，elem41_die 原帧1，完整原生框[50, 55]：19041蓝灰石砌方墩，上部大块不规则蓝灰岩、下部错缝暗砖：蓝灰大石块向外断裂，白石尘从大裂口涌出，低部砖座半碎。\n第14格，第3行第2列，C430，elem41_die 原帧2，完整原生框[48, 60]：19041蓝灰石砌方墩，上部大块不规则蓝灰岩、下部错缝暗砖：悬空分散的蓝灰碎石块与小石屑，中央通透，少量白尘，不留完整石墙。\n第15格，第3行第3列，C431，elem42_die 原帧0，完整原生框[42, 52]：19042紫灰石砌方墩，上部丁香紫灰不规则岩块、下部深灰砖座：完整石面已初裂，紫灰岩与下部深砖的界线清楚。\n第16格，第3行第4列，C432，elem42_die 原帧1，完整原生框[50, 55]：19042紫灰石砌方墩，上部丁香紫灰不规则岩块、下部深灰砖座：紫灰大岩片外翻分离，几团白石尘围绕，下部深砖座已开裂。\n第17格，第3行第5列，C433，elem42_die 原帧2，完整原生框[48, 60]：19042紫灰石砌方墩，上部丁香紫灰不规则岩块、下部深灰砖座：悬空分散的紫灰大小石块、稀疏白尘与小屑，中央通透，无完整底座。\n第18格，第3行第6列，C434，elem43_die 原帧0，完整原生框[42, 53]：19043敞口金木方箱，内侧三道水平木板、厚金木框与下部棕木短立面：完整空箱初裂，敞口内部与厚框清楚。\n第19格，第4行第1列，C435，elem43_die 原帧1，完整原生框[45, 49]：19043敞口金木方箱，内侧三道水平木板、厚金木框与下部棕木短立面：厚木框和底板断成向四周飞散的大木片，白木尘围绕，敞口箱形不再完整。\n第20格，第4行第2列，C436，elem43_die 原帧2，完整原生框[44, 49]：19043敞口金木方箱，内侧三道水平木板、厚金木框与下部棕木短立面：只剩稀疏暖金棕木片和细木屑、少量白尘，中央透明，不画成闭箱。\n第21格，第4行第3列，C437，elem44_trigger 原帧0，完整原生框[49, 62]：19044阔叶矮灵灌木，青绿椭圆厚叶六七片、暖金叶脉与短棕树根：叶冠轻向左摆，顶叶偏左，下右叶舒展，树根不动。\n第22格，第4行第4列，C438，elem44_trigger 原帧1，完整原生框[52, 60]：19044阔叶矮灵灌木，青绿椭圆厚叶六七片、暖金叶脉与短棕树根：叶冠向右摆，右上两叶略外张、左下叶抬起，底部树根固定，不能复制前格。\n未使用格（按1开始编号）23,24整格必须真实Alpha0，不生成任何图形。\n只返回单张真实透明图集。不能用文字说明或接触表截图替代成图。",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\style-reference-world-map.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\own-peer-contact-41.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-contact-41.png"
+    ],
+    "transparent_background": true
+  },
+  "grid": {
+    "columns": 6,
+    "rows": 4
+  },
+  "cells": [
+    {
+      "cellIndex": 0,
+      "row": 0,
+      "column": 0,
+      "classIndex": 417,
+      "sourceNativeSize": [
+        43,
+        58
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/tank/elem32_trigger.img",
+          "resourceKey": "elem32_trigger",
+          "resourceNumber": 32,
+          "family": "tank",
+          "stateSuffix": "trigger",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            8,
+            6
+          ],
+          "classIndex": 417
+        },
+        {
+          "nativePath": "object/mapElem/tank/elem32_trigger.img",
+          "resourceKey": "elem32_trigger",
+          "resourceNumber": 32,
+          "family": "tank",
+          "stateSuffix": "trigger",
+          "frameIndex": 2,
+          "empty": false,
+          "frameOffset": [
+            8,
+            6
+          ],
+          "classIndex": 417
+        }
+      ],
+      "individualDesign": "19032翠玉色野营小篷，三角尖顶、金绳横扣与敞开深色三角门口：完整小篷平稳相位，两侧帘角向外翻，真实门洞负形清楚。"
+    },
+    {
+      "cellIndex": 1,
+      "row": 0,
+      "column": 1,
+      "classIndex": 418,
+      "sourceNativeSize": [
+        45,
+        57
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/tank/elem32_trigger.img",
+          "resourceKey": "elem32_trigger",
+          "resourceNumber": 32,
+          "family": "tank",
+          "stateSuffix": "trigger",
+          "frameIndex": 1,
+          "empty": false,
+          "frameOffset": [
+            7,
+            8
+          ],
+          "classIndex": 418
+        }
+      ],
+      "individualDesign": "19032翠玉色野营小篷，三角尖顶、金绳横扣与敞开深色三角门口：小篷顶尖向左微动、左帘轻收、右帘略展开，底部金扣和门口基线固定。"
+    },
+    {
+      "cellIndex": 2,
+      "row": 0,
+      "column": 2,
+      "classIndex": 419,
+      "sourceNativeSize": [
+        46,
+        67
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/tank/elem33_die.img",
+          "resourceKey": "elem33_die",
+          "resourceNumber": 33,
+          "family": "tank",
+          "stateSuffix": "die",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            10,
+            0
+          ],
+          "classIndex": 419
+        }
+      ],
+      "individualDesign": "19033暖金木弹匣器物，四枚长圆银灰/青玉灵机弹头竖置箱内、前垂金绳结，无文字：匣与弹头整体已裂，青玉长弹和三枚银灰弹仍大致直立。"
+    },
+    {
+      "cellIndex": 3,
+      "row": 0,
+      "column": 3,
+      "classIndex": 420,
+      "sourceNativeSize": [
+        54,
+        63
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/tank/elem33_die.img",
+          "resourceKey": "elem33_die",
+          "resourceNumber": 33,
+          "family": "tank",
+          "stateSuffix": "die",
+          "frameIndex": 1,
+          "empty": false,
+          "frameOffset": [
+            5,
+            4
+          ],
+          "classIndex": 420
+        }
+      ],
+      "individualDesign": "19033暖金木弹匣器物，四枚长圆银灰/青玉灵机弹头竖置箱内、前垂金绳结，无文字：木匣裂成数片大木板、弹头分段向两侧倒开，白烟团从中央升起。"
+    },
+    {
+      "cellIndex": 4,
+      "row": 0,
+      "column": 4,
+      "classIndex": 421,
+      "sourceNativeSize": [
+        57,
+        63
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/tank/elem33_die.img",
+          "resourceKey": "elem33_die",
+          "resourceNumber": 33,
+          "family": "tank",
+          "stateSuffix": "die",
+          "frameIndex": 2,
+          "empty": false,
+          "frameOffset": [
+            4,
+            5
+          ],
+          "classIndex": 421
+        }
+      ],
+      "individualDesign": "19033暖金木弹匣器物，四枚长圆银灰/青玉灵机弹头竖置箱内、前垂金绳结，无文字：只剩悬空分散的银灰/青玉弹头短段、暖金木片与白烟，中央和低部大部分通透，不保留完整匣。"
+    },
+    {
+      "cellIndex": 5,
+      "row": 0,
+      "column": 5,
+      "classIndex": 422,
+      "sourceNativeSize": [
+        44,
+        63
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/tank/elem34_die.img",
+          "resourceKey": "elem34_die",
+          "resourceNumber": 34,
+          "family": "tank",
+          "stateSuffix": "die",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            10,
+            4
+          ],
+          "classIndex": 422
+        }
+      ],
+      "individualDesign": "19034暖金木灵机弹匣，四枚银灰长圆灵机弹头、前垂金绳结，器物无文字：银灰弹头仍竖置但箱体已有大裂纹，前金绳结构清楚。"
+    },
+    {
+      "cellIndex": 6,
+      "row": 1,
+      "column": 0,
+      "classIndex": 423,
+      "sourceNativeSize": [
+        54,
+        60
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/tank/elem34_die.img",
+          "resourceKey": "elem34_die",
+          "resourceNumber": 34,
+          "family": "tank",
+          "stateSuffix": "die",
+          "frameIndex": 1,
+          "empty": false,
+          "frameOffset": [
+            5,
+            7
+          ],
+          "classIndex": 423
+        }
+      ],
+      "individualDesign": "19034暖金木灵机弹匣，四枚银灰长圆灵机弹头、前垂金绳结，器物无文字：匣木与弹头外散，银灰段片向左右翻裂，白烟团穿过裂口。"
+    },
+    {
+      "cellIndex": 7,
+      "row": 1,
+      "column": 1,
+      "classIndex": 424,
+      "sourceNativeSize": [
+        57,
+        63
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/tank/elem34_die.img",
+          "resourceKey": "elem34_die",
+          "resourceNumber": 34,
+          "family": "tank",
+          "stateSuffix": "die",
+          "frameIndex": 2,
+          "empty": false,
+          "frameOffset": [
+            4,
+            5
+          ],
+          "classIndex": 424
+        }
+      ],
+      "individualDesign": "19034暖金木灵机弹匣，四枚银灰长圆灵机弹头、前垂金绳结，器物无文字：悬空稀疏银灰短段和棕金木片、极少白烟，低部无完整匣体，不能只换前格青玉颜色。"
+    },
+    {
+      "cellIndex": 8,
+      "row": 1,
+      "column": 2,
+      "classIndex": 425,
+      "sourceNativeSize": [
+        47,
+        49
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/tank/elem38_die.img",
+          "resourceKey": "elem38_die",
+          "resourceNumber": 38,
+          "family": "tank",
+          "stateSuffix": "die",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            1,
+            1
+          ],
+          "classIndex": 425
+        }
+      ],
+      "individualDesign": "19038金黄灵谷麻袋堆，六只圆鼓布袋以两列三层压叠、布结与麻纹清楚：完整袋堆中间已有裂缝，麻袋边角圆润，底部较宽。"
+    },
+    {
+      "cellIndex": 9,
+      "row": 1,
+      "column": 3,
+      "classIndex": 426,
+      "sourceNativeSize": [
+        45,
+        49
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/tank/elem38_die.img",
+          "resourceKey": "elem38_die",
+          "resourceNumber": 38,
+          "family": "tank",
+          "stateSuffix": "die",
+          "frameIndex": 1,
+          "empty": false,
+          "frameOffset": [
+            0,
+            1
+          ],
+          "classIndex": 426
+        }
+      ],
+      "individualDesign": "19038金黄灵谷麻袋堆，六只圆鼓布袋以两列三层压叠、布结与麻纹清楚：六袋裂开并塌散，金黄布片与白谷尘团外扬，袋体不再完整。"
+    },
+    {
+      "cellIndex": 10,
+      "row": 1,
+      "column": 4,
+      "classIndex": 427,
+      "sourceNativeSize": [
+        46,
+        46
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/tank/elem38_die.img",
+          "resourceKey": "elem38_die",
+          "resourceNumber": 38,
+          "family": "tank",
+          "stateSuffix": "die",
+          "frameIndex": 2,
+          "empty": false,
+          "frameOffset": [
+            0,
+            4
+          ],
+          "classIndex": 427
+        }
+      ],
+      "individualDesign": "19038金黄灵谷麻袋堆，六只圆鼓布袋以两列三层压叠、布结与麻纹清楚：袋堆消散成少量棕金麻布片、白谷尘和细谷粒，中央通透，不留下完整堆。"
+    },
+    {
+      "cellIndex": 11,
+      "row": 1,
+      "column": 5,
+      "classIndex": 428,
+      "sourceNativeSize": [
+        42,
+        52
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/tank/elem41_die.img",
+          "resourceKey": "elem41_die",
+          "resourceNumber": 41,
+          "family": "tank",
+          "stateSuffix": "die",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            4,
+            9
+          ],
+          "classIndex": 428
+        }
+      ],
+      "individualDesign": "19041蓝灰石砌方墩，上部大块不规则蓝灰岩、下部错缝暗砖：完整砌石方墩，中央已有贯穿细裂纹。"
+    },
+    {
+      "cellIndex": 12,
+      "row": 2,
+      "column": 0,
+      "classIndex": 429,
+      "sourceNativeSize": [
+        50,
+        55
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/tank/elem41_die.img",
+          "resourceKey": "elem41_die",
+          "resourceNumber": 41,
+          "family": "tank",
+          "stateSuffix": "die",
+          "frameIndex": 1,
+          "empty": false,
+          "frameOffset": [
+            1,
+            6
+          ],
+          "classIndex": 429
+        }
+      ],
+      "individualDesign": "19041蓝灰石砌方墩，上部大块不规则蓝灰岩、下部错缝暗砖：蓝灰大石块向外断裂，白石尘从大裂口涌出，低部砖座半碎。"
+    },
+    {
+      "cellIndex": 13,
+      "row": 2,
+      "column": 1,
+      "classIndex": 430,
+      "sourceNativeSize": [
+        48,
+        60
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/tank/elem41_die.img",
+          "resourceKey": "elem41_die",
+          "resourceNumber": 41,
+          "family": "tank",
+          "stateSuffix": "die",
+          "frameIndex": 2,
+          "empty": false,
+          "frameOffset": [
+            3,
+            2
+          ],
+          "classIndex": 430
+        }
+      ],
+      "individualDesign": "19041蓝灰石砌方墩，上部大块不规则蓝灰岩、下部错缝暗砖：悬空分散的蓝灰碎石块与小石屑，中央通透，少量白尘，不留完整石墙。"
+    },
+    {
+      "cellIndex": 14,
+      "row": 2,
+      "column": 2,
+      "classIndex": 431,
+      "sourceNativeSize": [
+        42,
+        52
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/tank/elem42_die.img",
+          "resourceKey": "elem42_die",
+          "resourceNumber": 42,
+          "family": "tank",
+          "stateSuffix": "die",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            4,
+            9
+          ],
+          "classIndex": 431
+        }
+      ],
+      "individualDesign": "19042紫灰石砌方墩，上部丁香紫灰不规则岩块、下部深灰砖座：完整石面已初裂，紫灰岩与下部深砖的界线清楚。"
+    },
+    {
+      "cellIndex": 15,
+      "row": 2,
+      "column": 3,
+      "classIndex": 432,
+      "sourceNativeSize": [
+        50,
+        55
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/tank/elem42_die.img",
+          "resourceKey": "elem42_die",
+          "resourceNumber": 42,
+          "family": "tank",
+          "stateSuffix": "die",
+          "frameIndex": 1,
+          "empty": false,
+          "frameOffset": [
+            1,
+            6
+          ],
+          "classIndex": 432
+        }
+      ],
+      "individualDesign": "19042紫灰石砌方墩，上部丁香紫灰不规则岩块、下部深灰砖座：紫灰大岩片外翻分离，几团白石尘围绕，下部深砖座已开裂。"
+    },
+    {
+      "cellIndex": 16,
+      "row": 2,
+      "column": 4,
+      "classIndex": 433,
+      "sourceNativeSize": [
+        48,
+        60
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/tank/elem42_die.img",
+          "resourceKey": "elem42_die",
+          "resourceNumber": 42,
+          "family": "tank",
+          "stateSuffix": "die",
+          "frameIndex": 2,
+          "empty": false,
+          "frameOffset": [
+            3,
+            2
+          ],
+          "classIndex": 433
+        }
+      ],
+      "individualDesign": "19042紫灰石砌方墩，上部丁香紫灰不规则岩块、下部深灰砖座：悬空分散的紫灰大小石块、稀疏白尘与小屑，中央通透，无完整底座。"
+    },
+    {
+      "cellIndex": 17,
+      "row": 2,
+      "column": 5,
+      "classIndex": 434,
+      "sourceNativeSize": [
+        42,
+        53
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/tank/elem43_die.img",
+          "resourceKey": "elem43_die",
+          "resourceNumber": 43,
+          "family": "tank",
+          "stateSuffix": "die",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            2,
+            3
+          ],
+          "classIndex": 434
+        }
+      ],
+      "individualDesign": "19043敞口金木方箱，内侧三道水平木板、厚金木框与下部棕木短立面：完整空箱初裂，敞口内部与厚框清楚。"
+    },
+    {
+      "cellIndex": 18,
+      "row": 3,
+      "column": 0,
+      "classIndex": 435,
+      "sourceNativeSize": [
+        45,
+        49
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/tank/elem43_die.img",
+          "resourceKey": "elem43_die",
+          "resourceNumber": 43,
+          "family": "tank",
+          "stateSuffix": "die",
+          "frameIndex": 1,
+          "empty": false,
+          "frameOffset": [
+            0,
+            7
+          ],
+          "classIndex": 435
+        }
+      ],
+      "individualDesign": "19043敞口金木方箱，内侧三道水平木板、厚金木框与下部棕木短立面：厚木框和底板断成向四周飞散的大木片，白木尘围绕，敞口箱形不再完整。"
+    },
+    {
+      "cellIndex": 19,
+      "row": 3,
+      "column": 1,
+      "classIndex": 436,
+      "sourceNativeSize": [
+        44,
+        49
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/tank/elem43_die.img",
+          "resourceKey": "elem43_die",
+          "resourceNumber": 43,
+          "family": "tank",
+          "stateSuffix": "die",
+          "frameIndex": 2,
+          "empty": false,
+          "frameOffset": [
+            1,
+            7
+          ],
+          "classIndex": 436
+        }
+      ],
+      "individualDesign": "19043敞口金木方箱，内侧三道水平木板、厚金木框与下部棕木短立面：只剩稀疏暖金棕木片和细木屑、少量白尘，中央透明，不画成闭箱。"
+    },
+    {
+      "cellIndex": 20,
+      "row": 3,
+      "column": 2,
+      "classIndex": 437,
+      "sourceNativeSize": [
+        49,
+        62
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/tank/elem44_trigger.img",
+          "resourceKey": "elem44_trigger",
+          "resourceNumber": 44,
+          "family": "tank",
+          "stateSuffix": "trigger",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            7,
+            3
+          ],
+          "classIndex": 437
+        },
+        {
+          "nativePath": "object/mapElem/tank/elem44_trigger.img",
+          "resourceKey": "elem44_trigger",
+          "resourceNumber": 44,
+          "family": "tank",
+          "stateSuffix": "trigger",
+          "frameIndex": 2,
+          "empty": false,
+          "frameOffset": [
+            7,
+            3
+          ],
+          "classIndex": 437
+        }
+      ],
+      "individualDesign": "19044阔叶矮灵灌木，青绿椭圆厚叶六七片、暖金叶脉与短棕树根：叶冠轻向左摆，顶叶偏左，下右叶舒展，树根不动。"
+    },
+    {
+      "cellIndex": 21,
+      "row": 3,
+      "column": 3,
+      "classIndex": 438,
+      "sourceNativeSize": [
+        52,
+        60
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/tank/elem44_trigger.img",
+          "resourceKey": "elem44_trigger",
+          "resourceNumber": 44,
+          "family": "tank",
+          "stateSuffix": "trigger",
+          "frameIndex": 1,
+          "empty": false,
+          "frameOffset": [
+            5,
+            5
+          ],
+          "classIndex": 438
+        }
+      ],
+      "individualDesign": "19044阔叶矮灵灌木，青绿椭圆厚叶六七片、暖金叶脉与短棕树根：叶冠向右摆，右上两叶略外张、左下叶抬起，底部树根固定，不能复制前格。"
+    }
+  ],
+  "emptyCellIndices": [
+    22,
+    23
+  ],
+  "sourceContract": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/source-contract.json",
+    "sha256": "aa5fbd5a9ed9741d29d38c7bdc18e596f1ea1832394a5eebf2f92977af415885"
+  },
+  "newImageGenerationPerformed": false,
+  "allSelectedReferenceImagesActuallyViewed": true,
+  "referenceList": [
+    {
+      "file": "assets/native-client-maps/map-elements-extra-v1/style-reference-world-map.png",
+      "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\style-reference-world-map.png",
+      "purpose": "Primary map drawing, Daoist architecture/rocks/plants, environment palette, round Q proportions and painted materials; UI text/layout excluded",
+      "referenceProvenance": {
+        "file": "assets/native-client-maps/map-elements-extra-v1/style-reference-world-map.png.source.json",
+        "sha256": "bd4e42537f9c80580300a3d2d2845abc56b7c5537c193c07c2c3a56042d51132"
+      },
+      "allCompositeMembers": [],
+      "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+    },
+    {
+      "file": "assets/native-client-maps/map-elements-extra-v1/own-peer-contact-41.png",
+      "sha256": "070eb00852b9d087a7dd0dddb3a73b8fbb8cfb5c4ad2b444789294442cdcda08",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\own-peer-contact-41.png",
+      "purpose": "Matching own Daoist Q stand candidates; continuity reference only. Every source member is explicitly listed.",
+      "referenceProvenance": {
+        "file": "assets/native-client-maps/map-elements-extra-v1/own-peer-contact-41.png.source.json",
+        "sha256": "0afb74522586767f6fd7d3193de54dc576d752caa037cdce84a885be56d7d663"
+      },
+      "allCompositeMembers": [
+        {
+          "elementId": 19032,
+          "file": "assets/maps/tank/pieces/19032-jade-field-tent.png",
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\maps\\tank\\pieces\\19032-jade-field-tent.png",
+          "sha256": "877f6cdc4d2c4591c6ae5ffe3cef4e489f22a58453dc126aba193a2fac5f929a",
+          "purpose": "Existing project stand identity/material reference for corresponding die/trigger sequence; static candidate is not accepted animation",
+          "sourceArtworkRecord": {
+            "file": "assets/maps/tank/pieces/19032-jade-field-tent.png",
+            "sha256": "877f6cdc4d2c4591c6ae5ffe3cef4e489f22a58453dc126aba193a2fac5f929a",
+            "generationRecord": "assets/maps/tank/binary/props-a-v1.png.generation.json",
+            "generationRecords": [
+              "assets/maps/tank/binary/props-a-v1.png.generation.json"
+            ],
+            "origins": [
+              {
+                "file": "assets/maps/tank/binary/props-a-v1.png",
+                "sha256": "20bae8220fada77791ee4aa804e67a8f1ffcc049a2a63843244139310bd42fd0",
+                "generationRecord": "assets/maps/tank/binary/props-a-v1.png.generation.json"
+              }
+            ],
+            "provenanceRecord": "assets/maps/tank/pieces/19032-jade-field-tent.png.provenance.json",
+            "provenanceSha256": "3971879e83d2f090076ad9f4f8a9fe4c9dd10b074bbdd8da78e2c6558ca2511a",
+            "artManifest": "assets/maps/tank/art.json",
+            "status": "painted-candidate-awaiting-geometry-and-in-game-validation",
+            "geometryAccepted": false,
+            "accepted": false
+          }
+        },
+        {
+          "elementId": 19033,
+          "file": "assets/maps/tank/pieces/19033-jade-grey-projectile-crate.png",
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\maps\\tank\\pieces\\19033-jade-grey-projectile-crate.png",
+          "sha256": "49b3f4b2d4e000a056fe9752eef2ccff1117284a519b7ec99770ca4041c4dc8f",
+          "purpose": "Existing project stand identity/material reference for corresponding die/trigger sequence; static candidate is not accepted animation",
+          "sourceArtworkRecord": {
+            "file": "assets/maps/tank/pieces/19033-jade-grey-projectile-crate.png",
+            "sha256": "49b3f4b2d4e000a056fe9752eef2ccff1117284a519b7ec99770ca4041c4dc8f",
+            "generationRecord": "assets/maps/tank/binary/props-a-v1.png.generation.json",
+            "generationRecords": [
+              "assets/maps/tank/binary/props-a-v1.png.generation.json"
+            ],
+            "origins": [
+              {
+                "file": "assets/maps/tank/binary/props-a-v1.png",
+                "sha256": "20bae8220fada77791ee4aa804e67a8f1ffcc049a2a63843244139310bd42fd0",
+                "generationRecord": "assets/maps/tank/binary/props-a-v1.png.generation.json"
+              }
+            ],
+            "provenanceRecord": "assets/maps/tank/pieces/19033-jade-grey-projectile-crate.png.provenance.json",
+            "provenanceSha256": "e89001847141655ade1e1c0008b696788c6fe96e5876af791dff8d0bca43f3b5",
+            "artManifest": "assets/maps/tank/art.json",
+            "status": "painted-candidate-awaiting-geometry-and-in-game-validation",
+            "geometryAccepted": false,
+            "accepted": false
+          }
+        },
+        {
+          "elementId": 19034,
+          "file": "assets/maps/tank/pieces/19034-grey-projectile-crate.png",
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\maps\\tank\\pieces\\19034-grey-projectile-crate.png",
+          "sha256": "d9d0dcddc695ca2d5dd3eff988d9901dda04727866c7513679f3f32031fbca4a",
+          "purpose": "Existing project stand identity/material reference for corresponding die/trigger sequence; static candidate is not accepted animation",
+          "sourceArtworkRecord": {
+            "file": "assets/maps/tank/pieces/19034-grey-projectile-crate.png",
+            "sha256": "d9d0dcddc695ca2d5dd3eff988d9901dda04727866c7513679f3f32031fbca4a",
+            "generationRecord": "assets/maps/tank/binary/props-a-v1.png.generation.json",
+            "generationRecords": [
+              "assets/maps/tank/binary/props-a-v1.png.generation.json"
+            ],
+            "origins": [
+              {
+                "file": "assets/maps/tank/binary/props-a-v1.png",
+                "sha256": "20bae8220fada77791ee4aa804e67a8f1ffcc049a2a63843244139310bd42fd0",
+                "generationRecord": "assets/maps/tank/binary/props-a-v1.png.generation.json"
+              }
+            ],
+            "provenanceRecord": "assets/maps/tank/pieces/19034-grey-projectile-crate.png.provenance.json",
+            "provenanceSha256": "f5e070882fa15be2ed44045c05b26d48827b53fcff9ecdb693da6b070dbceff4",
+            "artManifest": "assets/maps/tank/art.json",
+            "status": "painted-candidate-awaiting-geometry-and-in-game-validation",
+            "geometryAccepted": false,
+            "accepted": false
+          }
+        },
+        {
+          "elementId": 19038,
+          "file": "assets/maps/tank/pieces/19038-stacked-sandbag-block.png",
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\maps\\tank\\pieces\\19038-stacked-sandbag-block.png",
+          "sha256": "8eebd9126f6db29caf2a4cd7363570b02ddb78f60a197895b4f431d61a571daf",
+          "purpose": "Existing project stand identity/material reference for corresponding die/trigger sequence; static candidate is not accepted animation",
+          "sourceArtworkRecord": {
+            "file": "assets/maps/tank/pieces/19038-stacked-sandbag-block.png",
+            "sha256": "8eebd9126f6db29caf2a4cd7363570b02ddb78f60a197895b4f431d61a571daf",
+            "generationRecord": "assets/maps/tank/binary/props-b-v1.png.generation.json",
+            "generationRecords": [
+              "assets/maps/tank/binary/props-b-v1.png.generation.json"
+            ],
+            "origins": [
+              {
+                "file": "assets/maps/tank/binary/props-b-v1.png",
+                "sha256": "6b471e770322e965c30eecd00650d401ebd6dad3838d823248020d78ac872b87",
+                "generationRecord": "assets/maps/tank/binary/props-b-v1.png.generation.json"
+              }
+            ],
+            "provenanceRecord": "assets/maps/tank/pieces/19038-stacked-sandbag-block.png.provenance.json",
+            "provenanceSha256": "49a1abef74df04c0e3d87b5bde08729bcd4a702e018d344dbf00f22431b1a5aa",
+            "artManifest": "assets/maps/tank/art.json",
+            "status": "painted-candidate-awaiting-geometry-and-in-game-validation",
+            "geometryAccepted": false,
+            "accepted": false
+          }
+        },
+        {
+          "elementId": 19041,
+          "file": "assets/maps/tank/pieces/19041-blue-grey-stone-block.png",
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\maps\\tank\\pieces\\19041-blue-grey-stone-block.png",
+          "sha256": "ac9148c2a46cfe98034a9571b2baa41f476e35f3a4e4f0ea6f83a4339d944938",
+          "purpose": "Existing project stand identity/material reference for corresponding die/trigger sequence; static candidate is not accepted animation",
+          "sourceArtworkRecord": {
+            "file": "assets/maps/tank/pieces/19041-blue-grey-stone-block.png",
+            "sha256": "ac9148c2a46cfe98034a9571b2baa41f476e35f3a4e4f0ea6f83a4339d944938",
+            "generationRecord": "assets/maps/tank/binary/props-b-v1.png.generation.json",
+            "generationRecords": [
+              "assets/maps/tank/binary/props-b-v1.png.generation.json"
+            ],
+            "origins": [
+              {
+                "file": "assets/maps/tank/binary/props-b-v1.png",
+                "sha256": "6b471e770322e965c30eecd00650d401ebd6dad3838d823248020d78ac872b87",
+                "generationRecord": "assets/maps/tank/binary/props-b-v1.png.generation.json"
+              }
+            ],
+            "provenanceRecord": "assets/maps/tank/pieces/19041-blue-grey-stone-block.png.provenance.json",
+            "provenanceSha256": "9229249971f4ffa0033cbaae35c0a77415a134b38b9fca1776f0b425ed54290e",
+            "artManifest": "assets/maps/tank/art.json",
+            "status": "painted-candidate-awaiting-geometry-and-in-game-validation",
+            "geometryAccepted": false,
+            "accepted": false
+          }
+        },
+        {
+          "elementId": 19042,
+          "file": "assets/maps/tank/pieces/19042-lilac-grey-stone-block.png",
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\maps\\tank\\pieces\\19042-lilac-grey-stone-block.png",
+          "sha256": "2c96a7af4f35b871e8b9f32527d649a934a71942e991ca2b7c9796e2ae80f651",
+          "purpose": "Existing project stand identity/material reference for corresponding die/trigger sequence; static candidate is not accepted animation",
+          "sourceArtworkRecord": {
+            "file": "assets/maps/tank/pieces/19042-lilac-grey-stone-block.png",
+            "sha256": "2c96a7af4f35b871e8b9f32527d649a934a71942e991ca2b7c9796e2ae80f651",
+            "generationRecord": "assets/maps/tank/binary/props-c-v1.png.generation.json",
+            "generationRecords": [
+              "assets/maps/tank/binary/props-c-v1.png.generation.json"
+            ],
+            "origins": [
+              {
+                "file": "assets/maps/tank/binary/props-c-v1.png",
+                "sha256": "5b45785a92f2bff71ba4ba191b9ead02395d00b0f2b832849036ed8ce09f032c",
+                "generationRecord": "assets/maps/tank/binary/props-c-v1.png.generation.json"
+              }
+            ],
+            "provenanceRecord": "assets/maps/tank/pieces/19042-lilac-grey-stone-block.png.provenance.json",
+            "provenanceSha256": "a4c0ef4fffd03fdc27d4a66ed6373192fb052bbdf487f37646a7817030a6307b",
+            "artManifest": "assets/maps/tank/art.json",
+            "status": "painted-candidate-awaiting-geometry-and-in-game-validation",
+            "geometryAccepted": false,
+            "accepted": false
+          }
+        },
+        {
+          "elementId": 19043,
+          "file": "assets/maps/tank/pieces/19043-open-top-wooden-box.png",
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\maps\\tank\\pieces\\19043-open-top-wooden-box.png",
+          "sha256": "71b870edb55e64d5809f277e60861a473c2a617a54dc74df0d327849273eef89",
+          "purpose": "Existing project stand identity/material reference for corresponding die/trigger sequence; static candidate is not accepted animation",
+          "sourceArtworkRecord": {
+            "file": "assets/maps/tank/pieces/19043-open-top-wooden-box.png",
+            "sha256": "71b870edb55e64d5809f277e60861a473c2a617a54dc74df0d327849273eef89",
+            "generationRecord": "assets/maps/tank/binary/props-c-v1.png.generation.json",
+            "generationRecords": [
+              "assets/maps/tank/binary/props-c-v1.png.generation.json"
+            ],
+            "origins": [
+              {
+                "file": "assets/maps/tank/binary/props-c-v1.png",
+                "sha256": "5b45785a92f2bff71ba4ba191b9ead02395d00b0f2b832849036ed8ce09f032c",
+                "generationRecord": "assets/maps/tank/binary/props-c-v1.png.generation.json"
+              }
+            ],
+            "provenanceRecord": "assets/maps/tank/pieces/19043-open-top-wooden-box.png.provenance.json",
+            "provenanceSha256": "d8069033af0a77f5055be6a6fd8ebbf846d5f160f41ffc8cf3c020f339dd03e4",
+            "artManifest": "assets/maps/tank/art.json",
+            "status": "painted-candidate-awaiting-geometry-and-in-game-validation",
+            "geometryAccepted": false,
+            "accepted": false
+          }
+        },
+        {
+          "elementId": 19044,
+          "file": "assets/maps/tank/pieces/19044-large-leaf-shrub.png",
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\maps\\tank\\pieces\\19044-large-leaf-shrub.png",
+          "sha256": "9ff3ce9bc6b5418d855a8d4b694a0b074f75c332752000048eddb290a6342085",
+          "purpose": "Existing project stand identity/material reference for corresponding die/trigger sequence; static candidate is not accepted animation",
+          "sourceArtworkRecord": {
+            "file": "assets/maps/tank/pieces/19044-large-leaf-shrub.png",
+            "sha256": "9ff3ce9bc6b5418d855a8d4b694a0b074f75c332752000048eddb290a6342085",
+            "generationRecord": "assets/maps/tank/binary/props-c-v1.png.generation.json",
+            "generationRecords": [
+              "assets/maps/tank/binary/props-c-v1.png.generation.json"
+            ],
+            "origins": [
+              {
+                "file": "assets/maps/tank/binary/props-c-v1.png",
+                "sha256": "5b45785a92f2bff71ba4ba191b9ead02395d00b0f2b832849036ed8ce09f032c",
+                "generationRecord": "assets/maps/tank/binary/props-c-v1.png.generation.json"
+              }
+            ],
+            "provenanceRecord": "assets/maps/tank/pieces/19044-large-leaf-shrub.png.provenance.json",
+            "provenanceSha256": "b4b42669f15ee13517cbfc9feb8770a62b013bca3497d4c436db27d8e49090b3",
+            "artManifest": "assets/maps/tank/art.json",
+            "status": "painted-candidate-awaiting-geometry-and-in-game-validation",
+            "geometryAccepted": false,
+            "accepted": false
+          }
+        }
+      ],
+      "originalAbsolutePath": null
+    },
+    {
+      "file": "assets/native-client-maps/map-elements-extra-v1/source-contact-41.png",
+      "sha256": "5af70e4112b1c2cb95316914f2af7a09b2cb3635c9ea8f6793d71b264dc0e726",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-contact-41.png",
+      "purpose": "Complete sourceRGBA, all ordered frame positions, facing/state and native geometry reference only; no source pixels/Alpha in own art",
+      "referenceProvenance": {
+        "file": "assets/native-client-maps/map-elements-extra-v1/source-contact-41.png.source.json",
+        "sha256": "db7db360077c83577330f8557e038c231cb1d65ce3f019eebe366001e132b3b8"
+      },
+      "allCompositeMembers": [
+        {
+          "classIndex": 417,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-417.png",
+            "sha256": "0966c8d6aa4b9a7417cdfbf764c6613868df8041a82f4e1804b55a329ef6f14a"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-417.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/tank/elem32_trigger.img",
+              "resourceKey": "elem32_trigger",
+              "resourceNumber": 32,
+              "family": "tank",
+              "stateSuffix": "trigger",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                8,
+                6
+              ],
+              "classIndex": 417
+            },
+            {
+              "nativePath": "object/mapElem/tank/elem32_trigger.img",
+              "resourceKey": "elem32_trigger",
+              "resourceNumber": 32,
+              "family": "tank",
+              "stateSuffix": "trigger",
+              "frameIndex": 2,
+              "empty": false,
+              "frameOffset": [
+                8,
+                6
+              ],
+              "classIndex": 417
+            }
+          ]
+        },
+        {
+          "classIndex": 418,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-418.png",
+            "sha256": "8f70a58efa6a371d0ec7450f8826b21cd50cf7cfbdfa3263401550a07e074441"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-418.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/tank/elem32_trigger.img",
+              "resourceKey": "elem32_trigger",
+              "resourceNumber": 32,
+              "family": "tank",
+              "stateSuffix": "trigger",
+              "frameIndex": 1,
+              "empty": false,
+              "frameOffset": [
+                7,
+                8
+              ],
+              "classIndex": 418
+            }
+          ]
+        },
+        {
+          "classIndex": 419,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-419.png",
+            "sha256": "80eeaff00b19ded9e91701fbafaebc72afb5a07f580c3d7f6989b6ccaf07f453"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-419.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/tank/elem33_die.img",
+              "resourceKey": "elem33_die",
+              "resourceNumber": 33,
+              "family": "tank",
+              "stateSuffix": "die",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                10,
+                0
+              ],
+              "classIndex": 419
+            }
+          ]
+        },
+        {
+          "classIndex": 420,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-420.png",
+            "sha256": "c1400f2a5aa48b1411475952efa0333f7acde209cef899c4e7009798f41a2d0f"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-420.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/tank/elem33_die.img",
+              "resourceKey": "elem33_die",
+              "resourceNumber": 33,
+              "family": "tank",
+              "stateSuffix": "die",
+              "frameIndex": 1,
+              "empty": false,
+              "frameOffset": [
+                5,
+                4
+              ],
+              "classIndex": 420
+            }
+          ]
+        },
+        {
+          "classIndex": 421,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-421.png",
+            "sha256": "4e2cb60476611bd39d4873075f934dbad33b676cac293c1a58c8e657034b1b17"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-421.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/tank/elem33_die.img",
+              "resourceKey": "elem33_die",
+              "resourceNumber": 33,
+              "family": "tank",
+              "stateSuffix": "die",
+              "frameIndex": 2,
+              "empty": false,
+              "frameOffset": [
+                4,
+                5
+              ],
+              "classIndex": 421
+            }
+          ]
+        },
+        {
+          "classIndex": 422,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-422.png",
+            "sha256": "af35dd04f19a1a47a91058dbbc4349e52c1afb6ddb152b251c5c364443cc28f2"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-422.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/tank/elem34_die.img",
+              "resourceKey": "elem34_die",
+              "resourceNumber": 34,
+              "family": "tank",
+              "stateSuffix": "die",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                10,
+                4
+              ],
+              "classIndex": 422
+            }
+          ]
+        },
+        {
+          "classIndex": 423,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-423.png",
+            "sha256": "fe48813a7fd6c932b44cf2a0644ea8b8c618a86ed6a075168735d8b41ce69152"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-423.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/tank/elem34_die.img",
+              "resourceKey": "elem34_die",
+              "resourceNumber": 34,
+              "family": "tank",
+              "stateSuffix": "die",
+              "frameIndex": 1,
+              "empty": false,
+              "frameOffset": [
+                5,
+                7
+              ],
+              "classIndex": 423
+            }
+          ]
+        },
+        {
+          "classIndex": 424,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-424.png",
+            "sha256": "fb129016951471da233ef72cfea7c51d8cfe8e8c22790c6058471e47ae2b132c"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-424.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/tank/elem34_die.img",
+              "resourceKey": "elem34_die",
+              "resourceNumber": 34,
+              "family": "tank",
+              "stateSuffix": "die",
+              "frameIndex": 2,
+              "empty": false,
+              "frameOffset": [
+                4,
+                5
+              ],
+              "classIndex": 424
+            }
+          ]
+        },
+        {
+          "classIndex": 425,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-425.png",
+            "sha256": "8866d2ef3535700e5ff2f0eb4b831d601c87922299cc8dd86daa9fe5a52863fb"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-425.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/tank/elem38_die.img",
+              "resourceKey": "elem38_die",
+              "resourceNumber": 38,
+              "family": "tank",
+              "stateSuffix": "die",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                1,
+                1
+              ],
+              "classIndex": 425
+            }
+          ]
+        },
+        {
+          "classIndex": 426,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-426.png",
+            "sha256": "2aeaa966dd125562fe438777cddc48cc96ea4e5625c457ad173bf08c39c52680"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-426.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/tank/elem38_die.img",
+              "resourceKey": "elem38_die",
+              "resourceNumber": 38,
+              "family": "tank",
+              "stateSuffix": "die",
+              "frameIndex": 1,
+              "empty": false,
+              "frameOffset": [
+                0,
+                1
+              ],
+              "classIndex": 426
+            }
+          ]
+        },
+        {
+          "classIndex": 427,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-427.png",
+            "sha256": "af6a648a01cb698a1e252ead4b08cd11964db98197a955e09c959e860cf27688"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-427.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/tank/elem38_die.img",
+              "resourceKey": "elem38_die",
+              "resourceNumber": 38,
+              "family": "tank",
+              "stateSuffix": "die",
+              "frameIndex": 2,
+              "empty": false,
+              "frameOffset": [
+                0,
+                4
+              ],
+              "classIndex": 427
+            }
+          ]
+        },
+        {
+          "classIndex": 428,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-428.png",
+            "sha256": "16e4d4c845cfa18f540a233214c2b4741cb7529d7694d4ca0fa3539c22347b44"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-428.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/tank/elem41_die.img",
+              "resourceKey": "elem41_die",
+              "resourceNumber": 41,
+              "family": "tank",
+              "stateSuffix": "die",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                4,
+                9
+              ],
+              "classIndex": 428
+            }
+          ]
+        },
+        {
+          "classIndex": 429,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-429.png",
+            "sha256": "9e25f9485d6633ba3daca9514ceb9c71702f9d205aa11edfa37fedaa3454dc18"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-429.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/tank/elem41_die.img",
+              "resourceKey": "elem41_die",
+              "resourceNumber": 41,
+              "family": "tank",
+              "stateSuffix": "die",
+              "frameIndex": 1,
+              "empty": false,
+              "frameOffset": [
+                1,
+                6
+              ],
+              "classIndex": 429
+            }
+          ]
+        },
+        {
+          "classIndex": 430,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-430.png",
+            "sha256": "eac14f5a74cd5cf706e5cbaca743ce1fac6f2c56613efaef8b272b3db6c288c8"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-430.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/tank/elem41_die.img",
+              "resourceKey": "elem41_die",
+              "resourceNumber": 41,
+              "family": "tank",
+              "stateSuffix": "die",
+              "frameIndex": 2,
+              "empty": false,
+              "frameOffset": [
+                3,
+                2
+              ],
+              "classIndex": 430
+            }
+          ]
+        },
+        {
+          "classIndex": 431,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-431.png",
+            "sha256": "00ac60b72997019b71f1e0145a9b06d9316bcbd3284be3d19c74a81cec8244fc"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-431.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/tank/elem42_die.img",
+              "resourceKey": "elem42_die",
+              "resourceNumber": 42,
+              "family": "tank",
+              "stateSuffix": "die",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                4,
+                9
+              ],
+              "classIndex": 431
+            }
+          ]
+        },
+        {
+          "classIndex": 432,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-432.png",
+            "sha256": "0312d43bb24616036ad0b81b8ab7661b7269decd60f6fae273884a24e7279fa9"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-432.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/tank/elem42_die.img",
+              "resourceKey": "elem42_die",
+              "resourceNumber": 42,
+              "family": "tank",
+              "stateSuffix": "die",
+              "frameIndex": 1,
+              "empty": false,
+              "frameOffset": [
+                1,
+                6
+              ],
+              "classIndex": 432
+            }
+          ]
+        },
+        {
+          "classIndex": 433,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-433.png",
+            "sha256": "3976f7bcc520dff742d9fc3d989650d4f352c382dffa3c5aaec79bb053ac1f45"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-433.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/tank/elem42_die.img",
+              "resourceKey": "elem42_die",
+              "resourceNumber": 42,
+              "family": "tank",
+              "stateSuffix": "die",
+              "frameIndex": 2,
+              "empty": false,
+              "frameOffset": [
+                3,
+                2
+              ],
+              "classIndex": 433
+            }
+          ]
+        },
+        {
+          "classIndex": 434,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-434.png",
+            "sha256": "2e08cc28da29f5c32f4b3bc4fd71afa3027d45ed51961658b6e82f15b650fd75"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-434.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/tank/elem43_die.img",
+              "resourceKey": "elem43_die",
+              "resourceNumber": 43,
+              "family": "tank",
+              "stateSuffix": "die",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                2,
+                3
+              ],
+              "classIndex": 434
+            }
+          ]
+        },
+        {
+          "classIndex": 435,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-435.png",
+            "sha256": "9eadacf5b612efe29b81e83e5e76b20c387bc8ce33d700895d84f5b657e6e738"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-435.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/tank/elem43_die.img",
+              "resourceKey": "elem43_die",
+              "resourceNumber": 43,
+              "family": "tank",
+              "stateSuffix": "die",
+              "frameIndex": 1,
+              "empty": false,
+              "frameOffset": [
+                0,
+                7
+              ],
+              "classIndex": 435
+            }
+          ]
+        },
+        {
+          "classIndex": 436,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-436.png",
+            "sha256": "b7c96239a92c3666d488f1451dd7441f2e058d580f62cb22c0445a9ad1014363"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-436.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/tank/elem43_die.img",
+              "resourceKey": "elem43_die",
+              "resourceNumber": 43,
+              "family": "tank",
+              "stateSuffix": "die",
+              "frameIndex": 2,
+              "empty": false,
+              "frameOffset": [
+                1,
+                7
+              ],
+              "classIndex": 436
+            }
+          ]
+        },
+        {
+          "classIndex": 437,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-437.png",
+            "sha256": "bfc9b6a7eb4643b8acc341eacbe62d9775b7a89c35a1ac5cbabe710470384beb"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-437.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/tank/elem44_trigger.img",
+              "resourceKey": "elem44_trigger",
+              "resourceNumber": 44,
+              "family": "tank",
+              "stateSuffix": "trigger",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                7,
+                3
+              ],
+              "classIndex": 437
+            },
+            {
+              "nativePath": "object/mapElem/tank/elem44_trigger.img",
+              "resourceKey": "elem44_trigger",
+              "resourceNumber": 44,
+              "family": "tank",
+              "stateSuffix": "trigger",
+              "frameIndex": 2,
+              "empty": false,
+              "frameOffset": [
+                7,
+                3
+              ],
+              "classIndex": 437
+            }
+          ]
+        },
+        {
+          "classIndex": 438,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-438.png",
+            "sha256": "07df9fc5170df4e2a325de8df178affcc9a695b545c7cf17268ad017c432d8fc"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-438.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/tank/elem44_trigger.img",
+              "resourceKey": "elem44_trigger",
+              "resourceNumber": 44,
+              "family": "tank",
+              "stateSuffix": "trigger",
+              "frameIndex": 1,
+              "empty": false,
+              "frameOffset": [
+                5,
+                5
+              ],
+              "classIndex": 438
+            }
+          ]
+        }
+      ],
+      "originalAbsolutePath": null
+    }
+  ],
+  "technicalBoundary": "Generation preparation only; actual output/model/quality/count recorded only on real returned image."
+}

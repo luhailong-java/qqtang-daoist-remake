@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "id": "map-elements-02-fix-split-b-v2",
+  "motherFile": "assets/native-client-maps/map-elements-extra-v1/mother-02-split-b-v2.png",
+  "input": {
+    "prompt": "精确编辑第1张真实透明地图图元，不重新设计：画布1536×1024，严格保持1列×1行。每一格的全部前景一起缩小到原来约0.60倍（包括所有碎片、烟团、底座），仍放在同一格中心。不要保持原来大尺寸，务必明显缩小，原图各格空间不变。不得裁切任何前景。各格颜色、材质、身份、阶段与数量不变。只做每格完整前景的真实缩小编辑，格内其余地方全部真正Alpha0，不能添加任何模糊背景、投影、光晕或底板。不加字、不编号、不加格线。第2图只是地图画法参考，第3图只确认原完整框和状态，不复制旧像素。\n第1格C36完整前景须落入固定源框[337.6471, 40.0, 1198.3529, 984.0]内，四边再留12px透明余量。\n没有未使用格，每格都有原指定前景。返回单张真正透明RGBA图集。",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\mother-02-split-b-v1.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\style-reference-world-map.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-contact-02.png"
+    ],
+    "transparent_background": true
+  },
+  "grid": {
+    "columns": 1,
+    "rows": 1
+  },
+  "cells": [
+    {
+      "cellIndex": 0,
+      "row": 0,
+      "column": 0,
+      "classIndex": 36,
+      "sourceNativeSize": [
+        62,
+        68
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem126_die.img",
+          "resourceKey": "elem126_die",
+          "resourceNumber": 126,
+          "family": "box",
+          "stateSuffix": "die",
+          "frameIndex": 1,
+          "empty": false,
+          "frameOffset": [
+            -8,
+            -10
+          ],
+          "classIndex": 36
+        }
+      ],
+      "individualDesign": "同一覆雪木箱破坏第2阶段，白雪片抛向左上和右侧，朱砂木片更分散，低部红漆木框仍在，冷蓝雪影与暖木清楚。",
+      "requestedRegisteredFullFrameRectangle": [
+        337.6471,
+        40.0,
+        1198.3529,
+        984.0
+      ]
+    }
+  ],
+  "emptyCellIndices": [],
+  "sourceContract": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/source-contract.json",
+    "sha256": "aa5fbd5a9ed9741d29d38c7bdc18e596f1ea1832394a5eebf2f92977af415885"
+  },
+  "sourceFullFrameRegistrationProof": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/imagegen-requests/map-elements-02-fix-split-b-v2-source-frame-proof.json",
+    "sha256": "aa82bce0df47de0040cb8940704cb5c94ba465c43c25ab46ee84b42ab6e6b78a"
+  },
+  "completePageSplitRepair": true,
+  "replacesOriginalJobId": "map-elements-02",
+  "replacesOriginalRequest": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/imagegen-requests/map-elements-02.json",
+    "sha256": "595ab46698e3ed22df976f8c2b8352b60788bbdfec1cada8dc8da95c8c6fd9b1"
+  },
+  "editedFromMother": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/mother-02-split-b-v1.png",
+    "sha256": "c2296d8a7a1f8e786943edaeeed7118f9a7b49c8f324ed42a99b4b74b8a04dcf"
+  },
+  "referenceList": [
+    {
+      "file": "assets/native-client-maps/map-elements-extra-v1/mother-02-split-b-v1.png",
+      "sha256": "c2296d8a7a1f8e786943edaeeed7118f9a7b49c8f324ed42a99b4b74b8a04dcf",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\mother-02-split-b-v1.png",
+      "purpose": "实际返回的本布局第一版；对所有格完整前景做真实图像编辑缩小，完整失败PNG与固定源注册框保留，不做代码bboxfit/擦Alpha",
+      "referenceProvenance": {
+        "file": "assets/native-client-maps/map-elements-extra-v1/mother-02-split-b-v1.png.generation.json",
+        "sha256": "6f3fcc7d45682907d57dcab935b97a7cb4d2712c9e0a1f19e6a3d54cfba61c8b"
+      },
+      "allCompositeMembers": [],
+      "originalAbsolutePath": null
+    },
+    {
+      "file": "assets/native-client-maps/map-elements-extra-v1/style-reference-world-map.png",
+      "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\style-reference-world-map.png",
+      "purpose": "Primary map drawing, Daoist architecture/rocks/plants, environment palette, round Q proportions and painted materials; UI text/layout excluded",
+      "referenceProvenance": {
+        "file": "assets/native-client-maps/map-elements-extra-v1/style-reference-world-map.png.source.json",
+        "sha256": "bd4e42537f9c80580300a3d2d2845abc56b7c5537c193c07c2c3a56042d51132"
+      },
+      "allCompositeMembers": [],
+      "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+    },
+    {
+      "file": "assets/native-client-maps/map-elements-extra-v1/source-contact-02.png",
+      "sha256": "fb8418c8898c6c3cbeaa5f62d5b22b184ca6061d2f812ebad14d772422ddc8e2",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-contact-02.png",
+      "purpose": "Complete sourceRGBA, all ordered frame positions, facing/state and native geometry reference only; no source pixels/Alpha in own art",
+      "referenceProvenance": {
+        "file": "assets/native-client-maps/map-elements-extra-v1/source-contact-02.png.source.json",
+        "sha256": "e18b0c548becb841152005c55c39a12986f73034c31c2572936752d333e8d0d0"
+      },
+      "allCompositeMembers": [
+        {
+          "classIndex": 24,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-024.png",
+            "sha256": "e4d07bf0fb21f7bc36e85a0d02bbe1ea9a52c0a6ea8ef00a2d9c55f1d43ec2ab"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-024.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/box/elem115_die.img",
+              "resourceKey": "elem115_die",
+              "resourceNumber": 115,
+              "family": "box",
+              "stateSuffix": "die",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                -8,
+                -18
+              ],
+              "classIndex": 24
+            }
+          ]
+        },
+        {
+          "classIndex": 25,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-025.png",
+            "sha256": "7faab3fd7913929b172926d8aa854f7c5e5edcc315a23c78c4c0e3b763ec9457"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-025.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/box/elem115_die.img",
+              "resourceKey": "elem115_die",
+              "resourceNumber": 115,
+              "family": "box",
+              "stateSuffix": "die",
+              "frameIndex": 1,
+              "empty": false,
+              "frameOffset": [
+                -10,
+                -21
+              ],
+              "classIndex": 25
+            }
+          ]
+        },
+        {
+          "classIndex": 26,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-026.png",
+            "sha256": "99cd9405712b0e034367b03c0e739a51cb6282167c62619ce66d38eea3fb6fb4"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-026.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/box/elem115_trigger.img",
+              "resourceKey": "elem115_trigger",
+              "resourceNumber": 115,
+              "family": "box",
+              "stateSuffix": "trigger",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                -1,
+                1
+              ],
+              "classIndex": 26
+            },
+            {
+              "nativePath": "object/mapElem/box/elem115_trigger.img",
+              "resourceKey": "elem115_trigger",
+              "resourceNumber": 115,
+              "family": "box",
+              "stateSuffix": "trigger",
+              "frameIndex": 2,
+              "empty": false,
+              "frameOffset": [
+                -1,
+                1
+              ],
+              "classIndex": 26
+            }
+          ]
+        },
+        {
+          "classIndex": 27,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-027.png",
+            "sha256": "875ddea36693187dfee782802f2063078d51346bb68137e18a44eee411de42d9"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-027.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/box/elem115_trigger.img",
+              "resourceKey": "elem115_trigger",
+              "resourceNumber": 115,
+              "family": "box",
+              "stateSuffix": "trigger",
+              "frameIndex": 1,
+              "empty": false,
+              "frameOffset": [
+                1,
+                -1
+              ],
+              "classIndex": 27
+            }
+          ]
+        },
+        {
+          "classIndex": 28,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-028.png",
+            "sha256": "3063d5d31c0947255b779f631b099efb107b12c60e82272d828ba25f544745a4"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-028.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/box/elem115_trigger.img",
+              "resourceKey": "elem115_trigger",
+              "resourceNumber": 115,
+              "family": "box",
+              "stateSuffix": "trigger",
+              "frameIndex": 3,
+              "empty": false,
+              "frameOffset": [
+                -3,
+                3
+              ],
+              "classIndex": 28
+            }
+          ]
+        },
+        {
+          "classIndex": 29,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-029.png",
+            "sha256": "1c680af0c00064fd37809f160199edc4ee5d5ec38f383a91670f7e79c55b2ffa"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-029.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/box/elem120_die.img",
+              "resourceKey": "elem120_die",
+              "resourceNumber": 120,
+              "family": "box",
+              "stateSuffix": "die",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                -8,
+                -12
+              ],
+              "classIndex": 29
+            }
+          ]
+        },
+        {
+          "classIndex": 30,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-030.png",
+            "sha256": "9b027e4aa7fd0d8078875e5d66d6f8cc01d7b9bc7b359ac64bda9c5d55dda98d"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-030.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/box/elem120_die.img",
+              "resourceKey": "elem120_die",
+              "resourceNumber": 120,
+              "family": "box",
+              "stateSuffix": "die",
+              "frameIndex": 1,
+              "empty": false,
+              "frameOffset": [
+                -9,
+                -17
+              ],
+              "classIndex": 30
+            }
+          ]
+        },
+        {
+          "classIndex": 31,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-031.png",
+            "sha256": "97b8762c0148f04a2b63f58e0c0f623477d13dc5ee2ad801a4570cdbc5124e7b"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-031.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/box/elem121_die.img",
+              "resourceKey": "elem121_die",
+              "resourceNumber": 121,
+              "family": "box",
+              "stateSuffix": "die",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                -9,
+                -11
+              ],
+              "classIndex": 31
+            }
+          ]
+        },
+        {
+          "classIndex": 32,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-032.png",
+            "sha256": "4848a864b69250225752ba19eab8a557e6a7882f4c43b9f3415ac9e940daf469"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-032.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/box/elem121_die.img",
+              "resourceKey": "elem121_die",
+              "resourceNumber": 121,
+              "family": "box",
+              "stateSuffix": "die",
+              "frameIndex": 1,
+              "empty": false,
+              "frameOffset": [
+                -10,
+                -16
+              ],
+              "classIndex": 32
+            }
+          ]
+        },
+        {
+          "classIndex": 33,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-033.png",
+            "sha256": "0f1eec09e7d45f41651ba4d3b94e6ab5219b0ad3a7dde5d5d125e2581f14044a"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-033.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/box/elem122_die.img",
+              "resourceKey": "elem122_die",
+              "resourceNumber": 122,
+              "family": "box",
+              "stateSuffix": "die",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                -9,
+                -13
+              ],
+              "classIndex": 33
+            }
+          ]
+        },
+        {
+          "classIndex": 34,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-034.png",
+            "sha256": "a533e40bb21478dc7338b666a1fb5477af8fe2597c2e1c28af98e3ede607afc2"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-034.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/box/elem122_die.img",
+              "resourceKey": "elem122_die",
+              "resourceNumber": 122,
+              "family": "box",
+              "stateSuffix": "die",
+              "frameIndex": 1,
+              "empty": false,
+              "frameOffset": [
+                -10,
+                -18
+              ],
+              "classIndex": 34
+            }
+          ]
+        },
+        {
+          "classIndex": 35,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-035.png",
+            "sha256": "62f5a5e39faa84c1bcd53c2e185d5756c4ceb31a4f78513618adc02df68590a3"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-035.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/box/elem126_die.img",
+              "resourceKey": "elem126_die",
+              "resourceNumber": 126,
+              "family": "box",
+              "stateSuffix": "die",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                -9,
+                -15
+              ],
+              "classIndex": 35
+            }
+          ]
+        },
+        {
+          "classIndex": 36,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-036.png",
+            "sha256": "b1ee7c8f0c447199d6bc4e112d86a7a1b42ad4ed7f2dc5d4fb4dd5dd8dfddb43"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-036.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/box/elem126_die.img",
+              "resourceKey": "elem126_die",
+              "resourceNumber": 126,
+              "family": "box",
+              "stateSuffix": "die",
+              "frameIndex": 1,
+              "empty": false,
+              "frameOffset": [
+                -8,
+                -10
+              ],
+              "classIndex": 36
+            }
+          ]
+        }
+      ],
+      "originalAbsolutePath": null
+    }
+  ],
+  "allSelectedReferenceImagesActuallyViewed": true,
+  "preservationPolicy": "All13 exact source class/frame/alias identities must be covered by these2 real new images before the original page becomes unselected. Original fullRGBA/unused tails stay preserved. No threshold/pixel erasure or generated bboxfit.",
+  "priorSplitRepair": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/imagegen-requests/map-elements-02-fix-split-b-v1.json",
+    "sha256": "800aeb8317cdf05ec251579c37923746d289eda0f504fadd9e70bd1f71a617a1"
+  },
+  "rootOriginalMother": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/mother-02-fix-background-v2.png",
+    "sha256": "c86b74d0014b7686924f61835911c14ce4b18b402145f8a26537afc3a7b790ad"
+  }
+}

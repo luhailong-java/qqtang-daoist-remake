@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "map-elements-43",
+  "sourceJob": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/image-jobs/map-elements-43.json",
+    "sha256": "52d358ee23057cd4128ab884b6cd398e7996f8e408c71d9669f436508f5c01b6"
+  },
+  "motherFile": "assets/native-client-maps/map-elements-extra-v1/mother-43.png",
+  "input": {
+    "prompt": "为《灵葫大作战》绘制原创道家Q版地图图元的注册完整帧图集。1536×1024，严格1列×1行，行优先固定等大格。第一参考为当前用户地图环境画法：清透湖蓝、温润青灰/象牙白岩石、浅玉青苔、朱砂漆木与少量暖金青铜，圆润Q版体块、柔和手绘明暗。自有同类接触表若有只用于相同器物材质连续，未获用户动画验收。最后源接触表只用于完整框比例、用途与状态/连边位置，必须原创重绘。\n本页同时明确区分独立器物、带透明岸外的水边拼片、或完整注册复合图元，逐格Alpha规则优先，不能一律画成独立卡片或一律铺不透明底。地块和复合毯墙允许沿注册矩形边延续，不加额外透明缩边；非实体区域必须真正Alpha0。格间均真实透明，不跨格，不画纸底、地面投影、天空或完整风景。\n保持原生40px格的岸线/墙线/毯线分布，不擅自翻转连接方向、改变高低或重心。不把未知占地当成已证明的碰撞。空心拱门、物件间隙、岸外与复合庭院未覆盖区域保留真实透明。无可识别人名/英雄或固定原创人物身份；无主灵甲、灯架只作器物。\n第1格C453原框注册矩形（left,top,right,bottom）=[226.8782, 24.0, 1309.1218, 1000.0]，比例=[601, 542]，规则=按逐格说明画水/岸/物件，非物件与岸外真实Alpha0；完整形状在注册框内，允许需要拼接的水/墙/毯触及注册框边\n第1格，第1行第1列，C453，elem52_stand 原帧0，完整原生框[601, 542]：601×542注册完整框的道宫仪式庭院复合图元，保持源图的地面透明区和布局比例。最上方横贯一条灰白青砖院墙，中间金瓦朱砂三重檐正殿，两侧各四株细长青绿庭树。正殿前左右原人形位置改为两座无人物身份的暖金青玉仙鹤灯架，严格无可识别英雄或原创角色。中轴朱砂金云纹长毯从殿前一直延伸到画布下缘，中央一块方形礼台/厚地毯，左右横向朱砂金纹毯与中轴十字相交。中央不要写囍字，用原创四瓣金云结纹。保留殿墙、八树、十字毯与方台的相对位置和原601×542比例，未被这些物件覆盖的庭地必须真实Alpha0，不能加完整背景地坪、山水或天空。全件铺展到原框四边的毯带允许触边，不用独立小物的24px缩小边距。\n不画文字、编号、格线、水印。只返回单张真实RGBA图集。",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\style-reference-world-map.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-contact-43.png"
+    ],
+    "transparent_background": true
+  },
+  "grid": {
+    "columns": 1,
+    "rows": 1
+  },
+  "cells": [
+    {
+      "cellIndex": 0,
+      "row": 0,
+      "column": 0,
+      "classIndex": 453,
+      "sourceNativeSize": [
+        601,
+        542
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/town/elem52_stand.img",
+          "resourceKey": "elem52_stand",
+          "resourceNumber": 52,
+          "family": "town",
+          "stateSuffix": "stand",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            0,
+            0
+          ],
+          "classIndex": 453
+        }
+      ],
+      "individualDesign": "601×542注册完整框的道宫仪式庭院复合图元，保持源图的地面透明区和布局比例。最上方横贯一条灰白青砖院墙，中间金瓦朱砂三重檐正殿，两侧各四株细长青绿庭树。正殿前左右原人形位置改为两座无人物身份的暖金青玉仙鹤灯架，严格无可识别英雄或原创角色。中轴朱砂金云纹长毯从殿前一直延伸到画布下缘，中央一块方形礼台/厚地毯，左右横向朱砂金纹毯与中轴十字相交。中央不要写囍字，用原创四瓣金云结纹。保留殿墙、八树、十字毯与方台的相对位置和原601×542比例，未被这些物件覆盖的庭地必须真实Alpha0，不能加完整背景地坪、山水或天空。全件铺展到原框四边的毯带允许触边，不用独立小物的24px缩小边距。",
+      "renderRole": {
+        "role": "registered-compound-map-overlay",
+        "nativeSize": [
+          601,
+          542
+        ],
+        "fullRectangleOpaque": false,
+        "edgeLocks": "Keep top wall/palace,8trees,centralsquare/crosscarpet layout from complete source frame; outside overlay realAlpha0",
+        "peopleReplacement": "Two source ceremonial figures deliberately reinterpreted as ownerless crane-lantern props per root current identity steering",
+        "nativeGeometryAccepted": false
+      },
+      "requestedRegisteredFullFrameRectangle": [
+        226.8782,
+        24.0,
+        1309.1218,
+        1000.0
+      ]
+    }
+  ],
+  "emptyCellIndices": [],
+  "sourceContract": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/source-contract.json",
+    "sha256": "aa5fbd5a9ed9741d29d38c7bdc18e596f1ea1832394a5eebf2f92977af415885"
+  },
+  "newImageGenerationPerformed": false,
+  "allSelectedReferenceImagesActuallyViewed": true,
+  "referenceList": [
+    {
+      "file": "assets/native-client-maps/map-elements-extra-v1/style-reference-world-map.png",
+      "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\style-reference-world-map.png",
+      "purpose": "Primary map drawing, Daoist architecture/rocks/plants, environment palette, round Q proportions and painted materials; UI text/layout excluded",
+      "referenceProvenance": {
+        "file": "assets/native-client-maps/map-elements-extra-v1/style-reference-world-map.png.source.json",
+        "sha256": "bd4e42537f9c80580300a3d2d2845abc56b7c5537c193c07c2c3a56042d51132"
+      },
+      "allCompositeMembers": [],
+      "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+    },
+    {
+      "file": "assets/native-client-maps/map-elements-extra-v1/source-contact-43.png",
+      "sha256": "ea0150dc04c5791ef4c969fbf424389d2e86d55cad37b9240ee0efae4b247740",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-contact-43.png",
+      "purpose": "Complete sourceRGBA, all ordered frame positions, facing/state and native geometry reference only; no source pixels/Alpha in own art",
+      "referenceProvenance": {
+        "file": "assets/native-client-maps/map-elements-extra-v1/source-contact-43.png.source.json",
+        "sha256": "78317b57c740000a8adfd86a6a7b97a0c519efa05bb18c069dd628f719a0003b"
+      },
+      "allCompositeMembers": [
+        {
+          "classIndex": 453,
+          "sourcePng": {
+            "file": "assets/native-client-maps/map-elements-extra-v1/source-decoded/class-453.png",
+            "sha256": "24e7fb495c403f53c8c6983b601016987de3dd05a402c1ecfda69a98e05388f3"
+          },
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\source-decoded\\class-453.png",
+          "positions": [
+            {
+              "nativePath": "object/mapElem/town/elem52_stand.img",
+              "resourceKey": "elem52_stand",
+              "resourceNumber": 52,
+              "family": "town",
+              "stateSuffix": "stand",
+              "frameIndex": 0,
+              "empty": false,
+              "frameOffset": [
+                0,
+                0
+              ],
+              "classIndex": 453
+            }
+          ]
+        }
+      ],
+      "originalAbsolutePath": null
+    }
+  ],
+  "technicalBoundary": "Generation preparation only; actual output/model/quality/count recorded only on real returned image."
+}

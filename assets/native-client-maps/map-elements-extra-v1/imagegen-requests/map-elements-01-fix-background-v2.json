@@ -1,0 +1,766 @@
+{
+  "schemaVersion": 1,
+  "id": "map-elements-01-fix-background-v2",
+  "sourceJob": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/image-jobs/map-elements-01.json",
+    "sha256": "472cacf20a243664f0f5e6850846292ee369ae8edb1bdf77e78e051b413cb2bf"
+  },
+  "motherFile": "assets/native-client-maps/map-elements-extra-v1/mother-01-fix-background-v2.png",
+  "input": {
+    "prompt": "精确编辑第1张实际母图，只修第二行第6格红顶金边小屋(C011)、第三行第1格红屋(C012)、第三行第2格红屋(C013)。保持1536×1024、6列×4行，原行优先顺序与其余21格物件/火焰/冰晶/碎片完全不动，真正RGBA透明。对上述3格各自的整个前景（包含火星碎屑）统一缩小15%左右，放回原格中央；不得裁掉任何物件或改变其身份。C011全部前景须严格位于[1340,292,1476,476]；C012全部前景严格位于[44,552,212,728]；C013全部前景严格位于[308,552,460,728]，四周必须完全透明。透明不是白底、渐变、黑底或棋盘格，不能出现任何背景/大范围光晕/投影。其余21格保留原图画法、颜色、形状、所有碎片；不能增加/重排/擦空格子。第2张仅为用户地图画法参考，不复制其场景背景/UI/山水。返回一张完整透明图集，无文字编号格线。",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\mother-01-fix-background-v1.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\style-reference-world-map.png"
+    ],
+    "transparent_background": true
+  },
+  "grid": {
+    "columns": 6,
+    "rows": 4
+  },
+  "cells": [
+    {
+      "cellIndex": 0,
+      "row": 0,
+      "column": 0,
+      "classIndex": 0,
+      "sourceNativeSize": [
+        51,
+        64
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem100_die.img",
+          "resourceKey": "elem100_die",
+          "resourceNumber": 100,
+          "family": "box",
+          "stateSuffix": "die",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            -2,
+            -20
+          ],
+          "classIndex": 0
+        }
+      ],
+      "individualDesign": "霜玉方冰机关破碎起始。保留自有14100蓝玉基座与方冰的方眼小脸，冰块表面裂开，白色六瓣冰晶从上沿和正面迸出；基座仍完整可辨。"
+    },
+    {
+      "cellIndex": 1,
+      "row": 0,
+      "column": 1,
+      "classIndex": 1,
+      "sourceNativeSize": [
+        97,
+        93
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem100_die.img",
+          "resourceKey": "elem100_die",
+          "resourceNumber": 100,
+          "family": "box",
+          "stateSuffix": "die",
+          "frameIndex": 1,
+          "empty": false,
+          "frameOffset": [
+            -25,
+            -31
+          ],
+          "classIndex": 1
+        }
+      ],
+      "individualDesign": "同一霜玉机关爆散第2阶段，主体冰块已消失，画面由中上部大冰晶与周围多枚小六瓣霜花组成，整体扩散成近圆形，透明间隙明确；不额外保留基座。"
+    },
+    {
+      "cellIndex": 2,
+      "row": 0,
+      "column": 2,
+      "classIndex": 2,
+      "sourceNativeSize": [
+        88,
+        89
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem100_die.img",
+          "resourceKey": "elem100_die",
+          "resourceNumber": 100,
+          "family": "box",
+          "stateSuffix": "die",
+          "frameIndex": 2,
+          "empty": false,
+          "frameOffset": [
+            -24,
+            -22
+          ],
+          "classIndex": 2
+        }
+      ],
+      "individualDesign": "霜玉爆散第3阶段，中心大霜花减少，中间留空，数枚冰晶沿四周展开，右下和左侧有细小菱形碎晶，原生框近方形。"
+    },
+    {
+      "cellIndex": 3,
+      "row": 0,
+      "column": 3,
+      "classIndex": 3,
+      "sourceNativeSize": [
+        80,
+        73
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem100_die.img",
+          "resourceKey": "elem100_die",
+          "resourceNumber": 100,
+          "family": "box",
+          "stateSuffix": "die",
+          "frameIndex": 3,
+          "empty": false,
+          "frameOffset": [
+            -24,
+            -12
+          ],
+          "classIndex": 3
+        }
+      ],
+      "individualDesign": "霜玉爆散第4阶段，只有散开的六瓣冰晶，左上大、右侧中等，低部两枚小晶，近方形扩散但比前格稀疏；所有晶体独立。"
+    },
+    {
+      "cellIndex": 4,
+      "row": 0,
+      "column": 4,
+      "classIndex": 4,
+      "sourceNativeSize": [
+        80,
+        58
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem100_die.img",
+          "resourceKey": "elem100_die",
+          "resourceNumber": 100,
+          "family": "box",
+          "stateSuffix": "die",
+          "frameIndex": 4,
+          "empty": false,
+          "frameOffset": [
+            -23,
+            -3
+          ],
+          "classIndex": 4
+        }
+      ],
+      "individualDesign": "霜玉爆散第5阶段，轮廓变扁，上左保留一枚大雪晶，上右两枚中小雪晶，底部两三枚星屑；不画冰块或底座。"
+    },
+    {
+      "cellIndex": 5,
+      "row": 0,
+      "column": 5,
+      "classIndex": 5,
+      "sourceNativeSize": [
+        73,
+        40
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem100_die.img",
+          "resourceKey": "elem100_die",
+          "resourceNumber": 100,
+          "family": "box",
+          "stateSuffix": "die",
+          "frameIndex": 5,
+          "empty": false,
+          "frameOffset": [
+            -20,
+            29
+          ],
+          "classIndex": 5
+        }
+      ],
+      "individualDesign": "霜玉爆散第6阶段，横向分布少量小冰晶和星屑，左上一枚可辨六瓣晶，右侧一枚小晶，低处细碎点；高度明显变矮。"
+    },
+    {
+      "cellIndex": 6,
+      "row": 1,
+      "column": 0,
+      "classIndex": 6,
+      "sourceNativeSize": [
+        65,
+        21
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem100_die.img",
+          "resourceKey": "elem100_die",
+          "resourceNumber": 100,
+          "family": "box",
+          "stateSuffix": "die",
+          "frameIndex": 6,
+          "empty": false,
+          "frameOffset": [
+            -13,
+            33
+          ],
+          "classIndex": 6
+        }
+      ],
+      "individualDesign": "霜玉爆散尾阶段，极扁的横向小星屑，只保留左右少量淡蓝白色菱星，无大冰晶、无主体，不能整格全空。"
+    },
+    {
+      "cellIndex": 7,
+      "row": 1,
+      "column": 1,
+      "classIndex": 7,
+      "sourceNativeSize": [
+        80,
+        81
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem105_die.img",
+          "resourceKey": "elem105_die",
+          "resourceNumber": 105,
+          "family": "box",
+          "stateSuffix": "die",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            -20,
+            -21
+          ],
+          "classIndex": 7
+        }
+      ],
+      "individualDesign": "自有14105朱砂炼炉木箱破坏起始，暖金边角、正面火纹和顶部黑色炉口仍可辨，围绕方炉形成一圈分离的金橙灵火珠；不要复制西式图案。"
+    },
+    {
+      "cellIndex": 8,
+      "row": 1,
+      "column": 2,
+      "classIndex": 8,
+      "sourceNativeSize": [
+        111,
+        112
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem105_die.img",
+          "resourceKey": "elem105_die",
+          "resourceNumber": 105,
+          "family": "box",
+          "stateSuffix": "die",
+          "frameIndex": 1,
+          "empty": false,
+          "frameOffset": [
+            -35,
+            -38
+          ],
+          "classIndex": 8
+        }
+      ],
+      "individualDesign": "同一炼炉破坏第2阶段，中心朱砂小炉缩小并下陷，灵火珠圈向外膨胀，炉口在中部仍可见，金橙珠粒和小团火焰完整不裁边。"
+    },
+    {
+      "cellIndex": 9,
+      "row": 1,
+      "column": 3,
+      "classIndex": 9,
+      "sourceNativeSize": [
+        117,
+        120
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem105_die.img",
+          "resourceKey": "elem105_die",
+          "resourceNumber": 105,
+          "family": "box",
+          "stateSuffix": "die",
+          "frameIndex": 2,
+          "empty": false,
+          "frameOffset": [
+            -36,
+            -42
+          ],
+          "classIndex": 9
+        }
+      ],
+      "individualDesign": "炼炉破坏第3阶段，炉体已消失，只剩绕中心空洞旋转的金橙弧形火焰碎缕，外圈更大，内外层卷曲，透明底。"
+    },
+    {
+      "cellIndex": 10,
+      "row": 1,
+      "column": 4,
+      "classIndex": 10,
+      "sourceNativeSize": [
+        126,
+        130
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem105_die.img",
+          "resourceKey": "elem105_die",
+          "resourceNumber": 105,
+          "family": "box",
+          "stateSuffix": "die",
+          "frameIndex": 3,
+          "empty": false,
+          "frameOffset": [
+            -40,
+            -48
+          ],
+          "classIndex": 10
+        }
+      ],
+      "individualDesign": "炼炉破坏尾阶段，比前格更大的稀薄灵火环，多道不闭合弯曲金橙火丝围绕透明空心，左下火丝较长，不能画成实心太阳。"
+    },
+    {
+      "cellIndex": 11,
+      "row": 1,
+      "column": 5,
+      "classIndex": 11,
+      "sourceNativeSize": [
+        43,
+        63
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem106_trigger.img",
+          "resourceKey": "elem106_trigger",
+          "resourceNumber": 106,
+          "family": "box",
+          "stateSuffix": "trigger",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            1,
+            0
+          ],
+          "classIndex": 11
+        },
+        {
+          "nativePath": "object/mapElem/box/elem106_trigger.img",
+          "resourceKey": "elem106_trigger",
+          "resourceNumber": 106,
+          "family": "box",
+          "stateSuffix": "trigger",
+          "frameIndex": 2,
+          "empty": false,
+          "frameOffset": [
+            1,
+            0
+          ],
+          "classIndex": 11
+        }
+      ],
+      "individualDesign": "自有14106红瓦小屋触发正常阶段，完整朱砂双坡屋顶、暖金屋脊、灰石墙脚、正面两块浅蓝窗，保持正面偏俯视与屋脚基线。"
+    },
+    {
+      "cellIndex": 12,
+      "row": 2,
+      "column": 0,
+      "classIndex": 12,
+      "sourceNativeSize": [
+        52,
+        63
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem106_trigger.img",
+          "resourceKey": "elem106_trigger",
+          "resourceNumber": 106,
+          "family": "box",
+          "stateSuffix": "trigger",
+          "frameIndex": 1,
+          "empty": false,
+          "frameOffset": [
+            -4,
+            0
+          ],
+          "classIndex": 12
+        }
+      ],
+      "individualDesign": "同一红瓦小屋轻触发阶段，房屋完整且尺度稳定，屋顶左右边缘出现少量细红金火星，屋顶轻微颤动外张；不得改变门窗结构。"
+    },
+    {
+      "cellIndex": 13,
+      "row": 2,
+      "column": 1,
+      "classIndex": 13,
+      "sourceNativeSize": [
+        50,
+        66
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem106_trigger.img",
+          "resourceKey": "elem106_trigger",
+          "resourceNumber": 106,
+          "family": "box",
+          "stateSuffix": "trigger",
+          "frameIndex": 3,
+          "empty": false,
+          "frameOffset": [
+            0,
+            -3
+          ],
+          "classIndex": 13
+        }
+      ],
+      "individualDesign": "红瓦小屋强触发阶段，屋顶较前格略压低，右侧屋檐上方和左下有零散红金火星，墙脚和浅蓝窗不变，明显区别于静态格。"
+    },
+    {
+      "cellIndex": 14,
+      "row": 2,
+      "column": 2,
+      "classIndex": 14,
+      "sourceNativeSize": [
+        61,
+        70
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem110_die.img",
+          "resourceKey": "elem110_die",
+          "resourceNumber": 110,
+          "family": "box",
+          "stateSuffix": "die",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            -9,
+            -12
+          ],
+          "classIndex": 14
+        }
+      ],
+      "individualDesign": "自有14110金木货运车头破碎第1阶段，金色箱顶、深青黑车身和左侧烟囱仍能辨，顶部炸开成数块木金碎片，周围升出独立象牙白烟团。"
+    },
+    {
+      "cellIndex": 15,
+      "row": 2,
+      "column": 3,
+      "classIndex": 15,
+      "sourceNativeSize": [
+        66,
+        73
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem110_die.img",
+          "resourceKey": "elem110_die",
+          "resourceNumber": 110,
+          "family": "box",
+          "stateSuffix": "die",
+          "frameIndex": 1,
+          "empty": false,
+          "frameOffset": [
+            -11,
+            -15
+          ],
+          "classIndex": 15
+        }
+      ],
+      "individualDesign": "同一货运车头破碎第2阶段，金箱向两侧裂解，烟囱破损并倾斜，碎片扩散更高更宽，车轮与底座仍在低部，白烟数量更少但更分散。"
+    },
+    {
+      "cellIndex": 16,
+      "row": 2,
+      "column": 4,
+      "classIndex": 16,
+      "sourceNativeSize": [
+        61,
+        70
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem111_die.img",
+          "resourceKey": "elem111_die",
+          "resourceNumber": 111,
+          "family": "box",
+          "stateSuffix": "die",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            -8,
+            -11
+          ],
+          "classIndex": 16
+        }
+      ],
+      "individualDesign": "自有14111青绿金木货箱破碎第1阶段，青绿车身、金木顶面、低部小轮仍可辨，顶面中央炸裂向上飞散木金碎片，周围有白烟团。"
+    },
+    {
+      "cellIndex": 17,
+      "row": 2,
+      "column": 5,
+      "classIndex": 17,
+      "sourceNativeSize": [
+        66,
+        73
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem111_die.img",
+          "resourceKey": "elem111_die",
+          "resourceNumber": 111,
+          "family": "box",
+          "stateSuffix": "die",
+          "frameIndex": 1,
+          "empty": false,
+          "frameOffset": [
+            -10,
+            -14
+          ],
+          "classIndex": 17
+        }
+      ],
+      "individualDesign": "同一青绿货箱破碎第2阶段，顶板大块朝左右飞开，青绿箱体被裂缝分成几块，低部车轮仍在，烟团与碎木间有真实透明空隙。"
+    },
+    {
+      "cellIndex": 18,
+      "row": 3,
+      "column": 0,
+      "classIndex": 18,
+      "sourceNativeSize": [
+        61,
+        70
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem112_die.img",
+          "resourceKey": "elem112_die",
+          "resourceNumber": 112,
+          "family": "box",
+          "stateSuffix": "die",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            -8,
+            -11
+          ],
+          "classIndex": 18
+        }
+      ],
+      "individualDesign": "自有14112蓝色金木货箱破碎第1阶段，蓝车身和金色箱顶保留，中央金木板裂开上扬，四周白烟与少量金木碎片，不能画成青绿色同格换色。"
+    },
+    {
+      "cellIndex": 19,
+      "row": 3,
+      "column": 1,
+      "classIndex": 19,
+      "sourceNativeSize": [
+        66,
+        73
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem112_die.img",
+          "resourceKey": "elem112_die",
+          "resourceNumber": 112,
+          "family": "box",
+          "stateSuffix": "die",
+          "frameIndex": 1,
+          "empty": false,
+          "frameOffset": [
+            -10,
+            -14
+          ],
+          "classIndex": 19
+        }
+      ],
+      "individualDesign": "同一蓝色货箱破碎第2阶段，右上大木片外翻、左上碎片较小，蓝箱上部碎开而下半底框仍在，白烟沿左右扩散。"
+    },
+    {
+      "cellIndex": 20,
+      "row": 3,
+      "column": 2,
+      "classIndex": 20,
+      "sourceNativeSize": [
+        61,
+        70
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem113_die.img",
+          "resourceKey": "elem113_die",
+          "resourceNumber": 113,
+          "family": "box",
+          "stateSuffix": "die",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            -8,
+            -11
+          ],
+          "classIndex": 20
+        }
+      ],
+      "individualDesign": "自有14113蓝色双孔灵械箱破碎第1阶段，两只暖金圈套的圆孔仍可辨但面板中心开裂，蓝木碎块上扬，低部金边车轮留住，白烟环绕。"
+    },
+    {
+      "cellIndex": 21,
+      "row": 3,
+      "column": 3,
+      "classIndex": 21,
+      "sourceNativeSize": [
+        66,
+        73
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem113_die.img",
+          "resourceKey": "elem113_die",
+          "resourceNumber": 113,
+          "family": "box",
+          "stateSuffix": "die",
+          "frameIndex": 1,
+          "empty": false,
+          "frameOffset": [
+            -10,
+            -14
+          ],
+          "classIndex": 21
+        }
+      ],
+      "individualDesign": "同一蓝色双孔箱破碎第2阶段，孔环与蓝色面板分离成较大碎片，右侧片飞得更高，低部只剩蓝金底框，白烟在两侧和顶部。"
+    },
+    {
+      "cellIndex": 22,
+      "row": 3,
+      "column": 4,
+      "classIndex": 22,
+      "sourceNativeSize": [
+        61,
+        70
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem114_die.img",
+          "resourceKey": "elem114_die",
+          "resourceNumber": 114,
+          "family": "box",
+          "stateSuffix": "die",
+          "frameIndex": 0,
+          "empty": false,
+          "frameOffset": [
+            -8,
+            -13
+          ],
+          "classIndex": 22
+        }
+      ],
+      "individualDesign": "自有14114朱砂单孔灵械箱破碎第1阶段，暖金圈单孔被裂缝穿过，红漆面板向上翻裂，四周有白烟团和朱砂漆碎片，底框仍在。"
+    },
+    {
+      "cellIndex": 23,
+      "row": 3,
+      "column": 5,
+      "classIndex": 23,
+      "sourceNativeSize": [
+        66,
+        73
+      ],
+      "sourceFullyOpaque": false,
+      "orderedSourcePositionsAndExactRgbaAliases": [
+        {
+          "nativePath": "object/mapElem/box/elem114_die.img",
+          "resourceKey": "elem114_die",
+          "resourceNumber": 114,
+          "family": "box",
+          "stateSuffix": "die",
+          "frameIndex": 1,
+          "empty": false,
+          "frameOffset": [
+            -10,
+            -16
+          ],
+          "classIndex": 23
+        }
+      ],
+      "individualDesign": "同一朱砂单孔箱破碎第2阶段，红板成数块翻卷大碎片，单孔金圈断裂，底部红金车框残存，顶部烟团更分离。"
+    }
+  ],
+  "emptyCellIndices": [],
+  "sourceContract": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/source-contract.json",
+    "sha256": "aa5fbd5a9ed9741d29d38c7bdc18e596f1ea1832394a5eebf2f92977af415885"
+  },
+  "newImageGenerationPerformed": false,
+  "allSelectedReferenceImagesActuallyViewed": true,
+  "referenceList": [
+    {
+      "file": "assets/native-client-maps/map-elements-extra-v1/mother-01-fix-background-v1.png",
+      "sha256": "a49e0fe85d43efc45b34a1a11d779dd4c9ecc97edb4a9e7fcff191acfce38cdf",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\mother-01-fix-background-v1.png",
+      "purpose": "实际第一版透明修正母图，保留完整24格；本次只修C011/012/013的原生注册窗外可见像素",
+      "allCompositeMembers": [],
+      "referenceProvenance": {
+        "file": "assets/native-client-maps/map-elements-extra-v1/mother-01-fix-background-v1.png.generation.json",
+        "sha256": "6372e74663f9c0561e61ea09e204e23c16978d9e0cc1ca17ddd4973e8c0e0573"
+      },
+      "originalAbsolutePath": null
+    },
+    {
+      "file": "assets/native-client-maps/map-elements-extra-v1/style-reference-world-map.png",
+      "sha256": "a00aa2e313334026974133a47f12b37922f35a564791898fdc30940f47ebc199",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-maps\\map-elements-extra-v1\\style-reference-world-map.png",
+      "purpose": "Primary map drawing, Daoist architecture/rocks/plants, environment palette, round Q proportions and painted materials; UI text/layout excluded",
+      "referenceProvenance": {
+        "file": "assets/native-client-maps/map-elements-extra-v1/style-reference-world-map.png.source.json",
+        "sha256": "bd4e42537f9c80580300a3d2d2845abc56b7c5537c193c07c2c3a56042d51132"
+      },
+      "allCompositeMembers": [],
+      "originalAbsolutePath": "F:\\work\\image\\designs\\world-map-original-20260925\\world-map-original.png"
+    }
+  ],
+  "technicalBoundary": "Generation preparation only; actual output/model/quality/count recorded only on real returned image.",
+  "fullPageRealImageRepair": true,
+  "replacesOriginalJobId": "map-elements-01",
+  "replacesOriginalRequest": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/imagegen-requests/map-elements-01.json",
+    "sha256": "4493c709678039fba0446de5bd2e8114651bf09e249dafdebdcde1341d4b234a"
+  },
+  "editedFromMother": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/mother-01-fix-background-v1.png",
+    "sha256": "a49e0fe85d43efc45b34a1a11d779dd4c9ecc97edb4a9e7fcff191acfce38cdf"
+  },
+  "initialStrictGate": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/strict-initial-batch-01-02-gate-20261129.json",
+    "sha256": "47623a19a24b4b603efe9adca1a94238d456741454c9e15653fc4a26c3a34dfd"
+  },
+  "repairReason": "Actual first background fix now has true Alpha0 and complete exactRGBA ownership; strict native window still clips 42/4/146 Alpha8 pixels in C011/012/013. Bound real whole-page image edit only; no erasure, bboxfit or changed source metadata.",
+  "priorReturnedRepair": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/imagegen-requests/map-elements-01-fix-background-v1.json",
+    "sha256": "27d1def34116222a166a164c74633b29e36b16744e6ae27c3880808ad17aa1c7"
+  },
+  "priorReturnedRepairMaster": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/mother-01-fix-background-v1.png",
+    "sha256": "a49e0fe85d43efc45b34a1a11d779dd4c9ecc97edb4a9e7fcff191acfce38cdf"
+  }
+}

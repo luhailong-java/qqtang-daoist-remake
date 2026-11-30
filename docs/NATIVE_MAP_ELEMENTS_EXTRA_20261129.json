@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "stage": "Recoverable source/design preparation; not generated or exported",
+  "stage": "Recoverable actual-artwork subset plus remaining source/design preparation",
   "sourceContract": {
     "file": "assets/native-client-maps/map-elements-extra-v1/source-contract.json",
     "sha256": "aa5fbd5a9ed9741d29d38c7bdc18e596f1ea1832394a5eebf2f92977af415885"
@@ -11,10 +11,10 @@
   },
   "imageJobQueue": {
     "file": "assets/native-client-maps/map-elements-extra-v1/image-job-queue.json",
-    "sha256": "6c24d45ad8656779a7be1bbee6be5ff4949295f6b5ea3c9350b3ba952f9cd0e5"
+    "sha256": "45f832d8398b766f3db5a0eb97c648747ad784cc502e8f7f8c73cf8a33a31bc7"
   },
-  "readyJobCount": 4,
-  "pendingPageCount": 42,
+  "readyJobCount": 46,
+  "pendingPageCount": 0,
   "sourcePaths": 230,
   "sourceFramePositions": 615,
   "sourceNonemptyPositions": 609,
@@ -90,14 +90,27 @@
     "Existing map candidates have no established user bulk approval; matching peers recorded as unaccepted candidates",
     "Source path inventory is not verified startup/in-game reachability and is no whole-game percentage"
   ],
-  "newImageGenerationPerformed": false,
-  "successfulGeneratedImages": 0,
-  "nativeExportCount": 0,
+  "newImageGenerationPerformed": true,
+  "successfulGeneratedImages": 11,
+  "nativeExportCount": 14,
+  "readySubsetManifest": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/ready-subset-v1/manifest.json",
+    "sha256": "246cdeb1dcbcedadcdc5a176b24f947b2b0a483a3bd390ae3ce4b6e60e70573d"
+  },
+  "readySubsetDecodedNonemptyPositions": 39,
+  "readySubsetDefaultInstallResourceCount": 0,
+  "readySubsetIsCompleteWholeMapBatch": false,
+  "recoveryUpdatedOn": "2026-11-30",
+  "knownToolSubmissionLowerBound": 11,
   "sourceProgramsExecuted": false,
   "actualClientMutated": false,
   "visualAccepted": false,
   "geometryAccepted": false,
   "sourceTimingVerified": false,
   "nativeRuntimeVerified": false,
-  "allMapArtComplete": false
+  "allMapArtComplete": false,
+  "independentSourceReadback": {
+    "file": "assets/native-client-maps/map-elements-extra-v1/source-independent-readback-20261129.json",
+    "sha256": "2dc51c6cd5255b56b92519ff508b1f131795553757ba51815f3f6e9042818e37"
+  }
 }
