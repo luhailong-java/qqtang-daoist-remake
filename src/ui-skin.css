@@ -44,10 +44,25 @@
 .btn.secondary{border:solid transparent;border-width:10px 21px;border-image:url('../assets/ui/controls/secondary-normal.png') 30 52 fill / 14px 25px stretch;background:none;box-shadow:none;min-height:44px;padding:2px 5px;color:#355e4c}
 .btn.secondary:hover:not(:disabled){border-image-source:url('../assets/ui/controls/secondary-hover.png');background:none;color:#fff5d8;text-shadow:0 1px #1b5d48}
 .btn.secondary:disabled{opacity:.55;filter:grayscale(.45);cursor:not-allowed}
-input:not([type=range]):not([type=checkbox]):not([type=radio]),select,textarea{border:solid transparent;border-width:12px 19px;border-image:url('../assets/ui/controls/input-normal.png') 38 40 fill / 15px 21px stretch;background:none;min-height:48px;padding:2px 7px;color:#294e40;box-shadow:none}
-input:not([type=range]):focus,select:focus,textarea:focus{border-image-source:url('../assets/ui/controls/input-focus.png');outline:2px solid #338c75;outline-offset:2px;box-shadow:none}
-input:user-invalid,textarea:user-invalid,[aria-invalid=true]{border-image-source:url('../assets/ui/controls/input-error.png')!important}
-input:disabled,select:disabled,textarea:disabled{border-image-source:url('../assets/ui/controls/input-disabled.png');color:#77776b;cursor:not-allowed}
+input:not([type=range]):not([type=checkbox]):not([type=radio]),select{
+  border:2px solid transparent;
+  border-image:url('../assets/ui/spring-festival-v3/forms/input-base.png') 20 43 fill / 11px 24px stretch;
+  background:#fbedd6;
+  background-clip:padding-box;
+  min-height:48px;
+  padding:8px 26px;
+  color:#284938;
+  box-shadow:none;
+}
+textarea{
+  border:solid transparent;
+  border-width:12px 19px;
+  border-image:url('../assets/ui/controls/input-normal.png') 38 40 fill / 15px 21px stretch;
+  min-height:48px;
+  padding:2px 7px;
+  background:none;
+  color:#284938;
+}
 input[type=checkbox],input[type=radio]{appearance:none;width:26px;height:26px;flex:0 0 26px;border:0;background:transparent center / contain no-repeat;vertical-align:middle;cursor:pointer}
 input[type=checkbox]{background-image:url('../assets/ui/controls/checkbox-off.png')}
 input[type=checkbox]:checked{background-image:url('../assets/ui/controls/checkbox-on.png')}
@@ -56,6 +71,18 @@ input[type=radio]:checked{background-image:url('../assets/ui/controls/radio-on.p
 input[type=range]{accent-color:#368169;min-height:44px;cursor:pointer}
 input[type=range]::-webkit-slider-thumb{background:url('../assets/ui/controls/slider-knob.png') center / contain no-repeat}
 *:focus-visible{outline:2px solid #236f5a;outline-offset:3px}
+input:not([type=range]):focus,select:focus,textarea:focus{outline:2px solid #387759;outline-offset:2px}
+input:user-invalid,select:user-invalid,textarea:user-invalid,
+input[aria-invalid=true],select[aria-invalid=true],textarea[aria-invalid=true]{
+  outline:2px solid #9a382d;
+  outline-offset:2px;
+}
+input:disabled,select:disabled,textarea:disabled{
+  outline:1px dashed #8b7958;
+  outline-offset:-4px;
+  color:#6a644f;
+  cursor:not-allowed;
+}
 ::-webkit-scrollbar{width:12px;height:12px}
 ::-webkit-scrollbar-track{background:#eee4c9 url('../assets/ui/controls/scroll-track.png') center / 100% 100% no-repeat;border-radius:8px}
 ::-webkit-scrollbar-thumb{background:#42846b url('../assets/ui/controls/scroll-thumb.png') center / 100% 100% no-repeat;border-radius:8px;min-height:45px}
@@ -161,6 +188,52 @@ input[type=range]::-webkit-slider-thumb{background:url('../assets/ui/controls/sl
   .panel,.character-card,.room-card,.district-card{border-image-width:12px 14px}
   .login-panel,.modal{border-image-width:18px 19px}
   .btn.primary,.btn.secondary,.filter,.nav-tab{min-height:44px}
+}
+
+.scoreboard .team-score,.scoreboard .match-clock{
+  justify-content:center;
+  border:1px solid transparent;
+  border-image:var(--scoreboard-plate) 26 108 fill / 5px 16px stretch;
+  border-radius:0;
+  min-height:40px;
+  background:none;
+  box-shadow:none;
+  color:#fff3d5;
+  font-variant-numeric:tabular-nums;
+  white-space:nowrap;
+}
+.scoreboard .team-score.red{--scoreboard-plate:url('../assets/ui/spring-festival-v3/scoreboard/team-red.png')}
+.scoreboard .match-clock{--scoreboard-plate:url('../assets/ui/spring-festival-v3/scoreboard/timer.png')}
+.scoreboard .team-score.blue{--scoreboard-plate:url('../assets/ui/spring-festival-v3/scoreboard/team-blue.png')}
+.scoreboard .team-score b{font-size:1.4em}
+.modal-head .icon-btn{width:44px;height:44px}
+.modal-head .painted-icon{width:32px;height:32px;flex-basis:32px}
+.modal-head h2{color:#294c3d}
+.modal-body{color:#4e5342}
+.profile-stage,.character-card .character-art{
+  background:#f7e7ca url('../assets/ui/spring-festival-v3/gallery/runtime.png') center 63% / cover;
+}
+.profile-stage::before{content:none}
+.record-list .empty-state>.painted-icon{width:112px;height:112px}
+.record-row .result-mark{
+  display:grid;
+  place-items:center;
+  flex:0 0 42px;
+  min-height:48px;
+  background:none;
+  color:#654638;
+}
+.record-row .result-mark::before{
+  content:'';
+  width:34px;
+  height:34px;
+  background:var(--record-medallion) center / contain no-repeat;
+}
+.record-row .won{--record-medallion:url('../assets/ui/spring-festival-v2/results/victory.png')}
+.record-row .draw{--record-medallion:url('../assets/ui/spring-festival-v2/results/draw.png')}
+.record-row .defeat{--record-medallion:url('../assets/ui/spring-festival-v2/results/defeat.png')}
+@media(max-width:650px){
+  .scoreboard .team-score,.scoreboard .match-clock{border-image-width:5px 13px}
 }
 
 /* Festival accents sit outside the controls' text and hit areas. */

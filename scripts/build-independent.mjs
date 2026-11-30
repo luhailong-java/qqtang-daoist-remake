@@ -111,6 +111,10 @@ const [springControls,springHud,springResults,springRoomStates,...springScenes]=
 for(const {file,sha256} of [...springControls.controls,...springResults.exports,...springScenes])trackAsset(file,sha256);
 for(const {file,sha256} of springHud.exports)trackAsset(springUi+'/hud/'+file,sha256);
 for(const {file,sha256} of springRoomStates.exports)trackAsset(springUi+'/room-states/'+file,sha256);
+const springInterface='assets/ui/spring-festival-v3';
+const currentSpring=await Promise.all(['forms/manifest.json','scoreboard/manifest.json','illustrations.json']
+  .map(file=>readJson(springInterface+'/'+file)));
+for(const {file,sha256} of currentSpring.flatMap(group=>group.exports))trackAsset(file,sha256);
 const generated=new Map([
   ['index.html',index.replace('</head>','<meta name="linghu-build" content="independent"></head>')],
   ['package.json',{name:'linghu-independent-preview',private:true,type:'module',
