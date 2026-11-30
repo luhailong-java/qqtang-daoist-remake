@@ -16,11 +16,26 @@ OWN_UI_OVERRIDES = {
     'classics-task': {'manifest':'assets/native-client-ui/classics-task-portraits-v1/manifest.json',
         'selection':HERE/'classics-task-selection-20261130.json','sourceRows':'items','resources':3},
 }
+
+
+def jade_ui_policy(part, resources):
+    return {'manifest':f'assets/native-client-ui/jade-parchment-{part}-v1/manifest.json',
+            'selection':HERE/f'jade-{part}-selection-20261130.json',
+            'sourceRows':'items','resources':resources,'ownSkin':True}
+
+
+for jade_part, jade_count in (('login', 4), ('core', 2), ('lobby', 2)):
+    OWN_UI_OVERRIDES[f'jade-{jade_part}'] = jade_ui_policy(jade_part, jade_count)
+
+
 INPUTS = (
     ('ui','assets/native-client-ui/login-v1/manifest.json'),
     (CLASSIC_GROUP,CLASSIC_MANIFEST),
     ('classics-promotions','assets/native-client-ui/classics-promotions-v1/manifest.json'),
     ('classics-task','assets/native-client-ui/classics-task-portraits-v1/manifest.json'),
+    ('jade-login', OWN_UI_OVERRIDES['jade-login']['manifest']),
+    ('jade-core', OWN_UI_OVERRIDES['jade-core']['manifest']),
+    ('jade-lobby', OWN_UI_OVERRIDES['jade-lobby']['manifest']),
     ('inventory','assets/native-client-ui/inventory-v1/manifest.json'),
     ('inventory-phases','assets/native-client-ui/inventory-phases-v1/manifest.json'),
     ('extra-icons','assets/native-client-ui/extra-icons-v1/manifest.json'),
@@ -101,6 +116,9 @@ def validate_authored_ui_override(kind, selection, previous, replacement, previo
         return validate_classic_override(selection,previous,replacement,previous_group)
     metadata = {'classics-promotions':('authoredHeroIdentity','purpose'),
                 'classics-task':('authoredHeroIdentities','purpose')}
+    policy = OWN_UI_OVERRIDES.get(kind)
+    if policy and policy.get('ownSkin'):
+        metadata[kind] = ('purpose',)
     if kind not in metadata or 'sourceRoleId' in replacement:
         raise ValueError('Unknown authored UI replacement kind or false source RoleID binding')
     expected = {'nativePath':replacement['nativePath'],'sourceSha256':replacement['sourceSha256'],
@@ -156,7 +174,12 @@ def main():
                     or explicit['replacementManifest'] != record(manifest_path)
                     or explicit['replacementSourceContract'] != record(contract_path)):
                 raise ValueError('Classic UI selection is bound to another input snapshot')
-            checked(explicit['classicRoster'])
+            if policy.get('ownSkin'):
+                skin = checked(explicit['ownSkin'])
+                if skin != ROOT/'assets/ui/jade-parchment-v1/manifest.json':
+                    raise ValueError('Jade UI selection is not bound to the original jade/parchment kit')
+            else:
+                checked(explicit['classicRoster'])
             overrides = {e['nativePath'].casefold():e for e in explicit['items']}
             if (len(overrides) != len(explicit['items']) or explicit['resources'] != len(overrides)
                     or len(overrides) != policy['resources']

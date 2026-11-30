@@ -1,8 +1,10 @@
 # 统一原生图片安装包
 
-当前实际目录已安装 **4,604 个自有图形资源／6,965 个非空帧位**。清单列出6,968帧记录，源结构声明6,969；各计数分别保留。2026-11-30其中110条人物相关UI/128帧已换为经典道家Q版：角色92、宣传/默认资料15、任务3；旧UI最终归属727，资源总数不因此增加。各组精确旧/新SHA选择单保留。[当前清单](manifest.json) · [源合同](source-contract.json) · [最新实际回读](../../../docs/native-client-installation-20261130-classic18.json) · [18条闭环及全部参考](../../../docs/CLASSICS_UI_LEGACY_RESOLUTION_20261130.md) · [20位母版](../../../docs/CLASSICS_CHARACTER_DELIVERY_20261129.md)
+最新玉绢升级替换了登录面板与三个按钮、频道与选房底图、房间与商城底图，共 8 条路径、15 帧。 [改版与逐图参考](../../../docs/JADE_PARCHMENT_UI_20261130.md) · [当前安装回执](../../../docs/native-client-installation-20261130-jade.json) · [本次隔离回执](../../../docs/native-ui-install-fixture-20261130-jade.json)
 
-原object.pkg完整前缀保留，1,109条索引指向自有像素流，另2,373条不变；替换3,495个松散图像，总3,497个实际文件。Client.exe未改，原程序未执行。[隔离安装、重复安装、双回读及逐字节恢复](../../../docs/native-ui-install-fixture-20261130-classic18.json)
+当前实际目录已安装 **4,604 个自有图形资源／6,965 个非空帧位**。清单列出6,968帧记录，源结构声明6,969。110 条人物相关 UI 共128帧，其中角色92条、宣传和默认资料15条、任务3条，均已换成经典道家Q版。在这批人物图和最新8条玉绢升级之外，基础UI清单还直接提供719条。 [当前清单](manifest.json) · [源合同](source-contract.json) · [人物替换记录及参考](../../../docs/CLASSICS_UI_LEGACY_RESOLUTION_20261130.md) · [20位母版](../../../docs/CLASSICS_CHARACTER_DELIVERY_20261129.md)
+
+原object.pkg完整前缀保留，1,109条索引指向自有像素流，另2,373条不变。打包和松散图像共涉及3,497个实际文件。Client.exe未改，原程序未执行。 [隔离安装、重复安装、双回读及逐字节恢复](../../../docs/native-ui-install-fixture-20261130-jade.json)
 
 静态清查的1,005条非库存UI图像路径及3,205条库存图像路径已覆盖，不能据此证明所有动态页面、启动媒体、PE内嵌图标及运行效果已完成。人物连续动作、佩戴世界状态、地图全态、怪物／特效和音频继续制作。**全部UI运行终验、整款美术和手游交付仍未完成。** [逐源路径覆盖与剩余](../../../docs/native-art-coverage-20261129.md) · [背景逐成图参考](../../../docs/NATIVE_BG_EXTRA_READBACK_20261129.md) · [QQ堂参照源](../../../docs/QQTANG_REFERENCE_SOURCE.md)
 

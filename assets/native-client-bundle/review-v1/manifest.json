@@ -3,7 +3,7 @@
   "scope": "Selected Daoist native graphics installation bundle",
   "sourceContract": {
     "file": "assets/native-client-bundle/review-v1/source-contract.json",
-    "sha256": "6681cc6fcaca7263b59d8ab64fc2649c7ba1b6c3f28d35b396ad462d019d8556"
+    "sha256": "5d64e44f7258e6e61bbce9f770d3b938e9f4155149a5e82be15d2f8c597a431b"
   },
   "inputManifests": [
     {
@@ -21,6 +21,18 @@
     {
       "file": "assets/native-client-ui/classics-task-portraits-v1/manifest.json",
       "sha256": "17689d0e6ee59f1828e3abe2eef6c1cf1c0268107ee9e29c1701ded149ea295e"
+    },
+    {
+      "file": "assets/native-client-ui/jade-parchment-login-v1/manifest.json",
+      "sha256": "9da2bbad38d50e7627f6f83e087f6cb23d7c815bf6f198a68e095214caa394ec"
+    },
+    {
+      "file": "assets/native-client-ui/jade-parchment-core-v1/manifest.json",
+      "sha256": "49b7ad3e9ed3b19465d256ffae5ea0462a7f283852dcdf4a30cda59d609cc05d"
+    },
+    {
+      "file": "assets/native-client-ui/jade-parchment-lobby-v1/manifest.json",
+      "sha256": "a441157e36529a7a554bd2997428ec4168be6347b27642c90ed8e7e24ae8a8f6"
     },
     {
       "file": "assets/native-client-ui/inventory-v1/manifest.json",
@@ -142,11 +154,11 @@
         "file": "assets/native-client-ui/login-v1/manifest.json",
         "sha256": "6d789c739fdf195b7a42e57ee391765aedf132360114d088baff4326313cbfe5"
       },
-      "nativeResources": 727,
-      "sourcePositions": 1462,
-      "nonemptyPositions": 1462,
+      "nativeResources": 719,
+      "sourcePositions": 1447,
+      "nonemptyPositions": 1447,
       "selection": "Remaining UI items after exact classic UI replacement selection",
-      "supersededOwnResources": 110
+      "supersededOwnResources": 118
     },
     {
       "group": "classics-ui",
@@ -179,6 +191,39 @@
       "nativeResources": 3,
       "sourcePositions": 3,
       "nonemptyPositions": 3,
+      "selection": "all prepared items"
+    },
+    {
+      "group": "jade-login",
+      "manifest": {
+        "file": "assets/native-client-ui/jade-parchment-login-v1/manifest.json",
+        "sha256": "9da2bbad38d50e7627f6f83e087f6cb23d7c815bf6f198a68e095214caa394ec"
+      },
+      "nativeResources": 4,
+      "sourcePositions": 11,
+      "nonemptyPositions": 11,
+      "selection": "all prepared items"
+    },
+    {
+      "group": "jade-core",
+      "manifest": {
+        "file": "assets/native-client-ui/jade-parchment-core-v1/manifest.json",
+        "sha256": "49b7ad3e9ed3b19465d256ffae5ea0462a7f283852dcdf4a30cda59d609cc05d"
+      },
+      "nativeResources": 2,
+      "sourcePositions": 2,
+      "nonemptyPositions": 2,
+      "selection": "all prepared items"
+    },
+    {
+      "group": "jade-lobby",
+      "manifest": {
+        "file": "assets/native-client-ui/jade-parchment-lobby-v1/manifest.json",
+        "sha256": "a441157e36529a7a554bd2997428ec4168be6347b27642c90ed8e7e24ae8a8f6"
+      },
+      "nativeResources": 2,
+      "sourcePositions": 2,
+      "nonemptyPositions": 2,
       "selection": "all prepared items"
     },
     {
@@ -511,6 +556,27 @@
         "selection": {
           "file": "assets/native-client-bundle/review-v1/classics-task-selection-20261130.json",
           "sha256": "13864b7df010599264773073ee4f40c8b333b6f6e6c888599ff3c14b6fcc0626"
+        }
+      },
+      {
+        "group": "jade-login",
+        "selection": {
+          "file": "assets/native-client-bundle/review-v1/jade-login-selection-20261130.json",
+          "sha256": "f81d6aa28aa59bf77a0ed4511e57cc4154598b1155ac24d8c3d30f9e9e0b90aa"
+        }
+      },
+      {
+        "group": "jade-core",
+        "selection": {
+          "file": "assets/native-client-bundle/review-v1/jade-core-selection-20261130.json",
+          "sha256": "02a9463fb8abd58707f4a3b875a5474c8caf70ddf19bcb96d2664b1f3695f714"
+        }
+      },
+      {
+        "group": "jade-lobby",
+        "selection": {
+          "file": "assets/native-client-bundle/review-v1/jade-lobby-selection-20261130.json",
+          "sha256": "9cf1d9a13a4be143ca65c79f3f1e533fe03ca43ebd2e2cffad40535fc20ecc41"
         }
       }
     ],
@@ -1731,6 +1797,86 @@
           "sun-wukong"
         ],
         "purpose": "task-practice-selector"
+      },
+      {
+        "nativePath": "object/ui/login/dlg_login.img",
+        "sourceSha256": "ec1f1771ed11559d95cc13fcb67aa3d07b79ec1001af82d246489119b1f19e82",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/object/ui/login/dlg_login.img",
+        "previousSha256": "3b6eaf266fded8da7584ccc7e45e6de8b9c2a42da682ea70118446a479b515ea",
+        "replacementFile": "assets/native-client-ui/jade-parchment-login-v1/patch/object/ui/login/dlg_login.img",
+        "replacementSha256": "518857febdc2c928042c1d0cdb68a9f9c6ff78a21797bd0f2124930d755307f6",
+        "purpose": "login-panel"
+      },
+      {
+        "nativePath": "object/ui/login/btn_login.img",
+        "sourceSha256": "e4f02b0bba2a81acc452ffc402051b800763a65555d53f66bf9a9958b7a4c4a5",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/object/ui/login/btn_login.img",
+        "previousSha256": "3d2b7b1890817cf4d3c9b0c21ba00c9e62f3bdaf30c220189527e064d7f5528b",
+        "replacementFile": "assets/native-client-ui/jade-parchment-login-v1/patch/object/ui/login/btn_login.img",
+        "replacementSha256": "5493c8f1e5172215fa5a15c89625a0c73c2431e1cdcc60e5d617c84c8796b493",
+        "purpose": "primary-login-button"
+      },
+      {
+        "nativePath": "object/ui/login/btn_quit.img",
+        "sourceSha256": "5783fb3789c65ea3a3a32f3286b600b2148db14e8815b9144ab8ea34e81cb63a",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/object/ui/login/btn_quit.img",
+        "previousSha256": "2824ccb96210c950aa6b942dcb538288d684f0bec062362eabf484331c68e4d7",
+        "replacementFile": "assets/native-client-ui/jade-parchment-login-v1/patch/object/ui/login/btn_quit.img",
+        "replacementSha256": "ab1a3a7bf4eb3cffaa3285eec9a62479ed289a7d666cd037f39d6ef8e5f4dc81",
+        "purpose": "secondary-quit-button"
+      },
+      {
+        "nativePath": "object/ui/login/btn_help.img",
+        "sourceSha256": "5015ab7f722c2b083b9f12873813d843ea3b1444946a592e04695166ad1b33a7",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/object/ui/login/btn_help.img",
+        "previousSha256": "2d9f9bf07574bdc293e41c96a1bfac333380efb767bcc84a141ddc559778e54a",
+        "replacementFile": "assets/native-client-ui/jade-parchment-login-v1/patch/object/ui/login/btn_help.img",
+        "replacementSha256": "143c085f6f2ddefdb5aaa89278c882df249c181b9e45cb027ee500779f4b1cf6",
+        "purpose": "secondary-help-button"
+      },
+      {
+        "nativePath": "object/ui/bg/bg_room.img",
+        "sourceSha256": "47f1f4583776afaef1ab897a8b2e4c8bf07ac4d52b6c3d290dfd51397a0c7c55",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/object/ui/bg/bg_room.img",
+        "previousSha256": "3617e6f92fc49693abccc4e2c98f0862b4681831d372f84737fbca8fe296b736",
+        "replacementFile": "assets/native-client-ui/jade-parchment-core-v1/patch/object/ui/bg/bg_room.img",
+        "replacementSha256": "32807ed02a5eb9df1187b4d7568140a46a0aa01b808a851c96383c3f5cebf2c3",
+        "purpose": "jade-parchment-room-background"
+      },
+      {
+        "nativePath": "object/ui/bg/bg_shop.img",
+        "sourceSha256": "ae18e74bc15653af2e25aefa65b311beb77301ad441ad31b91ed8bc98c64194a",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/object/ui/bg/bg_shop.img",
+        "previousSha256": "ae493d8405f16b80c888c6084d20f01cbaa94b22aefc6f9c8aa85667784d81e6",
+        "replacementFile": "assets/native-client-ui/jade-parchment-core-v1/patch/object/ui/bg/bg_shop.img",
+        "replacementSha256": "192d78c18cc2bd1d64fe2d152191db9e2a1b0a213a31c9cca8046992aa522ad0",
+        "purpose": "jade-parchment-shop-background"
+      },
+      {
+        "nativePath": "object/ui/bg/bg_selSect.img",
+        "sourceSha256": "1cd6fa56a6ae1e31bde53b3b25af9251575241a0741598b9f8ce4c838cfd0399",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/object/ui/bg/bg_selSect.img",
+        "previousSha256": "d2dde40dcc52f9fa3529bdb181f26b61f96c07e48a1833c592d19c80b7060f91",
+        "replacementFile": "assets/native-client-ui/jade-parchment-lobby-v1/patch/object/ui/bg/bg_selSect.img",
+        "replacementSha256": "b0d0887c52799ccb8b2d23c13935c8dc78f98dbdb7e6e36a10a3463c7aad6597",
+        "purpose": "own-channel-announcements-and-districts"
+      },
+      {
+        "nativePath": "object/ui/bg/bg_selRoom.img",
+        "sourceSha256": "ab2f562e08a4957f1b1eb0a734dcd6b6e9744e10c9d6ba59b6d72ca3161dd99e",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/object/ui/bg/bg_selRoom.img",
+        "previousSha256": "007e5c59e94aa162dc0a2d10215cc40d42ff89619f4ad4fd608fc5da99bfe26a",
+        "replacementFile": "assets/native-client-ui/jade-parchment-lobby-v1/patch/object/ui/bg/bg_selRoom.img",
+        "replacementSha256": "6d70adeb0d9faf0f6fbe5a12a01346481ad775a59ef56e68bd613b28a4d2fa83",
+        "purpose": "own-room-list-and-lobby-sidebar"
       }
     ]
   },
@@ -235825,16 +235971,23 @@
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/object/ui/bg/bg_room.img",
-      "sha256": "3617e6f92fc49693abccc4e2c98f0862b4681831d372f84737fbca8fe296b736",
+      "file": "assets/native-client-ui/jade-parchment-core-v1/patch/object/ui/bg/bg_room.img",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\jade-parchment-core-v1\\patch\\object\\ui\\bg\\bg_room.img",
+      "sha256": "32807ed02a5eb9df1187b4d7568140a46a0aa01b808a851c96383c3f5cebf2c3",
+      "bytes": 1920068,
       "nativePath": "object/ui/bg/bg_room.img",
       "sourceSha256": "47f1f4583776afaef1ab897a8b2e4c8bf07ac4d52b6c3d290dfd51397a0c7c55",
       "sourceLoose": false,
       "sourcePacked": true,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/object/ui/bg/bg_room.img",
+      "supersededSha256": "3617e6f92fc49693abccc4e2c98f0862b4681831d372f84737fbca8fe296b736",
+      "purpose": "jade-parchment-room-background",
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__bg__bg_room-00.png",
-          "sha256": "3bab345b64f7266ccd7ddeccdf09838227e359fbf5fd62db41a7955a446175ed",
+          "file": "assets/native-client-ui/jade-parchment-core-v1/decoded/object__ui__bg__bg_room-00.png",
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\jade-parchment-core-v1\\decoded\\object__ui__bg__bg_room-00.png",
+          "sha256": "158dfdc9bfd2c218491cb285b4499294cce57eda339e1a0bc57ee77683f62a04",
+          "bytes": 511071,
           "index": 0,
           "width": 800,
           "height": 600,
@@ -235842,25 +235995,32 @@
           "frameOffset": [
             0,
             0
+          ],
+          "decodedRgbaSha256": "5cc50986d2fc1952e57e27fe49cb45cc4e84f1e1e67d9e1911b21a24a9877286",
+          "alphaExtrema": [
+            255,
+            255
           ]
         }
       ],
-      "rendererKind": "core-room",
-      "caption": null,
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/object/ui/bg/bg_selRoom.img",
-      "sha256": "007e5c59e94aa162dc0a2d10215cc40d42ff89619f4ad4fd608fc5da99bfe26a",
+      "file": "assets/native-client-ui/jade-parchment-lobby-v1/patch/object/ui/bg/bg_selRoom.img",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\jade-parchment-lobby-v1\\patch\\object\\ui\\bg\\bg_selRoom.img",
+      "sha256": "6d70adeb0d9faf0f6fbe5a12a01346481ad775a59ef56e68bd613b28a4d2fa83",
       "nativePath": "object/ui/bg/bg_selRoom.img",
       "sourceSha256": "ab2f562e08a4957f1b1eb0a734dcd6b6e9744e10c9d6ba59b6d72ca3161dd99e",
       "sourceLoose": false,
       "sourcePacked": true,
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__bg__bg_selRoom-00.png",
-          "sha256": "26fea47aa6b359503a4e3850c78c3973eca8e726dedce0ea2ec31174b49f55e4",
+          "file": "assets/native-client-ui/jade-parchment-lobby-v1/decoded/bg_selRoom.png",
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\jade-parchment-lobby-v1\\decoded\\bg_selRoom.png",
+          "sha256": "7e2adb2c8afafdd22f49a849aee168d4d83572a49242990e1f82dc77971dde40",
           "index": 0,
           "width": 800,
           "height": 600,
@@ -235868,25 +236028,29 @@
           "frameOffset": [
             0,
             0
-          ]
+          ],
+          "decodedRgbaSha256": "fe4fa4d2ef964761d8cd3cd9837885667d6261294d63c4c46bf79e6a2a23ace2"
         }
       ],
-      "rendererKind": "post-room-background",
-      "caption": null,
+      "purpose": "own-room-list-and-lobby-sidebar",
+      "supersededFile": "assets/native-client-ui/login-v1/patch/object/ui/bg/bg_selRoom.img",
+      "supersededSha256": "007e5c59e94aa162dc0a2d10215cc40d42ff89619f4ad4fd608fc5da99bfe26a",
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/object/ui/bg/bg_selSect.img",
-      "sha256": "d2dde40dcc52f9fa3529bdb181f26b61f96c07e48a1833c592d19c80b7060f91",
+      "file": "assets/native-client-ui/jade-parchment-lobby-v1/patch/object/ui/bg/bg_selSect.img",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\jade-parchment-lobby-v1\\patch\\object\\ui\\bg\\bg_selSect.img",
+      "sha256": "b0d0887c52799ccb8b2d23c13935c8dc78f98dbdb7e6e36a10a3463c7aad6597",
       "nativePath": "object/ui/bg/bg_selSect.img",
       "sourceSha256": "1cd6fa56a6ae1e31bde53b3b25af9251575241a0741598b9f8ce4c838cfd0399",
       "sourceLoose": false,
       "sourcePacked": true,
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__bg__bg_selSect-00.png",
-          "sha256": "7a846e6ca0de37c21a8a5a239c7e0bd52ccf7b908f394fc9f4fdb08d996b1c84",
+          "file": "assets/native-client-ui/jade-parchment-lobby-v1/decoded/bg_selSect.png",
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\jade-parchment-lobby-v1\\decoded\\bg_selSect.png",
+          "sha256": "de18b02e4f7c652b1c7fa24c275c235aac895ee0ce1dec185df56cda316720d7",
           "index": 0,
           "width": 800,
           "height": 600,
@@ -235894,25 +236058,34 @@
           "frameOffset": [
             0,
             0
-          ]
+          ],
+          "decodedRgbaSha256": "e801ba2eecdd68c5ff6f71be04e69aeaa08fd8e667fecb83bf3e7741f83f3700"
         }
       ],
-      "rendererKind": "post-region-background",
-      "caption": null,
+      "purpose": "own-channel-announcements-and-districts",
+      "supersededFile": "assets/native-client-ui/login-v1/patch/object/ui/bg/bg_selSect.img",
+      "supersededSha256": "d2dde40dcc52f9fa3529bdb181f26b61f96c07e48a1833c592d19c80b7060f91",
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/object/ui/bg/bg_shop.img",
-      "sha256": "ae493d8405f16b80c888c6084d20f01cbaa94b22aefc6f9c8aa85667784d81e6",
+      "file": "assets/native-client-ui/jade-parchment-core-v1/patch/object/ui/bg/bg_shop.img",
+      "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\jade-parchment-core-v1\\patch\\object\\ui\\bg\\bg_shop.img",
+      "sha256": "192d78c18cc2bd1d64fe2d152191db9e2a1b0a213a31c9cca8046992aa522ad0",
+      "bytes": 1920068,
       "nativePath": "object/ui/bg/bg_shop.img",
       "sourceSha256": "ae18e74bc15653af2e25aefa65b311beb77301ad441ad31b91ed8bc98c64194a",
       "sourceLoose": false,
       "sourcePacked": true,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/object/ui/bg/bg_shop.img",
+      "supersededSha256": "ae493d8405f16b80c888c6084d20f01cbaa94b22aefc6f9c8aa85667784d81e6",
+      "purpose": "jade-parchment-shop-background",
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__bg__bg_shop-00.png",
-          "sha256": "0f69e909aad9596b50f1e400a4977ca079b710f6613bbf01b65fef2dfcdbc443",
+          "file": "assets/native-client-ui/jade-parchment-core-v1/decoded/object__ui__bg__bg_shop-00.png",
+          "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-ui\\jade-parchment-core-v1\\decoded\\object__ui__bg__bg_shop-00.png",
+          "sha256": "a59d30a81580d92888c1221644047e61e8d635fc5e763bb0602b13b1c4b47b56",
+          "bytes": 481862,
           "index": 0,
           "width": 800,
           "height": 600,
@@ -235920,11 +236093,16 @@
           "frameOffset": [
             0,
             0
+          ],
+          "decodedRgbaSha256": "64f324636a147fca3f750b034c540b5a689f30f68ca4585c1f81e8892961923f",
+          "alphaExtrema": [
+            255,
+            255
           ]
         }
       ],
-      "rendererKind": "core-shop",
-      "caption": null,
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
@@ -247825,16 +248003,23 @@
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/object/ui/login/btn_help.img",
-      "sha256": "2d9f9bf07574bdc293e41c96a1bfac333380efb767bcc84a141ddc559778e54a",
+      "file": "assets/native-client-ui/jade-parchment-login-v1/patch/object/ui/login/btn_help.img",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/jade-parchment-login-v1/patch/object/ui/login/btn_help.img",
+      "sha256": "143c085f6f2ddefdb5aaa89278c882df249c181b9e45cb027ee500779f4b1cf6",
+      "bytes": 29426,
       "nativePath": "object/ui/login/btn_help.img",
       "sourceSha256": "5015ab7f722c2b083b9f12873813d843ea3b1444946a592e04695166ad1b33a7",
       "sourceLoose": false,
       "sourcePacked": true,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/object/ui/login/btn_help.img",
+      "supersededSha256": "2d9f9bf07574bdc293e41c96a1bfac333380efb767bcc84a141ddc559778e54a",
+      "purpose": "secondary-help-button",
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__login__btn_help-00.png",
-          "sha256": "2538c9396c725cf17543d6df5b75296970334ccc08b6c7f5cb7c51dfb25470d5",
+          "file": "assets/native-client-ui/jade-parchment-login-v1/decoded/object__ui__login__btn_help-00.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/jade-parchment-login-v1/decoded/object__ui__login__btn_help-00.png",
+          "sha256": "ad805a769d5ef62ee69c1b0ea1319c36bec5db43ed9d898ffe1c2a5feb83633a",
+          "bytes": 3734,
           "index": 0,
           "width": 82,
           "height": 29,
@@ -247842,11 +248027,15 @@
           "frameOffset": [
             0,
             2
-          ]
+          ],
+          "stateInPriorOwnRenderer": "normal",
+          "decodedRgbaSha256": "80b81b9b871c09ecdae4a54b356b20c3cf661b9e27a856e1f36e7ef3e1ccda06"
         },
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__login__btn_help-01.png",
-          "sha256": "5c286ba7a84eb9e355683b16cd82066b5ac48068d7721a93a25c62251703dc74",
+          "file": "assets/native-client-ui/jade-parchment-login-v1/decoded/object__ui__login__btn_help-01.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/jade-parchment-login-v1/decoded/object__ui__login__btn_help-01.png",
+          "sha256": "c9828da52d496b83c253de5b1f211e9bd994ddc74d8f8842769cef3b49d48190",
+          "bytes": 3786,
           "index": 1,
           "width": 82,
           "height": 30,
@@ -247854,11 +248043,15 @@
           "frameOffset": [
             0,
             1
-          ]
+          ],
+          "stateInPriorOwnRenderer": "alternate",
+          "decodedRgbaSha256": "d91cb82e6f535183c35885e9a28faf0340560c6fb087ac94ea15b613358c6dc4"
         },
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__login__btn_help-02.png",
-          "sha256": "c74f42de5c6b77316ef7e0d5681ebb36ba5e081937d2befc66ec715ee9d309f7",
+          "file": "assets/native-client-ui/jade-parchment-login-v1/decoded/object__ui__login__btn_help-02.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/jade-parchment-login-v1/decoded/object__ui__login__btn_help-02.png",
+          "sha256": "d4d255757b313bca5afcd46c54648a9659c98837e94a5f55ba08150a2065ba79",
+          "bytes": 3978,
           "index": 2,
           "width": 82,
           "height": 30,
@@ -247866,11 +248059,15 @@
           "frameOffset": [
             0,
             1
-          ]
+          ],
+          "stateInPriorOwnRenderer": "hover",
+          "decodedRgbaSha256": "ddb341bca0bea9d2276b53504e16f5740671dc45150d4272ee2295bbed1b09cc"
         },
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__login__btn_help-03.png",
-          "sha256": "f50fb439cfdcd9eb8175fc76696b532e033525eebe4d4df03759f01618d912f6",
+          "file": "assets/native-client-ui/jade-parchment-login-v1/decoded/object__ui__login__btn_help-03.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/jade-parchment-login-v1/decoded/object__ui__login__btn_help-03.png",
+          "sha256": "7130c22bbc47aaaf76f9c151261c4795ee935d69a80533eb73e8f3576a46948f",
+          "bytes": 3755,
           "index": 3,
           "width": 82,
           "height": 30,
@@ -247878,25 +248075,34 @@
           "frameOffset": [
             0,
             1
-          ]
+          ],
+          "stateInPriorOwnRenderer": "pressed",
+          "decodedRgbaSha256": "bb93f7e4bb6ab3e2e03478b67b680396c0abcd8161ecc143cf6a0ed4202c8087"
         }
       ],
-      "rendererKind": "button",
-      "caption": "新手帮助",
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/object/ui/login/btn_login.img",
-      "sha256": "3d2b7b1890817cf4d3c9b0c21ba00c9e62f3bdaf30c220189527e064d7f5528b",
+      "file": "assets/native-client-ui/jade-parchment-login-v1/patch/object/ui/login/btn_login.img",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/jade-parchment-login-v1/patch/object/ui/login/btn_login.img",
+      "sha256": "5493c8f1e5172215fa5a15c89625a0c73c2431e1cdcc60e5d617c84c8796b493",
+      "bytes": 22018,
       "nativePath": "object/ui/login/btn_login.img",
       "sourceSha256": "e4f02b0bba2a81acc452ffc402051b800763a65555d53f66bf9a9958b7a4c4a5",
       "sourceLoose": false,
       "sourcePacked": true,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/object/ui/login/btn_login.img",
+      "supersededSha256": "3d2b7b1890817cf4d3c9b0c21ba00c9e62f3bdaf30c220189527e064d7f5528b",
+      "purpose": "primary-login-button",
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__login__btn_login-00.png",
-          "sha256": "27d5c724468952298ffcdcc6b588a20b564d4307f67aac595a1209cb1be675cc",
+          "file": "assets/native-client-ui/jade-parchment-login-v1/decoded/object__ui__login__btn_login-00.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/jade-parchment-login-v1/decoded/object__ui__login__btn_login-00.png",
+          "sha256": "af59819f1a4efe6d9b2b900bfddabedcc0b72adae694e0c6be692e42d5a92228",
+          "bytes": 3710,
           "index": 0,
           "width": 82,
           "height": 29,
@@ -247904,11 +248110,15 @@
           "frameOffset": [
             0,
             4
-          ]
+          ],
+          "stateInPriorOwnRenderer": "normal",
+          "decodedRgbaSha256": "41db2735fecdac8eb870798c823e1e43d27b2f61202d52a1d8dd7ca20553222a"
         },
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__login__btn_login-01.png",
-          "sha256": "17c39e0815420d860ec48320120ab1675922dcf953ce7a4d61ca12ddefbc0b08",
+          "file": "assets/native-client-ui/jade-parchment-login-v1/decoded/object__ui__login__btn_login-01.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/jade-parchment-login-v1/decoded/object__ui__login__btn_login-01.png",
+          "sha256": "52536015be8485d185e5fa4e040b2c855b0205aefd7e2dc0520799eb507d6292",
+          "bytes": 3826,
           "index": 1,
           "width": 82,
           "height": 30,
@@ -247916,11 +248126,15 @@
           "frameOffset": [
             0,
             1
-          ]
+          ],
+          "stateInPriorOwnRenderer": "hover",
+          "decodedRgbaSha256": "39f76d277f57a738b0a209f894600310fc947d945ebd3fdcd6258e6458bb4a5c"
         },
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__login__btn_login-02.png",
-          "sha256": "3fbc219f7af4f51fb5844180c56cccd431c5f7accf0300962a7ad626ffb4bce0",
+          "file": "assets/native-client-ui/jade-parchment-login-v1/decoded/object__ui__login__btn_login-02.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/jade-parchment-login-v1/decoded/object__ui__login__btn_login-02.png",
+          "sha256": "32b28f1c2b2d00dee8fa967d0154b03d62559a68e1c1efa9c6cbc3ae7cc808f4",
+          "bytes": 3521,
           "index": 2,
           "width": 82,
           "height": 30,
@@ -247928,11 +248142,13 @@
           "frameOffset": [
             0,
             2
-          ]
+          ],
+          "stateInPriorOwnRenderer": "pressed",
+          "decodedRgbaSha256": "14ed545a907d1cfd872dfd7b426e84aab3ce8e7b3bc212c54ce93d5f4f710566"
         }
       ],
-      "rendererKind": "button",
-      "caption": "登录",
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
@@ -248049,16 +248265,23 @@
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/object/ui/login/btn_quit.img",
-      "sha256": "2824ccb96210c950aa6b942dcb538288d684f0bec062362eabf484331c68e4d7",
+      "file": "assets/native-client-ui/jade-parchment-login-v1/patch/object/ui/login/btn_quit.img",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/jade-parchment-login-v1/patch/object/ui/login/btn_quit.img",
+      "sha256": "ab1a3a7bf4eb3cffaa3285eec9a62479ed289a7d666cd037f39d6ef8e5f4dc81",
+      "bytes": 12004,
       "nativePath": "object/ui/login/btn_quit.img",
       "sourceSha256": "5783fb3789c65ea3a3a32f3286b600b2148db14e8815b9144ab8ea34e81cb63a",
       "sourceLoose": false,
       "sourcePacked": true,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/object/ui/login/btn_quit.img",
+      "supersededSha256": "2824ccb96210c950aa6b942dcb538288d684f0bec062362eabf484331c68e4d7",
+      "purpose": "secondary-quit-button",
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__login__btn_quit-00.png",
-          "sha256": "f403a033ad78a7e62518390da3cf767b2c56a103fe4177f885a8a320e1088685",
+          "file": "assets/native-client-ui/jade-parchment-login-v1/decoded/object__ui__login__btn_quit-00.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/jade-parchment-login-v1/decoded/object__ui__login__btn_quit-00.png",
+          "sha256": "47e3b3fd3001ac20b3fa04a4d016172317f19131b8e7c4f1af4760061c706b41",
+          "bytes": 2437,
           "index": 0,
           "width": 44,
           "height": 29,
@@ -248066,11 +248289,15 @@
           "frameOffset": [
             0,
             3
-          ]
+          ],
+          "stateInPriorOwnRenderer": "normal",
+          "decodedRgbaSha256": "1fbbdb6f281096399a984a74b0986ca921ce48bfd602b0539bb7605b4636805b"
         },
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__login__btn_quit-01.png",
-          "sha256": "18ea1b902fae2eceb73f6520b95d4c87b7dd999cf1d3996bc6bd4b4914dc19cb",
+          "file": "assets/native-client-ui/jade-parchment-login-v1/decoded/object__ui__login__btn_quit-01.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/jade-parchment-login-v1/decoded/object__ui__login__btn_quit-01.png",
+          "sha256": "763e796968809a51ec813b9ec2fec7bbb26535b8a126c31e6efd9eb378867a93",
+          "bytes": 2625,
           "index": 1,
           "width": 44,
           "height": 31,
@@ -248078,11 +248305,15 @@
           "frameOffset": [
             0,
             0
-          ]
+          ],
+          "stateInPriorOwnRenderer": "hover",
+          "decodedRgbaSha256": "9f692a28037e0ea6ddb205b310ede922d3d143a2fb3ffb510f53152ad756e82a"
         },
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__login__btn_quit-02.png",
-          "sha256": "e4f7b2054f69ce80574479abf4e17fcb8c7794a8c28b3a41922b26024adefc54",
+          "file": "assets/native-client-ui/jade-parchment-login-v1/decoded/object__ui__login__btn_quit-02.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/jade-parchment-login-v1/decoded/object__ui__login__btn_quit-02.png",
+          "sha256": "2711f3b1d5f725b4fc90aaeb4fdb687be8ac0d19e383040bb9972b511ea7323e",
+          "bytes": 2437,
           "index": 2,
           "width": 44,
           "height": 30,
@@ -248090,11 +248321,13 @@
           "frameOffset": [
             0,
             2
-          ]
+          ],
+          "stateInPriorOwnRenderer": "pressed",
+          "decodedRgbaSha256": "5f2c75ddf2b2f2aafff1e3e29e7f8eaf18a0f2b293f4d5a3301eebf26028426d"
         }
       ],
-      "rendererKind": "button",
-      "caption": "离开",
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
@@ -248149,16 +248382,23 @@
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/object/ui/login/dlg_login.img",
-      "sha256": "3b6eaf266fded8da7584ccc7e45e6de8b9c2a42da682ea70118446a479b515ea",
+      "file": "assets/native-client-ui/jade-parchment-login-v1/patch/object/ui/login/dlg_login.img",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/jade-parchment-login-v1/patch/object/ui/login/dlg_login.img",
+      "sha256": "518857febdc2c928042c1d0cdb68a9f9c6ff78a21797bd0f2124930d755307f6",
+      "bytes": 444332,
       "nativePath": "object/ui/login/dlg_login.img",
       "sourceSha256": "ec1f1771ed11559d95cc13fcb67aa3d07b79ec1001af82d246489119b1f19e82",
       "sourceLoose": false,
       "sourcePacked": true,
+      "supersededFile": "assets/native-client-ui/login-v1/patch/object/ui/login/dlg_login.img",
+      "supersededSha256": "3b6eaf266fded8da7584ccc7e45e6de8b9c2a42da682ea70118446a479b515ea",
+      "purpose": "login-panel",
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__login__dlg_login-00.png",
-          "sha256": "cd311200c40d7d58294cd5207e5c9e4d82f064ee5aae1efbb232553c6b9c9931",
+          "file": "assets/native-client-ui/jade-parchment-login-v1/decoded/object__ui__login__dlg_login-00.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/jade-parchment-login-v1/decoded/object__ui__login__dlg_login-00.png",
+          "sha256": "f2b92b72208e2c08f8d93ab8bb7125d56d97ed5117fe56f4542069c6c133acff",
+          "bytes": 85592,
           "index": 0,
           "width": 346,
           "height": 428,
@@ -248166,11 +248406,13 @@
           "frameOffset": [
             0,
             1
-          ]
+          ],
+          "stateInPriorOwnRenderer": "panel",
+          "decodedRgbaSha256": "26438d9f72089f7f8ae14666ae5116ed9b52e4c376245ebd64cea672d2de81cc"
         }
       ],
-      "rendererKind": "panel",
-      "caption": null,
+      "sourceAlphaReused": false,
+      "sourceRgbReused": false,
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
@@ -1050836,7 +1051078,7 @@
   "sourcePositionsMeaning": "Declared frame records; nonemptyPositions excludes original structural empty records.",
   "builder": {
     "file": "scripts/build-native-art-bundle.py",
-    "sha256": "9b73df78d21c4839076e67fc1f4e89e16e83779aa8de85469bc7f39849381632"
+    "sha256": "dd171f3500dd3685d07990d58bd41a2ea819111bc2310e0fc8bd0b607ad41bc3"
   },
   "newModelGeneration": false,
   "nativeBuildInvokesImageModel": false,

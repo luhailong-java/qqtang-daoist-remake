@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "previousManifest": {
+    "file": "assets/native-client-ui/login-v1/manifest.json",
+    "sha256": "6d789c739fdf195b7a42e57ee391765aedf132360114d088baff4326313cbfe5"
+  },
+  "replacementManifest": {
+    "file": "assets/native-client-ui/jade-parchment-lobby-v1/manifest.json",
+    "sha256": "a441157e36529a7a554bd2997428ec4168be6347b27642c90ed8e7e24ae8a8f6"
+  },
+  "replacementSourceContract": {
+    "file": "assets/native-client-ui/jade-parchment-lobby-v1/source-contract.json",
+    "sha256": "2c0681f73ec7ea28a5e70c2a5fcd502dbc2524b7c69312dfd5d68f23a01b7c77"
+  },
+  "ownSkin": {
+    "file": "assets/ui/jade-parchment-v1/manifest.json",
+    "sha256": "c29b65c004dc25a270c1b7fcd5e13687aca15868e95a415923e19bbf918d4961"
+  },
+  "items": [
+    {
+      "nativePath": "object/ui/bg/bg_selRoom.img",
+      "sourceSha256": "ab2f562e08a4957f1b1eb0a734dcd6b6e9744e10c9d6ba59b6d72ca3161dd99e",
+      "previousOwnerGroup": "ui",
+      "previousFile": "assets/native-client-ui/login-v1/patch/object/ui/bg/bg_selRoom.img",
+      "previousSha256": "007e5c59e94aa162dc0a2d10215cc40d42ff89619f4ad4fd608fc5da99bfe26a",
+      "replacementFile": "assets/native-client-ui/jade-parchment-lobby-v1/patch/object/ui/bg/bg_selRoom.img",
+      "replacementSha256": "6d70adeb0d9faf0f6fbe5a12a01346481ad775a59ef56e68bd613b28a4d2fa83",
+      "purpose": "own-room-list-and-lobby-sidebar"
+    },
+    {
+      "nativePath": "object/ui/bg/bg_selSect.img",
+      "sourceSha256": "1cd6fa56a6ae1e31bde53b3b25af9251575241a0741598b9f8ce4c838cfd0399",
+      "previousOwnerGroup": "ui",
+      "previousFile": "assets/native-client-ui/login-v1/patch/object/ui/bg/bg_selSect.img",
+      "previousSha256": "d2dde40dcc52f9fa3529bdb181f26b61f96c07e48a1833c592d19c80b7060f91",
+      "replacementFile": "assets/native-client-ui/jade-parchment-lobby-v1/patch/object/ui/bg/bg_selSect.img",
+      "replacementSha256": "b0d0887c52799ccb8b2d23c13935c8dc78f98dbdb7e6e36a10a3463c7aad6597",
+      "purpose": "own-channel-announcements-and-districts"
+    }
+  ],
+  "resources": 2,
+  "builder": {
+    "file": "scripts/select-native-jade-parchment.py",
+    "sha256": "3cdacf0ffa78b517cba86fb9427437ec5c0327f2706a68f212f151ec56e3f57a"
+  }
+}

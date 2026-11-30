@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "previousManifest": {
+    "file": "assets/native-client-ui/login-v1/manifest.json",
+    "sha256": "6d789c739fdf195b7a42e57ee391765aedf132360114d088baff4326313cbfe5"
+  },
+  "replacementManifest": {
+    "file": "assets/native-client-ui/jade-parchment-core-v1/manifest.json",
+    "sha256": "49b7ad3e9ed3b19465d256ffae5ea0462a7f283852dcdf4a30cda59d609cc05d"
+  },
+  "replacementSourceContract": {
+    "file": "assets/native-client-ui/jade-parchment-core-v1/source-contract.json",
+    "sha256": "d6059b550a63fc737a3dfd338b3dc53f320caf3b42d2348fa3ccea2dd5d32ad7"
+  },
+  "ownSkin": {
+    "file": "assets/ui/jade-parchment-v1/manifest.json",
+    "sha256": "c29b65c004dc25a270c1b7fcd5e13687aca15868e95a415923e19bbf918d4961"
+  },
+  "items": [
+    {
+      "nativePath": "object/ui/bg/bg_room.img",
+      "sourceSha256": "47f1f4583776afaef1ab897a8b2e4c8bf07ac4d52b6c3d290dfd51397a0c7c55",
+      "previousOwnerGroup": "ui",
+      "previousFile": "assets/native-client-ui/login-v1/patch/object/ui/bg/bg_room.img",
+      "previousSha256": "3617e6f92fc49693abccc4e2c98f0862b4681831d372f84737fbca8fe296b736",
+      "replacementFile": "assets/native-client-ui/jade-parchment-core-v1/patch/object/ui/bg/bg_room.img",
+      "replacementSha256": "32807ed02a5eb9df1187b4d7568140a46a0aa01b808a851c96383c3f5cebf2c3",
+      "purpose": "jade-parchment-room-background"
+    },
+    {
+      "nativePath": "object/ui/bg/bg_shop.img",
+      "sourceSha256": "ae18e74bc15653af2e25aefa65b311beb77301ad441ad31b91ed8bc98c64194a",
+      "previousOwnerGroup": "ui",
+      "previousFile": "assets/native-client-ui/login-v1/patch/object/ui/bg/bg_shop.img",
+      "previousSha256": "ae493d8405f16b80c888c6084d20f01cbaa94b22aefc6f9c8aa85667784d81e6",
+      "replacementFile": "assets/native-client-ui/jade-parchment-core-v1/patch/object/ui/bg/bg_shop.img",
+      "replacementSha256": "192d78c18cc2bd1d64fe2d152191db9e2a1b0a213a31c9cca8046992aa522ad0",
+      "purpose": "jade-parchment-shop-background"
+    }
+  ],
+  "resources": 2,
+  "builder": {
+    "file": "scripts/select-native-jade-parchment.py",
+    "sha256": "3cdacf0ffa78b517cba86fb9427437ec5c0327f2706a68f212f151ec56e3f57a"
+  }
+}
