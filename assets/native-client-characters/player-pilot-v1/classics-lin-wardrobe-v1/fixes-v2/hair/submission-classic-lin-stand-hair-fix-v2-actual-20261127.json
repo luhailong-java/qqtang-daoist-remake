@@ -1,0 +1,13 @@
+{
+  "tool": "image_gen.imagegen",
+  "input": {
+    "prompt": "真实编辑第1张四向黑发乌冠图，只修前三格原生窗越界：第2张给出每格真实坐标，2列2行依次右/背/左/前，每格48×40逻辑viewport、actor原点[26,22]。输出整页严格6:5长宽比、透明RGBA；所有格共用同一缩放和原点，不移图层offset、不重新居中或放大头发。第3张只锁已批林冲身份，第4张仅说明当前叠层关系。\n第一格当前冠顶过高、右发缘过宽：只真实收短冠顶并收紧右鬓边，所有A8实体需位于actor x30..67/y25..60，宜最顶y26、最右67；脸孔透明洞的位置保留。第二格冠顶过高：真实压低冠顶轮廓到actor y27或以后，仍在原x29..70/y26..61内，后脑发和短束带位置不变。第三格冠顶过高且右缘触界：真实把冠顶收在actor y26或以后、最右actor69，原x32..69/y25..60窗内；脸孔开口不改。第四格正面已通过，完整保留第1张该格原样，尤其前发开口、发缕、乌冠和透明背景，不为修前三格重排它。\n这不是整图缩小的请求。只在指定前三格真实重画过高/过宽的外缘轮廓，保持黑发、紧凑乌冠金玉细节、青灰束带和同一林冲。注册部件只服从原生窗与透明ownership，不套整人6%/8%留白，也不为了留白改变已正确的头脸镂空。只画发和冠，不画脸、耳、肤色、眼镜、胡须、衣服或兵器；不输出绿框、文字、纸底、棋盘、光雾或地盘，不参考三国志11。",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-characters\\player-pilot-v1\\classics-lin-wardrobe-v1\\hair\\mother-01.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-characters\\player-pilot-v1\\classics-lin-wardrobe-v1\\hair\\source-common-viewport-guide.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\characters\\classics-masters-v1\\lin-chong\\master-v1.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-characters\\player-pilot-v1\\classics-lin-wardrobe-v1\\stack-diagnostics\\contact-before3-new5.png"
+    ],
+    "transparent_background": true
+  }
+}

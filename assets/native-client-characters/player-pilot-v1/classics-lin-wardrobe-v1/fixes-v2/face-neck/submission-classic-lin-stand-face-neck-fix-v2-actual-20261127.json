@@ -1,0 +1,13 @@
+{
+  "tool": "image_gen.imagegen",
+  "input": {
+    "prompt": "真实编辑第1张四向脸图，保留所有原头脸、眉眼鼻嘴、短黑髯、方向、大小和位置。第2张只作定位说明：绿框=原face允许窗，金线=actor y59/60/61，红框=当前缺失的窄短颈目标区域。你上一版虽然画了颈，但它仍在原下颌/短髯的高度内，没有往下到真实目标；这次必须在现下巴以下新增一小段温暖肤色颈柱，延续至actor y61。绝不通过整体移动、缩小或放大现头脸来修复。\n输出仍为1254×1254透明RGBA、严格2列2行等格，依次右/背/左/前，每格对应36×36逻辑viewport、actor原点[32,27]。保留第1张的当前头脸绘画；新增短颈必须实际覆盖红框内actor y59、60并达到61的皮肤像素，不只在胡须旁画一条小边。红框actor x47..53、y58..61只说明合理居中的短颈大致区域；侧面按下颌后方自然连接，前背居中，不能画长脖子、肩/衣/头发/帽或眼镜。原face窗下界是62(不含)，所以actor y61合法。\n注册部件不套整人6%/8%留白。不要为了外圈留白而把新颈收回y58；只有本格绿框与透明ownership是边界。短颈下边靠近本格底部约2个逻辑像素合法，必须满足连接位置。第3张只看已批身份和肤色；第4张只看源坐标。保持原四向五官/短髯；背向无五官。最终不输出红框、金线、绿框、文字、指示箭头、纸底、棋盘或阴影。真正透明，其余区域不加新物件，不参考三国志11。",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-characters\\player-pilot-v1\\classics-lin-wardrobe-v1\\face-neck\\mother-01.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-characters\\player-pilot-v1\\classics-lin-wardrobe-v1\\fixes-v2\\face-neck\\current-gap-target-guide.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\characters\\classics-masters-v1\\lin-chong\\master-v1.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-characters\\player-pilot-v1\\classics-lin-wardrobe-v1\\face-neck\\source-common-viewport-guide.png"
+    ],
+    "transparent_background": true
+  }
+}

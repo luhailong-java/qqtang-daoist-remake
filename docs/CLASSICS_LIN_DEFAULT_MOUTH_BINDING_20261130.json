@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "verifiedOn": "2026-11-30",
+  "evidence": {
+    "file": "assets/native-client-characters/player-pilot-v1/classics-production-plan-20261129/mouth-consumer-evidence-20261130.json",
+    "absolutePath": "E:\\work\\qqtang-daoist-remake\\assets\\native-client-characters\\player-pilot-v1\\classics-production-plan-20261129\\mouth-consumer-evidence-20261130.json",
+    "sha256": "bacaf0e9b221e00efbaa689dd08e63787896813123d2300d43a1f67fcd9718b8",
+    "bytes": 114089
+  },
+  "defaultConsumers": [
+    {
+      "roleId": 15,
+      "actionSection": "walk",
+      "layer": "mouth",
+      "rawValue": "11501",
+      "nativePath": "object/mouth/mouth11501_walk.img"
+    },
+    {
+      "roleId": 15,
+      "actionSection": "stand",
+      "layer": "mouth",
+      "rawValue": "11501",
+      "nativePath": "object/mouth/mouth11501_stand.img"
+    }
+  ],
+  "counts": {
+    "playerIniFiles": 109,
+    "allPlayerIniSections": 799,
+    "explicitMouthBindings": 2,
+    "sectionsOmittingMouth": 797,
+    "entirePlayerInisOmittingMouth": 108,
+    "explicitMouthEmptyZeroMinusOneExamples": 0,
+    "worldMouthPaths": 292,
+    "distinctWorldMouthNumbers": 146,
+    "inventoryMouthIconPaths": 145,
+    "catalogModulesVersionsParsed": 4,
+    "uiPycModulesParsedAsInertData": 13
+  },
+  "recommendedCandidate": {
+    "nativePath": "object/player/player15.ini",
+    "archiveMember": "QQTang-Local/runtime/client-patched/object/player/player15.ini",
+    "sourceLoose": true,
+    "sourcePacked": false,
+    "sourceStorage": "loose ZIP/client file only; no object.pkg INI entry",
+    "expectedSourceSha256": "6d9478a68a04751d15b7fe71111708618be5e76e243f3449c960f41a92b3ae9c",
+    "sourceBytes": 313,
+    "sourceEncoding": "ASCII/UTF-8 compatible; no BOM",
+    "utf8BomPresent": false,
+    "originalLineEndingHex": "0d0a",
+    "operation": "Remove exactly two entire mouth=11501 CRLF lines from walk/stand; no replacement value or global11501 edit",
+    "removeByteRanges": [
+      {
+        "actionSection": "walk",
+        "byteStart": 80,
+        "byteEnd": 93,
+        "byteLength": 13,
+        "expectedLineAscii": "mouth=11501\r\n",
+        "expectedLineHex": "6d6f7574683d31313530310d0a",
+        "expectedLineSha256": "e4a122ee7738bea1e2774a3d396129403a11d6e75c3e123201b5fbddb43a1fbd",
+        "replacementByteLength": 0
+      },
+      {
+        "actionSection": "stand",
+        "byteStart": 174,
+        "byteEnd": 187,
+        "byteLength": 13,
+        "expectedLineAscii": "mouth=11501\r\n",
+        "expectedLineHex": "6d6f7574683d31313530310d0a",
+        "expectedLineSha256": "e4a122ee7738bea1e2774a3d396129403a11d6e75c3e123201b5fbddb43a1fbd",
+        "replacementByteLength": 0
+      }
+    ],
+    "candidateComputedInMemoryOnly": true,
+    "candidateSha256": "94859845ed9550b046c0ac9096cf9e8a0edeaaccf7330d9291527653a1e436c9",
+    "candidateBytes": 287,
+    "onlyRemovedBytesChanged": true,
+    "otherParsedSectionsAndValuesExactlyPreserved": true,
+    "originalDefaultLayerBindings": 22,
+    "candidateDefaultLayerBindings": 20,
+    "suppressedDefaultAdornmentBindings": 2,
+    "newArtworkGeneratedForSuppression": 0,
+    "applyNow": false,
+    "applicationGate": "Root applies later only alongside a complete new Lin candidate; native loader behavior of modified Role15 omission remains unverified",
+    "restorationPlan": "Verify exact original SHA, back up original loose INI, remove only the two exact original line spans, require candidate SHA; rollback restores original313 bytes. This audit does not apply or save an INI."
+  },
+  "optionalEquipmentBoundary": {
+    "recordedCatalogIdOrEquipResourceNumber11501Exists": false,
+    "noMouth11501InventoryIcon": true,
+    "known145MouthEquipmentRowsAndResourcesUnchanged": true,
+    "staticCandidatePreservesOptionalEquipmentData": true,
+    "nativeEquipmentBehaviorAfterPatchVerified": false,
+    "maskEqualsMouthInferred": false,
+    "reasonNotToEraseWholeImg": "Default INI consumers do not bound all dynamic/optional engine consumers. Preserve both11501 IMG files and all generic equipment data rather than substituting Alpha0."
+  },
+  "sourceMouthResources": [
+    {
+      "nativePath": "object/mouth/mouth11501_stand.img",
+      "sourcePacked": true,
+      "sourceLoose": false,
+      "sourceStorage": "original object.pkg only",
+      "sourceSha256": "87275af92d763156b071678caddacd2d3259f215acb05dc90d246cc88ed2a03f",
+      "sourceBytes": 3092,
+      "compressedSha256": "c61bc9286f79a349900b1b9eb5757b289ccf002cf83068eca6293bd7355e5905",
+      "packageEntry": {
+        "nativePath": "object/mouth/mouth11501_stand.img",
+        "ordinal": 2686,
+        "indexRecordByteStart": 136997,
+        "packageOffset": 27447589,
+        "rawByteLength": 3092,
+        "compressedByteLength": 212
+      },
+      "frameCount": 4,
+      "defaultIniConsumers": [
+        {
+          "roleId": 15,
+          "actionSection": "stand",
+          "layer": "mouth",
+          "rawValue": "11501",
+          "nativePath": "object/mouth/mouth11501_stand.img"
+        }
+      ],
+      "otherWholeByteEqualWorldMouthPaths": [],
+      "matchesPriorExactConsumerMap": true
+    },
+    {
+      "nativePath": "object/mouth/mouth11501_walk.img",
+      "sourcePacked": true,
+      "sourceLoose": false,
+      "sourceStorage": "original object.pkg only",
+      "sourceSha256": "8a30d35f586a7e48f3c51ed9b9176caa8e526ec58cec55c3e282dee9c74c639c",
+      "sourceBytes": 17674,
+      "compressedSha256": "3d0bdd3b6f5614e97f462192d47fb240ed42878146e984ce6d42f215d310c2fc",
+      "packageEntry": {
+        "nativePath": "object/mouth/mouth11501_walk.img",
+        "ordinal": 2687,
+        "indexRecordByteStart": 137048,
+        "packageOffset": 27447801,
+        "rawByteLength": 17674,
+        "compressedByteLength": 784
+      },
+      "frameCount": 24,
+      "defaultIniConsumers": [
+        {
+          "roleId": 15,
+          "actionSection": "walk",
+          "layer": "mouth",
+          "rawValue": "11501",
+          "nativePath": "object/mouth/mouth11501_walk.img"
+        }
+      ],
+      "otherWholeByteEqualWorldMouthPaths": [],
+      "matchesPriorExactConsumerMap": true
+    }
+  ],
+  "configurationApplied": false,
+  "newBlankArtworkCreated": false,
+  "nativeLoaderOmissionVerified": false,
+  "nativeRuntimeVerified": false,
+  "fullGameArtComplete": false
+}

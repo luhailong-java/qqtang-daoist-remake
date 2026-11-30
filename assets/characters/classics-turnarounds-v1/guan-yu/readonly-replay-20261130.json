@@ -1,0 +1,860 @@
+{
+  "schemaVersion": 1,
+  "verifiedOn": "2026-11-30",
+  "completeFileSetSha256SizeMtimeUnchanged": true,
+  "filesChecked": 167,
+  "commands": [
+    {
+      "command": "python -B scripts/prepare-classics-turnarounds.py --hero guan-yu --hero sun-wukong --check",
+      "exitCode": 0
+    },
+    {
+      "command": "python -B scripts/prepare-classics-turnarounds.py --hero guan-yu --hero sun-wukong --audit --version 1 --check",
+      "exitCode": 0
+    },
+    {
+      "command": "python -B scripts/prepare-classics-turnarounds.py --hero sun-wukong --audit --version 2 --check",
+      "exitCode": 0
+    }
+  ],
+  "snapshot": {
+    "assets/characters/classics-turnarounds-v1/guan-yu/actual-prompt-four-views-01-20261130.txt": {
+      "sha256": "0e14362d35a21a0325c08371c0e38eaea1451d6a04313f437b974cf0ba851ad1",
+      "bytes": 2246,
+      "mtimeNs": 1796020240002710600
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/doctor-20261130.json": {
+      "sha256": "a6485c63d857ddc9e6c51c523d86742858ccb4f6b1ff32b1ecdbc1d22af7b792",
+      "bytes": 9435,
+      "mtimeNs": 1796020198162872900
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/imagegen-job-four-views-01.json": {
+      "sha256": "d35d5692c8c9c40f0082ca733e2afbb53338d9c6badca944c8a3b7cc64c3a6ca",
+      "bytes": 6069,
+      "mtimeNs": 1796020174147968700
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/reference-inputs.json": {
+      "sha256": "d8a6543255a6b789b71e68ccf9636592ceeab76e11d70d93c9727a2cbd3f31e6",
+      "bytes": 21912,
+      "mtimeNs": 1796020827831841400
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/REFERENCE_IMAGES.md": {
+      "sha256": "15837798e093bcbc0a56beb4ae9e9cc6e260f92b6ca0f99780b959a3432677c4",
+      "bytes": 73941,
+      "mtimeNs": 1796020827831296500
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/result-four-views-01-actual-20261130.json": {
+      "sha256": "63a02f14e3172a491ff3bd23a0042474656170552e16da4b2d2a7e801ea68f83",
+      "bytes": 625,
+      "mtimeNs": 1796020347345520700
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/submission-four-views-01-actual-20261130.json": {
+      "sha256": "34cb9bf2428fd48d19483084c3aab77ca8b8454516166fbfe40d956d768f943c",
+      "bytes": 2887,
+      "mtimeNs": 1796020239997070700
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/turnaround-v1.png": {
+      "sha256": "8199a52807ab7719e6ddfe72c6a6745e41bf0e310fdff23098f20033a9f0bd38",
+      "bytes": 1376555,
+      "mtimeNs": 1796020347528413300
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/turnaround-v1.png.generation.json": {
+      "sha256": "0f397ed47440b4e308400daa52542740c87895cf1b6b9298f999550ed5b6c5b0",
+      "bytes": 4325,
+      "mtimeNs": 1796020347621164200
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/audit-v1/cell-00-complete-rgba.png": {
+      "sha256": "ba5ce568a983fe811345b5b69767ed0db1d9c60fd57e2ff3a855d226b0e34e02",
+      "bytes": 315774,
+      "mtimeNs": 1796020464918670800
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/audit-v1/cell-01-complete-rgba.png": {
+      "sha256": "8a23235f201eb38d8bc1e9ea9fec2cf0aa5d90827fb68a7b0145b63c396cb74d",
+      "bytes": 304136,
+      "mtimeNs": 1796020465001203600
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/audit-v1/cell-02-complete-rgba.png": {
+      "sha256": "d6f2a08b9a6e60e6b4381b4305ca472355dd6ded2c34cc060dfce86814acd8c0",
+      "bytes": 321526,
+      "mtimeNs": 1796020465079202600
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/audit-v1/cell-03-complete-rgba.png": {
+      "sha256": "d2a946d19d08dc12a3053e5614b7928e061ab1268b18c3a4405670ca16501c84",
+      "bytes": 345892,
+      "mtimeNs": 1796020465158075900
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/audit-v1/contact-dark.png": {
+      "sha256": "be95c592aab43412b8411e50d219aba06b122335b029b3e8f0c1f43da0256148",
+      "bytes": 984718,
+      "mtimeNs": 1796020465511599300
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/audit-v1/contact-light.png": {
+      "sha256": "9825a38a7561403a7367016f5dde5d6e461c07218b98720b3e0b7c3d8d50ded9",
+      "bytes": 1056882,
+      "mtimeNs": 1796020465356715700
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/audit-v1/semantic-readback-20261130.json": {
+      "sha256": "6f5c2741361bb18e52fbb5938c6fbfb5ae1481d0a69b7d5807bf1f6e184165ec",
+      "bytes": 2660,
+      "mtimeNs": 1796020633653591200
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/audit-v1/technical-readback.json": {
+      "sha256": "6fd00e2758844406a019c4beafb2f040c827a47761dc8f2e727e93e63f6c77d1",
+      "bytes": 9348,
+      "mtimeNs": 1796020465521852000
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/references/actual-source-direction-readback-20261130.json": {
+      "sha256": "779eaf314fdbaa3a2adb99550b3cf078aa5a0d3c1b5e3ca02c2460edb5bd6e5f",
+      "bytes": 734,
+      "mtimeNs": 1796020590458585600
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/references/role-01-source-four-views.png": {
+      "sha256": "c4bf24dbca76e2f1947752d85a00c7da84ebf9f7f227a521e309a8d40680f2b8",
+      "bytes": 23070,
+      "mtimeNs": 1796020174093691800
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/references/source-four-views-proof.json": {
+      "sha256": "538d1407b01ab158f7690410257a301139e75bdf141832a538fe749e259b681a",
+      "bytes": 66028,
+      "mtimeNs": 1796020174130615400
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/actor-00.png": {
+      "sha256": "26e134f7f540e7d011de79817e57902fbd230ed0720928662498689cffa8b4e4",
+      "bytes": 2606,
+      "mtimeNs": 1796020174037080500
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/actor-01.png": {
+      "sha256": "8eefab62553347216d324cf51600bb1e29626284a18b2c709857c3af94b37291",
+      "bytes": 2679,
+      "mtimeNs": 1796020174045716700
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/actor-02.png": {
+      "sha256": "5ebd8458d42b581eea2213001607801e07acceaedfdb583a47a1edcd2d102d75",
+      "bytes": 2619,
+      "mtimeNs": 1796020174054834100
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/actor-03.png": {
+      "sha256": "6a67dcb15cb1df6f4979979b9065ad1cfc702fb75389a5358d9b135a1de5bc4e",
+      "bytes": 2992,
+      "mtimeNs": 1796020174063949000
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/body-00.png": {
+      "sha256": "63738710a6392ed055ae55718c81b41b60b735c1aee284e6d41c0dafad3ed2e7",
+      "bytes": 412,
+      "mtimeNs": 1796020173989575500
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/body-01.png": {
+      "sha256": "42d457346aabff254a9857bcd6d19bce9fa75bf631a368081ee30828d74a6c73",
+      "bytes": 497,
+      "mtimeNs": 1796020173995625500
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/body-02.png": {
+      "sha256": "70d04ab31076f1fe394609299a08739239c87be8ed6f9b2df771a1f00ebd1918",
+      "bytes": 416,
+      "mtimeNs": 1796020174001780900
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/body-03.png": {
+      "sha256": "449bd211b9cb32c9ecf5b1fcd43ae68a931809f7d8d7e5d2bfde01d4235ca762",
+      "bytes": 505,
+      "mtimeNs": 1796020174006530200
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/cloth-00.png": {
+      "sha256": "94b3c34c11e03d602c23f1ec792170f228b1fd7a17463d02a2e685f4ca68fcf5",
+      "bytes": 483,
+      "mtimeNs": 1796020173872202800
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/cloth-01.png": {
+      "sha256": "0ac1886ffe1980094213cda801ee69c9d95e204b1d628b1da40b9cb648bb5610",
+      "bytes": 614,
+      "mtimeNs": 1796020173877509500
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/cloth-02.png": {
+      "sha256": "5a4b57bf4e6d19b41af1b8f566b0039765eb4275062d103f936f12f2bef80301",
+      "bytes": 490,
+      "mtimeNs": 1796020173882594100
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/cloth-03.png": {
+      "sha256": "f7ff5af5a0255510dfb501a664d9d2c4335315f3b54889dafa3003d3d76b4cdd",
+      "bytes": 615,
+      "mtimeNs": 1796020173887151000
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/face-00.png": {
+      "sha256": "e084d7ce35ae1a63d0b3520066c7c096a6a3c4c5dafca59914372e4b53f3e588",
+      "bytes": 1176,
+      "mtimeNs": 1796020173843322000
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/face-01.png": {
+      "sha256": "aa5667b19e64b61d8c96a87cd2579de7c3dd861af3bac3b1dbf289857d421d80",
+      "bytes": 900,
+      "mtimeNs": 1796020173849565200
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/face-02.png": {
+      "sha256": "58dc62831a80eeebdfde2f7f4557acb6da6eceab713006db9fa5b04329efa266",
+      "bytes": 1144,
+      "mtimeNs": 1796020173860499800
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/face-03.png": {
+      "sha256": "e5895dd76672ac826f81726a6213f59c95f60df6a998336453964fc4a413473b",
+      "bytes": 1438,
+      "mtimeNs": 1796020173866851300
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/foot-00.png": {
+      "sha256": "c835803b0782652d2f018f46d50b3337abbb094718c1d47a7093d08e0d51a885",
+      "bytes": 213,
+      "mtimeNs": 1796020174012010500
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/foot-01.png": {
+      "sha256": "7a7bb3050de4b6047a44353a6e73790b22bf1ccba169f1ec2253a7ee9949e8e2",
+      "bytes": 260,
+      "mtimeNs": 1796020174017296600
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/foot-02.png": {
+      "sha256": "45a078bdf878176d8253da28df76b478527f1ae9b59aba6c987ce69ec29a9493",
+      "bytes": 208,
+      "mtimeNs": 1796020174022913400
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/foot-03.png": {
+      "sha256": "f3acdd3f440a8753b13ac49ce60b6c368a7b2c0f80f7765d9f301ab19e0dd3b0",
+      "bytes": 293,
+      "mtimeNs": 1796020174028795500
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/hair-00.png": {
+      "sha256": "6f836eaab94d45e066ba4a642eb1c6d12a3b17b6af855aa3ddb4fa2eb9b16034",
+      "bytes": 1325,
+      "mtimeNs": 1796020173816007100
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/hair-01.png": {
+      "sha256": "1e1a041ce2bccc8dcfe64ed558ed9ccd99d01882296e0764f19655f144a72451",
+      "bytes": 1409,
+      "mtimeNs": 1796020173823030100
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/hair-02.png": {
+      "sha256": "1d6bf6b305e384d22b89a49aa81628daa62c011ca8a362ec7b09bdb296a239a2",
+      "bytes": 1305,
+      "mtimeNs": 1796020173829785800
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/hair-03.png": {
+      "sha256": "7dc4e2940626c46b9fd065e8642d054aaf16eed5344f150e74b734f50d6c152b",
+      "bytes": 1203,
+      "mtimeNs": 1796020173836827100
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/head-00.png": {
+      "sha256": "74838eb0389dc2ad2bdc203d130865d1b0beb03a911769c17f8ec02dcd728ad6",
+      "bytes": 979,
+      "mtimeNs": 1796020173969044700
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/head-01.png": {
+      "sha256": "aa5667b19e64b61d8c96a87cd2579de7c3dd861af3bac3b1dbf289857d421d80",
+      "bytes": 900,
+      "mtimeNs": 1796020173975049400
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/head-02.png": {
+      "sha256": "39f0497fcf26dd84e8cbec5f1187e53e6675733262710dcbce9a9548b78b7359",
+      "bytes": 962,
+      "mtimeNs": 1796020173978349000
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/head-03.png": {
+      "sha256": "8ffe93023a781b031eb96b43d1dcbe26bb57b462a9c5bd8ae98f54cb2f478f6f",
+      "bytes": 980,
+      "mtimeNs": 1796020173984207300
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/leg-00.png": {
+      "sha256": "96a5606f5d725a66c5ebfad3670c161fc32ed083a4634e4f3431bf8170f06647",
+      "bytes": 223,
+      "mtimeNs": 1796020173892064000
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/leg-01.png": {
+      "sha256": "a32f2b1e3bd6f4b5256b04ebd8193e5373db451b442e09448923346409052049",
+      "bytes": 297,
+      "mtimeNs": 1796020173897340100
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/leg-02.png": {
+      "sha256": "0a058769a055fb4a5771515aa94ea2fe6f36c32cdfb1b93e1e410b0ce1e4de25",
+      "bytes": 222,
+      "mtimeNs": 1796020173903127000
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/leg-03.png": {
+      "sha256": "9fc48c9592cc50ac5412516353b16abba4715ca488655fa60ceefc3da2956834",
+      "bytes": 301,
+      "mtimeNs": 1796020173908568100
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-00.png": {
+      "sha256": "298d9c9c0cbbee1a63ef8e083482cd2c14d09f5490adb1152b24a42c7bf64c31",
+      "bytes": 184,
+      "mtimeNs": 1796020173913784500
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-01.png": {
+      "sha256": "298d9c9c0cbbee1a63ef8e083482cd2c14d09f5490adb1152b24a42c7bf64c31",
+      "bytes": 184,
+      "mtimeNs": 1796020173919594400
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-02.png": {
+      "sha256": "298d9c9c0cbbee1a63ef8e083482cd2c14d09f5490adb1152b24a42c7bf64c31",
+      "bytes": 184,
+      "mtimeNs": 1796020173921193000
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-03.png": {
+      "sha256": "298d9c9c0cbbee1a63ef8e083482cd2c14d09f5490adb1152b24a42c7bf64c31",
+      "bytes": 184,
+      "mtimeNs": 1796020173922787200
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-04.png": {
+      "sha256": "298d9c9c0cbbee1a63ef8e083482cd2c14d09f5490adb1152b24a42c7bf64c31",
+      "bytes": 184,
+      "mtimeNs": 1796020173924389700
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-05.png": {
+      "sha256": "298d9c9c0cbbee1a63ef8e083482cd2c14d09f5490adb1152b24a42c7bf64c31",
+      "bytes": 184,
+      "mtimeNs": 1796020173925996700
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-06.png": {
+      "sha256": "4aa1746c6c4343bf3eb65bfd29165cdbc3d033c74893388199d5993ee2e6d3ce",
+      "bytes": 327,
+      "mtimeNs": 1796020173928002000
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-07.png": {
+      "sha256": "4aa1746c6c4343bf3eb65bfd29165cdbc3d033c74893388199d5993ee2e6d3ce",
+      "bytes": 327,
+      "mtimeNs": 1796020173933809700
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-08.png": {
+      "sha256": "4aa1746c6c4343bf3eb65bfd29165cdbc3d033c74893388199d5993ee2e6d3ce",
+      "bytes": 327,
+      "mtimeNs": 1796020173935414500
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-09.png": {
+      "sha256": "4aa1746c6c4343bf3eb65bfd29165cdbc3d033c74893388199d5993ee2e6d3ce",
+      "bytes": 327,
+      "mtimeNs": 1796020173937585000
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-10.png": {
+      "sha256": "4aa1746c6c4343bf3eb65bfd29165cdbc3d033c74893388199d5993ee2e6d3ce",
+      "bytes": 327,
+      "mtimeNs": 1796020173939158300
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-11.png": {
+      "sha256": "4aa1746c6c4343bf3eb65bfd29165cdbc3d033c74893388199d5993ee2e6d3ce",
+      "bytes": 327,
+      "mtimeNs": 1796020173941289900
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-12.png": {
+      "sha256": "dd15710fc4de8ae632d506fcadc2a3abd819992e6f54332427d36ca8c075a8b2",
+      "bytes": 189,
+      "mtimeNs": 1796020173942294800
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-13.png": {
+      "sha256": "dd15710fc4de8ae632d506fcadc2a3abd819992e6f54332427d36ca8c075a8b2",
+      "bytes": 189,
+      "mtimeNs": 1796020173948296400
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-14.png": {
+      "sha256": "dd15710fc4de8ae632d506fcadc2a3abd819992e6f54332427d36ca8c075a8b2",
+      "bytes": 189,
+      "mtimeNs": 1796020173950301000
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-15.png": {
+      "sha256": "dd15710fc4de8ae632d506fcadc2a3abd819992e6f54332427d36ca8c075a8b2",
+      "bytes": 189,
+      "mtimeNs": 1796020173952052000
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-16.png": {
+      "sha256": "dd15710fc4de8ae632d506fcadc2a3abd819992e6f54332427d36ca8c075a8b2",
+      "bytes": 189,
+      "mtimeNs": 1796020173953052400
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-17.png": {
+      "sha256": "dd15710fc4de8ae632d506fcadc2a3abd819992e6f54332427d36ca8c075a8b2",
+      "bytes": 189,
+      "mtimeNs": 1796020173955377400
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-18.png": {
+      "sha256": "4aa1746c6c4343bf3eb65bfd29165cdbc3d033c74893388199d5993ee2e6d3ce",
+      "bytes": 327,
+      "mtimeNs": 1796020173956955100
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-19.png": {
+      "sha256": "4aa1746c6c4343bf3eb65bfd29165cdbc3d033c74893388199d5993ee2e6d3ce",
+      "bytes": 327,
+      "mtimeNs": 1796020173959092700
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-20.png": {
+      "sha256": "4aa1746c6c4343bf3eb65bfd29165cdbc3d033c74893388199d5993ee2e6d3ce",
+      "bytes": 327,
+      "mtimeNs": 1796020173961299000
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-21.png": {
+      "sha256": "4aa1746c6c4343bf3eb65bfd29165cdbc3d033c74893388199d5993ee2e6d3ce",
+      "bytes": 327,
+      "mtimeNs": 1796020173962916100
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-22.png": {
+      "sha256": "4aa1746c6c4343bf3eb65bfd29165cdbc3d033c74893388199d5993ee2e6d3ce",
+      "bytes": 327,
+      "mtimeNs": 1796020173965038200
+    },
+    "assets/characters/classics-turnarounds-v1/guan-yu/source/npack-23.png": {
+      "sha256": "4aa1746c6c4343bf3eb65bfd29165cdbc3d033c74893388199d5993ee2e6d3ce",
+      "bytes": 327,
+      "mtimeNs": 1796020173967044400
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/actual-prompt-four-views-01-20261130.txt": {
+      "sha256": "527a33d1487b4de524686fd5b38cecd96e2f52e64f1512781a87070b71395e67",
+      "bytes": 2240,
+      "mtimeNs": 1796020303956506600
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/actual-prompt-four-views-02-20261130.txt": {
+      "sha256": "449689f5aa587831779cab9d3222ed1ed4582172ea4728d670e6d1af2e691090",
+      "bytes": 1350,
+      "mtimeNs": 1796020529740745800
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/imagegen-job-four-views-01.json": {
+      "sha256": "d9b06d646aeafbfc451c41348a447ac59df802f91183fa720e142940e68a7481",
+      "bytes": 6096,
+      "mtimeNs": 1796020174590040400
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/imagegen-job-four-views-02.json": {
+      "sha256": "63ca9cbd6db065c90e030b3f89862440b9a16df799bdf3d1e1b46e61c34e6a83",
+      "bytes": 4425,
+      "mtimeNs": 1796020529739744300
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/reference-inputs.json": {
+      "sha256": "7c3924e34e284e65dd52b8d65846554cfc745d77ec384a7cbc5981a8828f6959",
+      "bytes": 36460,
+      "mtimeNs": 1796020827938877400
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/REFERENCE_IMAGES.md": {
+      "sha256": "acf5ef7f12b1fe2ecfbd6a1ad35592c7b09aac3ef8f3c1024c650e2c098f4e19",
+      "bytes": 83053,
+      "mtimeNs": 1796020827937790300
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/result-four-views-01-actual-20261130.json": {
+      "sha256": "3ec68051a14ad54966b69352de1e7b6931cc010a215c2e2020cd6239e8797d15",
+      "bytes": 625,
+      "mtimeNs": 1796020377463102900
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/result-four-views-02-actual-20261130.json": {
+      "sha256": "5a7de919482d37b90457f7c98c69fdbbae91149bb0afeea6727412cdc7bd7e8e",
+      "bytes": 625,
+      "mtimeNs": 1796020643614412900
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/submission-four-views-01-actual-20261130.json": {
+      "sha256": "0f65151a90532be1c697996fe5cac6af2c508f7ca52b6f6a6b5e3ff09f299ce0",
+      "bytes": 2887,
+      "mtimeNs": 1796020303955394700
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/submission-four-views-02-actual-20261130.json": {
+      "sha256": "49242ed611c361ce77a6e9deaf9f79591b504fedeb54be5a2e49d2d1ec429b07",
+      "bytes": 1810,
+      "mtimeNs": 1796020529740745800
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/turnaround-v1.png": {
+      "sha256": "1fd4021d5ba6486295bc503d719686f62e9e2ff23e529516186e0f4c14f91512",
+      "bytes": 1359668,
+      "mtimeNs": 1796020377627729500
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/turnaround-v1.png.generation.json": {
+      "sha256": "c913adcceb02a7b378c1d270b2789ec35b600d6937da6346abb19fcda48125af",
+      "bytes": 4349,
+      "mtimeNs": 1796020377707668300
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/turnaround-v2.png": {
+      "sha256": "700ea425f02e75d69105fd59bf1c41085d6462ef475a271cb40d800b50b526ae",
+      "bytes": 1052681,
+      "mtimeNs": 1796020643767159300
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/turnaround-v2.png.generation.json": {
+      "sha256": "01e8bead5ceafdca92a6e2eb8faf133f541548f57a0d7c1182f57f20132b397f",
+      "bytes": 4032,
+      "mtimeNs": 1796020643822122100
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/audit-v1/cell-00-complete-rgba.png": {
+      "sha256": "3503e516786b1737efa876e1a94d9abf77f705696a693e82aa4b3fb6d1fe4a71",
+      "bytes": 295771,
+      "mtimeNs": 1796020465632438800
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/audit-v1/cell-01-complete-rgba.png": {
+      "sha256": "1b28785984e06e065dec71fefcbe6f58e26c679f79866d9e365262a96e3968eb",
+      "bytes": 310491,
+      "mtimeNs": 1796020465713689500
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/audit-v1/cell-02-complete-rgba.png": {
+      "sha256": "ac68c4bb379de242d3a0d143650cdfbe5e0f9b51648aab4bf62a0a643776bef6",
+      "bytes": 316408,
+      "mtimeNs": 1796020465795041700
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/audit-v1/cell-03-complete-rgba.png": {
+      "sha256": "9c3342d8ce2f080a7e60dc04871d8df9aa402289a6ac2cccc85d1bc4c16838a5",
+      "bytes": 354424,
+      "mtimeNs": 1796020465878174800
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/audit-v1/contact-dark.png": {
+      "sha256": "e174e93f6acd03c4c4060c85590ab4eda3d30ba670398064dd552fd4383aeb94",
+      "bytes": 978862,
+      "mtimeNs": 1796020466214724600
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/audit-v1/contact-light.png": {
+      "sha256": "853e186305020932cee9eb12ccdb5650926e1a709ac1ac4598847e13e5cecafc",
+      "bytes": 1055014,
+      "mtimeNs": 1796020466069119300
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/audit-v1/technical-readback.json": {
+      "sha256": "c47a894db8f049a5e7d0a3a8638ab794e0e8ed28dcbfbddea1b81e9f0ed44548",
+      "bytes": 9916,
+      "mtimeNs": 1796020466224725300
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/audit-v2/cell-00-complete-rgba.png": {
+      "sha256": "27dbdc4d5f0c7d5f5b6eac41219d04a129cd5a3ac546d23943145f3feab76c1f",
+      "bytes": 237963,
+      "mtimeNs": 1796020702534926300
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/audit-v2/cell-01-complete-rgba.png": {
+      "sha256": "39877e632beb43f3c6aa41b1ac3418df7a5f608813c7dfd5f37c9f947d161701",
+      "bytes": 244546,
+      "mtimeNs": 1796020702596226900
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/audit-v2/cell-02-complete-rgba.png": {
+      "sha256": "0c1fd72047162f9a0beed7fa5e3dae6697ea15cd18ac9aecc35decc4f27b8e84",
+      "bytes": 242183,
+      "mtimeNs": 1796020702659926300
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/audit-v2/cell-03-complete-rgba.png": {
+      "sha256": "ad59881aca4587876186b0805cf5fe59e7d0b702e72fa44b214ccd4223fad4bb",
+      "bytes": 267592,
+      "mtimeNs": 1796020702723609400
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/audit-v2/contact-dark.png": {
+      "sha256": "d09f13a95426aafb509388623b2fca7a46f265351823f56eaf77062033705ede",
+      "bytes": 764714,
+      "mtimeNs": 1796020703004336900
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/audit-v2/contact-light.png": {
+      "sha256": "34f0697398b5ae5b7a4f39d2213c7655041e74727de82458a712e364abc100e6",
+      "bytes": 816862,
+      "mtimeNs": 1796020702878228600
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/audit-v2/semantic-readback-20261130.json": {
+      "sha256": "469bf718db39958e4895d1f63cd8043837cc5ef839fb7d1ccf1100fecef66e11",
+      "bytes": 2874,
+      "mtimeNs": 1796020787481178600
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/audit-v2/technical-readback.json": {
+      "sha256": "e86cb9fdc21c367027a6d3d9ba6ec427678c360856088b75e35bf3d0d7dc3e64",
+      "bytes": 8385,
+      "mtimeNs": 1796020703019023000
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/references/actual-source-direction-readback-20261130.json": {
+      "sha256": "3b8969fc1ad961207e856a43e8d89373177120773e0b3937eeb10a3b6baa69f1",
+      "bytes": 737,
+      "mtimeNs": 1796020590459118100
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/references/role-03-source-four-views.png": {
+      "sha256": "9b735c5dc8b5d6d580d080ec1eb4416d55d09acbdc475071f0800e42f88e8f0c",
+      "bytes": 20401,
+      "mtimeNs": 1796020174534152300
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/references/source-four-views-proof.json": {
+      "sha256": "4b68d90e00015e78fea50efd2ed125493a76c6d5f44ae78a1a3c74db75171cc7",
+      "bytes": 66570,
+      "mtimeNs": 1796020174575649300
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/actor-00.png": {
+      "sha256": "e30ac9c53eb26b72f206d5e056be3baca10caf37fc7c0ef3b4b3abc5dfa18333",
+      "bytes": 2176,
+      "mtimeNs": 1796020174476214800
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/actor-01.png": {
+      "sha256": "db175363b6f84cd824e38cfe22f5dbabc4e9c0a4d07f2e0ea04e8ff94c2a8058",
+      "bytes": 1742,
+      "mtimeNs": 1796020174484486600
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/actor-02.png": {
+      "sha256": "52eaaede6825c11f4ebbbc2c34a95011709c3e0316e8cabc198e894275606820",
+      "bytes": 2190,
+      "mtimeNs": 1796020174494387500
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/actor-03.png": {
+      "sha256": "081ed43ab4e85e55260d8d4368a76a49fa4d531754b5fa224828e9daff7029a5",
+      "bytes": 2622,
+      "mtimeNs": 1796020174503022400
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/body-00.png": {
+      "sha256": "63738710a6392ed055ae55718c81b41b60b735c1aee284e6d41c0dafad3ed2e7",
+      "bytes": 412,
+      "mtimeNs": 1796020174443250900
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/body-01.png": {
+      "sha256": "42d457346aabff254a9857bcd6d19bce9fa75bf631a368081ee30828d74a6c73",
+      "bytes": 497,
+      "mtimeNs": 1796020174445386900
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/body-02.png": {
+      "sha256": "70d04ab31076f1fe394609299a08739239c87be8ed6f9b2df771a1f00ebd1918",
+      "bytes": 416,
+      "mtimeNs": 1796020174447510100
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/body-03.png": {
+      "sha256": "449bd211b9cb32c9ecf5b1fcd43ae68a931809f7d8d7e5d2bfde01d4235ca762",
+      "bytes": 505,
+      "mtimeNs": 1796020174449106900
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/cap-00.png": {
+      "sha256": "f6944412707232c3fc35f4cc9af5a1b106ead7e068cc8620ad53240e886789d3",
+      "bytes": 319,
+      "mtimeNs": 1796020174401505400
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/cap-01.png": {
+      "sha256": "a9962c167de0c00e42b84d786fe23838370d6c0bbfdd5456bca09e7c0b40c639",
+      "bytes": 583,
+      "mtimeNs": 1796020174409789600
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/cap-02.png": {
+      "sha256": "59b09602b4ac103dad0ab679a6947b753a479bb9170169c042e8e584008c4aa9",
+      "bytes": 313,
+      "mtimeNs": 1796020174417116000
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/cap-03.png": {
+      "sha256": "b4f820a4569fccbd5688ac2574ba2beb1b2e2637a8ae67f8a4d3cccf18d9229a",
+      "bytes": 714,
+      "mtimeNs": 1796020174424339500
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/cloth-00.png": {
+      "sha256": "c957f792c67a939c4e5ec1a1364891689cd6b7a653bc945d34bf7ff1e8b9667f",
+      "bytes": 549,
+      "mtimeNs": 1796020174292600100
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/cloth-01.png": {
+      "sha256": "b4014bf4a2a6e83587701e891b29d96e413a81d343f4609002c6676698d7f06a",
+      "bytes": 515,
+      "mtimeNs": 1796020174298042000
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/cloth-02.png": {
+      "sha256": "5be2acdf82e5df02a4ce7902a88734eb79fe7123fbf53a288bffbecb031eebb5",
+      "bytes": 566,
+      "mtimeNs": 1796020174304345600
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/cloth-03.png": {
+      "sha256": "20722b686b6d6cfb87baca32eaf2fb5c97a3e6e961092cc385569de7cd3e6a95",
+      "bytes": 599,
+      "mtimeNs": 1796020174309608600
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/face-00.png": {
+      "sha256": "3c522935de8917061430bd56f279891b9e5ece2f98b19de17adf900679077712",
+      "bytes": 1069,
+      "mtimeNs": 1796020174266540200
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/face-01.png": {
+      "sha256": "2e65e520b939d293ed50dddd82a15beb3dba3c239101cc6bf5919be826eaed70",
+      "bytes": 906,
+      "mtimeNs": 1796020174273017900
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/face-02.png": {
+      "sha256": "b1f3942dad366c6b6797aab1b389b5490223e344768f4bc84a908c755f7308ec",
+      "bytes": 1045,
+      "mtimeNs": 1796020174279902300
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/face-03.png": {
+      "sha256": "e2717af7523565de24b35e652dd5348c9475d1744d6399aff5adfcb890052e1a",
+      "bytes": 1250,
+      "mtimeNs": 1796020174286305800
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/foot-00.png": {
+      "sha256": "140a2ac375c4770fe0dfb7b2918ae2f73f9258f28ae247d6e888c2135c1cf105",
+      "bytes": 228,
+      "mtimeNs": 1796020174451873600
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/foot-01.png": {
+      "sha256": "6c28102c01cc94b33678bd61a71c325d1303532940e913274e692e92123cde52",
+      "bytes": 277,
+      "mtimeNs": 1796020174457719200
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/foot-02.png": {
+      "sha256": "86cce97432a93e8792e1c964a99f0636c20d3fbd1f86b80ddb707bfefbb18f4d",
+      "bytes": 235,
+      "mtimeNs": 1796020174464042500
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/foot-03.png": {
+      "sha256": "6c28102c01cc94b33678bd61a71c325d1303532940e913274e692e92123cde52",
+      "bytes": 277,
+      "mtimeNs": 1796020174471207300
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/hair-00.png": {
+      "sha256": "3b30299ffbbf8b5eaaefd4eec6d36678d9c92edcb1f64e5dd3ae49f77cd5f66d",
+      "bytes": 911,
+      "mtimeNs": 1796020174239195700
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/hair-01.png": {
+      "sha256": "d4e31de4e628bf23c5eebf6db8f278c920045e75056841a87a020a71040f0af6",
+      "bytes": 895,
+      "mtimeNs": 1796020174247162700
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/hair-02.png": {
+      "sha256": "3f986c02f1d7102a41781b279c9d454ea227eecf17f99f6319b251f08bb44e35",
+      "bytes": 902,
+      "mtimeNs": 1796020174253169500
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/hair-03.png": {
+      "sha256": "80f8122ed9d757e721d1df8ec35f143c25708b387747ef90fce4966dc8b2b1e5",
+      "bytes": 972,
+      "mtimeNs": 1796020174259500400
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/head-00.png": {
+      "sha256": "74838eb0389dc2ad2bdc203d130865d1b0beb03a911769c17f8ec02dcd728ad6",
+      "bytes": 979,
+      "mtimeNs": 1796020174432298700
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/head-01.png": {
+      "sha256": "aa5667b19e64b61d8c96a87cd2579de7c3dd861af3bac3b1dbf289857d421d80",
+      "bytes": 900,
+      "mtimeNs": 1796020174434536900
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/head-02.png": {
+      "sha256": "39f0497fcf26dd84e8cbec5f1187e53e6675733262710dcbce9a9548b78b7359",
+      "bytes": 962,
+      "mtimeNs": 1796020174438449900
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/head-03.png": {
+      "sha256": "8ffe93023a781b031eb96b43d1dcbe26bb57b462a9c5bd8ae98f54cb2f478f6f",
+      "bytes": 980,
+      "mtimeNs": 1796020174441111300
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-00.png": {
+      "sha256": "ee96da8d466163ff2b0699591d32baaade7de6a5a7632d6a28091eb7bcabb2e6",
+      "bytes": 410,
+      "mtimeNs": 1796020174315442900
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-01.png": {
+      "sha256": "903140daa256d5ae7965c194800d42754c656f603393ca4ff7889e911b4932ea",
+      "bytes": 400,
+      "mtimeNs": 1796020174321832400
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-02.png": {
+      "sha256": "a886474a750e1997cbd398a94d9e59e62feff33c3feb0d62ced14f5806628e6f",
+      "bytes": 445,
+      "mtimeNs": 1796020174327051100
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-03.png": {
+      "sha256": "ee96da8d466163ff2b0699591d32baaade7de6a5a7632d6a28091eb7bcabb2e6",
+      "bytes": 410,
+      "mtimeNs": 1796020174333360500
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-04.png": {
+      "sha256": "903140daa256d5ae7965c194800d42754c656f603393ca4ff7889e911b4932ea",
+      "bytes": 400,
+      "mtimeNs": 1796020174335317000
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-05.png": {
+      "sha256": "a886474a750e1997cbd398a94d9e59e62feff33c3feb0d62ced14f5806628e6f",
+      "bytes": 445,
+      "mtimeNs": 1796020174337505300
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-06.png": {
+      "sha256": "ed6e1d973085c285233aba3499df6597e03a1881f50230a2905c9f8f6024b866",
+      "bytes": 406,
+      "mtimeNs": 1796020174339589200
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-07.png": {
+      "sha256": "9452a9bd0796b425dad3f60795717e5d95730977a75170d7c5f732114f0ccfac",
+      "bytes": 399,
+      "mtimeNs": 1796020174344561000
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-08.png": {
+      "sha256": "e253fe0bf905c2017bc8318c5dc6001536fe9da89037586a48d284dad61e0e55",
+      "bytes": 423,
+      "mtimeNs": 1796020174350566300
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-09.png": {
+      "sha256": "ed6e1d973085c285233aba3499df6597e03a1881f50230a2905c9f8f6024b866",
+      "bytes": 406,
+      "mtimeNs": 1796020174356029800
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-10.png": {
+      "sha256": "9452a9bd0796b425dad3f60795717e5d95730977a75170d7c5f732114f0ccfac",
+      "bytes": 399,
+      "mtimeNs": 1796020174357538300
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-11.png": {
+      "sha256": "e253fe0bf905c2017bc8318c5dc6001536fe9da89037586a48d284dad61e0e55",
+      "bytes": 423,
+      "mtimeNs": 1796020174360388500
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-12.png": {
+      "sha256": "b7c7d22caa8f1713b5310ae2be2afe1f0a19590861d2da5feaaf5a44f0c71d39",
+      "bytes": 389,
+      "mtimeNs": 1796020174362009800
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-13.png": {
+      "sha256": "df4990c355100494656eb535ab9238c33dacdb08c6bfc2a1642f935b304f8d42",
+      "bytes": 379,
+      "mtimeNs": 1796020174368985900
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-14.png": {
+      "sha256": "51227769a25c6f745cf5993384950981e1478db0e6ef0411eada2f28aa4012c0",
+      "bytes": 436,
+      "mtimeNs": 1796020174375299000
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-15.png": {
+      "sha256": "b7c7d22caa8f1713b5310ae2be2afe1f0a19590861d2da5feaaf5a44f0c71d39",
+      "bytes": 389,
+      "mtimeNs": 1796020174382500800
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-16.png": {
+      "sha256": "df4990c355100494656eb535ab9238c33dacdb08c6bfc2a1642f935b304f8d42",
+      "bytes": 379,
+      "mtimeNs": 1796020174384500700
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-17.png": {
+      "sha256": "51227769a25c6f745cf5993384950981e1478db0e6ef0411eada2f28aa4012c0",
+      "bytes": 436,
+      "mtimeNs": 1796020174386500300
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-18.png": {
+      "sha256": "ed6e1d973085c285233aba3499df6597e03a1881f50230a2905c9f8f6024b866",
+      "bytes": 406,
+      "mtimeNs": 1796020174389698000
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-19.png": {
+      "sha256": "9452a9bd0796b425dad3f60795717e5d95730977a75170d7c5f732114f0ccfac",
+      "bytes": 399,
+      "mtimeNs": 1796020174391886200
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-20.png": {
+      "sha256": "e253fe0bf905c2017bc8318c5dc6001536fe9da89037586a48d284dad61e0e55",
+      "bytes": 423,
+      "mtimeNs": 1796020174394028400
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-21.png": {
+      "sha256": "ed6e1d973085c285233aba3499df6597e03a1881f50230a2905c9f8f6024b866",
+      "bytes": 406,
+      "mtimeNs": 1796020174396160600
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-22.png": {
+      "sha256": "9452a9bd0796b425dad3f60795717e5d95730977a75170d7c5f732114f0ccfac",
+      "bytes": 399,
+      "mtimeNs": 1796020174397760100
+    },
+    "assets/characters/classics-turnarounds-v1/sun-wukong/source/npack-23.png": {
+      "sha256": "e253fe0bf905c2017bc8318c5dc6001536fe9da89037586a48d284dad61e0e55",
+      "bytes": 423,
+      "mtimeNs": 1796020174399910400
+    },
+    "scripts/prepare-classics-turnarounds.py": {
+      "sha256": "59e673f33bca98d44de2ce3d5fdd91182b76e1626217456a1e1e31ff3aa4bed8",
+      "bytes": 17919,
+      "mtimeNs": 1796020826412621300
+    },
+    "docs/CLASSICS_TURNAROUNDS_20261130.md": {
+      "sha256": "cd378dfc98e46cca7f14d916fd8667e4ccf0f604c778d52f1e8e3acf819f31c4",
+      "bytes": 6972,
+      "mtimeNs": 1796020897628264400
+    },
+    "docs/CLASSICS_TURNAROUNDS_20261130.json": {
+      "sha256": "d95ef78d30ba389bfcbb6c441b6a1b48c4a0b04f21167499cb5aa9b64f9ea0d1",
+      "bytes": 17452,
+      "mtimeNs": 1796020897625026200
+    }
+  },
+  "sourceProgramsExecuted": false,
+  "nativeRuntimeVerified": false,
+  "fullGameArtComplete": false
+}

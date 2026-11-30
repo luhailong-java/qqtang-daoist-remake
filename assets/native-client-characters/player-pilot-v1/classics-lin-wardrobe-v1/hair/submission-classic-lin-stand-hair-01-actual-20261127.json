@@ -1,0 +1,13 @@
+{
+  "tool": "image_gen.imagegen",
+  "input": {
+    "prompt": "制作原客户端林冲stand四向的独立hair图层，严格固定注册的高分辨率透明RGBA部件图。第1张为事先固定的共同局部视窗，每格48×40逻辑像素，对应演员100坐标原点[26, 22]。输出整张长宽比严格48:40，恰好2列2行等格；四格按右、背、左、前，不是动作序列。每格与第1张同一取景和相对位置，不按主体包围盒自动缩放或居中。保持宽阔透明外侧，所有可见艺术都在本格绿框内，绿框/字/纸底一律不输出。第2张和第3张只定新林冲身份与材质，第4张只看新3层及断层，不能沿用旧红发/眼镜身份。\n只绘制林冲的整套黑发与紧凑乌色武冠：黑褐发束、乌冠象牙金边和小玉饰，后脑青灰束带压短，前额梳开的发线和鬓角。此默认角色没有独立cap槽，乌冠必须全部和黑发一起落在本格原hair窗内。原发窗约38–44×35–36逻辑像素，不能把冠往上画出框。前/侧脸孔区域真实透明，须露出新底层眼眉脸；背向只有黑后发与短束带。只画发冠，不画肤色头壳、耳、五官、胡须、衣服、眼镜或枪。发下缘只在允许位置沿后颈收束，不在正面y59之后画越界束带。\n格1方向right，允许局部rect[4, 3, 42, 39]，原actor rect[30, 25, 68, 61]。\n格2方向back，允许局部rect[3, 4, 45, 40]，原actor rect[29, 26, 71, 62]。\n格3方向left，允许局部rect[6, 3, 44, 39]，原actor rect[32, 25, 70, 61]。\n格4方向front，允许局部rect[2, 2, 46, 37]，原actor rect[28, 24, 72, 59]。\n原生窗外必须真正透明，不留发丝、光雾、阴影或飘带。不要画完整人物、网格、文字、水印、灰白棋盘底，不参考三国志11游戏造型。保持本项目道家Q版温润精细手绘，真正透明背景。",
+    "referenced_image_paths": [
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-characters\\player-pilot-v1\\classics-lin-wardrobe-v1\\hair\\source-common-viewport-guide.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\characters\\classics-masters-v1\\lin-chong\\master-v1.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-characters\\player-pilot-v1\\classics-production-plan-20261129\\future-mothers\\lin-chong-four-views-v1.png",
+      "E:\\work\\qqtang-daoist-remake\\assets\\native-client-characters\\player-pilot-v1\\classics-production-plan-20261129\\local-stack-diagnostics\\contact-source-new3-mixed-v1.png"
+    ],
+    "transparent_background": true
+  }
+}

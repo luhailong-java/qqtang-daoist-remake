@@ -71,3 +71,91 @@ input[type=range]::-webkit-slider-thumb{background:url('../assets/ui/controls/sl
 .result-table td{overflow-wrap:anywhere}
 .result-table tr.self{background:#e7efdf}
 @media(max-width:650px){.result-crest{width:112px;height:112px}.result-outcome{font-size:27px}.result-table td,.result-table th{padding:9px 6px}}
+
+/* Jade and parchment artwork from the original Linghu interface kit. */
+:root{
+  --linghu-paper:url('../assets/ui/jade-parchment-v1/paper-grain.png');
+  --linghu-frame:url('../assets/ui/jade-parchment-v1/parchment-frame.png');
+  --linghu-plaque:url('../assets/ui/jade-parchment-v1/jade-title.png');
+  --linghu-primary:url('../assets/ui/jade-parchment-v1/jade-primary.png');
+  --linghu-secondary:url('../assets/ui/jade-parchment-v1/parchment-secondary.png');
+  --linghu-label:KaiTi,STKaiti,'Kaiti SC','Noto Serif CJK SC',serif;
+}
+
+.game-shell,.main-nav,.room-chat,.map-preview{
+  background:#f6edd8 var(--linghu-paper) center / cover;
+}
+.titlebar{
+  background:#214a3b;
+  border-bottom:3px double #c9ad66;
+  box-shadow:inset 0 1px #eddca97d,inset 0 -4px #102e25;
+}
+.game-brand,.game-shell.playing .game-brand{
+  border:solid transparent;
+  border-width:8px 29px;
+  border-image:var(--linghu-plaque) 25 128 fill / 12px 35px stretch;
+  padding:2px 9px;
+}
+.game-brand h1,.page-heading h2,.panel-title h2,.panel-title h3,.modal-head h2{
+  font-family:var(--linghu-label);
+}
+.page-heading h2{
+  color:#244638;
+  text-shadow:0 1px #fff7e5;
+}
+.main-nav{border-bottom:3px double #d2b977}
+.panel,.character-card,.room-card,.district-card,.modal{
+  border-image:var(--linghu-frame) 79 96 fill / 16px 18px stretch;
+  background-color:transparent;
+}
+.login-panel,.modal{
+  border:solid transparent 1px;
+  border-image:var(--linghu-frame) 79 96 fill / 25px 27px stretch;
+  background:#f6eed9 var(--linghu-paper) center / cover;
+  background-clip:padding-box;
+}
+.panel-title{border-bottom:1px solid #d9c397}
+.panel-title h2,.panel-title h3{
+  border-image:var(--linghu-plaque) 25 128 fill / 10px 32px stretch;
+}
+.nav-tab,.filter,.btn.secondary,.btn.primary{
+  font-family:var(--linghu-label);
+  font-weight:700;
+  letter-spacing:.025em;
+}
+.nav-tab,.filter,.btn.secondary{
+  border-image:var(--linghu-secondary) 29 67 fill / 11px 24px stretch;
+  color:#28493b;
+}
+.nav-tab.active,.filter.active,.btn.primary,
+.btn.primary:hover:not(:disabled),.btn.primary:focus-visible,.btn.primary:active:not(:disabled){
+  border-image:var(--linghu-primary) 29 67 fill / 11px 24px stretch;
+  color:#fff4d2;
+}
+.btn.secondary:hover:not(:disabled){
+  border-image-source:var(--linghu-secondary);
+  color:#213f33;
+  text-shadow:none;
+  filter:brightness(1.06);
+}
+.btn.primary:hover:not(:disabled),.nav-tab:hover,.filter:hover{filter:brightness(1.08)}
+.btn.primary:active:not(:disabled),.btn.secondary:active:not(:disabled){filter:brightness(.92);transform:translateY(1px)}
+.seat,.portrait-choice,.chat-messages,.room-card:hover{
+  background:#f9efda var(--linghu-paper) center / cover;
+  box-shadow:inset 0 0 0 2px #fff6df9c;
+  border-color:#cfb681;
+}
+.seat.self,.portrait-choice.selected{
+  background:#e1e9d1;
+  box-shadow:inset 0 0 0 2px #fbf2c4;
+  border-color:#ae8f44;
+}
+.seat.empty,.seat.locked{background-color:#efe4cb}
+.room-chat,.map-preview{border-color:#cfb681}
+
+@media(max-width:650px){
+  .game-brand,.game-shell.playing .game-brand{border-width:7px 20px;padding-inline:4px}
+  .panel,.character-card,.room-card,.district-card{border-image-width:12px 14px}
+  .login-panel,.modal{border-image-width:18px 19px}
+  .btn.primary,.btn.secondary,.filter,.nav-tab{min-height:44px}
+}
