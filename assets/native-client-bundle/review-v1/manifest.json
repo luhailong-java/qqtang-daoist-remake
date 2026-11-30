@@ -3,7 +3,7 @@
   "scope": "Selected Daoist native graphics installation bundle",
   "sourceContract": {
     "file": "assets/native-client-bundle/review-v1/source-contract.json",
-    "sha256": "d235b467b00a71e8bdbc8b8bd1f6712441c68214d9fdda267c30ea10a6866365"
+    "sha256": "6257b01577417cf0a4fdbcfaf28cd66c9388b03e54d6a4280da5f14fb3650265"
   },
   "inputManifests": [
     {
@@ -37,6 +37,10 @@
     {
       "file": "assets/native-client-ui/spring-festival-entry-v1/manifest.json",
       "sha256": "a309dd2eefb2ad8f29b1e76b4d69ffde662553e259cb369b5d0f9330b90892a7"
+    },
+    {
+      "file": "assets/native-client-ui/spring-festival-server-picker-v1/manifest.json",
+      "sha256": "620878fb4b06d30f1af3a60b1afc32ad42a09d44bebbbd20b6d2f28739ef586f"
     },
     {
       "file": "assets/native-client-ui/inventory-v1/manifest.json",
@@ -158,11 +162,11 @@
         "file": "assets/native-client-ui/login-v1/manifest.json",
         "sha256": "6d789c739fdf195b7a42e57ee391765aedf132360114d088baff4326313cbfe5"
       },
-      "nativeResources": 718,
-      "sourcePositions": 1446,
-      "nonemptyPositions": 1446,
+      "nativeResources": 717,
+      "sourcePositions": 1445,
+      "nonemptyPositions": 1445,
       "selection": "Remaining UI items after exact classic UI replacement selection",
-      "supersededOwnResources": 119
+      "supersededOwnResources": 120
     },
     {
       "group": "classics-ui",
@@ -235,6 +239,17 @@
       "manifest": {
         "file": "assets/native-client-ui/spring-festival-entry-v1/manifest.json",
         "sha256": "a309dd2eefb2ad8f29b1e76b4d69ffde662553e259cb369b5d0f9330b90892a7"
+      },
+      "nativeResources": 1,
+      "sourcePositions": 1,
+      "nonemptyPositions": 1,
+      "selection": "all prepared items"
+    },
+    {
+      "group": "spring-server-picker",
+      "manifest": {
+        "file": "assets/native-client-ui/spring-festival-server-picker-v1/manifest.json",
+        "sha256": "620878fb4b06d30f1af3a60b1afc32ad42a09d44bebbbd20b6d2f28739ef586f"
       },
       "nativeResources": 1,
       "sourcePositions": 1,
@@ -599,6 +614,13 @@
         "selection": {
           "file": "assets/native-client-bundle/review-v1/spring-entry-selection-20261130.json",
           "sha256": "f6e89dd48d1a1d92a6ed9228c17a21ebd7a0df1b0364e4ee25ac062846cf2dff"
+        }
+      },
+      {
+        "group": "spring-server-picker",
+        "selection": {
+          "file": "assets/native-client-bundle/review-v1/spring-server-picker-selection-20261130.json",
+          "sha256": "fe5f221d062b1fbbf340e119ffdbd9de39602f36af38a193a7a9051169e6ef2c"
         }
       }
     ],
@@ -1909,6 +1931,16 @@
         "replacementFile": "assets/native-client-ui/spring-festival-entry-v1/patch/ui/selSect/bg_login.img",
         "replacementSha256": "528b6fa1d625215ea07c87b0eb52a780f0f352a23a6ceefaa055220341ffd5ee",
         "purpose": "spring-festival-login-background"
+      },
+      {
+        "nativePath": "object/ui/selSect/dlg_selserver.img",
+        "sourceSha256": "2cbc7388c8bb10d508d0ea77c7c3948a8503c506a654ddb2fd7a9344e143a8df",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/object/ui/selSect/dlg_selserver.img",
+        "previousSha256": "c9360d9dc86d6aa33d4a90a8c000e6d7acf895fda10231f9df77c7a85f24a0f8",
+        "replacementFile": "assets/native-client-ui/spring-festival-server-picker-v1/patch/object/ui/selSect/dlg_selserver.img",
+        "replacementSha256": "0fee912487c7e90f4ba71a214c380d198da314e4f0559d14952d7eee825febf3",
+        "purpose": "spring-festival-server-picker"
       }
     ]
   },
@@ -259329,16 +259361,18 @@
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/object/ui/selSect/dlg_selserver.img",
-      "sha256": "c9360d9dc86d6aa33d4a90a8c000e6d7acf895fda10231f9df77c7a85f24a0f8",
+      "file": "assets/native-client-ui/spring-festival-server-picker-v1/patch/object/ui/selSect/dlg_selserver.img",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/spring-festival-server-picker-v1/patch/object/ui/selSect/dlg_selserver.img",
+      "sha256": "0fee912487c7e90f4ba71a214c380d198da314e4f0559d14952d7eee825febf3",
       "nativePath": "object/ui/selSect/dlg_selserver.img",
       "sourceSha256": "2cbc7388c8bb10d508d0ea77c7c3948a8503c506a654ddb2fd7a9344e143a8df",
       "sourceLoose": false,
       "sourcePacked": true,
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__selSect__dlg_selserver-00.png",
-          "sha256": "c3c745b6424e409d682a6720580d74ca29a3413ca3e46a3fd3227a3bfcfc2cf9",
+          "file": "assets/native-client-ui/spring-festival-server-picker-v1/decoded/dlg_selserver-00.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/spring-festival-server-picker-v1/decoded/dlg_selserver-00.png",
+          "sha256": "c335d87abed75898154e9e173b2e049cff96e2e8bc9b2d562a620e4ded510117",
           "index": 0,
           "width": 229,
           "height": 331,
@@ -259346,11 +259380,13 @@
           "frameOffset": [
             0,
             0
-          ]
+          ],
+          "decodedRgbaSha256": "c4690686b4ef3cd8f73fc7d8b9cf2aad929291b2c98dc5065136291fe34a711f"
         }
       ],
-      "rendererKind": "post-country-panel",
-      "caption": null,
+      "purpose": "spring-festival-server-picker",
+      "supersededFile": "assets/native-client-ui/login-v1/patch/object/ui/selSect/dlg_selserver.img",
+      "supersededSha256": "c9360d9dc86d6aa33d4a90a8c000e6d7acf895fda10231f9df77c7a85f24a0f8",
       "visualAccepted": false,
       "nativeRuntimeVerified": false
     },
@@ -1051117,7 +1051153,7 @@
   "sourcePositionsMeaning": "Declared frame records; nonemptyPositions excludes original structural empty records.",
   "builder": {
     "file": "scripts/build-native-art-bundle.py",
-    "sha256": "dee696113e0191be0aadda0674e41b756627a3d7960cf005620c223a9bd0b838"
+    "sha256": "f6dd584dfe77ca58d342058021f01657b0e5f447dcd1a084e03712eaaaa941e2"
   },
   "newModelGeneration": false,
   "nativeBuildInvokesImageModel": false,

@@ -20,6 +20,9 @@ OWN_UI_OVERRIDES = {
     'spring-entry': {'manifest':'assets/native-client-ui/spring-festival-entry-v1/manifest.json',
         'selection':HERE/'spring-entry-selection-20261130.json','sourceRows':'items',
         'resources':1,'skinManifest':SPRING_SKIN},
+    'spring-server-picker': {'manifest':'assets/native-client-ui/spring-festival-server-picker-v1/manifest.json',
+        'selection':HERE/'spring-server-picker-selection-20261130.json','sourceRows':'items',
+        'resources':1,'skinManifest':SPRING_SKIN},
 }
 
 
@@ -42,6 +45,7 @@ INPUTS = (
     ('jade-core', OWN_UI_OVERRIDES['jade-core']['manifest']),
     ('jade-lobby', OWN_UI_OVERRIDES['jade-lobby']['manifest']),
     ('spring-entry', OWN_UI_OVERRIDES['spring-entry']['manifest']),
+    ('spring-server-picker', OWN_UI_OVERRIDES['spring-server-picker']['manifest']),
     ('inventory','assets/native-client-ui/inventory-v1/manifest.json'),
     ('inventory-phases','assets/native-client-ui/inventory-phases-v1/manifest.json'),
     ('extra-icons','assets/native-client-ui/extra-icons-v1/manifest.json'),

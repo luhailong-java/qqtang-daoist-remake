@@ -2,9 +2,9 @@
 
 按固定源归档路径、当前候选字节和所给静态安装回执核对。此脚本未读取实际客户端目录、未运行原程序，报告不是运行时或用户视觉验收。
 
-清单：`assets/native-client-bundle/review-v1/manifest.json`，SHA `0a8cc8817145e077cb8aa60854cb95a70122ee8d32649bba81e557eeab16737b`。
+清单：`assets/native-client-bundle/review-v1/manifest.json`，SHA `a0b382eeac23d8adddc41123a622ebc735127dd5282adbdc99c59af9dd791e4a`。
 
-回执：`docs/native-client-installation-20261130-spring.json`，SHA `4fe22539a3a2ee7648dbdf89fe484b64def8d424a3a3be094617615886359837`，捕获日期2026-11-30。
+回执：`docs/native-client-installation-20261130-spring-picker.json`，SHA `b76ffdedd648a73a764bcbccfcc8ddc2a9c8bedf91f0ad5a6d2c739536fca185`，捕获日期2026-11-30。
 
 当前清单的完整路径／源SHA／安装SHA及可用帧计数与所给回执绑定。下列已装数仅证明该回执捕获时的快照。
 

@@ -1,10 +1,10 @@
 # 统一原生图片安装包
 
-春节升级将登录背景更新为原创「云灯驿」。同日之前的玉绢升级替换了登录面板与三个按钮、频道与选房底图、房间与商城底图，共 8 条路径、15 帧。 [云灯驿与参考](../../../docs/NATIVE_SPRING_FESTIVAL_ENTRY.md) · [玉绢批次](../../../docs/JADE_PARCHMENT_UI_20261130.md) · [当前安装回执](../../../docs/native-client-installation-20261130-spring.json)
+春节升级将登录背景更新为原创「云灯驿」，并更新区域选择纸绢窗框与深玉名单底。之前的玉绢升级替换了登录面板与三个按钮、频道与选房底图、房间与商城底图，共 8 条路径、15 帧。 [云灯驿与参考](../../../docs/NATIVE_SPRING_FESTIVAL_ENTRY.md) · [区域选择与参考](../../../docs/NATIVE_SPRING_FESTIVAL_SERVER_PICKER_20261130.md) · [玉绢批次](../../../docs/JADE_PARCHMENT_UI_20261130.md) · [当前安装回执](../../../docs/native-client-installation-20261130-spring-picker.json)
 
-当前实际目录已安装 **4,604 个自有图形资源／6,965 个非空帧位**。清单列出6,968帧记录，源结构声明6,969。110 条人物相关 UI 共128帧，其中角色92条、宣传和默认资料15条、任务3条，均已换成经典道家Q版。在这批人物图、8条玉绢升级与1条春节升级之外，基础UI清单还直接提供718条。 [当前清单](manifest.json) · [源合同](source-contract.json) · [人物替换记录及参考](../../../docs/CLASSICS_UI_LEGACY_RESOLUTION_20261130.md) · [20位母版](../../../docs/CLASSICS_CHARACTER_DELIVERY_20261129.md)
+当前实际目录已安装 **4,604 个自有图形资源／6,965 个非空帧位**。清单列出6,968帧记录，源结构声明6,969。110 条人物相关 UI 共128帧，其中角色92条、宣传和默认资料15条、任务3条，均已换成经典道家Q版。在这批人物图、8条玉绢升级与2条春节升级之外，基础UI清单还直接提供717条。 [当前清单](manifest.json) · [源合同](source-contract.json) · [人物替换记录及参考](../../../docs/CLASSICS_UI_LEGACY_RESOLUTION_20261130.md) · [20位母版](../../../docs/CLASSICS_CHARACTER_DELIVERY_20261129.md)
 
-1,109 条索引指向自有像素流，另 2,373 条沿用原索引。打包和松散图像共涉及 3,497 个实际文件。春节批次替换一条松散资源，安装包和索引哈希与上一版相同。Client.exe 未改，原程序未执行。 [隔离安装、重复安装、双回读及逐字节恢复](../../../docs/native-ui-install-fixture-20261130-spring.json)
+1,109 条索引指向自有像素流，另 2,373 条沿用原索引。打包和松散图像共涉及 3,497 个实际文件。区域选择升级仅改动一个打包画稿，原包前缀通过检查。Client.exe 未改，原程序未执行。 [隔离安装、重复安装、双回读及逐字节恢复](../../../docs/native-ui-install-fixture-20261130-spring-picker.json)
 
 静态清查的1,005条非库存UI图像路径及3,205条库存图像路径已覆盖，不能据此证明所有动态页面、启动媒体、PE内嵌图标及运行效果已完成。人物连续动作、佩戴世界状态、地图全态、怪物／特效和音频继续制作。**全部UI运行终验、整款美术和手游交付仍未完成。** [逐源路径覆盖与剩余](../../../docs/native-art-coverage-20261129.md) · [背景逐成图参考](../../../docs/NATIVE_BG_EXTRA_READBACK_20261129.md) · [QQ堂参照源](../../../docs/QQTANG_REFERENCE_SOURCE.md)
 
