@@ -25,6 +25,8 @@ const springIcons={
   closedSeat:'spring-festival-v2/room-states/seat-closed',aiCompanion:'spring-festival-v2/room-states/companion-ai',
   emptyRooms:'spring-festival-v2/room-states/rooms-empty',
   emptyRecords:'spring-festival-v3/records/runtime',close:'spring-festival-v3/forms/close',
+  teamReady:'spring-festival-v4/room-signals/ready',arenaRunning:'spring-festival-v4/room-signals/playing',
+  atCapacity:'spring-festival-v4/room-signals/full',
 };
 function ico(name) {
   let path=null;
@@ -110,8 +112,8 @@ function toast(text){$('#toast').textContent=text;$('#toast').classList.add('sho
 function syncAudio(){if(!room()?.game)gameAudio.resetEvents();gameAudio.setPreferences(prefs);gameAudio.setScene(view==='battle'?'battle':'lobby',{paused:Boolean(room()?.paused||room()?.game?.status==='finished'),hidden:document.hidden});}
 function sound(){void gameAudio.unlock().then(ready=>{if(ready)void gameAudio.play('ui-click');});}
 function attributes(c){return `<div class="attribute-bars">${[['糖泡',c.capacity,c.maxCapacity],['威力',c.range,c.maxRange],['速度',c.speed,c.maxSpeed]].map(([name,n,max])=>`<div class="attribute"><span>${name}</span><span class="bar"><i style="width:${n/max*100}%"></i></span><b>${n}<small> / ${max}</small></b></div>`).join('')}</div>`;}
-function frame(content){return `<div class="game-shell ${view==='battle'?'playing':''}"><header class="titlebar"><div class="game-brand"><span><h1>${GAME_NAME}</h1><small>${GAME_TAGLINE}</small></span></div><span class="edition-tag">春节预览</span><div class="top-status"><button class="connection ${connected?'online':'offline'}" data-action="reconnect" title="重新连接本地服务">${connected?'本地服务已连接':'连接恢复中 · 点此重连'}</button><span class="top-user"><span class="avatar">${profilePortrait(char(state.session.character))}</span><strong class="nickname">${esc(state.session.name)}</strong></span><button class="icon-btn" data-action="sound" aria-label="${prefs.sound?'关闭':'开启'}声音">${ico('sound')}</button><button class="icon-btn" data-action="settings" aria-label="系统设置">${ico('settings')}</button></div></header><nav class="main-nav" aria-label="游戏导航">${[['lobby','rooms','频道大厅'],['characters','person','角色资料'],['shop','shop','商城试穿'],['records','trophy','对战记录']].map(([id,i,n])=>`<button class="nav-tab ${view===id||id==='lobby'&&['room','battle','channels'].includes(view)?'active':''}" data-action="nav" data-view="${id}" ${view===id?'aria-current="page"':''}>${ico(i)}${n}</button>`).join('')}<button class="nav-tab nav-help" data-action="rules">${ico('help')}游戏指南</button></nav><main class="content">${content}</main><footer class="app-footer"><span>${GAME_NAME} · ${GAME_TAGLINE}</span><span>${independentBuild?'本地联机预览':'自建本地服务 · 不连接腾讯服务器'}</span></footer></div>`;}
-function loginPage(){return `<main class="login-screen"><div class="login-art"><span class="login-world-title">新春云灯驿</span><div class="login-quote"><h2>云灯迎春</h2><p>和伙伴一起来道场过招。</p></div></div><section class="login-panel panel"><h1 class="login-game-title"><img src="./assets/branding/linghu-wordmark-login-1024.png" alt="" aria-hidden="true"><span class="sr-only">${GAME_NAME}</span></h1><p class="subtitle">${GAME_TAGLINE}</p>${independentBuild?'':'<div class="notice">非腾讯官方客户端；本地身份无需 QQ 密码。</div>'}<form id="login-form"><div class="field"><label for="nickname">你的昵称</label><input id="nickname" maxlength="12" value="灵葫旅人" autocomplete="off" required></div><label class="field-label">选择初始角色</label><div class="login-characters">${CHARACTERS.map(c=>`<button type="button" class="portrait-choice ${draftCharacter===c.id?'selected':''}" data-action="draft-character" data-character="${c.id}" aria-pressed="${draftCharacter===c.id}">${profilePortrait(c)}<strong>${c.name}</strong></button>`).join('')}</div><button class="btn primary large" type="submit" ${busy?'disabled':''}>${busy?'正在连接…':'进入仙境'} ${ico('next')}</button><p id="login-error" class="error-message" role="alert" hidden></p></form><p class="login-note">启动本地服务后可在多个浏览器标签页加入同一房间，人数依地图而定。陪练会明确标为 AI。</p></section></main>`;}
+function frame(content){return `<div class="game-shell${independentBuild?' festival-shell':''}${view==='battle'?' playing':''}"><header class="titlebar"><div class="game-brand"><span><h1>${GAME_NAME}</h1><small>${GAME_TAGLINE}</small></span></div><span class="edition-tag">春节预览</span><div class="top-status"><button class="connection ${connected?'online':'offline'}" data-action="reconnect" title="重新连接本地服务">${connected?'本地服务已连接':'连接恢复中 · 点此重连'}</button><span class="top-user"><span class="avatar">${profilePortrait(char(state.session.character))}</span><strong class="nickname">${esc(state.session.name)}</strong></span><button class="icon-btn" data-action="sound" aria-label="${prefs.sound?'关闭':'开启'}声音">${ico('sound')}</button><button class="icon-btn" data-action="settings" aria-label="系统设置">${ico('settings')}</button></div></header><nav class="main-nav" aria-label="游戏导航">${[['lobby','rooms',independentBuild?'百灯会':'频道大厅'],['characters','person','角色资料'],['shop','shop','商城试穿'],['records','trophy','对战记录']].map(([id,i,n])=>`<button class="nav-tab ${view===id||id==='lobby'&&['room','battle','channels'].includes(view)?'active':''}" data-action="nav" data-view="${id}" ${view===id?'aria-current="page"':''}>${ico(i)}${n}</button>`).join('')}<button class="nav-tab nav-help" data-action="rules">${ico('help')}游戏指南</button></nav><main class="content">${content}</main><footer class="app-footer"><span>${GAME_NAME} · ${GAME_TAGLINE}</span><span>${independentBuild?'独立春节预览':'自建本地服务 · 不连接腾讯服务器'}</span></footer></div>`;}
+function loginPage(){return `<main class="login-screen"><div class="login-art"><span class="login-world-title">新春云灯驿</span><div class="login-quote"><h2>云灯迎春</h2><p>和伙伴一起来道场过招。</p></div></div><section class="login-panel panel"><h1 class="login-game-title"><img src="./assets/branding/linghu-wordmark-login-1024.png" alt="" aria-hidden="true"><span class="sr-only">${GAME_NAME}</span></h1><p class="subtitle">${GAME_TAGLINE}</p>${independentBuild?'':'<div class="notice">非腾讯官方客户端；本地身份无需 QQ 密码。</div>'}<form id="login-form"><div class="field"><label for="nickname">你的昵称</label><input id="nickname" maxlength="12" value="灵葫旅人" autocomplete="off" required></div><label class="field-label">选择初始角色</label><div class="login-characters">${CHARACTERS.map(c=>`<button type="button" class="portrait-choice ${draftCharacter===c.id?'selected':''}" data-action="draft-character" data-character="${c.id}" aria-pressed="${draftCharacter===c.id}">${profilePortrait(c)}<strong>${c.name}</strong></button>`).join('')}</div><button class="btn primary large" type="submit" ${busy?'disabled':''}>${busy?'正在连接…':independentBuild?'进入百灯会':'进入仙境'} ${ico('next')}</button><p id="login-error" class="error-message" role="alert" hidden></p></form><p class="login-note">启动本地服务后可在多个浏览器标签页加入同一房间，人数依地图而定。陪练会明确标为 AI。</p></section></main>`;}
 function channelsPage(){const rooms=state.rooms;return `<div class="page-heading"><div><p class="eyebrow">REGION & CHANNEL</p><h2>选择频道</h2><p>区域、频道、小区，回到熟悉的出发顺序。</p></div><span class="tag">本机开发大区</span></div><div class="channel-layout"><section class="announcement panel"><div class="panel-title"><h3>公告栏</h3><span>新春</span></div><div class="announcement-art"></div><div class="announcement-copy"><h3>春灯道场</h3><p>房间人数依地图确定，红蓝组队、角色差异与同伴营救由本地服务运行。</p>${independentBuild?'<p>进入道场邀请好友，或者和 AI 一起练习。</p>':'<p>普通竞技、比武、抢包山、热血足球、推箱子、合作探险拥有各自的规则。</p><div class="notice">历史原版存在多个版本。本轮数值和地图中未确认的部分在游戏指南中单独说明。</div>'}</div></section><section class="channel-picker panel"><div class="panel-title"><h3>小区选择</h3><span class="connection online">本地服务</span></div><div class="region-strip">当前区域 <strong>本机开发大区</strong><small>本机练习频道</small></div><div class="channel-tabs">${[['free','自由频道'],['practice','练习频道']].map(([id,name])=>`<button class="filter ${channel===id?'active':''}" data-action="channel" data-channel="${id}" aria-pressed="${channel===id}">${name}</button>`).join('')}</div><div class="district-grid">${[1,2,3].map(n=>{const id=n===1?channel:channel+'-'+n;return `<button class="district-card" data-action="district" data-channel="${id}"><span class="signal">▂▄▆</span><span><h3>${channel.startsWith('practice')?'练习':'自由'}小区 ${String(n).padStart(2,'0')}</h3><p>${rooms.filter(r=>r.channel===id).length} 个实际房间</p></span>${ico('next')}</button>`;}).join('')}</div><div class="channel-footer"><button class="btn secondary" data-action="logout">切换本地身份</button><button class="btn primary" data-action="district" data-channel="${channel}">进入大厅 ${ico('next')}</button></div></section></div>`;}
 function roomCard(r){const waiting=r.status==='waiting',info=mapInfo(r.map,r.mapInfo),limit=maxSeats(r);return `<article class="room-card"><span class="room-number">${esc(String(r.id).slice(-3).toUpperCase())}</span><span class="room-mode">${esc(mode(r.mode).name)}</span><div class="room-copy"><h3>${esc(r.name)}</h3><p>${esc(mapName(r.map,r.mapInfo))} · ${r.count}/${limit} 席 · ${r.botCount} 位 AI</p><small>${mapDimensions(info)}${!independentBuild&&info?.kind==='draft-map'?' · 自定义技术试稿':''}</small></div><div class="seat-dots" aria-label="${r.count}个已用席位，地图最多${limit}席">${Array.from({length:limit},(_,i)=>`<i class="${i<r.count?i%2?'blue':'red':'empty'}"></i>`).join('')}</div><div class="room-actions"><span class="tag">${waiting?'等待加入':r.status==='finished'?'刚刚结束':'对局中'}</span><button class="btn secondary" data-action="join" data-room="${esc(r.id)}" ${waiting?'':'disabled'}>进入房间 ${ico('next')}</button></div></article>`;}
 function profilePanel(){const c=char(state.session.character);return `<aside class="profile-panel panel"><div class="panel-title"><h3>我的角色</h3><span class="tag">本地身份</span></div><div class="profile-stage cosmetic-${esc(prefs.skin)}">${sprite(c.sprite)}</div><div class="profile-info"><h3>${esc(state.session.name)}</h3><span>${c.name}</span></div>${attributes(c)}<div class="profile-actions"><button class="btn secondary" data-action="nav" data-view="characters">更换角色</button><button class="btn ghost" data-action="nav" data-view="shop">试穿外观</button></div><div class="quick-tips"><h4>糖泡小贴士</h4><p>糖泡约 5 秒后炸出糖浆。被困时靠近队友，敌方接触会让你离场。</p><button class="text-btn" data-action="rules">查看各模式玩法 ${ico('next')}</button></div></aside>`;}
@@ -120,11 +122,136 @@ function seat(member,index){const r=room(),limit=maxSeats(r),locked=r.lockedSeat
 function chatLines(){return room().chat.length?room().chat.map(m=>`<div class="chat-line"><strong>${esc(m.name)}：</strong><span>${esc(m.text)}</span></div>`).join(''):'<p class="muted">系统：欢迎进入房间。聊天仅发送到当前本地房间。</p>';}
 function chatPanel(){return `<section class="room-chat"><div class="chat-messages" role="log" aria-label="房间聊天">${chatLines()}</div><form class="chat-form" id="chat-form"><label class="sr-only" for="chat-input">房间聊天内容</label><input id="chat-input" maxlength="200" placeholder="说点什么吧…（仅当前房间）" autocomplete="off"><button class="btn secondary" type="submit">发送</button></form></section>`;}
 function roomPage(){const r=room(),self=me(),botCount=r.members.filter(p=>p.isBot).length,limit=maxSeats(r),info=mapInfo(r.map,r.mapInfo);return `<div class="page-heading spring-room-heading"><div><p class="eyebrow">ROOM · ${esc(String(r.id).slice(-5).toUpperCase())}</p><h2>${esc(r.name)}</h2><p>${mode(r.mode).name} · ${r.members.length}/${limit} 席 · ${r.members.filter(m=>!m.isBot).length} 位浏览器玩家</p></div><div class="toolbar"><button class="btn secondary" data-action="leave">${ico('back')}返回大厅</button>${owner()?'<button class="btn secondary" data-action="config">房间属性</button>':''}</div></div><div class="room-layout"><section class="room-stage panel"><div class="panel-title"><h3>队伍席位</h3><span>${mapDimensions(info)} · 此图最多 ${limit} 人</span></div><div class="seat-grid">${Array.from({length:8},(_,i)=>seat(r.members.find(p=>p.seat===i),i)).join('')}</div><div class="team-strip"><span>我的队伍</span><button class="btn ${self?.team==='red'?'primary':'secondary'} red-choice" data-action="team" data-team="red" ${r.mode==='adventure'?'disabled':''}>红队</button><button class="btn ${self?.team==='blue'?'primary':'secondary'} blue-choice" data-action="team" data-team="blue" ${r.mode==='adventure'?'disabled':''}>蓝队</button><button class="btn ghost" data-action="choose">更换角色</button>${owner()?`<button class="btn secondary" data-action="add-bot" ${r.members.length>=limit?'disabled':''}>${ico('plus')}添加 AI</button>${botCount?'<button class="btn ghost" data-action="remove-bot">移除 AI</button>':''}`:''}</div>${chatPanel()}</section><aside class="room-control panel"><div class="panel-title"><h3>本局设置</h3><span class="tag">${owner()?'你是房主':'玩家'}</span></div><p class="art-work-status" id="map-art-status" role="status"></p><div class="map-preview"><canvas id="map-preview" width="480" height="416" aria-label="${esc(mapName(r.map,r.mapInfo))}，${mapDimensions(info)}，地图预览"></canvas><span>${esc(mapName(r.map,r.mapInfo))}</span></div><p id="map-preview-status" class="muted" role="status">正在载入地图…</p><dl class="room-facts"><dt>模式</dt><dd>${mode(r.mode).name}</dd><dt>时长</dt><dd>${r.duration/60} 分钟</dd><dt>组队</dt><dd>${r.mode==='adventure'?'合作闯关':'红蓝对抗'}</dd><dt>地图规格</dt><dd>${mapDimensions(info)}</dd><dt>地图来源</dt><dd>${sourceKind(info)?'源数据候选':'自定义技术试稿'}</dd></dl><p class="mode-description">${mode(r.mode).description}</p><button class="text-btn" data-action="map-info" data-map="${esc(r.map)}">地图核对状态</button><div class="room-button-stack">${owner()?`<button class="btn primary large" data-action="start">${ico('play')}开始游戏</button>`:`<button class="btn ${self?.ready?'secondary':'primary'} large" data-action="ready" data-ready="${!self?.ready}">${ico('check')}${self?.ready?'取消准备':'准备'}</button>`}</div><p class="ready-note">${owner()?'其他真人准备后，房主可开始游戏。AI 自动准备。':'准备后等待房主开局。'}<br>方向键移动 · 空格操作</p></aside></div>`;}
-function battlePage(){const r=room(),g=r.game;return `<div class="match-heading"><div><p class="eyebrow">${mode(g.mode).name} · ${esc(mapName(r.map,r.mapInfo))} · ${g.width}列 × ${g.height}行</p><h2>${g.mode==='adventure'?'并肩探险':'糖泡对决'}</h2></div><div class="scoreboard"><span class="team-score red">红队 <b id="red-score">0</b></span><span class="match-clock" id="clock">${clock(r.duration)}</span><span class="team-score blue">${g.mode==='adventure'?'关卡':'蓝队'} <b id="blue-score">0</b></span></div><div class="match-actions">${owner()?`<button class="btn secondary" data-action="pause">${ico('pause')}暂停</button>`:''}<button class="btn secondary" data-action="leave-confirm">离开</button></div></div><div class="battle-layout"><section class="arena-panel panel"><div class="arena-caption"><span>☯ ${esc(r.name)}</span><span id="match-state" aria-live="polite">对局进行中</span></div><p class="art-work-status" id="arena-art-status" role="status"></p><canvas id="arena" width="960" height="832" tabindex="0" aria-label="${g.width}列${g.height}行糖泡对战棋盘。方向键移动，空格操作，1使用针道具。"></canvas><div class="battle-hint"><span><kbd>↑ ↓ ← →</kbd> 移动</span><span><kbd>空格</kbd> 放泡 / 踢泡 / 推箱</span><span><kbd>1</kbd> 使用针道具</span></div></section><aside class="battle-panel panel"><div class="panel-title"><h3>对局成员</h3><span id="alive-count"></span></div><div id="battle-roster"></div><div class="my-stats" id="my-stats"></div><div class="event-feed"><h4>对局动态</h4><div id="event-list" role="log"></div></div><p class="mode-description">${mode(g.mode).description}</p><button class="btn secondary" data-action="rules">查看玩法</button></aside></div><div class="touch-controls" aria-label="触屏控制"><div class="dpad">${touchDirection('up','0,-1','向上','↑')}${touchDirection('left','-1,0','向左','←')}${touchDirection('down','0,1','向下','↓')}${touchDirection('right','1,0','向右','→')}</div><div class="touch-actions"><button class="btn secondary" data-action="item">${ico('needle')}道具 1</button><button class="btn primary large" data-action="bomb">${ico('bubble')}${g.mode==='soccer'?'踢糖泡':g.mode==='push'?'推射箱子':'放糖泡'}</button></div></div>`;}
+function battlePage(){const r=room(),g=r.game;return `<div class="match-heading"><div><p class="eyebrow">${mode(g.mode).name} · ${esc(mapName(r.map,r.mapInfo))} · ${g.width}列 × ${g.height}行</p><h2>${g.mode==='adventure'?'并肩探险':'糖泡对决'}</h2></div><div class="scoreboard"><span class="team-score red">红队 <b id="red-score">0</b></span><span class="match-clock" id="clock">${clock(r.duration)}</span><span class="team-score blue">${g.mode==='adventure'?'关卡':'蓝队'} <b id="blue-score">0</b></span></div><div class="match-actions">${owner()?`<button class="btn secondary" data-action="pause">${ico('pause')}暂停</button>`:''}<button class="btn secondary" data-action="leave-confirm">离开</button></div></div><div class="battle-layout"><section class="arena-panel panel"><div class="arena-caption"><span>☯ ${esc(r.name)}</span><span id="match-state" aria-live="polite">对局进行中</span></div><p class="art-work-status" id="arena-art-status" role="status"></p><canvas id="arena" width="960" height="832" tabindex="0" aria-label="${g.width}列${g.height}行糖泡对战棋盘。方向键移动，空格操作，1使用针道具。"></canvas><div class="battle-hint"><span><kbd>↑ ↓ ← →</kbd> 移动</span><span><kbd>空格</kbd> 放泡 / 踢泡 / 推箱</span><span><kbd>1</kbd> 使用针道具</span></div></section>${independentBuild?'<details class="festival-match-notes"><summary>成员与对局动态</summary>':''}<aside class="battle-panel panel"><div class="panel-title"><h3>对局成员</h3><span id="alive-count"></span></div><div id="battle-roster"></div><div class="my-stats" id="my-stats"></div><div class="event-feed"><h4>对局动态</h4><div id="event-list" role="log"></div></div><p class="mode-description">${mode(g.mode).description}</p><button class="btn secondary" data-action="rules">查看玩法</button></aside>${independentBuild?'</details>':''}</div><div class="touch-controls" aria-label="触屏控制"><div class="dpad">${touchDirection('up','0,-1','向上','↑')}${touchDirection('left','-1,0','向左','←')}${touchDirection('down','0,1','向下','↓')}${touchDirection('right','1,0','向右','→')}</div><div class="touch-actions"><button class="btn secondary" data-action="item">${ico('needle')}道具 1</button><button class="btn primary large" data-action="bomb">${ico('bubble')}${g.mode==='soccer'?'踢糖泡':g.mode==='push'?'推射箱子':'放糖泡'}</button></div></div>`;}
 function charactersPage(){return `<div class="page-heading"><div><p class="eyebrow">CHARACTER SELECT</p><h2>角色资料</h2><p>关羽、林冲、孙悟空与赵云，一起踏入金玉云纹的道家世界。</p></div></div><div class="character-grid">${CHARACTERS.map(c=>`<button class="character-card ${c.id===state.session.character?'selected':''}" data-action="character" data-character="${c.id}" aria-pressed="${c.id===state.session.character}"><div class="character-art cosmetic-${esc(prefs.skin)}">${sprite(c.sprite)}</div><div class="character-copy"><span class="tag">${c.id===state.session.character?'当前角色':'道家Q版英雄'}</span><h3>${c.name}</h3><p>${c.description}</p>${attributes(c)}<span class="btn ${c.id===state.session.character?'primary':'secondary'}">${c.id===state.session.character?'已选择':'选择角色'}</span></div></button>`).join('')}</div>`;}
-function shopPage(){const c=char(state.session.character);return `<div class="page-heading"><div><p class="eyebrow">WARDROBE PREVIEW</p><h2>商城 · 本地试穿</h2><p>本轮提供外观试穿与本机保存，无 Q币支付、商城服务或属性加成。</p></div></div><div class="wardrobe-layout"><section class="wardrobe-preview panel cosmetic-${esc(prefs.skin)}"><div class="wardrobe-display">${sprite(c.sprite)}</div><h3>${c.name}</h3><p>${cosmetics.find(s=>s.id===prefs.skin).name}</p></section><section class="wardrobe-items">${cosmetics.map(c=>`<button class="cosmetic-card panel ${prefs.skin===c.id?'selected':''}" data-action="skin" data-skin="${c.id}" aria-pressed="${prefs.skin===c.id}"><span class="cosmetic-swatch ${c.id}">☯</span><h3>${c.name}</h3><p>${c.desc}</p><span class="btn ${prefs.skin===c.id?'primary':'secondary'}">${prefs.skin===c.id?'使用中':'免费试穿'}</span></button>`).join('')}<p class="notice">这是重制版扩展的显示滤镜，没有把原版收费商城或购买回执标记为已接入。</p></section></div>`;}
+function shopPage(){const c=char(state.session.character);return `<div class="page-heading"><div><p class="eyebrow">WARDROBE PREVIEW</p><h2>商城 · 本地试穿</h2><p>${independentBuild?'换一套配色，试穿搭配保存在当前浏览器。':'本轮提供外观试穿与本机保存，无 Q币支付、商城服务或属性加成。'}</p></div></div><div class="wardrobe-layout"><section class="wardrobe-preview panel cosmetic-${esc(prefs.skin)}"><div class="wardrobe-display">${sprite(c.sprite)}</div><h3>${c.name}</h3><p>${cosmetics.find(s=>s.id===prefs.skin).name}</p></section><section class="wardrobe-items">${cosmetics.map(c=>`<button class="cosmetic-card panel ${prefs.skin===c.id?'selected':''}" data-action="skin" data-skin="${c.id}" aria-pressed="${prefs.skin===c.id}"><span class="cosmetic-swatch ${c.id}">☯</span><h3>${c.name}</h3><p>${c.desc}</p><span class="btn ${prefs.skin===c.id?'primary':'secondary'}">${prefs.skin===c.id?'使用中':'免费试穿'}</span></button>`).join('')}<p class="notice">${independentBuild?'试穿只改变角色外观。' : '这是重制版扩展的显示滤镜，没有把原版收费商城或购买回执标记为已接入。'}</p></section></div>`;}
 function recordsPage(){const records=prefs.records;return `<div class="page-heading"><div><p class="eyebrow">LOCAL MATCH HISTORY</p><h2>对战记录</h2><p>对战记录保存在当前浏览器，同局的不同玩家分别记录。</p></div></div><div class="record-summary"><div class="stat"><small>对局场次</small><strong>${records.length}</strong></div><div class="stat"><small>获胜场次</small><strong>${records.filter(r=>r.won).length}</strong></div><div class="stat"><small>累计表现分</small><strong>${records.reduce((a,r)=>a+(Number(r.score)||0),0)}</strong></div></div><section class="record-list panel">${records.length?records.map(r=>`<div class="record-row"><span class="result-mark ${r.won?'won':r.draw?'draw':'defeat'}">${r.won?'胜':r.draw?'平':'负'}</span><div><h3>${esc(r.mode)}</h3><small>${esc(r.date)}</small></div><span>${esc(r.playerName||'历史身份')} · ${esc(characterDisplayName(r.character))}</span><span>${Number(r.score)||0} 分</span><span>${clock(Number(r.elapsed)||0)}</span></div>`).join(''):`<div class="empty-state">${ico('emptyRecords')}<h3>下一局，写下你的故事</h3><p>前往大厅加入房间，结算后会自动保存记录。</p></div>`}</section>`;}
-function render(){syncAudio();if(view==='login'){app.innerHTML=loginPage();return;}const active=document.activeElement,chatDraft=active?.id==='chat-input'?{value:active.value,start:active.selectionStart,end:active.selectionEnd}:null;app.innerHTML=frame(({channels:channelsPage,lobby:lobbyPage,room:roomPage,battle:battlePage,characters:charactersPage,shop:shopPage,records:recordsPage}[view]||lobbyPage)());lastChat='';if(view==='room'){drawPreview();updateChat();if(chatDraft&&$('#chat-input')){const input=$('#chat-input');input.value=chatDraft.value;input.focus({preventScroll:true});input.setSelectionRange(chatDraft.start,chatDraft.end);}}if(view==='battle')updateBattle();}
+function render(){
+  syncAudio();
+  if(view==='login'){app.innerHTML=loginPage();return;}
+  const active=document.activeElement;
+  const chatDraft=active?.id==='chat-input'?{value:active.value,start:active.selectionStart,end:active.selectionEnd}:null;
+  const matchNotesOpen=$('.festival-match-notes')?.open;
+  const pages={channels:channelsPage,lobby:independentBuild?festivalLobbyPage:lobbyPage,
+    room:independentBuild?festivalRoomPage:roomPage,battle:battlePage,characters:charactersPage,
+    shop:shopPage,records:recordsPage};
+  app.innerHTML=frame((pages[view]||pages.lobby)());
+  lastChat='';
+  if(view==='room'){
+    drawPreview();
+    updateChat();
+    if(chatDraft&&$('#chat-input')){
+      const input=$('#chat-input');
+      input.value=chatDraft.value;
+      input.focus({preventScroll:true});
+      input.setSelectionRange(chatDraft.start,chatDraft.end);
+    }
+  }
+  if(view==='battle'){
+    if(matchNotesOpen)$('.festival-match-notes')?.setAttribute('open','');
+    updateBattle();
+  }
+}
+function festivalRoomCard(r){
+  const waiting=r.status==='waiting';
+  const full=(r.availableSeats??maxSeats(r)-r.count)<=0 && r.botCount===0;
+  const joinable=waiting&&!full;
+  const phase=r.status==='finished'?'finished':waiting?(full?'full':'waiting'):'playing';
+  const label={finished:'刚结束',waiting:'可加入',full:'暂无空席',playing:'对局中'}[phase];
+  const signal={full:'atCapacity',playing:'arenaRunning'}[phase];
+  return `<article class="festival-invite">
+    <div class="festival-invite-art"></div>
+    <div class="festival-invite-info">
+      <div class="festival-invite-meta"><span>${esc(mode(r.mode).name)}</span><span class="festival-signal" data-phase="${phase}">${signal?ico(signal):''}${label}</span></div>
+      <h3>${esc(r.name)}</h3>
+      <p>${esc(mapName(r.map,r.mapInfo))} · ${r.count}/${maxSeats(r)} 人${r.botCount?` · ${r.botCount} 位 AI`:''}</p>
+      <button class="btn secondary" data-action="join" data-room="${esc(r.id)}" ${joinable?'':'disabled'}>入席 ${ico('next')}</button>
+    </div>
+  </article>`;
+}
+
+function festivalLobbyPage(){
+  const shown=state.rooms.filter(r=>modeFilter==='all'||r.mode===modeFilter);
+  const hero=char(state.session.character);
+  return `<div class="festival-hub">
+    <section class="festival-hub-hero" aria-labelledby="festival-hub-title">
+      <div class="festival-hub-copy">
+        <h2 id="festival-hub-title">百灯会</h2>
+        <p>迎春邀伙伴，一起到春灯道场过招。</p>
+        <button class="btn primary large" data-action="create">${ico('plus')}发起对局</button>
+      </div>
+    </section>
+    <aside class="festival-player-card panel" aria-label="我的角色">
+      <div class="festival-player-portrait">${profilePortrait(hero)}</div>
+      <div><small>${hero.name}</small><strong>${esc(state.session.name)}</strong></div>
+      <button class="btn secondary" data-action="nav" data-view="characters">更换角色</button>
+    </aside>
+    <section class="festival-invitations" aria-labelledby="festival-invites-title">
+      <div class="festival-section-head">
+        <h2 id="festival-invites-title">道场邀约</h2>
+        <label>玩法 <select data-festival-mode aria-label="筛选玩法"><option value="all">全部玩法</option>${MODES.map(m=>`<option value="${m.id}" ${modeFilter===m.id?'selected':''}>${m.name}</option>`).join('')}</select></label>
+      </div>
+      <div class="festival-invite-grid">${shown.length?shown.map(festivalRoomCard).join(''):`<div class="empty-state festival-invites-empty">${ico('emptyRooms')}<h3>${modeFilter==='all'?'还没有邀约':'当前玩法暂无邀约'}</h3><button class="btn primary" data-action="create">发起对局</button></div>`}</div>
+    </section>
+  </div>`;
+}
+
+function festivalTeam(r,team,title){
+  const members=r.members.filter(m=>r.mode==='adventure'||m.team===team);
+  return `<section class="festival-team panel festival-team-${team}" aria-labelledby="festival-team-${team}">
+    <h2 id="festival-team-${team}">${title} <span>${members.length} 人</span></h2>
+    ${members.length?`<ul>${members.map(m=>{
+      const hero=char(m.character);
+      const label=m.id===r.ownerId?'房主':m.isBot?'AI 陪练':m.ready?'已准备':'待准备';
+      const mark=m.isBot?'aiCompanion':m.ready&&m.id!==r.ownerId?'teamReady':null;
+      return `<li><div class="festival-team-portrait">${profilePortrait(hero)}</div><div>
+        <strong>${esc(playerName(m))}${m.id===state.session.id?' · 你':''}</strong>
+        <small>${hero.name}</small><span class="festival-team-status">${mark?ico(mark):''}${label}</span>
+      </div></li>`;
+    }).join('')}</ul>`:'<p class="festival-team-empty">等待伙伴入席</p>'}
+  </section>`;
+}
+
+function festivalRoomPage(){
+  const r=room(),self=me(),isOwner=owner(),limit=maxSeats(r),info=mapInfo(r.map,r.mapInfo);
+  const soloTeam=r.mode==='adventure';
+  const bots=r.members.filter(m=>m.isBot).length;
+  const open=Array.from({length:limit},(_,i)=>i).filter(i=>!r.members.some(m=>m.seat===i));
+  return `<div class="festival-gathering">
+    <header class="festival-gathering-head">
+      <button class="btn secondary" data-action="leave">${ico('back')}返回百灯会</button>
+      <div><h2>${esc(r.name)}</h2><p>${mode(r.mode).name} · ${r.members.length}/${limit} 人</p></div>
+      ${isOwner?'<button class="btn secondary" data-action="config">对局设置</button>':''}
+    </header>
+    <div class="festival-gathering-stage ${soloTeam?'festival-solo':''}">
+      <section class="festival-court panel" aria-labelledby="festival-court-title">
+        <div class="festival-court-head"><div><h2 id="festival-court-title">${esc(mapName(r.map,r.mapInfo))}</h2><p>${mapDimensions(info)} · ${r.duration/60} 分钟</p></div><button class="text-btn" data-action="map-info" data-map="${esc(r.map)}">地图详情</button></div>
+        <div class="map-preview"><canvas id="map-preview" width="480" height="416" aria-label="${esc(mapName(r.map,r.mapInfo))}，${mapDimensions(info)}，地图预览"></canvas></div>
+        <p id="map-preview-status" role="status" class="festival-preview-status">正在载入地图…</p><p id="map-art-status" class="sr-only" role="status"></p>
+      </section>
+      ${festivalTeam(r,'red',soloTeam?'同行队':'红队')}
+      ${soloTeam?'':festivalTeam(r,'blue','蓝队')}
+    </div>
+    <section class="festival-ready-bar panel" aria-label="开局和队伍操作">
+      <div class="festival-ready-tools">
+        ${soloTeam?'':`<button class="btn ${self?.team==='red'?'primary':'secondary'}" data-action="team" data-team="red" aria-pressed="${self?.team==='red'}">红队</button>
+        <button class="btn ${self?.team==='blue'?'primary':'secondary'}" data-action="team" data-team="blue" aria-pressed="${self?.team==='blue'}">蓝队</button>`}
+        <button class="btn secondary" data-action="choose">更换角色</button>
+      </div>
+      <div class="festival-ready-action">
+        ${isOwner?`<button class="btn primary large" data-action="start">${ico('play')}开始对局</button>`:`<button class="btn ${self?.ready?'secondary':'primary'} large" data-action="ready" data-ready="${!self?.ready}" aria-pressed="${!!self?.ready}">${ico('check')}${self?.ready?'取消准备':'准备入场'}</button>`}
+      </div>
+    </section>
+    <div class="festival-room-utilities">
+      <section class="festival-open-seats panel" aria-labelledby="festival-seats-title"><h2 id="festival-seats-title">席位</h2>
+        ${open.length?`<ul>${open.map(i=>{const locked=r.lockedSeats.includes(i);return `<li>${ico(locked?'closedSeat':'waitingSeat')}<span>${i+1} 号 · ${locked?'已关闭':'空席'}</span>${isOwner?`<button class="text-btn" data-action="seat" data-seat="${i}" data-locked="${!locked}">${locked?'开放':'关闭'}</button>`:''}</li>`;}).join('')}</ul>`:'<p>席位已占用</p>'}
+        ${isOwner?`<div class="festival-bot-tools"><button class="btn secondary" data-action="add-bot" ${open.every(i=>r.lockedSeats.includes(i))?'disabled':''}>添加 AI</button>${bots?'<button class="btn secondary" data-action="remove-bot">移除 AI</button>':''}</div>`:''}
+      </section>
+      <section class="festival-chat panel" aria-labelledby="festival-chat-title"><h2 id="festival-chat-title">房间聊天</h2>${chatPanel()}</section>
+    </div>
+  </div>`;
+}
+
 function accept(snapshot){
   if(!snapshot?.session)return;
   state=snapshot;connected=true;const r=room(),had=lastRoomId;lastRoomId=r?.id||null;gameAudio.consumeGame(r?.game);
@@ -163,17 +290,24 @@ function syncConfigMap(){
   form.querySelector('button[type="submit"]').disabled=!canPreviewMap(info)||humans>info.maxSeats;
 }
 function choose(){showModal('选择角色',`<div class="login-characters">${CHARACTERS.map(c=>`<button class="portrait-choice ${state.session.character===c.id?'selected':''}" data-action="choose-character" data-character="${c.id}">${profilePortrait(c)}<strong>${c.name}</strong></button>`).join('')}</div><p class="muted">糖泡、威力和速度因角色而异。</p>`,'','choose');}
-function settings(){showModal('系统设置',`<div class="setting-row"><span>游戏声音</span><button class="btn secondary" data-action="modal-sound">${prefs.sound?'已开启':'已关闭'}</button></div><div class="field"><label for="volume">音量 <b id="volume-label">${Math.round(prefs.volume*100)}%</b></label><input type="range" id="volume" min="0" max="100" value="${prefs.volume*100}"></div><p class="notice">游戏状态由本地服务判定，切换标签页不会暂停其他玩家。房主可主动暂停整局；失焦仅释放自己的移动按键。</p>`,'<button class="btn primary" data-action="close-modal">完成设置</button>','settings');}
+function settings(){showModal('系统设置',`<div class="setting-row"><span>游戏声音</span><button class="btn secondary" data-action="modal-sound">${prefs.sound?'已开启':'已关闭'}</button></div><div class="field"><label for="volume">音量 <b id="volume-label">${Math.round(prefs.volume*100)}%</b></label><input type="range" id="volume" min="0" max="100" value="${prefs.volume*100}"></div><p class="notice">游戏状态由本地服务判定，切换标签页不会暂停其他玩家。房主可主动暂停整局；失焦仅释放自己的移动按键。</p>`,`${independentBuild&&!room()?'<button class="btn secondary" data-action="logout">切换本地身份</button>':''}<button class="btn primary" data-action="close-modal">完成设置</button>`,'settings');}
 function showResult(g){const p=g.players.find(p=>p.id===state.session.id);if(!p)return false;const result=resultPresentation(g.winnerTeam,p.team);if(!result)return false;const won=result.id==='victory',draw=result.id==='draw';if(!prefs.records.some(record=>record.gameId===g.id&&record.playerId===p.id))prefs.records.unshift({gameId:g.id,playerId:p.id,playerName:p.name,finishedAt:new Date().toISOString(),mode:mode(g.mode).name,character:char(p.character).name,won,draw,score:p.score,elapsed:Math.round(g.time/1000),date:new Date().toLocaleString('zh-CN')});prefs.records=prefs.records.slice(0,30);save();showModal('本局结算',`<div class="result-banner result-${result.id}"><img class="result-crest" src="./${result.file}" alt="" width="512" height="512"><span class="result-outcome">${result.label}</span><h3>${mode(g.mode).name}</h3><p>${esc(endReasonText(g.endReason))} · ${clock(g.time/1000)}</p></div><table class="result-table"><thead><tr><th scope="col">玩家</th><th scope="col">队伍</th><th scope="col">表现分</th></tr></thead><tbody>${[...g.players].sort((a,b)=>b.score-a.score).map(p=>`<tr${p.id===state.session.id?' class="self"':''}><td>${esc(playerName(p))}${p.id===state.session.id?' · 你':''}</td><td>${p.team==='red'?'红队':'蓝队'}</td><td>${p.score}</td></tr>`).join('')}</tbody></table><p class="muted">本局成绩已保存在当前浏览器。</p>`,'<button class="btn secondary" data-action="leave">返回大厅</button><button class="btn primary" data-action="return-room">返回房间</button>','result');void gameAudio.play(result.id);return true;}
 function updateChat(){const el=$('.chat-messages');if(!el||!room())return;const signature=JSON.stringify(room().chat);if(signature!==lastChat){el.innerHTML=chatLines();el.scrollTop=el.scrollHeight;lastChat=signature;}}
 function updateBattle(){const g=room()?.game;if(!g||!$('#arena'))return;const self=g.players.find(p=>p.id===state.session.id);$('#clock').textContent=clock(g.duration-g.time/1000);$('#red-score').textContent=g.scores.red;$('#blue-score').textContent=g.mode==='adventure'?`${g.wave}/${g.totalWaves}`:g.scores.blue;$('#alive-count').textContent=`${g.players.filter(p=>p.alive).length} 人在场`;$('#battle-roster').innerHTML=g.players.map(p=>`<div class="battle-player ${p.team} ${p.alive?'':'out'}"><span class="avatar">${profilePortrait(char(p.character))}</span><span class="player-copy"><strong>${esc(playerName(p))}${p.id===state.session.id?' · 你':''}</strong><small>${char(p.character).name} · ${p.score}分</small></span><span class="player-status">${p.trappedUntil?'被困':!p.alive?p.respawnAt?'待复活':'离场':p.carrying?'携包':'在场'}</span></div>`).join('');$('#my-stats').innerHTML=self?[['糖泡',self.capacity],['威力',self.range],['速度',self.speed],['针',self.inventory?.needle||0],...(g.mode==='push'||g.mode==='adventure'?[['生命',self.hp]]:[])].map(([n,v])=>`<div class="stat"><small>${n}</small><strong>${v}</strong></div>`).join(''):'';$('#event-list').textContent=g.events.slice(-3).map(e=>e.text).join(' · ');const status=room().paused?'全房暂停':self?.trappedUntil?'被困中：等待队友接触营救，或有针时按1':!self?.alive?self?.respawnAt?'等待复活':'你已离场，正在观战':self?.carrying?'携带包子，返回本方基地！':'对局进行中';if($('#match-state').textContent!==status)$('#match-state').textContent=status;}
 const actorPaintState=new WeakMap();
-let springCourtFloor=null;
-async function loadSpringCourtFloor(){
-  const image=new Image();
-  image.src='./assets/ui/spring-festival-v1/arena/master-v1.png';
-  await image.decode();
-  springCourtFloor=image;
+const springCourtArt={};
+function loadSpringCourtArt(){
+  const files={
+    floor:'assets/ui/spring-festival-v1/arena/master-v1.png',
+    1:'assets/ui/spring-festival-v4/court-props/ward-stone.png',
+    2:'assets/ui/spring-festival-v4/court-props/gift-crate.png',
+  };
+  return Promise.allSettled(Object.entries(files).map(async ([key,file])=>{
+    const image=new Image();
+    image.src='./'+file;
+    await image.decode();
+    springCourtArt[key]=image;
+  }));
 }
 function paintBoard(canvas,g,preview=false){
   if(!canvas)return;
@@ -258,21 +392,32 @@ function paintBoard(canvas,g,preview=false){
     canvas.dataset.artStatus=status;canvas.dataset.missingArt=result.missingElementIds.join(',');canvas.setAttribute('aria-label',`${g.sourceMap.name}，${g.width}列${g.height}行。${status}${canvas.id==='arena'?'。方向键移动，空格放糖泡，1使用针。':''}`);
     const label=canvas.id==='arena'?$('#arena-art-status'):$('#map-art-status');if(label)label.textContent=status;
   }else{
-    const springCourt=g.map===SPRING_LANTERN_COURT.id;
-    const floor=springCourt?springCourtFloor:null;
+    const springCourt=independentBuild&&g.map===SPRING_LANTERN_COURT.id;
+    const floor=springCourt?springCourtArt.floor:null;
     if(floor)ctx.drawImage(floor,0,0,logicalWidth,logicalHeight);
     for(let y=0;y<g.height;y++)for(let x=0;x<g.width;x++){
       if(!floor){
         ctx.fillStyle=(x+y)%2?'#e7ecd9':'#f1f1de';
         ctx.fillRect(x*64,y*64,64,64);
-        drawSprite(ctx,6,x*64-4,y*64-4,72,72,'tiles');
+        if(!springCourt)drawSprite(ctx,6,x*64-4,y*64-4,72,72,'tiles');
       }
-      if(g.grid[y][x])drawSprite(ctx,g.grid[y][x]===1?4:5,x*64-3,y*64-7,70,70,'tiles');
+      const tile=g.grid[y][x];
+      if(!tile)continue;
+      if(!springCourt){
+        drawSprite(ctx,tile===1?4:5,x*64-3,y*64-7,70,70,'tiles');
+      }else if(springCourtArt[tile]){
+        ctx.drawImage(springCourtArt[tile],x*64,y*64,64,64);
+      }else{
+        ctx.fillStyle=tile===1?'#53795e':'#9c513a';
+        ctx.fillRect(x*64+7,y*64+11,50,44);
+      }
     }
     drawActorRows(Infinity);
-    canvas.dataset.artStatus=floor?'春节场景画稿':springCourt?'春节地面图未载入':'自定义技术试稿';
+    const complete=springCourt&&floor&&springCourtArt[1]&&springCourtArt[2];
+    canvas.dataset.artStatus=springCourt?(complete?'春节场景画稿':'道场贴图未完整载入'):'自定义技术试稿';
     const label=springCourt&&canvas.id==='arena'?$('#arena-art-status'):null;
-    if(label&&label.textContent!==canvas.dataset.artStatus)label.textContent=canvas.dataset.artStatus;
+    const warning=complete?'':canvas.dataset.artStatus;
+    if(label&&label.textContent!==warning)label.textContent=warning;
   }
 }
 async function drawPreview(){
@@ -332,11 +477,11 @@ async function act(action,el){switch(action){
 }}
 document.addEventListener('click',event=>{const el=event.target.closest('[data-action]');if(!el||el.disabled)return;event.preventDefault();sound();act(el.dataset.action,el).catch(error=>toast(error.message));});
 document.addEventListener('submit',async event=>{event.preventDefault();try{
-  if(event.target.id==='login-form'){if(busy)return;const name=$('#nickname').value.trim();if(!name){$('#login-error').textContent='请输入昵称。';return;}busy=true;event.target.querySelector('button[type=submit]').disabled=true;const data=await network.login(name,draftCharacter,accept,setConnection);state=data;prefs.character=draftCharacter;save();view='channels';busy=false;render();}
+  if(event.target.id==='login-form'){if(busy)return;const name=$('#nickname').value.trim();if(!name){$('#login-error').textContent='请输入昵称。';return;}busy=true;event.target.querySelector('button[type=submit]').disabled=true;const data=await network.login(name,draftCharacter,accept,setConnection);state=data;prefs.character=draftCharacter;save();view=independentBuild?'lobby':'channels';busy=false;render();}
   else if(event.target.id==='config-form'){const name=$('#room-name').value.trim();if(!name){toast('房间名称不能为空。');return;}const config={name,mode:$('#room-mode').value,map:$('#room-map').value,bots:Number($('#room-bots').value),duration:Number($('#room-duration').value),channel};const info=mapInfo(config.map),humans=Number(event.target.dataset.humanCount)||1;if(!canPreviewMap(info)||!info.playableModes.includes(config.mode)||config.bots+humans>info.maxSeats){toast('请按地图人数与可用模式调整房间。');return;}if(event.target.dataset.create==='true')await network.create(config);else await command('config',config);closeModal();view='room';render();}
   else if(event.target.id==='chat-form'){const input=$('#chat-input'),text=input.value.trim();if(!text)return;await command('chat',{text});input.value='';updateChat();}
 }catch(error){busy=false;if(view==='login'){const el=$('#login-error');if(el){el.hidden=false;el.textContent=error.message;}$('#login-form button[type=submit]')?.removeAttribute('disabled');}else toast(error.message);}});
-document.addEventListener('change',event=>{if(event.target.id==='room-map')syncConfigMap();});
+document.addEventListener('change',event=>{if(event.target.id==='room-map')syncConfigMap();else if(event.target.matches('[data-festival-mode]')){modeFilter=event.target.value;render();$('[data-festival-mode]')?.focus({preventScroll:true});}});
 
 document.addEventListener('input',event=>{if(event.target.id==='volume'){prefs.volume=Number(event.target.value)/100;$('#volume-label').textContent=event.target.value+'%';save();syncAudio();}});
 window.addEventListener('storage',event=>{if(event.key!==STORAGE_KEY)return;try{const latest=JSON.parse(event.newValue||'{}')||{};prefs.records=mergeRecords(latest.records);if(view==='records'&&state&&!modal)render();}catch{}});
@@ -351,10 +496,10 @@ function animate(now){if(view==='battle'&&room()?.game){paintBoard($('#arena'),r
 for(const event of ['pointerdown','keydown'])document.addEventListener(event,()=>{void gameAudio.unlock();},{once:true});
 void gameAudio.loadManifest();
 const artLoads=[loadArt(),loadBattleArt(),loadMapDirectory().catch(()=>null)];
-if(independentBuild)artLoads.push(loadSpringCourtFloor().catch(()=>null));
+if(independentBuild)artLoads.push(loadSpringCourtArt());
 if(!independentBuild){
   loadTrappedArt();
   loadCharacterIdle();
   artLoads.push(loadMapArt(),loadCharacterMotion().catch(()=>null));
 }
-await Promise.all(artLoads);if(await network.restore(accept,setConnection))view=room()?.game?'battle':room()?'room':'channels';render();requestAnimationFrame(animate);
+await Promise.all(artLoads);if(await network.restore(accept,setConnection))view=room()?.game?'battle':room()?'room':independentBuild?'lobby':'channels';render();requestAnimationFrame(animate);

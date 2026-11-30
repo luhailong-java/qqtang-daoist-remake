@@ -8,7 +8,7 @@ const output=path.join(root,'dist-independent');
 const listFile='release-file-list.json';
 const {files}=JSON.parse(await readFile(path.join(root,listFile),'utf8'));
 const allowed=new Set(Array.isArray(files)?files:[]);
-const fixedFiles=new Set(['index.html','package.json',listFile,'scripts/serve-independent.mjs',
+const fixedFiles=new Set(['index.html','启动灵葫大作战.cmd','package.json',listFile,'scripts/serve-independent.mjs',
   'server/app.mjs','server/independent-map-catalog.mjs']);
 const runtimeJson=new Set(['assets/art.json','assets/audio/original-v1/manifest.json',
   'assets/effects/bubbles/manifest.json','assets/effects/flames/manifest.json',
@@ -116,6 +116,9 @@ const springInterface='assets/ui/spring-festival-v3';
 const currentSpring=await Promise.all(['forms/manifest.json','scoreboard/manifest.json','illustrations.json']
   .map(file=>readJson(springInterface+'/'+file)));
 for(const {file,sha256} of currentSpring.flatMap(group=>group.exports))trackAsset(file,sha256);
+const springFestival=await Promise.all(['room-signals','court-props']
+  .map(group=>readJson('assets/ui/spring-festival-v4/'+group+'/manifest.json')));
+for(const {file,sha256} of springFestival.flatMap(group=>group.exports))trackAsset(file,sha256);
 for(const {file,sha256} of Object.values(CLASSIC_PROFILE_PORTRAITS))trackAsset(file,sha256);
 const generated=new Map([
   ['index.html',index.replace('</head>','<meta name="linghu-build" content="independent"></head>')],

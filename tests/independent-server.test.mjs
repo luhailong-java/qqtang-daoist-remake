@@ -128,6 +128,13 @@ test('independent server starts without source data and serves only its allowlis
   assert.equal(room.mapDirectory.defaultMap, directory.defaultMap);
   assert.equal(room.mapDirectory.sourceMapCount, 0);
   assert.ok(room.rooms.every(room => room.map === directory.defaultMap));
+  const roomId = room.currentRoom.id;
+  const getListing = state => state.rooms.find(candidate => candidate.id === roomId);
+  const availableBeforeLock = room.currentRoom.maxSeats - 2;
+  assert.equal(getListing(room).availableSeats, availableBeforeLock);
+  const lock = await post('/api/action', {action:'seat', seat:room.currentRoom.maxSeats - 1, locked:true}, session.token);
+  assert.equal(lock.status, 200);
+  assert.equal(getListing(await lock.json()).availableSeats, availableBeforeLock - 1);
 
   const start = await post('/api/action', {action:'start'}, session.token);
   assert.equal(start.status, 200);

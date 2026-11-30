@@ -51,6 +51,7 @@ export function createAppServer({port=4387,host='127.0.0.1',tickMs=50,independen
   const roomStatus=r=>r.game?r.game.status:'waiting';
   const roomList=()=>[...rooms.values()].map(r=>({id:r.id,name:r.name,mode:r.mode,map:r.map,
     count:r.members.length,max:r.maxSeats,mapInfo:mapCatalog.get(r.map),status:roomStatus(r),channel:r.channel,
+    availableSeats:r.maxSeats-r.members.length-r.lockedSeats.length,
     botCount:r.members.filter(m=>m.isBot).length,ownerId:r.ownerId,template:r.template}));
   function snapshot(session){
     const r=rooms.get(session.roomId);let currentRoom=null;
