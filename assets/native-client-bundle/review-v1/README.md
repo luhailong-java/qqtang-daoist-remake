@@ -1,10 +1,10 @@
 # 统一原生图片安装包
 
-春节升级包括「云灯驿」登录背景、区域选择纸绢窗框与深玉名单底、「结伴灯廊」房间和「迎春衣阁」商城。此前玉绢版的登录面板、三个按钮、频道与选房底图共 6 条继续采用。 [登录图](../../../docs/NATIVE_SPRING_FESTIVAL_ENTRY.md) · [区域选择](../../../docs/NATIVE_SPRING_FESTIVAL_SERVER_PICKER_20261130.md) · [房间和商城逐图参考](../../../docs/NATIVE_SPRING_FESTIVAL_ROOM_SHOP_20261130.md) · [当前安装回执](../../../docs/native-client-installation-20261130-spring-room-shop.json)
+春节升级包括「云灯驿」登录背景、区域选择纸绢窗框与深玉名单底、「结伴灯廊」房间、「迎春衣阁」商城和朱砂通用关闭按钮。此前玉绢版的登录面板、三个按钮、频道与选房底图共 6 条继续采用。 [登录图](../../../docs/NATIVE_SPRING_FESTIVAL_ENTRY.md) · [区域选择](../../../docs/NATIVE_SPRING_FESTIVAL_SERVER_PICKER_20261130.md) · [房间与商城](../../../docs/NATIVE_SPRING_FESTIVAL_ROOM_SHOP_20261130.md) · [关闭按钮](../../../docs/NATIVE_SPRING_FESTIVAL_DIALOG_CLOSE_20261130.md) · [当前安装回执](../../../docs/native-client-installation-20261130-spring-dialog.json)
 
-当前实际目录已安装 **4,604 个自有图形资源／6,965 个非空帧位**。清单列出6,968帧记录，源结构声明6,969。110 条人物相关 UI 共128帧，其中角色92条、宣传和默认资料15条、任务3条，均已换成经典道家Q版。在这批人物图、6条玉绢与4条春节专项升级之外，基础UI清单还直接提供717条。 [当前清单](manifest.json) · [源合同](source-contract.json) · [人物替换记录及参考](../../../docs/CLASSICS_UI_LEGACY_RESOLUTION_20261130.md) · [20位母版](../../../docs/CLASSICS_CHARACTER_DELIVERY_20261129.md)
+当前实际目录已安装 **4,604 个自有图形资源／6,965 个非空帧位**。清单列出6,968帧记录，源结构声明6,969。110 条人物相关 UI 共128帧，其中角色92条、宣传和默认资料15条、任务3条，均已换成经典道家Q版。在这批人物图、6条玉绢与5条春节专项升级之外，基础UI清单还直接提供716条。 [当前清单](manifest.json) · [源合同](source-contract.json) · [人物替换记录及参考](../../../docs/CLASSICS_UI_LEGACY_RESOLUTION_20261130.md) · [20位母版](../../../docs/CLASSICS_CHARACTER_DELIVERY_20261129.md)
 
-1,109 条索引指向自有像素流，另 2,373 条沿用原索引。打包和松散图像共涉及 3,497 个实际文件。最后一次升级只替换房间与商城两条已占用的打包图，原包前缀通过检查。Client.exe 未改，原程序未执行。 [隔离安装、重复安装、双回读及逐字节恢复](../../../docs/native-ui-install-fixture-20261130-spring-room-shop.json)
+1,109 条索引指向自有像素流，另 2,373 条沿用原索引。打包和松散图像共涉及 3,497 个实际文件。最后一次升级替换一条已占用的打包图，四帧尺寸与偏移照原资源，原包前缀通过检查。Client.exe 未改，原程序未执行。 [隔离安装、重复安装、双回读及逐字节恢复](../../../docs/native-ui-install-fixture-20261130-spring-dialog.json)
 
 静态清查的1,005条非库存UI图像路径及3,205条库存图像路径已覆盖，不能据此证明所有动态页面、启动媒体、PE内嵌图标及运行效果已完成。人物连续动作、佩戴世界状态、地图全态、怪物／特效和音频继续制作。**全部UI运行终验、整款美术和手游交付仍未完成。** [逐源路径覆盖与剩余](../../../docs/native-art-coverage-20261129.md) · [背景逐成图参考](../../../docs/NATIVE_BG_EXTRA_READBACK_20261129.md) · [QQ堂参照源](../../../docs/QQTANG_REFERENCE_SOURCE.md)
 

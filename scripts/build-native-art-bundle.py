@@ -26,6 +26,9 @@ OWN_UI_OVERRIDES = {
     'spring-room-shop': {'manifest':'assets/native-client-ui/spring-festival-room-shop-v1/manifest.json',
         'selection':HERE/'spring-room-shop-selection-20261130.json','sourceRows':'items','resources':2,
         'previousGroup':'jade-core','skinManifest':'assets/native-client-ui/spring-festival-room-shop-v1/reference-inputs.json'},
+    'spring-dialog': {'manifest':'assets/native-client-ui/spring-festival-dialog-v1/manifest.json',
+        'selection':HERE/'spring-dialog-selection-20261130.json','sourceRows':'items','resources':1,
+        'skinManifest':'assets/ui/spring-festival-v3/forms/manifest.json'},
 }
 
 
@@ -50,6 +53,7 @@ INPUTS = (
     ('spring-entry', OWN_UI_OVERRIDES['spring-entry']['manifest']),
     ('spring-server-picker', OWN_UI_OVERRIDES['spring-server-picker']['manifest']),
     ('spring-room-shop', OWN_UI_OVERRIDES['spring-room-shop']['manifest']),
+    ('spring-dialog', OWN_UI_OVERRIDES['spring-dialog']['manifest']),
     ('inventory','assets/native-client-ui/inventory-v1/manifest.json'),
     ('inventory-phases','assets/native-client-ui/inventory-phases-v1/manifest.json'),
     ('extra-icons','assets/native-client-ui/extra-icons-v1/manifest.json'),

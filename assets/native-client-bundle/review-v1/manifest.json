@@ -3,7 +3,7 @@
   "scope": "Selected Daoist native graphics installation bundle",
   "sourceContract": {
     "file": "assets/native-client-bundle/review-v1/source-contract.json",
-    "sha256": "f3837766792c4436205e102be9d1bb6edddc8b761f312ef44b56eaf7a00e72ee"
+    "sha256": "b21ceee55568a9fc6cf61c6fcf97da361c4559c913f744bc2604b4b6d4362662"
   },
   "inputManifests": [
     {
@@ -45,6 +45,10 @@
     {
       "file": "assets/native-client-ui/spring-festival-room-shop-v1/manifest.json",
       "sha256": "6156a9dcc47bf7e063d28d4d78797b04fee5d4fc38d987c4fbf0d31d53c8a631"
+    },
+    {
+      "file": "assets/native-client-ui/spring-festival-dialog-v1/manifest.json",
+      "sha256": "9ba7eef9817ce5865aa2988858cfa6783d5f0102b577653865d6c0b70afe8f6d"
     },
     {
       "file": "assets/native-client-ui/inventory-v1/manifest.json",
@@ -166,11 +170,11 @@
         "file": "assets/native-client-ui/login-v1/manifest.json",
         "sha256": "6d789c739fdf195b7a42e57ee391765aedf132360114d088baff4326313cbfe5"
       },
-      "nativeResources": 717,
-      "sourcePositions": 1445,
-      "nonemptyPositions": 1445,
+      "nativeResources": 716,
+      "sourcePositions": 1441,
+      "nonemptyPositions": 1441,
       "selection": "Remaining base UI items after exact own-art replacement selection",
-      "supersededOwnResources": 120
+      "supersededOwnResources": 121
     },
     {
       "group": "classics-ui",
@@ -269,6 +273,17 @@
       "nativeResources": 2,
       "sourcePositions": 2,
       "nonemptyPositions": 2,
+      "selection": "all prepared items"
+    },
+    {
+      "group": "spring-dialog",
+      "manifest": {
+        "file": "assets/native-client-ui/spring-festival-dialog-v1/manifest.json",
+        "sha256": "9ba7eef9817ce5865aa2988858cfa6783d5f0102b577653865d6c0b70afe8f6d"
+      },
+      "nativeResources": 1,
+      "sourcePositions": 4,
+      "nonemptyPositions": 4,
       "selection": "all prepared items"
     },
     {
@@ -643,6 +658,13 @@
         "selection": {
           "file": "assets/native-client-bundle/review-v1/spring-room-shop-selection-20261130.json",
           "sha256": "131a04eb43e852e9857344ee23940926cbd4ab4f12375453ff43e7f6c6c4a78e"
+        }
+      },
+      {
+        "group": "spring-dialog",
+        "selection": {
+          "file": "assets/native-client-bundle/review-v1/spring-dialog-selection-20261130.json",
+          "sha256": "872ccdad5f7bed0f3c48683c2bf3f9f1f826718277865b91a96173b1f0801208"
         }
       }
     ],
@@ -1983,6 +2005,16 @@
         "replacementFile": "assets/native-client-ui/spring-festival-room-shop-v1/patch/object/ui/bg/bg_shop.img",
         "replacementSha256": "17a6649d1d9601e663dae757bff4a68e84d288eb37652e88dd6cdd7ade374314",
         "purpose": "spring-festival-shop-background"
+      },
+      {
+        "nativePath": "object/ui/common/btn_close.img",
+        "sourceSha256": "f2142e5beb3fc9cae7562d7a3cefe6ae51e7ac6d3d529bc05652c296b3fb2c8d",
+        "previousOwnerGroup": "ui",
+        "previousFile": "assets/native-client-ui/login-v1/patch/object/ui/common/btn_close.img",
+        "previousSha256": "eeeceb517f76268501ed97ec0e6d0e993f547c5a2e6380f5a6ca7e03b03c92bf",
+        "replacementFile": "assets/native-client-ui/spring-festival-dialog-v1/patch/object/ui/common/btn_close.img",
+        "replacementSha256": "997c5c8ef101aaa8185300086245eb650613ae45b442415ee3a733115166fc63",
+        "purpose": "spring-festival-dialog-close"
       }
     ]
   },
@@ -237521,16 +237553,18 @@
       "nativeRuntimeVerified": false
     },
     {
-      "file": "assets/native-client-ui/login-v1/patch/object/ui/common/btn_close.img",
-      "sha256": "eeeceb517f76268501ed97ec0e6d0e993f547c5a2e6380f5a6ca7e03b03c92bf",
+      "file": "assets/native-client-ui/spring-festival-dialog-v1/patch/object/ui/common/btn_close.img",
+      "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/spring-festival-dialog-v1/patch/object/ui/common/btn_close.img",
+      "sha256": "997c5c8ef101aaa8185300086245eb650613ae45b442415ee3a733115166fc63",
       "nativePath": "object/ui/common/btn_close.img",
       "sourceSha256": "f2142e5beb3fc9cae7562d7a3cefe6ae51e7ac6d3d529bc05652c296b3fb2c8d",
-      "sourceLoose": false,
       "sourcePacked": true,
+      "sourceLoose": false,
       "frames": [
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__common__btn_close-00.png",
-          "sha256": "dd50aae9ef5336e02d779e0d72d0129ce0c308b2b8af48cf430a4d7b35580143",
+          "file": "assets/native-client-ui/spring-festival-dialog-v1/decoded/btn_close-00.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/spring-festival-dialog-v1/decoded/btn_close-00.png",
+          "sha256": "4d1e46e0a813b9581e81da42b0613983a9fa8c23ab3307dd4938d199baaef40c",
           "index": 0,
           "width": 44,
           "height": 28,
@@ -237538,11 +237572,17 @@
           "frameOffset": [
             0,
             2
+          ],
+          "decodedRgbaSha256": "9803404ab6f5603261040c49073c87e36fed3ea3559433c09547c9f369b61148",
+          "alphaExtrema": [
+            0,
+            255
           ]
         },
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__common__btn_close-01.png",
-          "sha256": "4c3d5f87a080e610b2b37a767a126ee36d2497e5ff8f60e9c5088dc9ebf4df65",
+          "file": "assets/native-client-ui/spring-festival-dialog-v1/decoded/btn_close-01.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/spring-festival-dialog-v1/decoded/btn_close-01.png",
+          "sha256": "e02579d46a16c3fee1018bdf5fec0003319254b0fbbf48c6bd32176f4621841d",
           "index": 1,
           "width": 44,
           "height": 29,
@@ -237550,11 +237590,17 @@
           "frameOffset": [
             0,
             1
+          ],
+          "decodedRgbaSha256": "0a3ee6a7cc11a5b8359bce8dddebc749c88dd9f6845ffd2b0a550419ffc851ab",
+          "alphaExtrema": [
+            0,
+            255
           ]
         },
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__common__btn_close-02.png",
-          "sha256": "bc9977070b8e1cfa2a0e1a03f9b5251d7ee967063ed490bd5846f29e928c198e",
+          "file": "assets/native-client-ui/spring-festival-dialog-v1/decoded/btn_close-02.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/spring-festival-dialog-v1/decoded/btn_close-02.png",
+          "sha256": "74e7e185b4c13bc4d15a2300c9ff2ce0b431a97671b4803c30d2c608502148cf",
           "index": 2,
           "width": 44,
           "height": 30,
@@ -237562,11 +237608,17 @@
           "frameOffset": [
             0,
             0
+          ],
+          "decodedRgbaSha256": "b4d4ff7657fcc52e0f17adc513c8e5128d109579beee0962438fb732b3f740f3",
+          "alphaExtrema": [
+            0,
+            255
           ]
         },
         {
-          "file": "assets/native-client-ui/login-v1/decoded/object__ui__common__btn_close-03.png",
-          "sha256": "30ff48534b3fbe05ad6052e5bc24188e9bc21da3536ed6ffc2f76c584946c185",
+          "file": "assets/native-client-ui/spring-festival-dialog-v1/decoded/btn_close-03.png",
+          "absolutePath": "E:/work/qqtang-daoist-remake/assets/native-client-ui/spring-festival-dialog-v1/decoded/btn_close-03.png",
+          "sha256": "2547fdf5ae54c46e34bf31ffbf19f547eb5105925122d94fbda150832317b97a",
           "index": 3,
           "width": 44,
           "height": 29,
@@ -237574,13 +237626,20 @@
           "frameOffset": [
             0,
             1
+          ],
+          "decodedRgbaSha256": "270563e7e6e4ea05943dd973d438efa9f279f41615841cc65add5903af828bd6",
+          "alphaExtrema": [
+            0,
+            255
           ]
         }
       ],
-      "rendererKind": "common-button",
+      "purpose": "spring-festival-dialog-close",
       "caption": "关闭",
-      "visualAccepted": false,
-      "nativeRuntimeVerified": false
+      "supersededFile": "assets/native-client-ui/login-v1/patch/object/ui/common/btn_close.img",
+      "supersededSha256": "eeeceb517f76268501ed97ec0e6d0e993f547c5a2e6380f5a6ca7e03b03c92bf",
+      "nativeRuntimeVerified": false,
+      "visualAccepted": false
     },
     {
       "file": "assets/native-client-ui/login-v1/patch/object/ui/common/btn_confirm.img",
@@ -1051195,7 +1051254,7 @@
   "sourcePositionsMeaning": "Declared frame records; nonemptyPositions excludes original structural empty records.",
   "builder": {
     "file": "scripts/build-native-art-bundle.py",
-    "sha256": "93ca01b6ab5cda3d81b89c2954d21cbe442e2e6c5fe655d4b5b814c3ef4a05f2"
+    "sha256": "d6a2ba2e7dc61304b025bde21f8f7d59179faf8511761f2a1ff1be5a79eee5e3"
   },
   "newModelGeneration": false,
   "nativeBuildInvokesImageModel": false,

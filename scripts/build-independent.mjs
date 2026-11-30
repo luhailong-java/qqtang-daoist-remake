@@ -1,6 +1,7 @@
 import {createHash} from 'node:crypto';
 import {lstat,mkdir,mkdtemp,readFile,realpath,rename,rm,writeFile} from 'node:fs/promises';
 import path from 'node:path';
+import {CLASSIC_PROFILE_PORTRAITS} from '../src/classic-character-identity.js';
 
 const root=await realpath(path.resolve(import.meta.dirname,'..'));
 const output=path.join(root,'dist-independent');
@@ -115,6 +116,7 @@ const springInterface='assets/ui/spring-festival-v3';
 const currentSpring=await Promise.all(['forms/manifest.json','scoreboard/manifest.json','illustrations.json']
   .map(file=>readJson(springInterface+'/'+file)));
 for(const {file,sha256} of currentSpring.flatMap(group=>group.exports))trackAsset(file,sha256);
+for(const {file,sha256} of Object.values(CLASSIC_PROFILE_PORTRAITS))trackAsset(file,sha256);
 const generated=new Map([
   ['index.html',index.replace('</head>','<meta name="linghu-build" content="independent"></head>')],
   ['package.json',{name:'linghu-independent-preview',private:true,type:'module',
