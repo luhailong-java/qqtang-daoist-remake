@@ -78,6 +78,41 @@ test('synthetic normal/Boss appearances remain distinct from exact native entity
   assert.deepEqual(game, before);
 });
 
+test('Spring preview selects its paintings without remapping established creature identities', async () => {
+  const files = ['assets/effects/spring-festival-v1/manifest.json','assets/creatures/spring-festival-v1/manifest.json'];
+  const season = new Map(await Promise.all(files.map(async file => [file, JSON.parse(await readFile(rootFile(file), 'utf8'))])));
+  const arts = new Map();
+  for (const entries of season.values()) for (const entry of entries.exports) {
+    const bytes = await readFile(rootFile(entry.file));
+    assert.equal(createHash('sha256').update(bytes).digest('hex'), entry.sha256);
+    assert.deepEqual([bytes.readUInt32BE(16), bytes.readUInt32BE(20), bytes[25]], [entry.width, entry.height, 6]);
+    arts.set(entry.id, entry);
+  }
+  const runtime = createBattleArtRuntime({
+    springFestival: true,
+    fetchImpl: async path => {
+      const file = path.replace(/^\.\//, '');
+      return {ok: true, json: async () => season.get(file) ?? manifests.get(file)};
+    },
+    createImage: () => ({async decode() {
+      const file = this.src.slice(2);
+      const entry = [...arts.values()].find(candidate => candidate.file === file);
+      [this.naturalWidth, this.naturalHeight] = entry ? [entry.width, entry.height] : dimensions.get(file);
+    }}),
+  });
+  await runtime.preloadDefaults();
+  assert.deepEqual(runtime.status().errors, []);
+  const drawn = [];
+  const ctx = {drawImage: image => drawn.push(image.src.slice(2))};
+  assert.ok(runtime.drawBlast(ctx, 0, 0, 84, 84));
+  assert.ok(runtime.drawHeldShield(ctx, {alive: true, shield: true}, 0, 0, 108, 108));
+  const game = createGame({mode: 'adventure', map: 'spring-lantern-court'});
+  for (const boss of [false, true]) assert.ok(runtime.drawMonster(ctx, {boss}, game, 0, 0, 84, 84));
+  assert.deepEqual(drawn, ['burst', 'held-shield', 'normal', 'boss'].map(id => arts.get(id).file));
+  assert.equal(runtime.monsterDescriptor({entityId: 30006}, game).asset.artworkCatalogEntityId, 30006);
+  assert.equal(runtime.monsterDescriptor({boss: true}, {...game, map: 'courtyard'}).asset.artworkCatalogEntityId, 30006);
+});
+
 test('currently used paintings have exact PNG hashes, dimensions and a present generation/provenance chain', async () => {
   const {runtime} = fixture(); await runtime.load();
   const selected = selectedCandidates(runtime);

@@ -6,6 +6,8 @@ const MANIFESTS = Object.freeze({
   flames: 'assets/effects/flames/manifest.json',
   states: 'assets/effects/states/manifest.json',
   props: 'assets/runtime/battle-props-20261112/manifest.json',
+  springEffects: 'assets/effects/spring-festival-v1/manifest.json',
+  springCreatures: 'assets/creatures/spring-festival-v1/manifest.json',
 });
 const PICKUP_SCENES = Object.freeze({capacity: 1, range: 2, speed: 3});
 // These are original appearances for the synthetic draft waves, not native wave/entity assignments.
@@ -36,8 +38,9 @@ function asset(entry, manifest, extra = {}) {
 }
 
 export function createBattleArtRuntime({fetchImpl = globalThis.fetch,
-  createImage = () => new globalThis.Image()} = {}) {
+  createImage = () => new globalThis.Image(), springFestival = false} = {}) {
   const pickups = new Map(), creatures = new Map(), props = new Map(), images = new Map(), errors = [];
+  const spring = new Map();
   let bubble = null, blast = null, heldShield = null, rescueLower = null, rescueUpper = null, loading;
 
   async function read(manifest, apply) {
@@ -49,8 +52,25 @@ export function createBattleArtRuntime({fetchImpl = globalThis.fetch,
       apply(data);
     } catch (error) { errors.push({manifest, message: String(error.message || error)}); }
   }
+  function readSpring(manifest, ids) {
+    return read(manifest, ({exports}) => {
+      for (const id of ids) {
+        const matches = exports.filter(entry => entry.id === id);
+        if (matches.length !== 1) {
+          errors.push({manifest, message: 'Invalid Spring Festival slot: ' + id});
+          continue;
+        }
+        try { spring.set(id, asset(matches[0], manifest)); }
+        catch (error) { errors.push({manifest, message: error.message}); }
+      }
+    });
+  }
   function load() {
     loading ??= Promise.all([
+      ...(springFestival ? [
+        readSpring(MANIFESTS.springEffects, ['burst', 'held-shield']),
+        readSpring(MANIFESTS.springCreatures, ['normal', 'boss']),
+      ] : []),
       read(MANIFESTS.pickups, data => {
         const entries = new Map();
         for (const entry of data.pieces) {
@@ -128,6 +148,9 @@ export function createBattleArtRuntime({fetchImpl = globalThis.fetch,
         appearanceMapping: 'explicit-entity-id'}) : null;
     }
     if (game?.mapKind !== 'draft-map' || game?.mode !== 'adventure') return null;
+    const preferred = game.map === 'spring-lantern-court' ? spring.get(monster.boss ? 'boss' : 'normal') : null;
+    if (preferred && requestImage(preferred).ready) return Object.freeze({asset: preferred, sourceEntityId: null,
+      appearanceMapping: 'spring-festival-skin-for-synthetic-draft-role'});
     const selected = creatures.get(DRAFT_SKINS[monster?.boss ? 'boss' : 'ordinary']);
     return selected ? Object.freeze({asset: selected, sourceEntityId: null,
       appearanceMapping: 'original-temporary-skin-for-synthetic-draft-role'}) : null;
@@ -178,7 +201,8 @@ export function createBattleArtRuntime({fetchImpl = globalThis.fetch,
   }
   async function preloadDefaults() {
     await load();
-    await Promise.all([pickups.get(1), pickups.get(2), pickups.get(3), bubble, blast, heldShield, rescueLower, rescueUpper, ...props.values()]
+    await Promise.all([pickups.get(1), pickups.get(2), pickups.get(3), bubble, blast, heldShield,
+      rescueLower, rescueUpper, ...props.values(), ...spring.values()]
       .filter(Boolean).map(descriptor => requestImage(descriptor).promise));
     return status();
   }
@@ -198,13 +222,17 @@ export function createBattleArtRuntime({fetchImpl = globalThis.fetch,
     drawProp: (ctx, slot, ...bounds) => draw(ctx, props.get(slot), ...bounds),
     drawMonster: (ctx, monster, game, ...bounds) => draw(ctx, monsterDescriptor(monster, game)?.asset, ...bounds),
     drawBubble: (ctx, ...bounds) => draw(ctx, bubble, ...bounds),
-    drawBlast: (ctx, ...bounds) => draw(ctx, blast, ...bounds),
+    drawBlast: (ctx, ...bounds) => draw(ctx, spring.get('burst'), ...bounds) || draw(ctx, blast, ...bounds),
     drawHeldShield: (ctx, player, ...bounds) => player?.alive === true && player.shield === true
-      && player.trappedUntil == null && draw(ctx, heldShield, ...bounds)});
+      && player.trappedUntil == null
+      && (draw(ctx, spring.get('held-shield'), ...bounds) || draw(ctx, heldShield, ...bounds))});
 }
 
-const runtime = createBattleArtRuntime();
-export const loadBattleArt = () => runtime.preloadDefaults();
+let runtime = createBattleArtRuntime();
+export function loadBattleArt({springFestival = false} = {}) {
+  if (springFestival) runtime = createBattleArtRuntime({springFestival});
+  return runtime.preloadDefaults();
+}
 export const drawBattlePickup = (...args) => runtime.drawPickup(...args);
 export const drawBattleProp = (...args) => runtime.drawProp(...args);
 export const drawBattleMonster = (...args) => runtime.drawMonster(...args);

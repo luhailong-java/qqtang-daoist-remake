@@ -59,3 +59,38 @@ test('a stale idle or run manifest cannot restore rejected character identities'
   }
   await setImmediate();assert.equal(decoded,0);
 });
+
+test('independent preview draws the approved character identity with each exact four-way sprite and common foot anchor', async t => {
+  const file = 'assets/characters/classics-independent-battle-v1/manifest.json';
+  const data = JSON.parse(await readFile(fromRoot(file), 'utf8'));
+  const present = new Set(data.frames.map(frame => frame.characterId));
+  for (const id of ['maomao', 'asha', 'wukong']) assert.ok(present.has(id));
+  const expected = CHARACTERS.filter(character => present.has(character.id))
+    .flatMap(character => ['N', 'E', 'S', 'W'].map(direction => `${character.id}/${direction}`));
+  assert.deepEqual(data.frames.map(frame => `${frame.characterId}/${frame.direction}`).sort(), expected.sort());
+  for (const frame of data.frames) {
+    const png = await readFile(fromRoot(frame.file));
+    assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20), png[25]], [256, 256, 6]);
+    assert.equal(createHash('sha256').update(png).digest('hex'), frame.sha256);
+  }
+  const paths = [];
+  t.mock.method(globalThis, 'fetch', async url => {
+    paths.push(url);
+    assert.equal(url, './' + file);
+    return {ok: true, json: async () => data};
+  });
+  globalThis.Image = class { async decode() { this.naturalWidth = 256; } };
+  t.after(() => { delete globalThis.Image; });
+  const isolated = await import('../src/character-motion.js?independent-four-way-test');
+  await isolated.loadCharacterIdle({independent: true});
+  const painted = [];
+  const ctx = {drawImage: (image, ...bounds) => painted.push([image.src, ...bounds])};
+  for (const frame of data.frames) {
+    assert.equal(isolated.drawCharacterIdle(ctx, frame.characterId, frame.direction, 64, 112, 128), true);
+    assert.deepEqual(painted.at(-1), [frame.file, 0, 0, 128, 128]);
+  }
+  for (const character of CHARACTERS.filter(character => !present.has(character.id))) {
+    assert.equal(isolated.drawCharacterIdle(ctx, character.id, 'E', 64, 112, 128), false);
+  }
+  assert.equal(paths.length, 1);
+});

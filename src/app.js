@@ -264,7 +264,7 @@ function accept(snapshot){
   if(r?.game&&r.paused&&modal!=='paused'&&!modal)showPaused();
 }
 function setConnection(value){connected=value;if(!value)gameAudio.resetEvents();const el=$('.top-status .connection');if(el){el.className='connection '+(value?'online':'offline');el.textContent=value?'本地服务已连接':'连接恢复中 · 点此重连';}}
-function showModal(title,body,actions='',kind='generic'){lastFocus=document.activeElement;modal=kind;modalGameId=['result','paused'].includes(kind)?room()?.game?.id||null:null;modalRoot.innerHTML=`<div class="modal-backdrop"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="modal-head"><h2 id="modal-title">${title}</h2>${kind==='paused'?'':`<button class="icon-btn" data-action="close-modal" aria-label="关闭弹窗">${ico('close')}</button>`}</div><div class="modal-body">${body}</div>${actions?`<div class="modal-actions">${actions}</div>`:''}</section></div>`;app.inert=true;document.body.classList.add('modal-open');pressed.clear();held=null;requestAnimationFrame(()=>($('#modal-root input')||$('#modal-root button'))?.focus());}
+function showModal(title,body,actions='',kind='generic'){lastFocus=document.activeElement;modal=kind;modalGameId=['result','paused'].includes(kind)?room()?.game?.id||null:null;modalRoot.innerHTML=`<div class="modal-backdrop"><section class="modal${independentBuild?' festival-dialog':''}" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="modal-head"><h2 id="modal-title">${title}</h2>${kind==='paused'?'':`<button class="icon-btn" data-action="close-modal" aria-label="关闭弹窗">${ico('close')}</button>`}</div><div class="modal-body">${body}</div>${actions?`<div class="modal-actions">${actions}</div>`:''}</section></div>`;app.inert=true;document.body.classList.add('modal-open');pressed.clear();held=null;requestAnimationFrame(()=>($('#modal-root input')||$('#modal-root button'))?.focus());}
 function closeModal(){modal='';modalGameId=null;modalRoot.innerHTML='';app.inert=false;document.body.classList.remove('modal-open');if(lastFocus?.isConnected)lastFocus.focus();pressed.clear();held=null;}
 function showPaused(){showModal('对局已暂停','<p>房主已暂停，计时和对局状态均已冻结。</p>',owner()?'<button class="btn primary" data-action="resume">继续游戏</button>':'<p class="muted">等待房主继续。</p>','paused');}
 function rules(){
@@ -357,10 +357,10 @@ function paintBoard(canvas,g,preview=false){
     if(motion.x!==p.x||motion.y!==p.y){if(now-motion.lastMove>220)motion.start=now;motion.x=p.x;motion.y=p.y;motion.lastMove=now;}
     entities.push({sortY:(p.y+.8)*cell,draw:()=>{
       ctx.fillStyle=p.team==='red'?'#d77972':'#659ac1';ctx.beginPath();ctx.ellipse(p.x*64+32,p.y*64+51,22,8,0,0,Math.PI*2);ctx.fill();
-      const paintedTrapped=p.trappedUntil&&drawTrappedArt(ctx,p.character,p.x*64+32,p.y*64+26);
+      const paintedTrapped=!independentBuild&&p.trappedUntil&&drawTrappedArt(ctx,p.character,p.x*64+32,p.y*64+26);
       if(!paintedTrapped){
-        const animated=!preview&&!p.trappedUntil&&now-motion.lastMove<190&&drawCharacterMotion(ctx,p.character,p.x*64+32,p.y*64+59,110,{action:'run',direction:p.facing,elapsedMs:now-motion.start,allowCandidate:true});
-        const directional=!animated&&!p.trappedUntil&&drawCharacterIdle(ctx,p.character,p.facing,p.x*64+32,p.y*64+59,110);
+        const animated=!independentBuild&&!preview&&!p.trappedUntil&&now-motion.lastMove<190&&drawCharacterMotion(ctx,p.character,p.x*64+32,p.y*64+59,110,{action:'run',direction:p.facing,elapsedMs:now-motion.start,allowCandidate:true});
+        const directional=!animated&&(independentBuild||!p.trappedUntil)&&drawCharacterIdle(ctx,p.character,p.facing,p.x*64+32,p.y*64+59,110);
         if(!animated&&!directional)drawSprite(ctx,char(p.character).sprite,p.x*64-9,p.y*64-27,82,90);
       }
       if (!preview) {
@@ -495,8 +495,8 @@ window.addEventListener('blur',()=>{pressed.clear();held=null;});document.addEve
 function animate(now){if(view==='battle'&&room()?.game){paintBoard($('#arena'),room().game);const dir=held||directions[[...pressed][0]];if(dir&&now-lastInput>=90)sendMove(dir);}requestAnimationFrame(animate);}
 for(const event of ['pointerdown','keydown'])document.addEventListener(event,()=>{void gameAudio.unlock();},{once:true});
 void gameAudio.loadManifest();
-const artLoads=[loadArt(),loadBattleArt(),loadMapDirectory().catch(()=>null)];
-if(independentBuild)artLoads.push(loadSpringCourtArt());
+const artLoads=[loadArt(),loadBattleArt({springFestival:independentBuild}),loadMapDirectory().catch(()=>null)];
+if(independentBuild)artLoads.push(loadSpringCourtArt(),loadCharacterIdle({independent:true}));
 if(!independentBuild){
   loadTrappedArt();
   loadCharacterIdle();

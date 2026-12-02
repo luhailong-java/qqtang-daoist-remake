@@ -1,7 +1,7 @@
 import {createHash} from 'node:crypto';
 import {lstat,mkdir,mkdtemp,readFile,realpath,rename,rm,writeFile} from 'node:fs/promises';
 import path from 'node:path';
-import {CLASSIC_PROFILE_PORTRAITS} from '../src/classic-character-identity.js';
+import {CLASSIC_PROFILE_PORTRAITS,matchesClassicCharacterFrame} from '../src/classic-character-identity.js';
 
 const root=await realpath(path.resolve(import.meta.dirname,'..'));
 const output=path.join(root,'dist-independent');
@@ -13,7 +13,9 @@ const fixedFiles=new Set(['index.html','启动灵葫大作战.cmd','package.json
 const runtimeJson=new Set(['assets/art.json','assets/audio/original-v1/manifest.json',
   'assets/effects/bubbles/manifest.json','assets/effects/flames/manifest.json',
   'assets/effects/states/manifest.json','assets/items/battlefield/art.json',
-  'assets/maps/exploration/creatures/art.json','assets/runtime/battle-props-20261112/manifest.json']);
+  'assets/maps/exploration/creatures/art.json','assets/runtime/battle-props-20261112/manifest.json',
+  'assets/effects/spring-festival-v1/manifest.json','assets/creatures/spring-festival-v1/manifest.json',
+  'assets/characters/classics-independent-battle-v1/manifest.json']);
 const forbidden=/qqtang|native-client|provenance|references?|candidates?|source-(?:decoded|preview)|\b(?:native|legacy|backup|history)\b/i;
 const isRuntimeFile=file=>typeof file==='string' && !forbidden.test(file)
   && (fixedFiles.has(file) || runtimeJson.has(file) || /^src\/[a-z0-9-]+\.(?:js|css)$/.test(file)
@@ -119,7 +121,26 @@ for(const {file,sha256} of currentSpring.flatMap(group=>group.exports))trackAsse
 const springFestival=await Promise.all(['room-signals','court-props']
   .map(group=>readJson('assets/ui/spring-festival-v4/'+group+'/manifest.json')));
 for(const {file,sha256} of springFestival.flatMap(group=>group.exports))trackAsset(file,sha256);
+const springDialog=await readJson('assets/ui/spring-festival-v5/dialog/manifest.json');
+for(const {file,sha256} of springDialog.exports)trackAsset(file,sha256);
 for(const {file,sha256} of Object.values(CLASSIC_PROFILE_PORTRAITS))trackAsset(file,sha256);
+const idleFile='assets/characters/classics-independent-battle-v1/manifest.json';
+const {frames:idleFrames}=await readJson(idleFile);
+if (!Array.isArray(idleFrames) || !idleFrames.length) throw new Error('Spring character artwork missing');
+const byHero=new Map();
+const publishedIdle=idleFrames.map(frame=>{
+  const {characterId,appearanceIdentity,direction,width,height,anchor}=frame;
+  if (!matchesClassicCharacterFrame(characterId, frame) || !['N','E','S','W'].includes(direction)
+      || width!==256 || height!==256 || anchor?.[0]!==128 || anchor?.[1]!==224
+      || !frame.file.startsWith('assets/characters/classics-independent-battle-v1/')){
+    throw new Error('Invalid Spring character frame: '+frame.file);
+  }
+  const seen=byHero.get(characterId)??new Set();
+  if (seen.has(direction)) throw new Error('Duplicate Spring character direction');
+  seen.add(direction);byHero.set(characterId,seen);
+  return {...imageFields(frame),characterId,appearanceIdentity,direction,anchor};
+});
+if ([...byHero.values()].some(directions=>directions.size!==4)) throw new Error('Incomplete Spring character direction set');
 const generated=new Map([
   ['index.html',index.replace('</head>','<meta name="linghu-build" content="independent"></head>')],
   ['package.json',{name:'linghu-independent-preview',private:true,type:'module',
@@ -132,6 +153,11 @@ const generated=new Map([
   ['assets/effects/flames/manifest.json',await selectedFrames('assets/effects/flames/manifest.json','resources',[['flame10_stand',0]])],
   ['assets/effects/states/manifest.json',await selectedFrames('assets/effects/states/manifest.json','resources',
     [['magic3',2],['magic40',0],['magic41',0]])],
+  ['assets/effects/spring-festival-v1/manifest.json',await selectedImages(
+    'assets/effects/spring-festival-v1/manifest.json','exports','id',['burst','held-shield'])],
+  ['assets/creatures/spring-festival-v1/manifest.json',await selectedImages(
+    'assets/creatures/spring-festival-v1/manifest.json','exports','id',['normal','boss'])],
+  [idleFile,{schemaVersion:1,frames:publishedIdle}],
   ['assets/runtime/battle-props-20261112/manifest.json',await selectedImages('assets/runtime/battle-props-20261112/manifest.json',
     'pieces','slot',['needle','shield','bun'])],
 ]);

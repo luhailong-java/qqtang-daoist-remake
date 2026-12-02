@@ -208,6 +208,13 @@ input:disabled,select:disabled,textarea:disabled{
 .scoreboard .team-score b{font-size:1.4em}
 .modal-head .icon-btn{width:44px;height:44px}
 .modal-head .painted-icon{width:32px;height:32px;flex-basis:32px}
+.modal.festival-dialog{
+  border-image:url('../assets/ui/spring-festival-v5/dialog/panel.png') 76 86 fill / 31px 34px stretch;
+  background:none;
+}
+@media(max-width:650px){
+  .modal.festival-dialog{border-image-width:23px 26px}
+}
 .modal-head h2{color:#294c3d}
 .modal-body{color:#4e5342}
 .profile-stage,.character-card .character-art{

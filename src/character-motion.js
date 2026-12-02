@@ -10,6 +10,8 @@ let manifestPromise = null;
 let manifestError = null;
 const idleFrames = new Map();
 let idlePromise;
+const IDLE_MANIFEST = 'assets/characters/idle/v1/manifest.json';
+const INDEPENDENT_IDLE_MANIFEST = 'assets/characters/classics-independent-battle-v1/manifest.json';
 
 export function characterMotionId(id) { return aliases[id] || id; }
 
@@ -45,15 +47,19 @@ export function characterMotionStatus(id) {
 
 export function characterMotionLoadError() { return manifestError; }
 
-export function loadCharacterIdle() {
-  idlePromise ??= fetch('./assets/characters/idle/v1/manifest.json').then(async response => {
+export function loadCharacterIdle({independent = false} = {}) {
+  idlePromise ??= fetch('./' + (independent ? INDEPENDENT_IDLE_MANIFEST : IDLE_MANIFEST)).then(async response => {
     if (!response.ok) return;
     const data = await response.json();
     if (data.schemaVersion !== 1 || !Array.isArray(data.frames)) return;
     for (const frame of data.frames) {
       if (!matchesClassicCharacterFrame(frame.characterId, frame)) continue;
+      if (independent && (!['N', 'E', 'S', 'W'].includes(frame.direction)
+        || frame.width !== 256 || frame.height !== 256 || frame.anchor?.[0] !== 128 || frame.anchor?.[1] !== 224
+        || !frame.file.startsWith('assets/characters/classics-independent-battle-v1/'))) continue;
       idleFrames.set(`${frame.characterId}/${frame.direction}`, frame);
     }
+    if (independent) await Promise.all([...idleFrames.values()].map(frame => loadFrame(frame.file)));
   }).catch(() => {});
   return idlePromise;
 }
