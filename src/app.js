@@ -3,7 +3,10 @@ import {network} from './net.js';
 import {loadArt,sprite,drawSprite} from './art.js';
 import {GameAudio} from './game-audio.js';
 import {loadMapArt,prepareMapArt,paintSourceMap} from './map-art.js';
-import {loadCharacterMotion,drawCharacterMotion,loadCharacterIdle,drawCharacterIdle} from './character-motion.js';
+import {
+  loadCharacterMotion,drawCharacterMotion,loadCharacterIdle,drawCharacterIdle,
+  loadIndependentRunPoses,drawIndependentRunPose,
+} from './character-motion.js';
 import {GAME_NAME,GAME_TAGLINE} from './branding.js';
 import {resultPresentation} from './result-art.js';
 import {loadTrappedArt,drawTrappedArt} from './trapped-art.js';
@@ -353,13 +356,27 @@ function paintBoard(canvas,g,preview=false){
   }});
   for(const p of g.players)if(p.alive){
     let motion=history.players.get(p.id);
-    if(!motion){motion={x:p.x,y:p.y,lastMove:-Infinity,start:now};history.players.set(p.id,motion);}
-    if(motion.x!==p.x||motion.y!==p.y){if(now-motion.lastMove>220)motion.start=now;motion.x=p.x;motion.y=p.y;motion.lastMove=now;}
+    if(!motion){
+      motion={x:p.x,y:p.y,lastMove:-Infinity,start:now,stepAt:-Infinity,stepFacing:null};
+      history.players.set(p.id,motion);
+    }
+    if(motion.x!==p.x||motion.y!==p.y){
+      const dx=p.x-motion.x,dy=p.y-motion.y;
+      const singleStep=Math.abs(dx)+Math.abs(dy)===1;
+      motion.stepAt=singleStep?now:-Infinity;
+      motion.stepFacing=singleStep?{dx,dy}:null;
+      if(now-motion.lastMove>220)motion.start=now;
+      motion.x=p.x;motion.y=p.y;motion.lastMove=now;
+    }
     entities.push({sortY:(p.y+.8)*cell,draw:()=>{
       ctx.fillStyle=p.team==='red'?'#d77972':'#659ac1';ctx.beginPath();ctx.ellipse(p.x*64+32,p.y*64+51,22,8,0,0,Math.PI*2);ctx.fill();
       const paintedTrapped=!independentBuild&&p.trappedUntil&&drawTrappedArt(ctx,p.character,p.x*64+32,p.y*64+26);
       if(!paintedTrapped){
-        const animated=!independentBuild&&!preview&&!p.trappedUntil&&now-motion.lastMove<190&&drawCharacterMotion(ctx,p.character,p.x*64+32,p.y*64+59,110,{action:'run',direction:p.facing,elapsedMs:now-motion.start,allowCandidate:true});
+        const rootX=p.x*64+32,rootY=p.y*64+59;
+        const animated=!preview&&!p.trappedUntil&&(independentBuild
+          ?drawIndependentRunPose(ctx,p.character,motion.stepFacing,rootX,rootY,110,now-motion.stepAt)
+          :now-motion.lastMove<190&&drawCharacterMotion(ctx,p.character,rootX,rootY,110,
+            {action:'run',direction:p.facing,elapsedMs:now-motion.start,allowCandidate:true}));
         const directional=!animated&&(independentBuild||!p.trappedUntil)&&drawCharacterIdle(ctx,p.character,p.facing,p.x*64+32,p.y*64+59,110);
         if(!animated&&!directional)drawSprite(ctx,char(p.character).sprite,p.x*64-9,p.y*64-27,82,90);
       }
@@ -496,7 +513,7 @@ function animate(now){if(view==='battle'&&room()?.game){paintBoard($('#arena'),r
 for(const event of ['pointerdown','keydown'])document.addEventListener(event,()=>{void gameAudio.unlock();},{once:true});
 void gameAudio.loadManifest();
 const artLoads=[loadArt(),loadBattleArt({springFestival:independentBuild}),loadMapDirectory().catch(()=>null)];
-if(independentBuild)artLoads.push(loadSpringCourtArt(),loadCharacterIdle({independent:true}));
+if(independentBuild)artLoads.push(loadSpringCourtArt(),loadCharacterIdle({independent:true}),loadIndependentRunPoses());
 if(!independentBuild){
   loadTrappedArt();
   loadCharacterIdle();

@@ -357,6 +357,76 @@ input:disabled,select:disabled,textarea:disabled{
 .empty-state>.painted-icon{width:80px;height:80px}
 .seat-art>.painted-icon{width:52px;height:52px}
 .seat-top .tag .painted-icon{width:23px;height:23px;flex-basis:23px;margin-right:3px}
+
+.festival-dialog #volume{
+  appearance:none;
+  width:100%;
+  min-height:44px;
+  --festival-volume-track:url('../assets/ui/spring-festival-settings-v1/slider/track.png');
+  --festival-volume-thumb:url('../assets/ui/spring-festival-settings-v1/slider/thumb.png');
+}
+.festival-dialog #volume::-webkit-slider-runnable-track{
+  height:12px;
+  border-image:var(--festival-volume-track) 0 44 fill / 0 14px stretch;
+}
+.festival-dialog #volume::-moz-range-track{
+  height:12px;
+  border-image:var(--festival-volume-track) 0 44 fill / 0 14px stretch;
+}
+.festival-dialog #volume::-webkit-slider-thumb{
+  appearance:none;
+  width:26px;
+  height:26px;
+  margin-top:-7px;
+  background:var(--festival-volume-thumb) center / contain no-repeat;
+  border:0;
+  box-shadow:none;
+}
+.festival-dialog #volume::-moz-range-thumb{
+  width:26px;
+  height:26px;
+  background:var(--festival-volume-thumb) center / contain no-repeat;
+  border:0;
+  box-shadow:none;
+}
+.festival-dialog #volume:focus-visible{outline:2px solid #367259;outline-offset:3px;border-radius:6px}
+.festival-dialog #volume:active{filter:brightness(1.16)}
+.festival-dialog #volume:disabled{opacity:.6;cursor:default}
+
+.festival-dialog .btn.danger{
+  min-height:44px;
+  padding-inline:clamp(19px,5vw,34px);
+  color:#fff2cf;
+  background:transparent;
+  border:1px solid transparent;
+  border-image:url('../assets/ui/spring-festival-settings-v1/danger/button.png') 16 82 fill / 6px min(30px,28%) stretch;
+  box-shadow:none;
+}
+.festival-dialog .btn.danger:hover:not(:disabled){filter:brightness(1.12)}
+.festival-dialog .btn.danger:active:not(:disabled){filter:brightness(.91)}
+.festival-dialog .btn.danger:focus-visible{outline:2px solid #a44739;outline-offset:3px}
+
+html:has(meta[name="linghu-build"][content="independent"]) #toast{
+  max-width:min(480px,calc(100% - 24px));
+  bottom:calc(24px + env(safe-area-inset-bottom,0px));
+  padding:12px 29px;
+  overflow-wrap:anywhere;
+  color:#fff2cf;
+  background:transparent;
+  border:1px solid transparent;
+  border-image:url('../assets/ui/spring-festival-settings-v1/toast/plate.png') 26 67 fill / 9px 21px stretch;
+  box-shadow:none;
+  font-size:13px;
+  line-height:1.5;
+}
+@media(max-width:900px),(pointer:coarse){
+  html:has(meta[name="linghu-build"][content="independent"]):has(.festival-shell.playing) #toast{
+    bottom:calc(190px + env(safe-area-inset-bottom,0px));
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  html:has(meta[name="linghu-build"][content="independent"]) #toast{transition:none}
+}
 @media(max-width:650px){
   .spring-lobby-heading,.spring-room-heading{
     background-image:linear-gradient(90deg,#faf0dcf7 0%,#faf0dcdb 56%,#faf0dc33),var(--spring-heading-scene);

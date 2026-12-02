@@ -94,3 +94,32 @@ test('independent preview draws the approved character identity with each exact 
   }
   assert.equal(paths.length, 1);
 });
+
+test('independent run poses use the step direction and expire back to the standing fallback', async t => {
+  const filename = 'assets/characters/classics-independent-run-v1/manifest.json';
+  const {frames} = JSON.parse(await readFile(fromRoot(filename), 'utf8'));
+  const expected = CHARACTERS.flatMap(character => ['N', 'E', 'S', 'W'].map(direction => `${character.id}/${direction}`));
+  assert.deepEqual(frames.map(frame => `${frame.characterId}/${frame.direction}`).sort(), expected.sort());
+  t.mock.method(globalThis, 'fetch', async url => {
+    assert.equal(url, './' + filename);
+    return {ok: true, json: async () => ({schemaVersion: 1, frames})};
+  });
+  globalThis.Image = class { async decode() { this.naturalWidth = 256; } };
+  t.after(() => { delete globalThis.Image; });
+  const isolated = await import('../src/character-motion.js?independent-run-timing-test');
+  await isolated.loadIndependentRunPoses();
+  const painted = [];
+  const ctx = {drawImage: (image, ...bounds) => painted.push([image.src, ...bounds])};
+  const vectors = {N:{dx:0,dy:-1}, E:{dx:1,dy:0}, S:{dx:0,dy:1}, W:{dx:-1,dy:0}};
+  for (const frame of frames) {
+    const png = await readFile(fromRoot(frame.file));
+    assert.equal(createHash('sha256').update(png).digest('hex'), frame.sha256);
+    assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20), png[25]], [256, 256, 6]);
+    const draw = (facing, time) => isolated.drawIndependentRunPose(ctx, frame.characterId, facing, 64, 112, 128, time);
+    assert.equal(draw(vectors[frame.direction], 80), true);
+    assert.deepEqual(painted.at(-1), [frame.file, 0, 0, 128, 128]);
+    assert.equal(draw(vectors[frame.direction], 150), false);
+    assert.equal(draw(vectors[frame.direction], -1), false);
+    assert.equal(draw(null, 80), false);
+  }
+});

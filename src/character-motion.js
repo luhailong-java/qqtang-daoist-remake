@@ -9,9 +9,13 @@ let manifest = null;
 let manifestPromise = null;
 let manifestError = null;
 const idleFrames = new Map();
+const runPoses = new Map();
 let idlePromise;
+let runPosePromise;
 const IDLE_MANIFEST = 'assets/characters/idle/v1/manifest.json';
 const INDEPENDENT_IDLE_MANIFEST = 'assets/characters/classics-independent-battle-v1/manifest.json';
+const INDEPENDENT_RUN_MANIFEST = 'assets/characters/classics-independent-run-v1/manifest.json';
+const STEP_POSE_DURATION_MS = 150;
 
 export function characterMotionId(id) { return aliases[id] || id; }
 
@@ -47,8 +51,8 @@ export function characterMotionStatus(id) {
 
 export function characterMotionLoadError() { return manifestError; }
 
-export function loadCharacterIdle({independent = false} = {}) {
-  idlePromise ??= fetch('./' + (independent ? INDEPENDENT_IDLE_MANIFEST : IDLE_MANIFEST)).then(async response => {
+function loadPoses(path, target, independent) {
+  return fetch('./' + path).then(async response => {
     if (!response.ok) return;
     const data = await response.json();
     if (data.schemaVersion !== 1 || !Array.isArray(data.frames)) return;
@@ -56,12 +60,21 @@ export function loadCharacterIdle({independent = false} = {}) {
       if (!matchesClassicCharacterFrame(frame.characterId, frame)) continue;
       if (independent && (!['N', 'E', 'S', 'W'].includes(frame.direction)
         || frame.width !== 256 || frame.height !== 256 || frame.anchor?.[0] !== 128 || frame.anchor?.[1] !== 224
-        || !frame.file.startsWith('assets/characters/classics-independent-battle-v1/'))) continue;
-      idleFrames.set(`${frame.characterId}/${frame.direction}`, frame);
+        || !frame.file.startsWith(path.slice(0, path.lastIndexOf('/') + 1)))) continue;
+      target.set(`${frame.characterId}/${frame.direction}`, frame);
     }
-    if (independent) await Promise.all([...idleFrames.values()].map(frame => loadFrame(frame.file)));
+    if (independent) await Promise.all([...target.values()].map(frame => loadFrame(frame.file)));
   }).catch(() => {});
+}
+
+export function loadCharacterIdle({independent = false} = {}) {
+  idlePromise ??= loadPoses(independent ? INDEPENDENT_IDLE_MANIFEST : IDLE_MANIFEST, idleFrames, independent);
   return idlePromise;
+}
+
+export function loadIndependentRunPoses() {
+  runPosePromise ??= loadPoses(INDEPENDENT_RUN_MANIFEST, runPoses, true);
+  return runPosePromise;
 }
 
 function clipFor(id, { action = 'run', direction = 'S', allowCandidate = false } = {}) {
@@ -160,6 +173,16 @@ export function drawCharacterMotion(ctx, id, x, y, size, options = {}) {
 // A directional still is the fallback while a matching run frame is unavailable.
 export function drawCharacterIdle(ctx, id, facing, x, y, size) {
   const frame = idleFrames.get(`${id}/${motionDirection(facing) || 'S'}`);
+  return drawPose(ctx, frame, x, y, size);
+}
+
+export function drawIndependentRunPose(ctx, id, facing, x, y, size, elapsedMs) {
+  const direction = motionDirection(facing);
+  if (!direction || !Number.isFinite(elapsedMs) || elapsedMs < 0 || elapsedMs >= STEP_POSE_DURATION_MS) return false;
+  return drawPose(ctx, runPoses.get(`${id}/${direction}`), x, y, size);
+}
+
+function drawPose(ctx, frame, x, y, size) {
   if (!frame || !(size > 0)) return false;
   const entry = imageCache.get(frame.file);
   if (!entry?.ready) { void loadFrame(frame.file); return false; }

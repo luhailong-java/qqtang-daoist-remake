@@ -1,7 +1,7 @@
 import {createHash} from 'node:crypto';
 import {lstat,mkdir,mkdtemp,readFile,realpath,rename,rm,writeFile} from 'node:fs/promises';
 import path from 'node:path';
-import {CLASSIC_PROFILE_PORTRAITS,matchesClassicCharacterFrame} from '../src/classic-character-identity.js';
+import {CLASSIC_CHARACTER_APPEARANCES,CLASSIC_PROFILE_PORTRAITS,matchesClassicCharacterFrame} from '../src/classic-character-identity.js';
 
 const root=await realpath(path.resolve(import.meta.dirname,'..'));
 const output=path.join(root,'dist-independent');
@@ -15,7 +15,8 @@ const runtimeJson=new Set(['assets/art.json','assets/audio/original-v1/manifest.
   'assets/effects/states/manifest.json','assets/items/battlefield/art.json',
   'assets/maps/exploration/creatures/art.json','assets/runtime/battle-props-20261112/manifest.json',
   'assets/effects/spring-festival-v1/manifest.json','assets/creatures/spring-festival-v1/manifest.json',
-  'assets/characters/classics-independent-battle-v1/manifest.json']);
+  'assets/characters/classics-independent-battle-v1/manifest.json',
+  'assets/characters/classics-independent-run-v1/manifest.json']);
 const forbidden=/qqtang|native-client|provenance|references?|candidates?|source-(?:decoded|preview)|\b(?:native|legacy|backup|history)\b/i;
 const isRuntimeFile=file=>typeof file==='string' && !forbidden.test(file)
   && (fixedFiles.has(file) || runtimeJson.has(file) || /^src\/[a-z0-9-]+\.(?:js|css)$/.test(file)
@@ -123,24 +124,44 @@ const springFestival=await Promise.all(['room-signals','court-props']
 for(const {file,sha256} of springFestival.flatMap(group=>group.exports))trackAsset(file,sha256);
 const springDialog=await readJson('assets/ui/spring-festival-v5/dialog/manifest.json');
 for(const {file,sha256} of springDialog.exports)trackAsset(file,sha256);
+const settingsAssets={
+  slider:['volume-track','volume-thumb'],danger:['leave-danger'],toast:['toast'],
+};
+for(const [group,ids] of Object.entries(settingsAssets)){
+  const manifest=await readJson(`assets/ui/spring-festival-settings-v1/${group}/manifest.json`);
+  for(const id of ids){
+    const {file,sha256}=select(manifest.exports,'id',id);
+    trackAsset(file,sha256);
+  }
+}
 for(const {file,sha256} of Object.values(CLASSIC_PROFILE_PORTRAITS))trackAsset(file,sha256);
 const idleFile='assets/characters/classics-independent-battle-v1/manifest.json';
-const {frames:idleFrames}=await readJson(idleFile);
-if (!Array.isArray(idleFrames) || !idleFrames.length) throw new Error('Spring character artwork missing');
-const byHero=new Map();
-const publishedIdle=idleFrames.map(frame=>{
-  const {characterId,appearanceIdentity,direction,width,height,anchor}=frame;
-  if (!matchesClassicCharacterFrame(characterId, frame) || !['N','E','S','W'].includes(direction)
-      || width!==256 || height!==256 || anchor?.[0]!==128 || anchor?.[1]!==224
-      || !frame.file.startsWith('assets/characters/classics-independent-battle-v1/')){
-    throw new Error('Invalid Spring character frame: '+frame.file);
+const runFile='assets/characters/classics-independent-run-v1/manifest.json';
+async function selectedPoses(file) {
+  const {frames,schemaVersion}=await readJson(file);
+  if (schemaVersion!==1 || !Array.isArray(frames) || !frames.length) {
+    throw new Error('Spring character artwork missing: '+file);
   }
-  const seen=byHero.get(characterId)??new Set();
-  if (seen.has(direction)) throw new Error('Duplicate Spring character direction');
-  seen.add(direction);byHero.set(characterId,seen);
-  return {...imageFields(frame),characterId,appearanceIdentity,direction,anchor};
-});
-if ([...byHero.values()].some(directions=>directions.size!==4)) throw new Error('Incomplete Spring character direction set');
+  const prefix=path.posix.dirname(file)+'/';
+  const byHero=new Map();
+  const published=frames.map(frame=>{
+    const {characterId,appearanceIdentity,direction,width,height,anchor}=frame;
+    if (!matchesClassicCharacterFrame(characterId, frame) || !['N','E','S','W'].includes(direction)
+        || width!==256 || height!==256 || anchor?.[0]!==128 || anchor?.[1]!==224
+        || !frame.file.startsWith(prefix)){
+      throw new Error('Invalid Spring character frame: '+frame.file);
+    }
+    const seen=byHero.get(characterId)??new Set();
+    if (seen.has(direction)) throw new Error('Duplicate Spring character direction');
+    seen.add(direction);byHero.set(characterId,seen);
+    return {...imageFields(frame),characterId,appearanceIdentity,direction,anchor};
+  });
+  if (Object.keys(CLASSIC_CHARACTER_APPEARANCES).some(id=>byHero.get(id)?.size!==4)){
+    throw new Error('Incomplete Spring character direction set: '+file);
+  }
+  return {schemaVersion:1,frames:published};
+}
+const [publishedIdle,publishedRun]=await Promise.all([selectedPoses(idleFile),selectedPoses(runFile)]);
 const generated=new Map([
   ['index.html',index.replace('</head>','<meta name="linghu-build" content="independent"></head>')],
   ['package.json',{name:'linghu-independent-preview',private:true,type:'module',
@@ -157,7 +178,8 @@ const generated=new Map([
     'assets/effects/spring-festival-v1/manifest.json','exports','id',['burst','held-shield'])],
   ['assets/creatures/spring-festival-v1/manifest.json',await selectedImages(
     'assets/creatures/spring-festival-v1/manifest.json','exports','id',['normal','boss'])],
-  [idleFile,{schemaVersion:1,frames:publishedIdle}],
+  [idleFile,publishedIdle],
+  [runFile,publishedRun],
   ['assets/runtime/battle-props-20261112/manifest.json',await selectedImages('assets/runtime/battle-props-20261112/manifest.json',
     'pieces','slot',['needle','shield','bun'])],
 ]);
