@@ -16,7 +16,8 @@ const runtimeJson=new Set(['assets/art.json','assets/audio/original-v1/manifest.
   'assets/maps/exploration/creatures/art.json','assets/runtime/battle-props-20261112/manifest.json',
   'assets/effects/spring-festival-v1/manifest.json','assets/creatures/spring-festival-v1/manifest.json',
   'assets/characters/classics-independent-battle-v1/manifest.json',
-  'assets/characters/classics-independent-run-v1/manifest.json']);
+  'assets/characters/classics-independent-run-v1/manifest.json',
+  'assets/characters/classics-independent-trapped-v1/manifest.json']);
 const forbidden=/qqtang|native-client|provenance|references?|candidates?|source-(?:decoded|preview)|\b(?:native|legacy|backup|history)\b/i;
 const isRuntimeFile=file=>typeof file==='string' && !forbidden.test(file)
   && (fixedFiles.has(file) || runtimeJson.has(file) || /^src\/[a-z0-9-]+\.(?:js|css)$/.test(file)
@@ -124,6 +125,11 @@ const springFestival=await Promise.all(['room-signals','court-props']
 for(const {file,sha256} of springFestival.flatMap(group=>group.exports))trackAsset(file,sha256);
 const springDialog=await readJson('assets/ui/spring-festival-v5/dialog/manifest.json');
 for(const {file,sha256} of springDialog.exports)trackAsset(file,sha256);
+const springPause=await readJson('assets/ui/spring-festival-pause-v1/manifest.json');
+for(const id of ['resume','wait']){
+  const {file,sha256}=select(springPause.exports,'id',id);
+  trackAsset(file,sha256);
+}
 const settingsAssets={
   slider:['volume-track','volume-thumb'],danger:['leave-danger'],toast:['toast'],
 };
@@ -137,6 +143,7 @@ for(const [group,ids] of Object.entries(settingsAssets)){
 for(const {file,sha256} of Object.values(CLASSIC_PROFILE_PORTRAITS))trackAsset(file,sha256);
 const idleFile='assets/characters/classics-independent-battle-v1/manifest.json';
 const runFile='assets/characters/classics-independent-run-v1/manifest.json';
+const trappedFile='assets/characters/classics-independent-trapped-v1/manifest.json';
 async function selectedPoses(file) {
   const {frames,schemaVersion}=await readJson(file);
   if (schemaVersion!==1 || !Array.isArray(frames) || !frames.length) {
@@ -162,6 +169,19 @@ async function selectedPoses(file) {
   return {schemaVersion:1,frames:published};
 }
 const [publishedIdle,publishedRun]=await Promise.all([selectedPoses(idleFile),selectedPoses(runFile)]);
+const trapped=await readJson(trappedFile);
+const playableIds=Object.keys(CLASSIC_CHARACTER_APPEARANCES);
+if(trapped.schemaVersion!==1 || trapped.state!=='trapped' || !Array.isArray(trapped.frames) || trapped.frames.length!==playableIds.length){
+  throw new Error('Incomplete Spring character trapped art');
+}
+const publishedTrapped=playableIds.map(characterId=>{
+  const frame=select(trapped.frames,'characterId',characterId);
+  const expected=path.posix.dirname(trappedFile)+'/'+CLASSIC_CHARACTER_APPEARANCES[characterId].slug+'.png';
+  if(!matchesClassicCharacterFrame(characterId,frame) || frame.file!==expected || frame.width!==256 || frame.height!==256){
+    throw new Error('Invalid Spring trapped character frame: '+frame.file);
+  }
+  return {...imageFields(frame),characterId,appearanceIdentity:frame.appearanceIdentity};
+});
 const generated=new Map([
   ['index.html',index.replace('</head>','<meta name="linghu-build" content="independent"></head>')],
   ['package.json',{name:'linghu-independent-preview',private:true,type:'module',
@@ -180,6 +200,7 @@ const generated=new Map([
     'assets/creatures/spring-festival-v1/manifest.json','exports','id',['normal','boss'])],
   [idleFile,publishedIdle],
   [runFile,publishedRun],
+  [trappedFile,{schemaVersion:1,state:'trapped',frames:publishedTrapped}],
   ['assets/runtime/battle-props-20261112/manifest.json',await selectedImages('assets/runtime/battle-props-20261112/manifest.json',
     'pieces','slot',['needle','shield','bun'])],
 ]);

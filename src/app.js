@@ -267,9 +267,15 @@ function accept(snapshot){
   if(r?.game&&r.paused&&modal!=='paused'&&!modal)showPaused();
 }
 function setConnection(value){connected=value;if(!value)gameAudio.resetEvents();const el=$('.top-status .connection');if(el){el.className='connection '+(value?'online':'offline');el.textContent=value?'本地服务已连接':'连接恢复中 · 点此重连';}}
-function showModal(title,body,actions='',kind='generic'){lastFocus=document.activeElement;modal=kind;modalGameId=['result','paused'].includes(kind)?room()?.game?.id||null:null;modalRoot.innerHTML=`<div class="modal-backdrop"><section class="modal${independentBuild?' festival-dialog':''}" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="modal-head"><h2 id="modal-title">${title}</h2>${kind==='paused'?'':`<button class="icon-btn" data-action="close-modal" aria-label="关闭弹窗">${ico('close')}</button>`}</div><div class="modal-body">${body}</div>${actions?`<div class="modal-actions">${actions}</div>`:''}</section></div>`;app.inert=true;document.body.classList.add('modal-open');pressed.clear();held=null;requestAnimationFrame(()=>($('#modal-root input')||$('#modal-root button'))?.focus());}
+function showModal(title,body,actions='',kind='generic'){lastFocus=document.activeElement;modal=kind;modalGameId=['result','paused'].includes(kind)?room()?.game?.id||null:null;modalRoot.innerHTML=`<div class="modal-backdrop"><section class="modal${independentBuild?' festival-dialog':''}" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1"><div class="modal-head"><h2 id="modal-title">${title}</h2>${kind==='paused'?'':`<button class="icon-btn" data-action="close-modal" aria-label="关闭弹窗">${ico('close')}</button>`}</div><div class="modal-body">${body}</div>${actions?`<div class="modal-actions">${actions}</div>`:''}</section></div>`;app.inert=true;document.body.classList.add('modal-open');pressed.clear();held=null;requestAnimationFrame(()=>($('#modal-root input')||$('#modal-root button')||$('#modal-root [role=dialog]'))?.focus());}
 function closeModal(){modal='';modalGameId=null;modalRoot.innerHTML='';app.inert=false;document.body.classList.remove('modal-open');if(lastFocus?.isConnected)lastFocus.focus();pressed.clear();held=null;}
-function showPaused(){showModal('对局已暂停','<p>房主已暂停，计时和对局状态均已冻结。</p>',owner()?'<button class="btn primary" data-action="resume">继续游戏</button>':'<p class="muted">等待房主继续。</p>','paused');}
+function showPaused(){
+  const host=owner();
+  const text='<p>房主已暂停，计时和对局状态均已冻结。</p>';
+  const art=host?'resume':'wait';
+  const body=independentBuild?`<div class="festival-pause-copy"><img class="festival-pause-art" src="./assets/ui/spring-festival-pause-v1/${art}.png" width="256" height="256" alt="">${text}</div>`:text;
+  showModal('对局已暂停',body,host?'<button class="btn primary" data-action="resume">继续游戏</button>':'<p class="muted">等待房主继续。</p>','paused');
+}
 function rules(){
   const available=independentBuild?MODES.filter(m=>allMaps().some(map=>map.playableModes?.includes(m.id))):MODES;
   const controls=independentBuild?'方向键或 WASD 移动，空格放糖泡。触屏可以使用画面下方的操作键。被困后，靠近的队友可以营救你。拾取针后按 1 自救。':'方向键移动，空格放糖泡。热血足球用空格踢糖泡，推箱子用方向配合空格推射。被困后队友相邻接触营救，敌方接触淘汰。拾取针后按 1 自救。';
@@ -370,7 +376,7 @@ function paintBoard(canvas,g,preview=false){
     }
     entities.push({sortY:(p.y+.8)*cell,draw:()=>{
       ctx.fillStyle=p.team==='red'?'#d77972':'#659ac1';ctx.beginPath();ctx.ellipse(p.x*64+32,p.y*64+51,22,8,0,0,Math.PI*2);ctx.fill();
-      const paintedTrapped=!independentBuild&&p.trappedUntil&&drawTrappedArt(ctx,p.character,p.x*64+32,p.y*64+26);
+      const paintedTrapped=!preview&&p.trappedUntil&&drawTrappedArt(ctx,p.character,p.x*64+32,p.y*64+26,{independent:independentBuild});
       if(!paintedTrapped){
         const rootX=p.x*64+32,rootY=p.y*64+59;
         const animated=!preview&&!p.trappedUntil&&(independentBuild
@@ -392,7 +398,9 @@ function paintBoard(canvas,g,preview=false){
           ctx.fillStyle='#94dbed70';ctx.strokeStyle='#f2ffff';ctx.lineWidth=3;
           ctx.beginPath();ctx.arc(p.x*64+32,p.y*64+26,33,0,Math.PI*2);ctx.fill();ctx.stroke();
         }
-        const label=Math.max(0,(p.trappedUntil-g.time)/1000).toFixed(1),x=p.x*64+32,y=p.y*64+(paintedTrapped?55:33);
+        let labelBaseline=33;
+        if(paintedTrapped)labelBaseline=independentBuild?62:55;
+        const label=Math.max(0,(p.trappedUntil-g.time)/1000).toFixed(1),x=p.x*64+32,y=p.y*64+labelBaseline;
         ctx.fillStyle='#20556a';ctx.textAlign='center';ctx.font='bold 17px sans-serif';
         if(paintedTrapped){ctx.strokeStyle='#f2ffff';ctx.lineWidth=3;ctx.strokeText(label,x,y);}
         ctx.fillText(label,x,y);
@@ -513,7 +521,7 @@ function animate(now){if(view==='battle'&&room()?.game){paintBoard($('#arena'),r
 for(const event of ['pointerdown','keydown'])document.addEventListener(event,()=>{void gameAudio.unlock();},{once:true});
 void gameAudio.loadManifest();
 const artLoads=[loadArt(),loadBattleArt({springFestival:independentBuild}),loadMapDirectory().catch(()=>null)];
-if(independentBuild)artLoads.push(loadSpringCourtArt(),loadCharacterIdle({independent:true}),loadIndependentRunPoses());
+if(independentBuild)artLoads.push(loadSpringCourtArt(),loadCharacterIdle({independent:true}),loadIndependentRunPoses(),loadTrappedArt({independent:true}));
 if(!independentBuild){
   loadTrappedArt();
   loadCharacterIdle();

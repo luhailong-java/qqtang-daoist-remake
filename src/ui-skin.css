@@ -406,6 +406,20 @@ input:disabled,select:disabled,textarea:disabled{
 .festival-dialog .btn.danger:active:not(:disabled){filter:brightness(.91)}
 .festival-dialog .btn.danger:focus-visible{outline:2px solid #a44739;outline-offset:3px}
 
+.festival-pause-copy{
+  display:grid;
+  justify-items:center;
+  gap:12px;
+  padding-block:4px;
+  text-align:center;
+}
+.festival-pause-copy p{margin:0}
+.festival-pause-art{
+  display:block;
+  width:clamp(78px,24vmin,118px);
+  height:auto;
+}
+
 html:has(meta[name="linghu-build"][content="independent"]) #toast{
   max-width:min(480px,calc(100% - 24px));
   bottom:calc(24px + env(safe-area-inset-bottom,0px));

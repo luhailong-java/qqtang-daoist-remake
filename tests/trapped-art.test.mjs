@@ -51,3 +51,37 @@ test('a stale trapped manifest cannot reintroduce the rejected original characte
   for(const id of CHARACTERS.map(entry=>entry.id))assert.equal(isolated.drawTrappedArt({drawImage(){assert.fail('Rejected original character');}},id,32,26),false);
   assert.equal(decoded,0);
 });
+
+test('independent trapped art verifies the four active identities and keeps absent art on the caller fallback', async t=>{
+  const folder='assets/characters/classics-independent-trapped-v1/';
+  const current=JSON.parse(await readFile(fromRoot(folder+'manifest.json'),'utf8'));
+  assert.deepEqual(current.frames.map(frame=>frame.characterId).sort(),CHARACTERS.map(character=>character.id).sort());
+  for(const {file,sha256} of current.frames){
+    const png=await readFile(fromRoot(file));
+    assert.equal(createHash('sha256').update(png).digest('hex'),sha256);
+    assert.deepEqual([png.readUInt32BE(16),png.readUInt32BE(20),png[25]],[256,256,6]);
+  }
+  const compromised=structuredClone(current);
+  compromised.frames[2].file='assets/characters/classics-trapped-v1/sun-wukong.png';
+  t.mock.method(globalThis,'fetch',async url=>{
+    assert.equal(url,'./'+folder+'manifest.json');
+    return {ok:true,json:async()=>compromised};
+  });
+  globalThis.Image=class{
+    async decode(){
+      if(this.src.endsWith('/zhao-yun.png'))throw new Error('Test missing image');
+      this.naturalWidth=this.naturalHeight=256;
+    }
+  };
+  t.after(()=>{delete globalThis.Image;});
+  const independent=await import('../src/trapped-art.js?festival-trapped-test');
+  const draws=[];
+  const context={drawImage:(image,...bounds)=>draws.push([image.src,...bounds])};
+  await independent.loadTrappedArt({independent:true});
+  for(const [id,slug] of [['maomao','guan-yu'],['asha','lin-chong']]){
+    assert.equal(independent.drawTrappedArt(context,id,32,26,{independent:true}),true);
+    assert.deepEqual(draws.at(-1),['./'+folder+slug+'.png',-6,-12,76,76]);
+  }
+  for(const id of ['wukong','titan','unknown'])assert.equal(independent.drawTrappedArt(context,id,32,26,{independent:true}),false);
+  assert.equal(independent.drawTrappedArt(context,'maomao',32,26),false);
+});

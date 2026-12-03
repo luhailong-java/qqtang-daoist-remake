@@ -20,6 +20,10 @@ export const CLASSIC_PROFILE_PORTRAITS = Object.freeze({
     file: 'assets/characters/classics-profile-v1/sun-wukong/portrait.png',
     sha256: '2883871facd96b5dbfc85f29a8d32c50b17f5e20bf130905b581390c40c1f984',
   }),
+  'zhao-yun': Object.freeze({
+    file: 'assets/characters/classics-profile-v1/zhao-yun/portrait.png',
+    sha256: 'b3e17f4cc52fa38255fb393fed5ed34ec70f1c9480526258d7b940383c935639',
+  }),
 });
 
 export function matchesClassicCharacterFrame(localId, frame) {
