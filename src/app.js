@@ -304,6 +304,7 @@ function showResult(g){const p=g.players.find(p=>p.id===state.session.id);if(!p)
 function updateChat(){const el=$('.chat-messages');if(!el||!room())return;const signature=JSON.stringify(room().chat);if(signature!==lastChat){el.innerHTML=chatLines();el.scrollTop=el.scrollHeight;lastChat=signature;}}
 function updateBattle(){const g=room()?.game;if(!g||!$('#arena'))return;const self=g.players.find(p=>p.id===state.session.id);$('#clock').textContent=clock(g.duration-g.time/1000);$('#red-score').textContent=g.scores.red;$('#blue-score').textContent=g.mode==='adventure'?`${g.wave}/${g.totalWaves}`:g.scores.blue;$('#alive-count').textContent=`${g.players.filter(p=>p.alive).length} 人在场`;$('#battle-roster').innerHTML=g.players.map(p=>`<div class="battle-player ${p.team} ${p.alive?'':'out'}"><span class="avatar">${profilePortrait(char(p.character))}</span><span class="player-copy"><strong>${esc(playerName(p))}${p.id===state.session.id?' · 你':''}</strong><small>${char(p.character).name} · ${p.score}分</small></span><span class="player-status">${p.trappedUntil?'被困':!p.alive?p.respawnAt?'待复活':'离场':p.carrying?'携包':'在场'}</span></div>`).join('');$('#my-stats').innerHTML=self?[['糖泡',self.capacity],['威力',self.range],['速度',self.speed],['针',self.inventory?.needle||0],...(g.mode==='push'||g.mode==='adventure'?[['生命',self.hp]]:[])].map(([n,v])=>`<div class="stat"><small>${n}</small><strong>${v}</strong></div>`).join(''):'';$('#event-list').textContent=g.events.slice(-3).map(e=>e.text).join(' · ');const status=room().paused?'全房暂停':self?.trappedUntil?'被困中：等待队友接触营救，或有针时按1':!self?.alive?self?.respawnAt?'等待复活':'你已离场，正在观战':self?.carrying?'携带包子，返回本方基地！':'对局进行中';if($('#match-state').textContent!==status)$('#match-state').textContent=status;}
 const actorPaintState=new WeakMap();
+const RUN_PHASE_RESET_MS=520;
 const springCourtArt={};
 function loadSpringCourtArt(){
   const files={
@@ -360,27 +361,32 @@ function paintBoard(canvas,g,preview=false){
     if(!painted&&g.mapKind==='draft-map'&&g.mode==='adventure'&&m.entityId==null&&m.sourceEntityId==null)drawSprite(ctx,m.boss?6:4,m.x*64-10,m.y*64-20,84,84);ctx.fillStyle='#ae5565';ctx.fillRect(m.x*64+6,m.y*64-7,52*m.hp/m.maxHp,4);
     if(m.boss){ctx.fillStyle='#8c455a';ctx.font='bold 14px sans-serif';ctx.textAlign='center';ctx.fillText('BOSS',m.x*64+32,m.y*64-12);}
   }});
-  for(const p of g.players)if(p.alive){
+  const paused=!preview&&independentBuild&&room()?.paused;
+  for(const p of g.players){
+    if(!p.alive){history.players.delete(p.id);continue;}
     let motion=history.players.get(p.id);
     if(!motion){
-      motion={x:p.x,y:p.y,lastMove:-Infinity,start:now,stepAt:-Infinity,stepFacing:null};
+      motion={x:p.x,y:p.y,lastMove:-Infinity,start:now,stepAt:-Infinity,stepFacing:null,stepPhase:0};
       history.players.set(p.id,motion);
     }
     if(motion.x!==p.x||motion.y!==p.y){
       const dx=p.x-motion.x,dy=p.y-motion.y;
       const singleStep=Math.abs(dx)+Math.abs(dy)===1;
+      const continuous=singleStep&&now-motion.stepAt<=RUN_PHASE_RESET_MS&&motion.stepFacing?.dx===dx&&motion.stepFacing?.dy===dy;
+      motion.stepPhase=continuous?1-motion.stepPhase:0;
       motion.stepAt=singleStep?now:-Infinity;
       motion.stepFacing=singleStep?{dx,dy}:null;
       if(now-motion.lastMove>220)motion.start=now;
       motion.x=p.x;motion.y=p.y;motion.lastMove=now;
     }
+    if(paused||p.trappedUntil)motion.stepAt=-Infinity;
     entities.push({sortY:(p.y+.8)*cell,draw:()=>{
       ctx.fillStyle=p.team==='red'?'#d77972':'#659ac1';ctx.beginPath();ctx.ellipse(p.x*64+32,p.y*64+51,22,8,0,0,Math.PI*2);ctx.fill();
       const paintedTrapped=!preview&&p.trappedUntil&&drawTrappedArt(ctx,p.character,p.x*64+32,p.y*64+26,{independent:independentBuild});
       if(!paintedTrapped){
         const rootX=p.x*64+32,rootY=p.y*64+59;
         const animated=!preview&&!p.trappedUntil&&(independentBuild
-          ?drawIndependentRunPose(ctx,p.character,motion.stepFacing,rootX,rootY,110,now-motion.stepAt)
+          ?drawIndependentRunPose(ctx,p.character,motion.stepFacing,rootX,rootY,110,now-motion.stepAt,motion.stepPhase)
           :now-motion.lastMove<190&&drawCharacterMotion(ctx,p.character,rootX,rootY,110,
             {action:'run',direction:p.facing,elapsedMs:now-motion.start,allowCandidate:true}));
         const directional=!animated&&(independentBuild||!p.trappedUntil)&&drawCharacterIdle(ctx,p.character,p.facing,p.x*64+32,p.y*64+59,110);

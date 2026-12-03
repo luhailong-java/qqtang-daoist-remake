@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "identity": "lin-chong",
+  "sources": {
+    "atlas": {"file": "master-v1.png", "sha256": "c84707d65619bb3f6c8e71b744e8224c7151e121ba9f3fe5dec79994ec5c26a9", "size": [1254, 1254], "mode": "RGBA", "alphaExtrema": [0, 255]},
+    "frontRepair": {"file": "front-repair-v1.png", "sha256": "b761510ff95ca52cf002c3874ac167fb7d91062f5f51b7d6140d360b8b3453fc", "size": [1254, 1254], "mode": "RGBA", "alphaExtrema": [0, 255]}
+  },
+  "coordinates": "Cell-local foot and body points with top-left origin. Source crop and alpha bounding boxes use exclusive right and lower edge.",
+  "directions": [
+    {"id": "E", "source": "atlas", "sourceRect": [0, 0, 627, 627], "bboxAlpha16LTRB": [142, 9, 499, 592], "stanceBootAnchor": [440, 585], "anchorAlpha": 249, "sourceBodyX": 285, "scale": 0.31, "observation": "True right profile. Screen-right boot touches ahead, screen-left heel lifts behind."},
+    {"id": "N", "source": "atlas", "sourceRect": [627, 0, 1254, 627], "bboxAlpha16LTRB": [92, 16, 462, 591], "stanceBootAnchor": [303, 588], "anchorAlpha": 255, "sourceBodyX": 254, "scale": 0.31, "observation": "True rear. Screen-right heel supports, screen-left outsole lifts."},
+    {"id": "W", "source": "atlas", "sourceRect": [0, 627, 627, 1254], "bboxAlpha16LTRB": [137, 21, 543, 593], "stanceBootAnchor": [281, 591], "anchorAlpha": 199, "sourceBodyX": 431, "scale": 0.31, "observation": "True left profile. Screen-left boot supports ahead, screen-right heel lifts behind."},
+    {"id": "S", "source": "frontRepair", "sourceRect": [0, 0, 1254, 1254], "bboxAlpha16LTRB": [221, 37, 975, 1193], "stanceBootAnchor": [711, 1190], "anchorAlpha": 253, "sourceBodyX": 595, "scale": 0.153, "observation": "True front. Screen-right sole supports, screen-left sole lifts on the spear side."}
+  ],
+  "rejectedSourceCell": {"source": "atlas", "sourceRect": [627, 627, 1254, 1254], "reason": "Keeps the first running phase's screen-left support foot."},
+  "weaponVisibleInEachSelectedDrawing": true,
+  "smallestSelectedVisibleGutterAlpha16Px": 9,
+  "userVisualAccepted": false
+}

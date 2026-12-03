@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "hero": "sun-wukong",
+  "rawMaster": {
+    "file": "assets/characters/classics-independent-run-v2/sun-wukong/master-v1.png",
+    "sha256": "78c93b0e2abba16508639d008274d7ba4a1d6951b8f7b3f3dbb078cb6c6b0866",
+    "size": [1254, 1254],
+    "mode": "RGBA",
+    "alphaExtrema": [0, 255]
+  },
+  "sourceCoordinates": "Cell-local. Visible bounds exclude the right and bottom values. The body axis is registered separately from the contacting boot.",
+  "axisMethod": "The best-matching torso and waist crops after testing translations at half resolution used the same x; the W and S regions have additional +/-2 px near matches.",
+  "directionOrder": ["E", "N", "W", "S"],
+  "cells": [
+    {"direction": "E", "sourceCellLTRB": [0, 0, 627, 627], "visibleBoundsAlpha8LTRB": [126, 65, 516, 572], "supportBootXY": [453, 570], "bodyAxisX": 268, "phaseAContactScreenSide": "left", "phaseBContactScreenSide": "right"},
+    {"direction": "N", "sourceCellLTRB": [627, 0, 1254, 627], "visibleBoundsAlpha8LTRB": [110, 65, 479, 575], "supportBootXY": [328, 573], "bodyAxisX": 274, "phaseAContactScreenSide": "left", "phaseBContactScreenSide": "right"},
+    {"direction": "W", "sourceCellLTRB": [0, 627, 627, 1254], "visibleBoundsAlpha8LTRB": [132, 44, 515, 547], "supportBootXY": [194, 545], "bodyAxisX": 388, "phaseAContactScreenSide": "right", "phaseBContactScreenSide": "left"},
+    {"direction": "S", "sourceCellLTRB": [627, 627, 1254, 1254], "visibleBoundsAlpha8LTRB": [90, 29, 494, 549], "supportBootXY": [254, 547], "bodyAxisX": 311, "phaseAContactScreenSide": "right", "phaseBContactScreenSide": "left"}
+  ],
+  "wholeActors": 4,
+  "completeGoldBandedStaffCount": 4,
+  "completeSingleTailCount": 4,
+  "recommendedUniformScale": 0.35,
+  "minimumCellMarginAtAlpha8": 29,
+  "requestedCellMarginFraction": 0.1,
+  "requestedCellMarginMet": false,
+  "nativeRegistrationVerified": false,
+  "userVisualAccepted": false
+}

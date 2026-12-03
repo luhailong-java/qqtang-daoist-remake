@@ -17,6 +17,7 @@ const runtimeJson=new Set(['assets/art.json','assets/audio/original-v1/manifest.
   'assets/effects/spring-festival-v1/manifest.json','assets/creatures/spring-festival-v1/manifest.json',
   'assets/characters/classics-independent-battle-v1/manifest.json',
   'assets/characters/classics-independent-run-v1/manifest.json',
+  'assets/characters/classics-independent-run-v2/manifest.json',
   'assets/characters/classics-independent-trapped-v1/manifest.json']);
 const forbidden=/qqtang|native-client|provenance|references?|candidates?|source-(?:decoded|preview)|\b(?:native|legacy|backup|history)\b/i;
 const isRuntimeFile=file=>typeof file==='string' && !forbidden.test(file)
@@ -143,6 +144,7 @@ for(const [group,ids] of Object.entries(settingsAssets)){
 for(const {file,sha256} of Object.values(CLASSIC_PROFILE_PORTRAITS))trackAsset(file,sha256);
 const idleFile='assets/characters/classics-independent-battle-v1/manifest.json';
 const runFile='assets/characters/classics-independent-run-v1/manifest.json';
+const alternateRunFile='assets/characters/classics-independent-run-v2/manifest.json';
 const trappedFile='assets/characters/classics-independent-trapped-v1/manifest.json';
 async function selectedPoses(file) {
   const {frames,schemaVersion}=await readJson(file);
@@ -168,7 +170,11 @@ async function selectedPoses(file) {
   }
   return {schemaVersion:1,frames:published};
 }
-const [publishedIdle,publishedRun]=await Promise.all([selectedPoses(idleFile),selectedPoses(runFile)]);
+const [publishedIdle,publishedRun,publishedAlternateRun]=await Promise.all([selectedPoses(idleFile),selectedPoses(runFile),selectedPoses(alternateRunFile)]);
+const firstRunDigests=new Map(publishedRun.frames.map(frame=>[`${frame.characterId}/${frame.direction}`,frame.sha256]));
+if(publishedAlternateRun.frames.some(frame=>frame.sha256===firstRunDigests.get(`${frame.characterId}/${frame.direction}`))){
+  throw new Error('Alternate run cycle reuses the first stride image');
+}
 const trapped=await readJson(trappedFile);
 const playableIds=Object.keys(CLASSIC_CHARACTER_APPEARANCES);
 if(trapped.schemaVersion!==1 || trapped.state!=='trapped' || !Array.isArray(trapped.frames) || trapped.frames.length!==playableIds.length){
@@ -200,6 +206,7 @@ const generated=new Map([
     'assets/creatures/spring-festival-v1/manifest.json','exports','id',['normal','boss'])],
   [idleFile,publishedIdle],
   [runFile,publishedRun],
+  [alternateRunFile,publishedAlternateRun],
   [trappedFile,{schemaVersion:1,state:'trapped',frames:publishedTrapped}],
   ['assets/runtime/battle-props-20261112/manifest.json',await selectedImages('assets/runtime/battle-props-20261112/manifest.json',
     'pieces','slot',['needle','shield','bun'])],

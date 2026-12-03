@@ -10,11 +10,13 @@ let manifestPromise = null;
 let manifestError = null;
 const idleFrames = new Map();
 const runPoses = new Map();
+const alternateRunPoses = new Map();
 let idlePromise;
 let runPosePromise;
 const IDLE_MANIFEST = 'assets/characters/idle/v1/manifest.json';
 const INDEPENDENT_IDLE_MANIFEST = 'assets/characters/classics-independent-battle-v1/manifest.json';
 const INDEPENDENT_RUN_MANIFEST = 'assets/characters/classics-independent-run-v1/manifest.json';
+const ALTERNATE_RUN_MANIFEST = 'assets/characters/classics-independent-run-v2/manifest.json';
 const STEP_POSE_DURATION_MS = 150;
 
 export function characterMotionId(id) { return aliases[id] || id; }
@@ -73,7 +75,10 @@ export function loadCharacterIdle({independent = false} = {}) {
 }
 
 export function loadIndependentRunPoses() {
-  runPosePromise ??= loadPoses(INDEPENDENT_RUN_MANIFEST, runPoses, true);
+  runPosePromise ??= Promise.all([
+    loadPoses(INDEPENDENT_RUN_MANIFEST, runPoses, true),
+    loadPoses(ALTERNATE_RUN_MANIFEST, alternateRunPoses, true),
+  ]);
   return runPosePromise;
 }
 
@@ -176,10 +181,12 @@ export function drawCharacterIdle(ctx, id, facing, x, y, size) {
   return drawPose(ctx, frame, x, y, size);
 }
 
-export function drawIndependentRunPose(ctx, id, facing, x, y, size, elapsedMs) {
+export function drawIndependentRunPose(ctx, id, facing, x, y, size, elapsedMs, phase = 0) {
   const direction = motionDirection(facing);
   if (!direction || !Number.isFinite(elapsedMs) || elapsedMs < 0 || elapsedMs >= STEP_POSE_DURATION_MS) return false;
-  return drawPose(ctx, runPoses.get(`${id}/${direction}`), x, y, size);
+  const slot = `${id}/${direction}`;
+  if (phase === 1 && drawPose(ctx, alternateRunPoses.get(slot), x, y, size)) return true;
+  return drawPose(ctx, runPoses.get(slot), x, y, size);
 }
 
 function drawPose(ctx, frame, x, y, size) {
