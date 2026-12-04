@@ -1,0 +1,12 @@
+# 赵云出泡逐图参考
+
+| 成图 | 实际图像输入与用途 |
+| --- | --- |
+| `master-v1.png` | `E:/work/qqtang-daoist-remake/assets/characters/classics-independent-trapped-v1/zhao-yun.png` 提供困在泡里的姿势、玉泡和朱结。<br>`E:/work/qqtang-daoist-remake/assets/characters/classics-independent-battle-v1/zhao-yun/s.png` 确定最终视角、脸型及银盔白翎、青袍和红缨银枪。两图均打开并传入内置生图工具。 |
+| `01-crack.png` | `E:/work/qqtang-daoist-remake/assets/characters/classics-zhao-yun-bubble-escape-v1/master-v1.png` 的左上格，泡沿初裂。 |
+| `02-open.png` | `E:/work/qqtang-daoist-remake/assets/characters/classics-zhao-yun-bubble-escape-v1/master-v1.png` 的右上格，泡壁向两侧打开。 |
+| `03-land.png` | `E:/work/qqtang-daoist-remake/assets/characters/classics-zhao-yun-bubble-escape-v1/master-v1.png` 的左下格，双脚落地。 |
+| `04-ready.png` | `E:/work/qqtang-daoist-remake/assets/characters/classics-zhao-yun-bubble-escape-v1/master-v1.png` 的右下格，收势恢复备战。 |
+| `escape-4x1.png` | `E:/work/qqtang-daoist-remake/assets/characters/classics-zhao-yun-bubble-escape-v1/01-crack.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-zhao-yun-bubble-escape-v1/02-open.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-zhao-yun-bubble-escape-v1/03-land.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-zhao-yun-bubble-escape-v1/04-ready.png`，按先后顺序拼图。 |
+| `escape-preview.png` | `E:/work/qqtang-daoist-remake/assets/characters/classics-independent-trapped-v1/zhao-yun.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-zhao-yun-bubble-escape-v1/01-crack.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-zhao-yun-bubble-escape-v1/02-open.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-zhao-yun-bubble-escape-v1/03-land.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-zhao-yun-bubble-escape-v1/04-ready.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-independent-battle-v1/zhao-yun/s.png`。用现有困泡和站姿分别对照动作首尾。 |
+| `escape-preview.gif` | `E:/work/qqtang-daoist-remake/assets/characters/classics-independent-trapped-v1/zhao-yun.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-zhao-yun-bubble-escape-v1/01-crack.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-zhao-yun-bubble-escape-v1/02-open.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-zhao-yun-bubble-escape-v1/03-land.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-zhao-yun-bubble-escape-v1/04-ready.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-independent-battle-v1/zhao-yun/s.png`。用现有困泡和站姿分别对照动作首尾。 |

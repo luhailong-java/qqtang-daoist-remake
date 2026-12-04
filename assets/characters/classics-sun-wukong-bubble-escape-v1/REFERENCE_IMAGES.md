@@ -1,0 +1,12 @@
+# 孙悟空出泡逐图参考
+
+| 成图 | 实际图像输入和用途 |
+| --- | --- |
+| `master-v1.png` | `E:/work/qqtang-daoist-remake/assets/characters/classics-independent-trapped-v1/sun-wukong.png` 确定困在泡里的动作、暖金扣和玉泡轮廓。<br>`E:/work/qqtang-daoist-remake/assets/characters/classics-independent-battle-v1/sun-wukong/s.png` 确定正面视角、脸型、虎纹衣、尾巴、靴子和金箍棒。两图已打开并传入内置工具。 |
+| `01-crack.png` | `E:/work/qqtang-daoist-remake/assets/characters/classics-sun-wukong-bubble-escape-v1/master-v1.png` 的左上格，泡沿初裂。 |
+| `02-open.png` | `E:/work/qqtang-daoist-remake/assets/characters/classics-sun-wukong-bubble-escape-v1/master-v1.png` 的右上格，泡壁分开。 |
+| `03-land.png` | `E:/work/qqtang-daoist-remake/assets/characters/classics-sun-wukong-bubble-escape-v1/master-v1.png` 的左下格，双脚着地。 |
+| `04-ready.png` | `E:/work/qqtang-daoist-remake/assets/characters/classics-sun-wukong-bubble-escape-v1/master-v1.png` 的右下格，恢复站姿。 |
+| `escape-4x1.png` | `E:/work/qqtang-daoist-remake/assets/characters/classics-sun-wukong-bubble-escape-v1/01-crack.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-sun-wukong-bubble-escape-v1/02-open.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-sun-wukong-bubble-escape-v1/03-land.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-sun-wukong-bubble-escape-v1/04-ready.png`，四帧按先后顺序原尺寸复拼。 |
+| `escape-preview.png` | `E:/work/qqtang-daoist-remake/assets/characters/classics-independent-trapped-v1/sun-wukong.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-sun-wukong-bubble-escape-v1/01-crack.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-sun-wukong-bubble-escape-v1/02-open.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-sun-wukong-bubble-escape-v1/03-land.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-sun-wukong-bubble-escape-v1/04-ready.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-independent-battle-v1/sun-wukong/s.png`。现用的困泡和站姿摆在新动作两端，核对衔接。 |
+| `escape-preview.gif` | `E:/work/qqtang-daoist-remake/assets/characters/classics-independent-trapped-v1/sun-wukong.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-sun-wukong-bubble-escape-v1/01-crack.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-sun-wukong-bubble-escape-v1/02-open.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-sun-wukong-bubble-escape-v1/03-land.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-sun-wukong-bubble-escape-v1/04-ready.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-independent-battle-v1/sun-wukong/s.png`。现用的困泡和站姿摆在新动作两端，核对衔接。 |
