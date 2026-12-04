@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "displayName": "盘龙铜灯兽",
+  "motion": "hit-recovery",
+  "view": "front-three-quarter-facing-screen-left",
+  "sourceImage": {
+    "file": "assets/creatures/spring-festival-boss-hit-v1/master-v1.png",
+    "sha256": "eeedd6ea6d38f0c3be0edc8bc73eb21c4dda9ac17efe71c8bf413a4b423f9fa3"
+  },
+  "generationRecord": {
+    "file": "assets/creatures/spring-festival-boss-hit-v1/master-v1.png.generation.json",
+    "sha256": "52329b03e3fe92ea77edf6a230f69543ac5aab0edff33d165a240cb208c41585"
+  },
+  "actualReferences": [
+    {
+      "file": "assets/creatures/spring-festival-v1/boss.png",
+      "sha256": "5ef4cf70ff61aafb50916593e1d58fb7f218f5ac99bcaab86fee4cb551998fdc",
+      "role": "Reference role specified in the exact submitted prompt",
+      "actualInputAbsolutePath": "E:/work/qqtang-daoist-remake/assets/creatures/spring-festival-v1/boss.png",
+      "purpose": "固定首领左前三分之四视角、身量、配色及底线"
+    },
+    {
+      "file": "assets/creatures/spring-festival-boss-movement-v1/walk-01.png",
+      "sha256": "c08737735fc4575dc05f42fd73dc8a945a748cc88360fb31a2ff2d0e39038a9d",
+      "role": "Reference role specified in the exact submitted prompt",
+      "actualInputAbsolutePath": "E:/work/qqtang-daoist-remake/assets/creatures/spring-festival-boss-movement-v1/walk-01.png",
+      "purpose": "固定四爪轮廓、前爪支撑、场内比例及运动透视"
+    }
+  ],
+  "buildDependencies": [
+    {
+      "file": "assets/creatures/spring-festival-boss-movement-v1/prepare.py",
+      "sha256": "606c62a641c58bb56a70737111ac345203d73c8cb6b85cf85b728adea14096fc"
+    }
+  ],
+  "canvasWH": [
+    384,
+    384
+  ],
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "sourceScale": 0.6309963099630996,
+  "groundAnchorXY": [
+    192,
+    361
+  ],
+  "groundAnchorOrigin": "top-left, bottom boundary exclusive",
+  "normalizedPivotBottomLeft": [
+    0.5,
+    0.059895833333333336
+  ],
+  "previewPlaybackMode": "one-shot",
+  "previewDurationMs": 440,
+  "exports": [
+    {
+      "file": "assets/creatures/spring-festival-boss-hit-v1/hit-01.png",
+      "sha256": "7ac1ea5d036025a54f15eea1979a4152d1e7db05221c4ab9df6ac7ddc407ae3c",
+      "phase": "Impact",
+      "previewDurationMs": 90,
+      "atlasRectXYWH": [
+        0,
+        0,
+        384,
+        384
+      ],
+      "sourceBoundsLTRB": [
+        64,
+        85,
+        591,
+        556
+      ],
+      "alphaBoundsLTRB": [
+        26,
+        64,
+        359,
+        361
+      ],
+      "groundAnchorXY": [
+        192,
+        361
+      ],
+      "bodySwayPx": -3
+    },
+    {
+      "file": "assets/creatures/spring-festival-boss-hit-v1/hit-02.png",
+      "sha256": "78d91ad32867b565b7c834c1431a9039d3523b10117068d8f7c96c18e1312051",
+      "phase": "Recoil",
+      "previewDurationMs": 110,
+      "atlasRectXYWH": [
+        384,
+        0,
+        384,
+        384
+      ],
+      "sourceBoundsLTRB": [
+        669,
+        29,
+        1179,
+        554
+      ],
+      "alphaBoundsLTRB": [
+        33,
+        30,
+        355,
+        361
+      ],
+      "groundAnchorXY": [
+        192,
+        361
+      ],
+      "bodySwayPx": 7
+    },
+    {
+      "file": "assets/creatures/spring-festival-boss-hit-v1/hit-03.png",
+      "sha256": "e42d298742e14fe9f97dc5cbaf6e3eec6766e341e517e4b33f00fcc603fe36f3",
+      "phase": "Settle",
+      "previewDurationMs": 110,
+      "atlasRectXYWH": [
+        0,
+        384,
+        384,
+        384
+      ],
+      "sourceBoundsLTRB": [
+        76,
+        649,
+        581,
+        1171
+      ],
+      "alphaBoundsLTRB": [
+        34,
+        32,
+        353,
+        361
+      ],
+      "groundAnchorXY": [
+        192,
+        361
+      ],
+      "bodySwayPx": 3
+    },
+    {
+      "file": "assets/creatures/spring-festival-boss-hit-v1/hit-04.png",
+      "sha256": "9f8b31173a3eb1daca0d54612c47d27d19711d5fd653c2b98b50c5aa8c90eb5f",
+      "phase": "Recover",
+      "previewDurationMs": 130,
+      "atlasRectXYWH": [
+        384,
+        384,
+        384,
+        384
+      ],
+      "sourceBoundsLTRB": [
+        684,
+        635,
+        1185,
+        1177
+      ],
+      "alphaBoundsLTRB": [
+        30,
+        19,
+        346,
+        361
+      ],
+      "groundAnchorXY": [
+        192,
+        361
+      ],
+      "bodySwayPx": 0
+    }
+  ],
+  "atlas": {
+    "file": "assets/creatures/spring-festival-boss-hit-v1/hit-atlas.png",
+    "sha256": "4edc92223403af22c82a4dd89d53ef34820acf03802b12cbf1581061de087832",
+    "size": [
+      768,
+      768
+    ]
+  },
+  "preview": {
+    "file": "assets/creatures/spring-festival-boss-hit-v1/hit-contact.png",
+    "sha256": "b39c55810f6b7c720f31abafef4f652c0dd246cbef29f7198f46301c0e5a2b89"
+  },
+  "animatedPreview": {
+    "file": "assets/creatures/spring-festival-boss-hit-v1/hit-preview.apng",
+    "sha256": "5558e8e6ba4c4fab0f89a689f3db681daffebf6442e040a7aa4b0dd1b20e31c8"
+  },
+  "userVisualAccepted": false,
+  "runtimeVerified": false
+}
