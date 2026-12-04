@@ -13,6 +13,7 @@ import {loadTrappedArt,drawTrappedArt} from './trapped-art.js';
 import {loadBattleArt,drawBattlePickup,drawBattleProp,drawBattleMonster,drawBattleBubble,drawBattleBlast,drawHeldShield,drawRescueCue} from './render-battle-art.js';
 import {PICKUP_FALLBACK_SLOTS} from './battle-art-fallback-data.js';
 import {CLASSIC_PROFILE_PORTRAITS} from './classic-character-identity.js';
+import {loadSpringPlayerArt,currentSpringPlayerEvents,drawSpringHurtPose,drawSpringPlayerCue} from './spring-player-art.js';
 
 const gameAudio = new GameAudio();
 
@@ -302,7 +303,14 @@ function choose(){showModal('选择角色',`<div class="login-characters">${CHAR
 function settings(){showModal('系统设置',`<div class="setting-row"><span>游戏声音</span><button class="btn secondary" data-action="modal-sound">${prefs.sound?'已开启':'已关闭'}</button></div><div class="field"><label for="volume">音量 <b id="volume-label">${Math.round(prefs.volume*100)}%</b></label><input type="range" id="volume" min="0" max="100" value="${prefs.volume*100}"></div><p class="notice">游戏状态由本地服务判定，切换标签页不会暂停其他玩家。房主可主动暂停整局；失焦仅释放自己的移动按键。</p>`,`${independentBuild&&!room()?'<button class="btn secondary" data-action="logout">切换本地身份</button>':''}<button class="btn primary" data-action="close-modal">完成设置</button>`,'settings');}
 function showResult(g){const p=g.players.find(p=>p.id===state.session.id);if(!p)return false;const result=resultPresentation(g.winnerTeam,p.team);if(!result)return false;const won=result.id==='victory',draw=result.id==='draw';if(!prefs.records.some(record=>record.gameId===g.id&&record.playerId===p.id))prefs.records.unshift({gameId:g.id,playerId:p.id,playerName:p.name,finishedAt:new Date().toISOString(),mode:mode(g.mode).name,character:char(p.character).name,won,draw,score:p.score,elapsed:Math.round(g.time/1000),date:new Date().toLocaleString('zh-CN')});prefs.records=prefs.records.slice(0,30);save();showModal('本局结算',`<div class="result-banner result-${result.id}"><img class="result-crest" src="./${result.file}" alt="" width="512" height="512"><span class="result-outcome">${result.label}</span><h3>${mode(g.mode).name}</h3><p>${esc(endReasonText(g.endReason))} · ${clock(g.time/1000)}</p></div><table class="result-table"><thead><tr><th scope="col">玩家</th><th scope="col">队伍</th><th scope="col">表现分</th></tr></thead><tbody>${[...g.players].sort((a,b)=>b.score-a.score).map(p=>`<tr${p.id===state.session.id?' class="self"':''}><td>${esc(playerName(p))}${p.id===state.session.id?' · 你':''}</td><td>${p.team==='red'?'红队':'蓝队'}</td><td>${p.score}</td></tr>`).join('')}</tbody></table><p class="muted">本局成绩已保存在当前浏览器。</p>`,'<button class="btn secondary" data-action="leave">返回大厅</button><button class="btn primary" data-action="return-room">返回房间</button>','result');void gameAudio.play(result.id);return true;}
 function updateChat(){const el=$('.chat-messages');if(!el||!room())return;const signature=JSON.stringify(room().chat);if(signature!==lastChat){el.innerHTML=chatLines();el.scrollTop=el.scrollHeight;lastChat=signature;}}
-function updateBattle(){const g=room()?.game;if(!g||!$('#arena'))return;const self=g.players.find(p=>p.id===state.session.id);$('#clock').textContent=clock(g.duration-g.time/1000);$('#red-score').textContent=g.scores.red;$('#blue-score').textContent=g.mode==='adventure'?`${g.wave}/${g.totalWaves}`:g.scores.blue;$('#alive-count').textContent=`${g.players.filter(p=>p.alive).length} 人在场`;$('#battle-roster').innerHTML=g.players.map(p=>`<div class="battle-player ${p.team} ${p.alive?'':'out'}"><span class="avatar">${profilePortrait(char(p.character))}</span><span class="player-copy"><strong>${esc(playerName(p))}${p.id===state.session.id?' · 你':''}</strong><small>${char(p.character).name} · ${p.score}分</small></span><span class="player-status">${p.trappedUntil?'被困':!p.alive?p.respawnAt?'待复活':'离场':p.carrying?'携包':'在场'}</span></div>`).join('');$('#my-stats').innerHTML=self?[['糖泡',self.capacity],['威力',self.range],['速度',self.speed],['针',self.inventory?.needle||0],...(g.mode==='push'||g.mode==='adventure'?[['生命',self.hp]]:[])].map(([n,v])=>`<div class="stat"><small>${n}</small><strong>${v}</strong></div>`).join(''):'';$('#event-list').textContent=g.events.slice(-3).map(e=>e.text).join(' · ');const status=room().paused?'全房暂停':self?.trappedUntil?'被困中：等待队友接触营救，或有针时按1':!self?.alive?self?.respawnAt?'等待复活':'你已离场，正在观战':self?.carrying?'携带包子，返回本方基地！':'对局进行中';if($('#match-state').textContent!==status)$('#match-state').textContent=status;}
+function updateBattle(){const g=room()?.game;if(!g||!$('#arena'))return;const self=g.players.find(p=>p.id===state.session.id);$('#clock').textContent=clock(g.duration-g.time/1000);$('#red-score').textContent=g.scores.red;$('#blue-score').textContent=g.mode==='adventure'?`${g.wave}/${g.totalWaves}`:g.scores.blue;$('#alive-count').textContent=`${g.players.filter(p=>p.alive).length} 人在场`;$('#battle-roster').innerHTML=g.players.map(p=>`<div class="battle-player ${p.team} ${p.alive?'':'out'}"><span class="avatar">${profilePortrait(char(p.character))}</span><span class="player-copy"><strong>${esc(playerName(p))}${p.id===state.session.id?' · 你':''}</strong><small>${char(p.character).name} · ${p.score}分</small></span>${battlePlayerStatus(p)}</div>`).join('');$('#my-stats').innerHTML=self?[['糖泡',self.capacity],['威力',self.range],['速度',self.speed],['针',self.inventory?.needle||0],...(g.mode==='push'||g.mode==='adventure'?[['生命',self.hp]]:[])].map(([n,v])=>`<div class="stat"><small>${n}</small><strong>${v}</strong></div>`).join(''):'';$('#event-list').textContent=g.events.slice(-3).map(e=>e.text).join(' · ');const status=room().paused?'全房暂停':self?.trappedUntil?'被困中：等待队友接触营救，或有针时按1':!self?.alive?self?.respawnAt?'等待复活':'你已离场，正在观战':self?.carrying?'携带包子，返回本方基地！':'对局进行中';if($('#match-state').textContent!==status)$('#match-state').textContent=status;}
+function battlePlayerStatus(player){
+  const [id,label]=player.trappedUntil?['trapped','被困']:
+    !player.alive?(player.respawnAt?['respawn','待复活']:['departed','离场']):
+    player.carrying?['carrying','携包']:['active','在场'];
+  const icon=independentBuild?`<img src="./assets/ui/spring-festival-battle-status-v1/${id}.png" width="19" height="19" alt="">`:'';
+  return `<span class="player-status${icon?' festival-player-status':''}">${icon}${label}</span>`;
+}
 const actorPaintState=new WeakMap();
 const RUN_PHASE_RESET_MS=520;
 const springCourtArt={};
@@ -346,6 +354,7 @@ function paintBoard(canvas,g,preview=false){
     for(const b of g.blasts){if(drawBattleBlast(ctx,b.x*64-10,b.y*64-10,84,84)||drawSprite(ctx,0,b.x*64-10,b.y*64-10,84,84,'effects'))continue;const grad=ctx.createRadialGradient(b.x*64+32,b.y*64+32,3,b.x*64+32,b.y*64+32,42);grad.addColorStop(0,'#fff9dfee');grad.addColorStop(.4,'#f7bb4fcc');grad.addColorStop(1,'#f6ca5c00');ctx.fillStyle=grad;ctx.fillRect(b.x*64-10,b.y*64-10,84,84);}
   });
   const rescueTimes = new Map();
+  const actorEvents = independentBuild&&!preview?currentSpringPlayerEvents(g.events,g.time):null;
   if (!preview) {
     for (const event of g.events) {
       if (event.type === 'rescued') rescueTimes.set(event.playerId, event.time);
@@ -383,8 +392,10 @@ function paintBoard(canvas,g,preview=false){
     entities.push({sortY:(p.y+.8)*cell,draw:()=>{
       ctx.fillStyle=p.team==='red'?'#d77972':'#659ac1';ctx.beginPath();ctx.ellipse(p.x*64+32,p.y*64+51,22,8,0,0,Math.PI*2);ctx.fill();
       const paintedTrapped=!preview&&p.trappedUntil&&drawTrappedArt(ctx,p.character,p.x*64+32,p.y*64+26,{independent:independentBuild});
-      if(!paintedTrapped){
-        const rootX=p.x*64+32,rootY=p.y*64+59;
+      const actorCue=actorEvents?.get(p.id);
+      const rootX=p.x*64+32,rootY=p.y*64+59;
+      const paintedHurt=!paintedTrapped&&!p.trappedUntil&&actorCue?.type==='damage'&&drawSpringHurtPose(ctx,p.character,rootX,rootY,110);
+      if(!paintedTrapped&&!paintedHurt){
         const animated=!preview&&!p.trappedUntil&&(independentBuild
           ?drawIndependentRunPose(ctx,p.character,motion.stepFacing,rootX,rootY,110,now-motion.stepAt,motion.stepPhase)
           :now-motion.lastMove<190&&drawCharacterMotion(ctx,p.character,rootX,rootY,110,
@@ -395,7 +406,8 @@ function paintBoard(canvas,g,preview=false){
       if (!preview) {
         drawHeldShield(ctx,p,p.x*64-22,p.y*64-50,108,108);
         const rescuedAt = rescueTimes.get(p.id);
-        if (rescuedAt !== undefined && p.trappedUntil == null) {
+        const paintedCue=p.trappedUntil==null&&drawSpringPlayerCue(ctx,actorCue,rootX,p.y*64+28);
+        if (!paintedCue && rescuedAt !== undefined && p.trappedUntil == null) {
           drawRescueCue(ctx, g.time - rescuedAt, p.x * 64 + 32, p.y * 64 + 12);
         }
       }
@@ -527,7 +539,7 @@ function animate(now){if(view==='battle'&&room()?.game){paintBoard($('#arena'),r
 for(const event of ['pointerdown','keydown'])document.addEventListener(event,()=>{void gameAudio.unlock();},{once:true});
 void gameAudio.loadManifest();
 const artLoads=[loadArt(),loadBattleArt({springFestival:independentBuild}),loadMapDirectory().catch(()=>null)];
-if(independentBuild)artLoads.push(loadSpringCourtArt(),loadCharacterIdle({independent:true}),loadIndependentRunPoses(),loadTrappedArt({independent:true}));
+if(independentBuild)artLoads.push(loadSpringCourtArt(),loadCharacterIdle({independent:true}),loadIndependentRunPoses(),loadTrappedArt({independent:true}),loadSpringPlayerArt());
 if(!independentBuild){
   loadTrappedArt();
   loadCharacterIdle();

@@ -161,6 +161,8 @@ try{
   const trace=await evaluate("window.zhaoPaintTrace");
   assert.deepEqual(await evaluate("window.zhaoStrides.filter(path=>path.includes('independent-run-')&&path.endsWith('/e.png')).slice(0,2).map(path=>/independent-run-v[12]/.exec(path)?.[0])"),['independent-run-v1','independent-run-v2'],JSON.stringify(trace));
   await click('.touch-actions button[data-action=bomb]');
+  await waitFor(()=>evaluate("[...canvasPainted].some(path=>path.endsWith('/classics-independent-hurt-v1/zhao-yun.png'))"),'Zhao Yun springs into the hurt pose after adventure damage');
+  await waitFor(()=>evaluate("[...canvasPainted].some(path=>path.endsWith('/spring-festival-player-events-v1/damage.png'))"),'damage spark reaches the arena canvas');
   await waitFor(()=>evaluate("[...canvasPainted].some(path=>path.includes('/effects/spring-festival-v1/burst.png'))"),'Spring flame drawn by battle state');
   assert.equal(await evaluate("getComputedStyle(document.querySelector('.main-nav')).display"),'none');
   assert.equal(await evaluate("getComputedStyle(document.querySelector('.touch-controls')).position"),'fixed');
@@ -181,8 +183,9 @@ try{
   await click('.festival-match-notes summary');
   assert.equal(await evaluate("document.querySelector('.festival-match-notes').open"),true);
   assert.ok(await evaluate("document.querySelectorAll('#battle-roster .battle-player').length")>1);
+  await waitFor(()=>evaluate("[...document.querySelectorAll('#battle-roster .festival-player-status img')].some(img=>img.src.endsWith('/active.png')&&img.naturalWidth===96)"),'active roster icon is decoded');
   assert.deepEqual(jsErrors,[]);
-  console.log('浏览器检查通过：独立版入席、选角、音量键盘操作、提示及退出按钮、390px 开局、赵云连续走格时先后绘制两张跑姿并恢复站姿、灯灵与爆焰。');
+  console.log('浏览器检查通过：独立版入席、选角、设置及退出、390px 跑姿与实际冒险受击、红云受击特效和在场状态。');
 }finally{
   if(ws?.readyState===WebSocket.OPEN)ws.close();
   if(chrome.exitCode===null)chrome.kill();

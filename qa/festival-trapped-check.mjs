@@ -173,6 +173,7 @@ try {
   }, 'server confirms placement of owner bubble');
   assert.equal(await owner.evaluate("document.querySelector('#match-state').textContent.includes('被困中')"), false);
   await eventually(() => owner.evaluate("document.querySelector('#match-state').textContent.includes('被困中')"), 'self bubble traps the owner');
+  await eventually(() => owner.evaluate("[...document.querySelectorAll('.festival-player-status img')].some(img=>img.src.endsWith('/trapped.png')&&img.naturalWidth===96)"), 'trapped roster icon decoded');
   const state = await owner.snapshot();
   const player = state.currentRoom.game.players.find(player => player.id === initial.session.id);
   assert.equal(player.alive, true);
@@ -190,11 +191,13 @@ try {
     await owner.evaluate('window.arenaImages.clear()');
     await eventually(() => owner.evaluate('window.arenaImages.size > 0'), 'arena redraw after the owner leaves');
     assert.equal(await drewTrapped(owner), false, 'Canvas stops painting the trapped pose after elimination');
+    await eventually(() => owner.evaluate("[...document.querySelectorAll('.festival-player-status img')].some(img=>img.src.endsWith('/respawn.png')&&img.naturalWidth===96)"), 'waiting to respawn roster icon decoded');
+    await eventually(() => owner.evaluate("[...window.arenaImages].some(file=>file.endsWith('/spring-festival-player-events-v1/respawn.png'))"), 'Canvas drew the respawn cue after the owner returns');
   }
   assert.deepEqual(owner.errors, []);
   assert.deepEqual(guest.errors, []);
   console.log('PASS 390×844 房主和 1280×900 队友的暂停、同步续局、原地放泡困住赵云及实时倒计时。' +
-    (trappedAsset ? ' 两端 Canvas 均实际绘制困泡 PNG，出局后画布停止绘制困泡。' : '') +
+    (trappedAsset ? ' 两端 Canvas 均绘制困泡，出局后停止。名单解码被困、待复活图，回场时绘制返场云。' : '') +
     (pauseAsset ? ' 两端均解码各自的暂停图。' : '') + (portraitAsset ? ' 大厅已解码赵云专用头像。' : ''));
 } finally {
   for (const socket of sockets) if (socket.readyState === WebSocket.OPEN) socket.close();

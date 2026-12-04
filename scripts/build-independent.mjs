@@ -18,6 +18,8 @@ const runtimeJson=new Set(['assets/art.json','assets/audio/original-v1/manifest.
   'assets/characters/classics-independent-battle-v1/manifest.json',
   'assets/characters/classics-independent-run-v1/manifest.json',
   'assets/characters/classics-independent-run-v2/manifest.json',
+  'assets/characters/classics-independent-hurt-v1/manifest.json',
+  'assets/effects/spring-festival-player-events-v1/manifest.json',
   'assets/characters/classics-independent-trapped-v1/manifest.json']);
 const forbidden=/qqtang|native-client|provenance|references?|candidates?|source-(?:decoded|preview)|\b(?:native|legacy|backup|history)\b/i;
 const isRuntimeFile=file=>typeof file==='string' && !forbidden.test(file)
@@ -146,6 +148,9 @@ const idleFile='assets/characters/classics-independent-battle-v1/manifest.json';
 const runFile='assets/characters/classics-independent-run-v1/manifest.json';
 const alternateRunFile='assets/characters/classics-independent-run-v2/manifest.json';
 const trappedFile='assets/characters/classics-independent-trapped-v1/manifest.json';
+const hurtFile='assets/characters/classics-independent-hurt-v1/manifest.json';
+const cueFile='assets/effects/spring-festival-player-events-v1/manifest.json';
+const rosterFile='assets/ui/spring-festival-battle-status-v1/manifest.json';
 async function selectedPoses(file) {
   const {frames,schemaVersion}=await readJson(file);
   if (schemaVersion!==1 || !Array.isArray(frames) || !frames.length) {
@@ -175,19 +180,41 @@ const firstRunDigests=new Map(publishedRun.frames.map(frame=>[`${frame.character
 if(publishedAlternateRun.frames.some(frame=>frame.sha256===firstRunDigests.get(`${frame.characterId}/${frame.direction}`))){
   throw new Error('Alternate run cycle reuses the first stride image');
 }
-const trapped=await readJson(trappedFile);
 const playableIds=Object.keys(CLASSIC_CHARACTER_APPEARANCES);
-if(trapped.schemaVersion!==1 || trapped.state!=='trapped' || !Array.isArray(trapped.frames) || trapped.frames.length!==playableIds.length){
-  throw new Error('Incomplete Spring character trapped art');
-}
-const publishedTrapped=playableIds.map(characterId=>{
-  const frame=select(trapped.frames,'characterId',characterId);
-  const expected=path.posix.dirname(trappedFile)+'/'+CLASSIC_CHARACTER_APPEARANCES[characterId].slug+'.png';
-  if(!matchesClassicCharacterFrame(characterId,frame) || frame.file!==expected || frame.width!==256 || frame.height!==256){
-    throw new Error('Invalid Spring trapped character frame: '+frame.file);
+async function selectedCharacterState(file,state){
+  const source=await readJson(file);
+  if(source.schemaVersion!==1||source.state!==state||!Array.isArray(source.frames)||source.frames.length!==playableIds.length){
+    throw new Error('Incomplete Spring character state: '+state);
   }
-  return {...imageFields(frame),characterId,appearanceIdentity:frame.appearanceIdentity};
-});
+  const frames=playableIds.map(characterId=>{
+    const frame=select(source.frames,'characterId',characterId);
+    const expected=path.posix.dirname(file)+'/'+CLASSIC_CHARACTER_APPEARANCES[characterId].slug+'.png';
+    if(!matchesClassicCharacterFrame(characterId,frame)||frame.file!==expected||frame.width!==256||frame.height!==256){
+      throw new Error('Invalid Spring character state frame: '+frame.file);
+    }
+    const entry={...imageFields(frame),characterId,appearanceIdentity:frame.appearanceIdentity};
+    if(state==='hurt'){
+      if(frame.anchor?.[0]!==128||frame.anchor?.[1]!==224)throw new Error('Invalid hurt anchor: '+frame.file);
+      entry.anchor=frame.anchor;
+    }
+    return entry;
+  });
+  return {schemaVersion:1,state,frames};
+}
+function validateCueExports(manifest,file,size){
+  for(const entry of manifest.exports){
+    if(entry.file!==path.posix.dirname(file)+'/'+entry.id+'.png'||entry.width!==size||entry.height!==size){
+      throw new Error('Invalid Spring status art: '+entry.file);
+    }
+  }
+}
+const [publishedTrapped,publishedHurt,publishedCues,rosterIcons]=await Promise.all([
+  selectedCharacterState(trappedFile,'trapped'),selectedCharacterState(hurtFile,'hurt'),
+  selectedImages(cueFile,'exports','id',['damage','rescued','respawn']),
+  selectedImages(rosterFile,'exports','id',['trapped','respawn','departed','carrying','active']),
+]);
+validateCueExports(publishedCues,cueFile,256);
+validateCueExports(rosterIcons,rosterFile,96);
 const generated=new Map([
   ['index.html',index.replace('</head>','<meta name="linghu-build" content="independent"></head>')],
   ['package.json',{name:'linghu-independent-preview',private:true,type:'module',
@@ -207,7 +234,9 @@ const generated=new Map([
   [idleFile,publishedIdle],
   [runFile,publishedRun],
   [alternateRunFile,publishedAlternateRun],
-  [trappedFile,{schemaVersion:1,state:'trapped',frames:publishedTrapped}],
+  [trappedFile,publishedTrapped],
+  [hurtFile,publishedHurt],
+  [cueFile,publishedCues],
   ['assets/runtime/battle-props-20261112/manifest.json',await selectedImages('assets/runtime/battle-props-20261112/manifest.json',
     'pieces','slot',['needle','shield','bun'])],
 ]);

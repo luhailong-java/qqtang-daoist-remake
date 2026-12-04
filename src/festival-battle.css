@@ -209,6 +209,20 @@
   }
 }
 
+.festival-player-status {
+  display:inline-flex;
+  align-items:center;
+  column-gap:3px;
+  white-space:nowrap;
+}
+
+.festival-player-status img {
+  flex:none;
+  width:19px;
+  height:19px;
+  object-fit:contain;
+}
+
 @media (max-width: 540px) {
   .festival-shell.playing > .titlebar .top-user {
     display: none;
