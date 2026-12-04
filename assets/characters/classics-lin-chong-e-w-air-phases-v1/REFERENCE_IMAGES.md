@@ -1,0 +1,16 @@
+# 林冲左右跑步逐图参考
+
+| 成图 | 实际图像输入及用途 |
+| --- | --- |
+| `master-v1.png` | `E:/work/qqtang-daoist-remake/assets/characters/classics-independent-run-v1/lin-chong/e.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-independent-run-v2/lin-chong/e.png` 提供向右原相位、身体朝向和画面左后侧持枪。<br>`E:/work/qqtang-daoist-remake/assets/characters/classics-independent-run-v1/lin-chong/w.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-independent-run-v2/lin-chong/w.png` 提供向左原相位和画面左前侧持枪。四图也共同提供藏蓝帽巾、红缨、朱带和金靴造型。四图均先打开，再实际附入内置生图工具。 |
+| `master-v2.png` | `E:/work/qqtang-daoist-remake/assets/characters/classics-lin-chong-e-w-air-phases-v1/master-v1.png` 是实际图像编辑输入。沿用四个动作和原有枪手，仅缩短握手以下的悬垂枪杆并抬起枪尾。 |
+| `e-air-a.png` | `E:/work/qqtang-daoist-remake/assets/characters/classics-lin-chong-e-w-air-phases-v1/master-v2.png` 的左上格，向右外伸。 |
+| `e-air-b.png` | `E:/work/qqtang-daoist-remake/assets/characters/classics-lin-chong-e-w-air-phases-v1/master-v2.png` 的右上格，向右收膝。 |
+| `w-air-a.png` | `E:/work/qqtang-daoist-remake/assets/characters/classics-lin-chong-e-w-air-phases-v1/master-v2.png` 的左下格，向左外伸。 |
+| `w-air-b.png` | `E:/work/qqtang-daoist-remake/assets/characters/classics-lin-chong-e-w-air-phases-v1/master-v2.png` 的右下格，向左收膝。 |
+| `run-air-atlas.png` | `E:/work/qqtang-daoist-remake/assets/characters/classics-lin-chong-e-w-air-phases-v1/e-air-a.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-lin-chong-e-w-air-phases-v1/e-air-b.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-lin-chong-e-w-air-phases-v1/w-air-a.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-lin-chong-e-w-air-phases-v1/w-air-b.png` 依左上、右上、左下、右下装入图集。 |
+| `run-cycle-preview.png` | `E:/work/qqtang-daoist-remake/assets/characters/classics-independent-run-v1/lin-chong/e.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-lin-chong-e-w-air-phases-v1/e-air-a.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-independent-run-v2/lin-chong/e.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-lin-chong-e-w-air-phases-v1/e-air-b.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-independent-run-v1/lin-chong/w.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-lin-chong-e-w-air-phases-v1/w-air-a.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-independent-run-v2/lin-chong/w.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-lin-chong-e-w-air-phases-v1/w-air-b.png`。两行各按着地 A、腾空 A、着地 B、腾空 B 排放。 |
+| `e-loop.gif` | `E:/work/qqtang-daoist-remake/assets/characters/classics-independent-run-v1/lin-chong/e.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-lin-chong-e-w-air-phases-v1/e-air-a.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-independent-run-v2/lin-chong/e.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-lin-chong-e-w-air-phases-v1/e-air-b.png`。向右循环。 |
+| `w-loop.gif` | `E:/work/qqtang-daoist-remake/assets/characters/classics-independent-run-v1/lin-chong/w.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-lin-chong-e-w-air-phases-v1/w-air-a.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-independent-run-v2/lin-chong/w.png`、`E:/work/qqtang-daoist-remake/assets/characters/classics-lin-chong-e-w-air-phases-v1/w-air-b.png`。向左循环。 |
+
+两份提示词、工具实际实参、原图和回执保存在同一组内。首张母图保留生成来源，修订母图用于四张导出。
