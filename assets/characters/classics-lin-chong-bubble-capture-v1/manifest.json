@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "identity": "lin-chong",
+  "source": {
+    "file": "assets/characters/classics-lin-chong-bubble-capture-v1/master-v1.png",
+    "sha256": "b3c3157f74eb3651286a733d304ba9f37f1127b7f60bfb77bb0dd87b7193569e"
+  },
+  "imageInputs": [
+    {
+      "file": "assets/characters/classics-independent-trapped-v1/lin-chong.png",
+      "sha256": "78ddf401ad79345dd64120fcfdefe4a63d0ab27738e4d55460ce95dc6f3b0a59",
+      "role": "Reference role specified in the exact submitted prompt"
+    },
+    {
+      "file": "assets/characters/classics-independent-battle-v1/lin-chong/s.png",
+      "sha256": "c1f8e658113666906e4236df817ff27c177e6f0d1115eb8ac1841cc76688b403",
+      "role": "Reference role specified in the exact submitted prompt"
+    }
+  ],
+  "groundTopLeftPx": [
+    128,
+    224
+  ],
+  "bubbleCenterTopLeftPx": [
+    128,
+    120
+  ],
+  "atlas": {
+    "file": "assets/characters/classics-lin-chong-bubble-capture-v1/capture-atlas.png",
+    "sha256": "2dee87f93f1ff2a686e7d9250874036d7ab8c3e4f9f316688ef4e58312633d0c",
+    "size": [
+      1024,
+      256
+    ]
+  },
+  "frames": [
+    {
+      "file": "assets/characters/classics-lin-chong-bubble-capture-v1/01-enclose.png",
+      "sha256": "73355296a857bef9191c8ab0573d0901902bd9aa3af045eb3d6ef17219262b85",
+      "id": "01-enclose",
+      "size": [
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        0,
+        0,
+        621,
+        602
+      ],
+      "atlasRectXYWH": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "visibleLTRB": [
+        36,
+        49,
+        221,
+        240
+      ],
+      "landmarksTopLeft": {
+        "ground": [
+          128,
+          224
+        ],
+        "bubbleCenter": [
+          127,
+          186
+        ],
+        "bootContact": [
+          145,
+          222
+        ],
+        "chest": [
+          138,
+          150
+        ]
+      },
+      "closedBubble": false
+    },
+    {
+      "file": "assets/characters/classics-lin-chong-bubble-capture-v1/02-sealed.png",
+      "sha256": "21f42eeeeef23e14d997f37ec482085771d927b402144205926772f60887dfe7",
+      "id": "02-sealed",
+      "size": [
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        621,
+        0,
+        1263,
+        602
+      ],
+      "atlasRectXYWH": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "visibleLTRB": [
+        26,
+        18,
+        230,
+        231
+      ],
+      "landmarksTopLeft": {
+        "ground": [
+          128,
+          224
+        ],
+        "bubbleCenter": [
+          128,
+          120
+        ],
+        "chest": [
+          128,
+          135
+        ]
+      },
+      "closedBubble": true
+    },
+    {
+      "file": "assets/characters/classics-lin-chong-bubble-capture-v1/03-lean-left.png",
+      "sha256": "8501726a05b0677b3336befbe38035c2f13b3fad4dd0615c4ffd509921e30468",
+      "id": "03-lean-left",
+      "size": [
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        0,
+        602,
+        630,
+        1246
+      ],
+      "atlasRectXYWH": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "visibleLTRB": [
+        25,
+        18,
+        229,
+        231
+      ],
+      "landmarksTopLeft": {
+        "ground": [
+          128,
+          224
+        ],
+        "bubbleCenter": [
+          128,
+          120
+        ],
+        "chest": [
+          114,
+          135
+        ]
+      },
+      "closedBubble": true
+    },
+    {
+      "file": "assets/characters/classics-lin-chong-bubble-capture-v1/04-lean-right.png",
+      "sha256": "b2bb97415bdcd2e83a63089bb0c115f2d608f5f1f1e382cd5a0495062eb03177",
+      "id": "04-lean-right",
+      "size": [
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        630,
+        602,
+        1263,
+        1246
+      ],
+      "atlasRectXYWH": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "visibleLTRB": [
+        26,
+        17,
+        230,
+        231
+      ],
+      "landmarksTopLeft": {
+        "ground": [
+          128,
+          224
+        ],
+        "bubbleCenter": [
+          128,
+          120
+        ],
+        "chest": [
+          142,
+          130
+        ]
+      },
+      "closedBubble": true
+    }
+  ],
+  "captureOrder": [
+    "01-enclose",
+    "02-sealed"
+  ],
+  "holdLoopOrder": [
+    "02-sealed",
+    "03-lean-left",
+    "02-sealed",
+    "04-lean-right"
+  ],
+  "preview": {
+    "contact": {
+      "file": "assets/characters/classics-lin-chong-bubble-capture-v1/capture-sequence.png",
+      "sha256": "a41493e36097a22d9246e225a5338e86cbfd8e578e2ed268490479b641601ba5"
+    },
+    "gif": {
+      "file": "assets/characters/classics-lin-chong-bubble-capture-v1/capture-sequence.gif",
+      "sha256": "1b29d163ed96a3cc6a56c65e3e8aea057ef51e85a0019319d0f4e60dd273411a"
+    },
+    "previewDurationMs": [
+      250,
+      110,
+      150,
+      120,
+      150,
+      120,
+      150,
+      100,
+      110,
+      120,
+      160,
+      300
+    ],
+    "holdGif": {
+      "file": "assets/characters/classics-lin-chong-bubble-capture-v1/hold-preview.gif",
+      "sha256": "7628c1227cb41e9cbf44406eb49a9adb2e1122dab49f4285874d51d8bf5c29f7"
+    },
+    "holdLoopPreviewMs": [
+      180,
+      130,
+      180,
+      130
+    ],
+    "seamInputs": [
+      {
+        "file": "assets/characters/classics-independent-battle-v1/lin-chong/s.png",
+        "sha256": "c1f8e658113666906e4236df817ff27c177e6f0d1115eb8ac1841cc76688b403"
+      },
+      {
+        "file": "assets/characters/classics-lin-chong-bubble-escape-v1/01-crack.png",
+        "sha256": "96edea6c655051f906e1cea9202e2f5a00c0949aa4bc876f95b014166d2ef392"
+      },
+      {
+        "file": "assets/characters/classics-lin-chong-bubble-escape-v1/02-open.png",
+        "sha256": "0727ed3168597704ee48a71586de0079f89daa57de8631bd1f18f1cb4d967fad"
+      },
+      {
+        "file": "assets/characters/classics-lin-chong-bubble-escape-v1/03-land.png",
+        "sha256": "932c26fa248089feea77cfcac38c36825ea77fd7f017ed349179677c31704f9b"
+      },
+      {
+        "file": "assets/characters/classics-lin-chong-bubble-escape-v1/04-ready.png",
+        "sha256": "2982b827b745854231b93aafae21dbea0576f5dfe2c50f2b9e21b53ba3c213d1"
+      }
+    ]
+  },
+  "userVisualAccepted": false,
+  "liveTimingAssigned": false
+}

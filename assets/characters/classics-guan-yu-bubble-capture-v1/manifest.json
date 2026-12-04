@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "identity": "guan-yu",
+  "source": {
+    "file": "assets/characters/classics-guan-yu-bubble-capture-v1/master-v1.png",
+    "sha256": "8236a537e2bb6e1fd023209155e80fe744beab9762c9cd6d2a7a371b8cf9360f"
+  },
+  "imageInputs": [
+    {
+      "file": "assets/characters/classics-independent-trapped-v1/guan-yu.png",
+      "sha256": "73d083b3d42a435e4bb40e85958023424b9a043f9dd521b6a7665140ece4ecf0",
+      "role": "Reference role specified in the exact submitted prompt"
+    },
+    {
+      "file": "assets/characters/classics-independent-battle-v1/guan-yu/s.png",
+      "sha256": "9032780868559c0efe0500b4e4d3bac299f311b3b536f665a14c642b9c72b012",
+      "role": "Reference role specified in the exact submitted prompt"
+    }
+  ],
+  "groundTopLeftPx": [
+    128,
+    224
+  ],
+  "bubbleCenterTopLeftPx": [
+    128,
+    120
+  ],
+  "atlas": {
+    "file": "assets/characters/classics-guan-yu-bubble-capture-v1/capture-atlas.png",
+    "sha256": "30dc39d9c500fbcf382763cdb8f151ee2ad00fdf1edea1afc8fbf4eb5f1e4b64",
+    "size": [
+      1024,
+      256
+    ]
+  },
+  "frames": [
+    {
+      "file": "assets/characters/classics-guan-yu-bubble-capture-v1/01-enclose.png",
+      "sha256": "978f8f88b521b0ca890b1890192f645f01ce80d69243f62f99f3a09c92862c78",
+      "id": "01-enclose",
+      "size": [
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        0,
+        0,
+        617,
+        598
+      ],
+      "atlasRectXYWH": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "visibleLTRB": [
+        39,
+        50,
+        227,
+        237
+      ],
+      "landmarksTopLeft": {
+        "ground": [
+          128,
+          224
+        ],
+        "bubbleCenter": [
+          132,
+          182
+        ],
+        "bootContact": [
+          125,
+          223
+        ],
+        "chest": [
+          140,
+          139
+        ]
+      },
+      "closedBubble": false
+    },
+    {
+      "file": "assets/characters/classics-guan-yu-bubble-capture-v1/02-sealed.png",
+      "sha256": "43354b129e1bea9dc36e257bd7736b0e113a418c5d1ea7966d90a2ed89b0a525",
+      "id": "02-sealed",
+      "size": [
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        617,
+        0,
+        1261,
+        598
+      ],
+      "atlasRectXYWH": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "visibleLTRB": [
+        29,
+        19,
+        229,
+        229
+      ],
+      "landmarksTopLeft": {
+        "ground": [
+          128,
+          224
+        ],
+        "bubbleCenter": [
+          128,
+          120
+        ],
+        "chest": [
+          136,
+          126
+        ]
+      },
+      "closedBubble": true
+    },
+    {
+      "file": "assets/characters/classics-guan-yu-bubble-capture-v1/03-lean-left.png",
+      "sha256": "002fbb08a308c80d44ef6420c3e469c96890a680b259c6597a526e7af9631fe0",
+      "id": "03-lean-left",
+      "size": [
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        0,
+        598,
+        618,
+        1247
+      ],
+      "atlasRectXYWH": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "visibleLTRB": [
+        28,
+        20,
+        229,
+        231
+      ],
+      "landmarksTopLeft": {
+        "ground": [
+          128,
+          224
+        ],
+        "bubbleCenter": [
+          128,
+          120
+        ],
+        "chest": [
+          114,
+          130
+        ]
+      },
+      "closedBubble": true
+    },
+    {
+      "file": "assets/characters/classics-guan-yu-bubble-capture-v1/04-lean-right.png",
+      "sha256": "baa04b0ee7b4718fca039ee08eee0d61a771b1c37886805cca56258afa85fd90",
+      "id": "04-lean-right",
+      "size": [
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        618,
+        598,
+        1261,
+        1247
+      ],
+      "atlasRectXYWH": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "visibleLTRB": [
+        27,
+        19,
+        229,
+        231
+      ],
+      "landmarksTopLeft": {
+        "ground": [
+          128,
+          224
+        ],
+        "bubbleCenter": [
+          128,
+          120
+        ],
+        "chest": [
+          140,
+          133
+        ]
+      },
+      "closedBubble": true
+    }
+  ],
+  "captureOrder": [
+    "01-enclose",
+    "02-sealed"
+  ],
+  "holdLoopOrder": [
+    "02-sealed",
+    "03-lean-left",
+    "02-sealed",
+    "04-lean-right"
+  ],
+  "preview": {
+    "contact": {
+      "file": "assets/characters/classics-guan-yu-bubble-capture-v1/capture-sequence.png",
+      "sha256": "0357d5e0f1cac2cd765b390d3a8af07cbf068e1567f672688392387d3ac7eae5"
+    },
+    "gif": {
+      "file": "assets/characters/classics-guan-yu-bubble-capture-v1/capture-sequence.gif",
+      "sha256": "3fa9f3287d08b250a706d2ccba8c441a28aad06c784354169de9d37914703a39"
+    },
+    "previewDurationMs": [
+      250,
+      110,
+      150,
+      120,
+      150,
+      120,
+      150,
+      100,
+      110,
+      120,
+      160,
+      300
+    ],
+    "holdGif": {
+      "file": "assets/characters/classics-guan-yu-bubble-capture-v1/hold-preview.gif",
+      "sha256": "b652b68078930ffcf18496a1b7fcb5f52acf01b3ecacf022ef47a41104c8e462"
+    },
+    "holdLoopPreviewMs": [
+      180,
+      130,
+      180,
+      130
+    ],
+    "seamInputs": [
+      {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/s.png",
+        "sha256": "9032780868559c0efe0500b4e4d3bac299f311b3b536f665a14c642b9c72b012"
+      },
+      {
+        "file": "assets/characters/classics-guan-yu-bubble-escape-v1/01-crack.png",
+        "sha256": "23342142556a929bf4360c6baf5f7409ad2ea9085b725a449ff2d4a68398ff09"
+      },
+      {
+        "file": "assets/characters/classics-guan-yu-bubble-escape-v1/02-open.png",
+        "sha256": "03fa19116bbac450fcbac8ad15fe270320253bd6ef5950b0b56d8d106926e19b"
+      },
+      {
+        "file": "assets/characters/classics-guan-yu-bubble-escape-v1/03-land.png",
+        "sha256": "c5a6407118a8a29b6940cdd52ed5b6c6dd6c8aa11fad130386b100fe9f930ee3"
+      },
+      {
+        "file": "assets/characters/classics-guan-yu-bubble-escape-v1/04-ready.png",
+        "sha256": "3ff612be2ed85c2adc65c94975173bb335afd78b0f71a488fdc1657e73f4bf8a"
+      }
+    ]
+  },
+  "userVisualAccepted": false,
+  "liveTimingAssigned": false
+}

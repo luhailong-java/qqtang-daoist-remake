@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "identity": "zhao-yun",
+  "source": {
+    "file": "assets/characters/classics-zhao-yun-bubble-capture-v1/master-v1.png",
+    "sha256": "5fb6b84d96e26460d80cca63b6fd04fea218203135f54ca9d4cb9579f60b6fd9"
+  },
+  "imageInputs": [
+    {
+      "file": "assets/characters/classics-independent-trapped-v1/zhao-yun.png",
+      "sha256": "9039953e3784e54dc35991a1c626cee23cd06271b188d90e091c82ba035b3629",
+      "role": "Reference role specified in the exact submitted prompt"
+    },
+    {
+      "file": "assets/characters/classics-independent-battle-v1/zhao-yun/s.png",
+      "sha256": "0cb0c0354b4e90f530b241369d49868909656c1d512de9a4e43a77c5179cdbde",
+      "role": "Reference role specified in the exact submitted prompt"
+    }
+  ],
+  "groundTopLeftPx": [
+    128,
+    224
+  ],
+  "bubbleCenterTopLeftPx": [
+    128,
+    120
+  ],
+  "atlas": {
+    "file": "assets/characters/classics-zhao-yun-bubble-capture-v1/capture-atlas.png",
+    "sha256": "0f2255cbab04f1baf14b8152370fea1b4a67834e62519dcd3cd39f82ab3f969c",
+    "size": [
+      1024,
+      256
+    ]
+  },
+  "frames": [
+    {
+      "file": "assets/characters/classics-zhao-yun-bubble-capture-v1/01-enclose.png",
+      "sha256": "38224c136bf2bee83acc615ac96a983037b2bba87845fc4b7cf6ba3e41472b44",
+      "id": "01-enclose",
+      "size": [
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        0,
+        0,
+        611,
+        588
+      ],
+      "atlasRectXYWH": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "visibleLTRB": [
+        33,
+        43,
+        217,
+        241
+      ],
+      "landmarksTopLeft": {
+        "ground": [
+          128,
+          224
+        ],
+        "bubbleCenter": [
+          126,
+          190
+        ],
+        "bootContact": [
+          145,
+          221
+        ],
+        "chest": [
+          134,
+          146
+        ]
+      },
+      "closedBubble": false
+    },
+    {
+      "file": "assets/characters/classics-zhao-yun-bubble-capture-v1/02-sealed.png",
+      "sha256": "dbe5c3e2462f7a004276ce0088d4cb2f7abefddfc0431563b4b6e37858c57ad3",
+      "id": "02-sealed",
+      "size": [
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        611,
+        0,
+        1278,
+        588
+      ],
+      "atlasRectXYWH": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "visibleLTRB": [
+        27,
+        20,
+        228,
+        231
+      ],
+      "landmarksTopLeft": {
+        "ground": [
+          128,
+          224
+        ],
+        "bubbleCenter": [
+          128,
+          120
+        ],
+        "chest": [
+          139,
+          129
+        ]
+      },
+      "closedBubble": true
+    },
+    {
+      "file": "assets/characters/classics-zhao-yun-bubble-capture-v1/03-lean-left.png",
+      "sha256": "ad804d363a22f3f250dcdfb0f361a77953d92e9dbc927d0504a03e92db5bec51",
+      "id": "03-lean-left",
+      "size": [
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        0,
+        588,
+        629,
+        1230
+      ],
+      "atlasRectXYWH": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "visibleLTRB": [
+        26,
+        17,
+        230,
+        232
+      ],
+      "landmarksTopLeft": {
+        "ground": [
+          128,
+          224
+        ],
+        "bubbleCenter": [
+          128,
+          120
+        ],
+        "chest": [
+          129,
+          138
+        ]
+      },
+      "closedBubble": true
+    },
+    {
+      "file": "assets/characters/classics-zhao-yun-bubble-capture-v1/04-lean-right.png",
+      "sha256": "eafccbeeea8825db13dc0e3d6d554e1da98abc5ae3904962804d784137147883",
+      "id": "04-lean-right",
+      "size": [
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        629,
+        588,
+        1278,
+        1230
+      ],
+      "atlasRectXYWH": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "visibleLTRB": [
+        25,
+        16,
+        231,
+        231
+      ],
+      "landmarksTopLeft": {
+        "ground": [
+          128,
+          224
+        ],
+        "bubbleCenter": [
+          128,
+          120
+        ],
+        "chest": [
+          160,
+          138
+        ]
+      },
+      "closedBubble": true
+    }
+  ],
+  "captureOrder": [
+    "01-enclose",
+    "02-sealed"
+  ],
+  "holdLoopOrder": [
+    "02-sealed",
+    "03-lean-left",
+    "02-sealed",
+    "04-lean-right"
+  ],
+  "preview": {
+    "contact": {
+      "file": "assets/characters/classics-zhao-yun-bubble-capture-v1/capture-sequence.png",
+      "sha256": "edfba16e105577fc83fdeb8c7755c4a411d2a91a6689eda535349f01019ba78d"
+    },
+    "gif": {
+      "file": "assets/characters/classics-zhao-yun-bubble-capture-v1/capture-sequence.gif",
+      "sha256": "eba4d839fa5e545281c85a496a9364ad3998806e143a54bd10f4aa3a42f0d68f"
+    },
+    "previewDurationMs": [
+      250,
+      110,
+      150,
+      120,
+      150,
+      120,
+      150,
+      100,
+      110,
+      120,
+      160,
+      300
+    ],
+    "holdGif": {
+      "file": "assets/characters/classics-zhao-yun-bubble-capture-v1/hold-preview.gif",
+      "sha256": "11d253f8e23c8a3bb580fc313463c3ddf8c8858c6a7d311baa12071cedfd65ed"
+    },
+    "holdLoopPreviewMs": [
+      180,
+      130,
+      180,
+      130
+    ],
+    "seamInputs": [
+      {
+        "file": "assets/characters/classics-independent-battle-v1/zhao-yun/s.png",
+        "sha256": "0cb0c0354b4e90f530b241369d49868909656c1d512de9a4e43a77c5179cdbde"
+      },
+      {
+        "file": "assets/characters/classics-zhao-yun-bubble-escape-v1/01-crack.png",
+        "sha256": "f82878aaff5ee6f34d02723ce57cb872cc4f48843d49869633a6774316066a3d"
+      },
+      {
+        "file": "assets/characters/classics-zhao-yun-bubble-escape-v1/02-open.png",
+        "sha256": "daadbd150c9229b7c867743d516aab8324f76dee4b870f29c16da5d9434f7f82"
+      },
+      {
+        "file": "assets/characters/classics-zhao-yun-bubble-escape-v1/03-land.png",
+        "sha256": "f59f2df40bb2fcd475f0cc2bb16c9a36b6724b3f1eb88b6f350a6df5d56c98ef"
+      },
+      {
+        "file": "assets/characters/classics-zhao-yun-bubble-escape-v1/04-ready.png",
+        "sha256": "6f25f70b8f837b2fd1350772e0ab1f08b99632df6dc2b7857bebdd93f93dfff3"
+      }
+    ]
+  },
+  "userVisualAccepted": false,
+  "liveTimingAssigned": false
+}

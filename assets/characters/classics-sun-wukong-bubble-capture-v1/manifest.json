@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "identity": "sun-wukong",
+  "source": {
+    "file": "assets/characters/classics-sun-wukong-bubble-capture-v1/master-v1.png",
+    "sha256": "d2fb5600bb6292aa4d64d7316436b5923993b492b4f96d16a08a6d05eccefd4b"
+  },
+  "imageInputs": [
+    {
+      "file": "assets/characters/classics-independent-trapped-v1/sun-wukong.png",
+      "sha256": "a274d01c9c76cf992d85f52914771e7787d43308458d4fd142754a59ee54641e",
+      "role": "Reference role specified in the exact submitted prompt"
+    },
+    {
+      "file": "assets/characters/classics-independent-battle-v1/sun-wukong/s.png",
+      "sha256": "9cf06f320cde0e16421b8bbf3cabb8b1dde5a893d6f0f5eeb6f67e6a1adb4e63",
+      "role": "Reference role specified in the exact submitted prompt"
+    }
+  ],
+  "groundTopLeftPx": [
+    128,
+    224
+  ],
+  "bubbleCenterTopLeftPx": [
+    128,
+    120
+  ],
+  "atlas": {
+    "file": "assets/characters/classics-sun-wukong-bubble-capture-v1/capture-atlas.png",
+    "sha256": "800cdcc4a8030b5a60ca94aa8b7d82ed12805fdfbad6c0817df4430eff5fc0a9",
+    "size": [
+      1024,
+      256
+    ]
+  },
+  "frames": [
+    {
+      "file": "assets/characters/classics-sun-wukong-bubble-capture-v1/01-enclose.png",
+      "sha256": "8e773155b7afb18ce49528ee59e4cc25da10eedbb71ed64ee8d09a4c71ff9863",
+      "id": "01-enclose",
+      "size": [
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        0,
+        0,
+        622,
+        611
+      ],
+      "atlasRectXYWH": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "visibleLTRB": [
+        32,
+        43,
+        224,
+        238
+      ],
+      "landmarksTopLeft": {
+        "ground": [
+          128,
+          224
+        ],
+        "bubbleCenter": [
+          126,
+          181
+        ],
+        "bootContact": [
+          144,
+          224
+        ],
+        "chest": [
+          135,
+          142
+        ]
+      },
+      "closedBubble": false
+    },
+    {
+      "file": "assets/characters/classics-sun-wukong-bubble-capture-v1/02-sealed.png",
+      "sha256": "809f6a5a2aad80c2366870d860af13ad2b7542506eeee81e7a5c44b8cef32f34",
+      "id": "02-sealed",
+      "size": [
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        622,
+        0,
+        1263,
+        611
+      ],
+      "atlasRectXYWH": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "visibleLTRB": [
+        27,
+        18,
+        230,
+        233
+      ],
+      "landmarksTopLeft": {
+        "ground": [
+          128,
+          224
+        ],
+        "bubbleCenter": [
+          128,
+          120
+        ],
+        "chest": [
+          128,
+          132
+        ]
+      },
+      "closedBubble": true
+    },
+    {
+      "file": "assets/characters/classics-sun-wukong-bubble-capture-v1/03-lean-left.png",
+      "sha256": "23ff5da2b5458c4096a9cb762e62f7d5ee4aeba7f5c0317a0c1807b400dff139",
+      "id": "03-lean-left",
+      "size": [
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        0,
+        611,
+        625,
+        1245
+      ],
+      "atlasRectXYWH": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "visibleLTRB": [
+        27,
+        19,
+        229,
+        235
+      ],
+      "landmarksTopLeft": {
+        "ground": [
+          128,
+          224
+        ],
+        "bubbleCenter": [
+          128,
+          120
+        ],
+        "chest": [
+          124,
+          130
+        ]
+      },
+      "closedBubble": true
+    },
+    {
+      "file": "assets/characters/classics-sun-wukong-bubble-capture-v1/04-lean-right.png",
+      "sha256": "fe1caa42e021b6cfb65f49983c560772b9b3e90655cb5c7cbc680e1848c8b779",
+      "id": "04-lean-right",
+      "size": [
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        625,
+        611,
+        1263,
+        1245
+      ],
+      "atlasRectXYWH": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "visibleLTRB": [
+        27,
+        19,
+        230,
+        235
+      ],
+      "landmarksTopLeft": {
+        "ground": [
+          128,
+          224
+        ],
+        "bubbleCenter": [
+          128,
+          120
+        ],
+        "chest": [
+          152,
+          134
+        ]
+      },
+      "closedBubble": true
+    }
+  ],
+  "captureOrder": [
+    "01-enclose",
+    "02-sealed"
+  ],
+  "holdLoopOrder": [
+    "02-sealed",
+    "03-lean-left",
+    "02-sealed",
+    "04-lean-right"
+  ],
+  "preview": {
+    "contact": {
+      "file": "assets/characters/classics-sun-wukong-bubble-capture-v1/capture-sequence.png",
+      "sha256": "909123a9bf6bb8ecc7797a439fa5981d1fae199c1c90ceb418b9a89ac5951e8f"
+    },
+    "gif": {
+      "file": "assets/characters/classics-sun-wukong-bubble-capture-v1/capture-sequence.gif",
+      "sha256": "321883e6edd9910899a58272879073307ec8f63f0e7ae86b7c81752ad58c2073"
+    },
+    "previewDurationMs": [
+      250,
+      110,
+      150,
+      120,
+      150,
+      120,
+      150,
+      100,
+      110,
+      120,
+      160,
+      300
+    ],
+    "holdGif": {
+      "file": "assets/characters/classics-sun-wukong-bubble-capture-v1/hold-preview.gif",
+      "sha256": "db17467694cd21095d4e9cd1550e2b1f654ee4df9aff8d2309bcf499f7ac7217"
+    },
+    "holdLoopPreviewMs": [
+      180,
+      130,
+      180,
+      130
+    ],
+    "seamInputs": [
+      {
+        "file": "assets/characters/classics-independent-battle-v1/sun-wukong/s.png",
+        "sha256": "9cf06f320cde0e16421b8bbf3cabb8b1dde5a893d6f0f5eeb6f67e6a1adb4e63"
+      },
+      {
+        "file": "assets/characters/classics-sun-wukong-bubble-escape-v1/01-crack.png",
+        "sha256": "586481d89d887a01c7e2c52f32a5750ed8202d212d27305120f9b57314b75bf5"
+      },
+      {
+        "file": "assets/characters/classics-sun-wukong-bubble-escape-v1/02-open.png",
+        "sha256": "994cb4f32f01699358f043cfa5df84b62f71388b145d7e82d79a7bdcbbd45c99"
+      },
+      {
+        "file": "assets/characters/classics-sun-wukong-bubble-escape-v1/03-land.png",
+        "sha256": "a3904f56aa92929c2a8ea330b62f838ecf189f75397664570ad534a1f11b1a65"
+      },
+      {
+        "file": "assets/characters/classics-sun-wukong-bubble-escape-v1/04-ready.png",
+        "sha256": "5bf447479e7c51f68351f2328658a39342cf3fc63401f57a0a95c71068e2ca1c"
+      }
+    ]
+  },
+  "userVisualAccepted": false,
+  "liveTimingAssigned": false
+}

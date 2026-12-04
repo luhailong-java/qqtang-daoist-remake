@@ -1,0 +1,254 @@
+{
+  "schemaVersion": 1,
+  "artId": "spring-lotus-crossing",
+  "sourceImage": {
+    "file": "assets/maps/spring-festival-water-crossings-v1/master-v1.png",
+    "sha256": "50b4f5d97f60b7fd616ed1745fb7e694fecca6ce0d202b7ec9c60b14896d1bbf",
+    "size": [
+      1263,
+      1246
+    ],
+    "imageInputs": [
+      {
+        "file": "assets/maps/water/pieces/5001-water-ground-v2.png",
+        "sha256": "a8af52b4379107fc7c17b9cd537f735167440a352e507b13b2a0eb20a39d4856",
+        "role": "Reference role specified in the exact submitted prompt"
+      },
+      {
+        "file": "assets/maps/spring-festival-water-states-v1/lotus-pier-stone-intact.png",
+        "sha256": "7e0d5c3d31357787a77a59d1149fd3b1e82fdfae1604d1f9050e2763b093e30c",
+        "role": "Reference role specified in the exact submitted prompt"
+      }
+    ]
+  },
+  "exports": [
+    {
+      "state": "stable",
+      "file": "assets/maps/spring-festival-water-crossings-v1/lotus-crossing-stable.png",
+      "sha256": "a6eaf6bdd6dab32079404e3d8dc94d4146b95d93c269722440238abacdcf55bb",
+      "size": [
+        256,
+        256
+      ],
+      "source": "assets/maps/spring-festival-water-crossings-v1/master-v1.png",
+      "sourceCellLTRB": [
+        0,
+        0,
+        631,
+        623
+      ],
+      "sourceAlpha8BoundsLTRB": [
+        136,
+        188,
+        550,
+        494
+      ],
+      "sourceAnchorPx": [
+        355,
+        325
+      ],
+      "uniformScale": 0.40190476190476193,
+      "canvasOffsetXY": [
+        40,
+        73
+      ],
+      "atlasRectXYWH": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "bodyAlpha128Pixels": 14912
+    },
+    {
+      "state": "stepped",
+      "file": "assets/maps/spring-festival-water-crossings-v1/lotus-crossing-stepped.png",
+      "sha256": "0ba7702ed0a3b3b7c0644a42acd5066e5a8c9de0e7fe802c3fbbe1b0d9e7af34",
+      "size": [
+        256,
+        256
+      ],
+      "source": "assets/maps/spring-festival-water-crossings-v1/master-v1.png",
+      "sourceCellLTRB": [
+        631,
+        0,
+        1263,
+        623
+      ],
+      "sourceAlpha8BoundsLTRB": [
+        667,
+        191,
+        1192,
+        498
+      ],
+      "sourceAnchorPx": [
+        930,
+        337
+      ],
+      "uniformScale": 0.40190476190476193,
+      "canvasOffsetXY": [
+        22,
+        69
+      ],
+      "atlasRectXYWH": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "bodyAlpha128Pixels": 16394
+    },
+    {
+      "state": "sinking",
+      "file": "assets/maps/spring-festival-water-crossings-v1/lotus-crossing-sinking.png",
+      "sha256": "60dfe0882875febce2e7319f6fc0bf97ee12e4d74145559447b152b3c6dae01c",
+      "size": [
+        256,
+        256
+      ],
+      "source": "assets/maps/spring-festival-water-crossings-v1/master-v1.png",
+      "sourceCellLTRB": [
+        0,
+        623,
+        631,
+        1246
+      ],
+      "sourceAlpha8BoundsLTRB": [
+        116,
+        869,
+        554,
+        1055
+      ],
+      "sourceAnchorPx": [
+        356,
+        986
+      ],
+      "uniformScale": 0.40190476190476193,
+      "canvasOffsetXY": [
+        32,
+        81
+      ],
+      "atlasRectXYWH": [
+        0,
+        256,
+        256,
+        256
+      ],
+      "alphaRange": [
+        0,
+        255
+      ],
+      "bodyAlpha128Pixels": 7262
+    },
+    {
+      "state": "ripples",
+      "file": "assets/maps/spring-festival-water-crossings-v1/lotus-crossing-ripples.png",
+      "sha256": "bb259ef75ab684961a7e45c6a9af1f253b111e52d1b23aae83da42a69c688c47",
+      "size": [
+        256,
+        256
+      ],
+      "source": "assets/maps/spring-festival-water-crossings-v1/master-v1.png",
+      "sourceCellLTRB": [
+        631,
+        623,
+        1263,
+        1246
+      ],
+      "sourceAlpha8BoundsLTRB": [
+        712,
+        956,
+        1128,
+        1063
+      ],
+      "sourceAnchorPx": [
+        917,
+        1011
+      ],
+      "uniformScale": 0.40190476190476193,
+      "canvasOffsetXY": [
+        46,
+        106
+      ],
+      "atlasRectXYWH": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "alphaRange": [
+        0,
+        242
+      ],
+      "bodyAlpha128Pixels": 662
+    }
+  ],
+  "atlas": {
+    "file": "assets/maps/spring-festival-water-crossings-v1/lotus-crossing-atlas.png",
+    "sha256": "a35f60ca68d95bcd2a5e1a50f91f3ed61165d3cf8214fb569edcfdd0e8bc2348",
+    "size": [
+      512,
+      512
+    ]
+  },
+  "anchor": {
+    "tileFootprintCells": [
+      1,
+      1
+    ],
+    "waterPlanePxTopLeft": [
+      128,
+      128
+    ],
+    "normalizedTopLeft": [
+      0.5,
+      0.5
+    ],
+    "normalizedBottomLeft": [
+      0.5,
+      0.5
+    ]
+  },
+  "preview": {
+    "contact": {
+      "file": "assets/maps/spring-festival-water-crossings-v1/water-crossings-preview.png",
+      "sha256": "2fb6494fbe4849811fb194e38f02c61ba142663d36a6e42dcb2104b2d3ef2838",
+      "size": [
+        522,
+        278
+      ]
+    },
+    "playback": {
+      "file": "assets/maps/spring-festival-water-crossings-v1/water-crossing-preview.apng",
+      "sha256": "44b79e2c8ed527fa6fdc2df0dbfae5bc3a56b985c8b864419ded2b1a97b2b96a",
+      "size": [
+        112,
+        112
+      ]
+    },
+    "groundImage": {
+      "file": "assets/maps/water/pieces/5001-water-ground-v2.png",
+      "sha256": "a8af52b4379107fc7c17b9cd537f735167440a352e507b13b2a0eb20a39d4856"
+    },
+    "frameDurationsMsForPreviewOnly": [
+      420,
+      180,
+      200,
+      260
+    ],
+    "differencePixelsAt40pxByAdjacentPair": [
+      305,
+      430,
+      215
+    ]
+  },
+  "visualApprovedByUser": false
+}
