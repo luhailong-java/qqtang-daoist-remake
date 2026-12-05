@@ -1,0 +1,569 @@
+{
+  "schemaVersion": 1,
+  "identity": "guan-yu",
+  "state": "eliminated",
+  "groundAnchorTopLeftPx": [
+    128,
+    224
+  ],
+  "pivotBottomLeftNormalized": [
+    0.5,
+    0.125
+  ],
+  "registration": {
+    "file": "assets/characters/classics-guan-yu-elimination-motion-v1/registration.json",
+    "sha256": "2a1bebeb4994c2478e6058692070ed1f98bc1cf6e147e013bb80a4af874cc54b"
+  },
+  "buildDependencies": [
+    {
+      "file": "assets/characters/classics-guan-yu-elimination-motion-v1/prepare.py",
+      "sha256": "2c5b8399fd60b2a811bc986ecc913dbe5c8fdd5755bef631cffc5de31574459c"
+    },
+    {
+      "file": "assets/characters/classics-guan-yu-elimination-motion-v1/registration.json",
+      "sha256": "2a1bebeb4994c2478e6058692070ed1f98bc1cf6e147e013bb80a4af874cc54b"
+    }
+  ],
+  "externalToolDependencies": [
+    "Python 3.10+",
+    "Pillow 10.1+"
+  ],
+  "atlas": {
+    "file": "assets/characters/classics-guan-yu-elimination-motion-v1/transition-atlas.png",
+    "sha256": "40fe76c927e2f72cea217c27952bfd5d9215c2039df6bdfa15cc02c0c54e79f5",
+    "size": [
+      512,
+      512
+    ],
+    "mode": "RGBA"
+  },
+  "frames": [
+    {
+      "file": "assets/characters/classics-guan-yu-elimination-motion-v1/transition-e.png",
+      "sha256": "dd99710e989c8b2e80b8779265962c65717bdaa1c8791577ee2fed9fa8777fa7",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "direction": "e",
+      "directionMeaning": "East / right",
+      "state": "eliminated",
+      "phase": "transition",
+      "sourceImage": {
+        "file": "assets/characters/classics-guan-yu-elimination-motion-v1/e-master-v1.png",
+        "sha256": "84ddd3002786609afe595a0487a1dd04d059f849d32fa5ecdb7ce816e79ad725",
+        "proof": {
+          "file": "assets/characters/classics-guan-yu-elimination-motion-v1/e-master-v1.png.generation.json",
+          "sha256": "1186ab2f3013b2a9f263bbdfa55c88765554ca4b2e44250701a9e16c2e54a4fa"
+        },
+        "nativeSize": [
+          1254,
+          1254
+        ],
+        "imageInputs": [
+          {
+            "file": "assets/characters/classics-independent-battle-v1/guan-yu/e.png",
+            "sha256": "3957fab4a167119d50ec70168a63f59664da2982bf2f384f15dd1fb3795abbe9",
+            "role": "Reference role specified in the exact submitted prompt"
+          },
+          {
+            "file": "assets/characters/classics-guan-yu-eliminated-v1/eliminated-e.png",
+            "sha256": "c9fb43e5a59153a54e2398e4aac122183b3e0cacb68732a384d9e8b8aace48e6",
+            "role": "Reference role specified in the exact submitted prompt"
+          }
+        ]
+      },
+      "sourceCropLTRB": [
+        323,
+        256,
+        859,
+        1079
+      ],
+      "sourceGroundXY": [
+        646,
+        1064
+      ],
+      "sourceToExportScale": 0.207,
+      "atlasRectTopLeftXYWH": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "contentLTRB": [
+        61,
+        57,
+        172,
+        227
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "visibleLandmarksTopLeftXY": {
+        "supportBoot": [
+          154,
+          222
+        ],
+        "loweringKnee": [
+          111,
+          204
+        ],
+        "gripHand": [
+          84,
+          149
+        ],
+        "weaponButt": [
+          89,
+          224
+        ]
+      },
+      "landmarkOffsetsFromGroundXY": {
+        "supportBoot": [
+          26,
+          -2
+        ],
+        "loweringKnee": [
+          -17,
+          -20
+        ],
+        "gripHand": [
+          -44,
+          -75
+        ],
+        "weaponButt": [
+          -39,
+          0
+        ]
+      },
+      "appearanceReadback": "朝画面右侧。右下支撑靴踩地，朝左的后靴以前端承重，后膝悬在袍下。左侧青龙刀支地，握杆手可见。"
+    },
+    {
+      "file": "assets/characters/classics-guan-yu-elimination-motion-v1/transition-n.png",
+      "sha256": "b59f30e41f12ffa1c5939cdab6bf2d57b1af274ed3507f3b0927d9b010143abe",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "direction": "n",
+      "directionMeaning": "North / back",
+      "state": "eliminated",
+      "phase": "transition",
+      "sourceImage": {
+        "file": "assets/characters/classics-guan-yu-elimination-motion-v1/n-master-v2.png",
+        "sha256": "7f06cb41c73666421911011e2ed1811e6694e732512034be3e012ae14b647f9d",
+        "proof": {
+          "file": "assets/characters/classics-guan-yu-elimination-motion-v1/n-master-v2.png.generation.json",
+          "sha256": "f5934f12fd5537058ddd4a82edb6feb79b5a76b101a66c63a6857a9df9b2be6c"
+        },
+        "nativeSize": [
+          1254,
+          1254
+        ],
+        "imageInputs": [
+          {
+            "file": "assets/characters/classics-independent-battle-v1/guan-yu/n.png",
+            "sha256": "37fc32ef65be7b021b9821c294d3bdb419275e05cb282589f4151a918042cb65",
+            "role": "Reference role specified in the exact submitted prompt"
+          },
+          {
+            "file": "assets/characters/classics-guan-yu-eliminated-v1/eliminated-n.png",
+            "sha256": "075386099032d509be2e597ff8d3cdbf9cf87e0a346223d7888a5a00fb3b9a5e",
+            "role": "Reference role specified in the exact submitted prompt"
+          }
+        ]
+      },
+      "sourceCropLTRB": [
+        343,
+        283,
+        969,
+        1088
+      ],
+      "sourceGroundXY": [
+        661,
+        1085
+      ],
+      "sourceToExportScale": 0.213,
+      "atlasRectTopLeftXYWH": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "contentLTRB": [
+        60,
+        53,
+        194,
+        225
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "visibleLandmarksTopLeftXY": {
+        "supportBoot": [
+          76,
+          222
+        ],
+        "loweringKnee": [
+          151,
+          201
+        ],
+        "gripHand": [
+          171,
+          132
+        ],
+        "weaponButt": [
+          171,
+          221
+        ]
+      },
+      "landmarkOffsetsFromGroundXY": {
+        "supportBoot": [
+          -52,
+          -2
+        ],
+        "loweringKnee": [
+          23,
+          -23
+        ],
+        "gripHand": [
+          43,
+          -92
+        ],
+        "weaponButt": [
+          43,
+          -3
+        ]
+      },
+      "appearanceReadback": "正背面半蹲。画面左靴底着地，右靴抬跟并翻出鞋底，屈膝处仍悬着。右侧刀杆由右手握持，刀尾与支撑面接近。"
+    },
+    {
+      "file": "assets/characters/classics-guan-yu-elimination-motion-v1/transition-w.png",
+      "sha256": "02c53fa842be5ec3a5db0c5dde835eaf4959ab96b439689a8dba8b1c354d3c8e",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "direction": "w",
+      "directionMeaning": "West / left",
+      "state": "eliminated",
+      "phase": "transition",
+      "sourceImage": {
+        "file": "assets/characters/classics-guan-yu-elimination-motion-v1/w-master-v1.png",
+        "sha256": "ca32f80dccecd066bf316a13aa932e6225e17841702b3d096d80190694bff579",
+        "proof": {
+          "file": "assets/characters/classics-guan-yu-elimination-motion-v1/w-master-v1.png.generation.json",
+          "sha256": "62bc5ac88942f6e4226d4375eb3bd1dde5949fa650a894f922020c748eb35ce8"
+        },
+        "nativeSize": [
+          1254,
+          1254
+        ],
+        "imageInputs": [
+          {
+            "file": "assets/characters/classics-independent-battle-v1/guan-yu/w.png",
+            "sha256": "b8d3a90ddc207090d467b98389f9efd183055f95ce2a00cbd6c712f279f6d677",
+            "role": "Reference role specified in the exact submitted prompt"
+          },
+          {
+            "file": "assets/characters/classics-guan-yu-eliminated-v1/eliminated-w.png",
+            "sha256": "db49c4fcd835e9c7b1ad0b9fc14760560a518b480a838b59ae7d9fc942c69233",
+            "role": "Reference role specified in the exact submitted prompt"
+          }
+        ]
+      },
+      "sourceCropLTRB": [
+        376,
+        242,
+        927,
+        1079
+      ],
+      "sourceGroundXY": [
+        622,
+        1068
+      ],
+      "sourceToExportScale": 0.209,
+      "atlasRectTopLeftXYWH": [
+        0,
+        256,
+        256,
+        256
+      ],
+      "contentLTRB": [
+        77,
+        51,
+        192,
+        226
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "visibleLandmarksTopLeftXY": {
+        "supportBoot": [
+          94,
+          223
+        ],
+        "loweringKnee": [
+          145,
+          207
+        ],
+        "gripHand": [
+          167,
+          146
+        ],
+        "weaponButt": [
+          165,
+          224
+        ]
+      },
+      "landmarkOffsetsFromGroundXY": {
+        "supportBoot": [
+          -34,
+          -1
+        ],
+        "loweringKnee": [
+          17,
+          -17
+        ],
+        "gripHand": [
+          39,
+          -78
+        ],
+        "weaponButt": [
+          37,
+          0
+        ]
+      },
+      "appearanceReadback": "朝画面左侧。左下支撑靴踩地，右侧后靴踮起，膝盖与下方留有间隙。右侧青龙刀支地，握杆手可见。"
+    },
+    {
+      "file": "assets/characters/classics-guan-yu-elimination-motion-v1/transition-s.png",
+      "sha256": "eb38a62fba26a0608a8c9e6fa4fa690880d0088ac09a5a520f9bd316bb1184dd",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "direction": "s",
+      "directionMeaning": "South / front",
+      "state": "eliminated",
+      "phase": "transition",
+      "sourceImage": {
+        "file": "assets/characters/classics-guan-yu-elimination-motion-v1/s-master-v1.png",
+        "sha256": "f0e052c71531ee0e00280b7756053ad2668d39fbbf343cf47bd8e72a065c1c59",
+        "proof": {
+          "file": "assets/characters/classics-guan-yu-elimination-motion-v1/s-master-v1.png.generation.json",
+          "sha256": "7a46ca2295550747165c4cb1d1af3fd4827ebfa151d33de565843d7ff71a6a59"
+        },
+        "nativeSize": [
+          1254,
+          1254
+        ],
+        "imageInputs": [
+          {
+            "file": "assets/characters/classics-independent-battle-v1/guan-yu/s.png",
+            "sha256": "9032780868559c0efe0500b4e4d3bac299f311b3b536f665a14c642b9c72b012",
+            "role": "Reference role specified in the exact submitted prompt"
+          },
+          {
+            "file": "assets/characters/classics-guan-yu-eliminated-v1/eliminated-s.png",
+            "sha256": "4e8c2462e87c39a14045050e24a32dc9cb29a1b6fd0295d96fede43aa838c2a1",
+            "role": "Reference role specified in the exact submitted prompt"
+          }
+        ]
+      },
+      "sourceCropLTRB": [
+        292,
+        251,
+        889,
+        1066
+      ],
+      "sourceGroundXY": [
+        631,
+        1060
+      ],
+      "sourceToExportScale": 0.212,
+      "atlasRectTopLeftXYWH": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "contentLTRB": [
+        56,
+        52,
+        183,
+        225
+      ],
+      "alphaExtrema": [
+        0,
+        255
+      ],
+      "visibleLandmarksTopLeftXY": {
+        "supportBoot": [
+          155,
+          222
+        ],
+        "loweringKnee": [
+          101,
+          200
+        ],
+        "gripHand": [
+          77,
+          142
+        ],
+        "weaponButt": [
+          80,
+          223
+        ]
+      },
+      "landmarkOffsetsFromGroundXY": {
+        "supportBoot": [
+          27,
+          -2
+        ],
+        "loweringKnee": [
+          -27,
+          -24
+        ],
+        "gripHand": [
+          -51,
+          -82
+        ],
+        "weaponButt": [
+          -48,
+          -1
+        ]
+      },
+      "appearanceReadback": "正面沉肩屈膝，画面右侧的靴面清楚，另一只靴后倾，在袍摆下仍可见。可见下沉膝尚未落地，左侧青龙刀开始承重。"
+    }
+  ],
+  "preview": {
+    "file": "assets/characters/classics-guan-yu-elimination-motion-v1/three-phase-preview.png",
+    "sha256": "16aff1bc8aa73ab23aa33b56e0fc8d26c3a4d3b3bc8c83ef77cb3e6ac7950111",
+    "size": [
+      552,
+      692
+    ],
+    "mode": "RGB",
+    "animations": [
+      {
+        "file": "assets/characters/classics-guan-yu-elimination-motion-v1/e-three-phase.gif",
+        "sha256": "cea3a3f51890e0b4e8cb0561fe54d84f24c63fed761eab43071bd8d6450b9d1f",
+        "direction": "e",
+        "order": [
+          "stance",
+          "transition",
+          "eliminated"
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "previewDurationMs": [
+          250,
+          160,
+          320
+        ]
+      },
+      {
+        "file": "assets/characters/classics-guan-yu-elimination-motion-v1/n-three-phase.gif",
+        "sha256": "7cf640f71acd31cd910af99ab59642b544bf5e4f9afb7a984b21ecf0f9dc13c6",
+        "direction": "n",
+        "order": [
+          "stance",
+          "transition",
+          "eliminated"
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "previewDurationMs": [
+          250,
+          160,
+          320
+        ]
+      },
+      {
+        "file": "assets/characters/classics-guan-yu-elimination-motion-v1/w-three-phase.gif",
+        "sha256": "690570193aa1028e37bf6a937bc8678fad34e84c2e2cc52e638a635d77ccfaf3",
+        "direction": "w",
+        "order": [
+          "stance",
+          "transition",
+          "eliminated"
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "previewDurationMs": [
+          250,
+          160,
+          320
+        ]
+      },
+      {
+        "file": "assets/characters/classics-guan-yu-elimination-motion-v1/s-three-phase.gif",
+        "sha256": "2e63fec306c8b40e2b26826aff30f662f1f9dff6071e58c4e75908c469881cd6",
+        "direction": "s",
+        "order": [
+          "stance",
+          "transition",
+          "eliminated"
+        ],
+        "size": [
+          256,
+          256
+        ],
+        "previewDurationMs": [
+          250,
+          160,
+          320
+        ]
+      }
+    ],
+    "seamInputs": [
+      {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/e.png",
+        "sha256": "3957fab4a167119d50ec70168a63f59664da2982bf2f384f15dd1fb3795abbe9"
+      },
+      {
+        "file": "assets/characters/classics-guan-yu-eliminated-v1/eliminated-e.png",
+        "sha256": "c9fb43e5a59153a54e2398e4aac122183b3e0cacb68732a384d9e8b8aace48e6"
+      },
+      {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/n.png",
+        "sha256": "37fc32ef65be7b021b9821c294d3bdb419275e05cb282589f4151a918042cb65"
+      },
+      {
+        "file": "assets/characters/classics-guan-yu-eliminated-v1/eliminated-n.png",
+        "sha256": "075386099032d509be2e597ff8d3cdbf9cf87e0a346223d7888a5a00fb3b9a5e"
+      },
+      {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/w.png",
+        "sha256": "b8d3a90ddc207090d467b98389f9efd183055f95ce2a00cbd6c712f279f6d677"
+      },
+      {
+        "file": "assets/characters/classics-guan-yu-eliminated-v1/eliminated-w.png",
+        "sha256": "db49c4fcd835e9c7b1ad0b9fc14760560a518b480a838b59ae7d9fc942c69233"
+      },
+      {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/s.png",
+        "sha256": "9032780868559c0efe0500b4e4d3bac299f311b3b536f665a14c642b9c72b012"
+      },
+      {
+        "file": "assets/characters/classics-guan-yu-eliminated-v1/eliminated-s.png",
+        "sha256": "4e8c2462e87c39a14045050e24a32dc9cb29a1b6fd0295d96fede43aa838c2a1"
+      }
+    ]
+  },
+  "userVisualAccepted": false,
+  "liveTimingAssigned": false
+}
