@@ -1,0 +1,235 @@
+{
+  "schemaVersion": 1,
+  "displayName": "团子灯灵",
+  "state": "defeat",
+  "style": "original Daoist chibi Spring Festival",
+  "artUse": {
+    "event": "monster-defeated",
+    "boss": false,
+    "removeAfterPlayback": true
+  },
+  "canvasWH": [
+    384,
+    384
+  ],
+  "groundAnchorXY": [
+    192,
+    361
+  ],
+  "groundAnchorOrigin": "top-left, bottom boundary exclusive",
+  "normalizedPivotBottomLeft": [
+    0.5,
+    0.059895833333333336
+  ],
+  "source": {
+    "file": "assets/creatures/spring-festival-normal-defeat-v1/master-v1.png",
+    "sha256": "ca102f20d5f2ec02c37cb6003c983e2db5dcfc84a7f705ad44abdd9160922d69",
+    "generationRecord": {
+      "file": "assets/creatures/spring-festival-normal-defeat-v1/master-v1.png.generation.json",
+      "sha256": "9d3266453d0fac28ff61fa9f7921ba2f4836011d41ef4e6d281042fb7f2e4146"
+    },
+    "actualInputs": [
+      {
+        "file": "assets/creatures/spring-festival-v1/normal.png",
+        "sha256": "449cfdf0e5c56103740390b28d36ceb440b98694f29eb6d4152dcb5e92338d79",
+        "role": "Reference role specified in the exact submitted prompt",
+        "purpose": "沿用团子体形、青玉冠珠、暖白灯芯、朱砂灯壳和脚底线",
+        "actualInputAbsolutePath": "E:/work/qqtang-daoist-remake/assets/creatures/spring-festival-v1/normal.png"
+      },
+      {
+        "file": "assets/creatures/spring-festival-normal-hit-v1/hit-01.png",
+        "sha256": "d82f74f46b699e0c3bd8429aad30a4430de910859981f342cfc93a3dcd8b57cc",
+        "role": "Reference role specified in the exact submitted prompt",
+        "purpose": "借鉴缩身闭眼的脸、双掌及短足",
+        "actualInputAbsolutePath": "E:/work/qqtang-daoist-remake/assets/creatures/spring-festival-normal-hit-v1/hit-01.png"
+      },
+      {
+        "file": "assets/creatures/spring-festival-normal-hit-v1/hit-02.png",
+        "sha256": "6ffcdf07dea6c1fa0decbd6c6770abb5775b78948d1ed746aec81d4a340efb42",
+        "role": "Reference role specified in the exact submitted prompt",
+        "purpose": "借鉴末击的歪身、抬足和受力关系",
+        "actualInputAbsolutePath": "E:/work/qqtang-daoist-remake/assets/creatures/spring-festival-normal-hit-v1/hit-02.png"
+      }
+    ]
+  },
+  "buildDependencies": [
+    {
+      "file": "assets/creatures/spring-festival-normal-animation-v1/prepare.py",
+      "sha256": "d0fb0a22b976066cc644a96104bde948405a7945c45b293a12a7f41659bfd109"
+    }
+  ],
+  "frames": [
+    {
+      "file": "assets/creatures/spring-festival-normal-defeat-v1/defeat-01.png",
+      "sha256": "87bd26ce93b8824a99289f8f1cc9f88e51f6c327739e742f82bb2167cd6f22eb",
+      "phase": "Last-hit wobble",
+      "previewDurationMs": 85,
+      "sourceCellLTRB": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "sourceBoundsLTRB": [
+        127,
+        68,
+        546,
+        579
+      ],
+      "alphaBoundsLTRB": [
+        58,
+        34,
+        326,
+        361
+      ],
+      "groundAnchorXY": [
+        192,
+        361
+      ],
+      "atlasRectXYWH": [
+        0,
+        0,
+        384,
+        384
+      ],
+      "sourceScale": 0.639921722113503,
+      "opaqueMeanLuma": 173.31
+    },
+    {
+      "file": "assets/creatures/spring-festival-normal-defeat-v1/defeat-02.png",
+      "sha256": "12bd9b7ee4a3dd0b146ab0ecc687bf7081b6b09448c42191142fe12d8043c7fe",
+      "phase": "Draws inward",
+      "previewDurationMs": 110,
+      "sourceCellLTRB": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "sourceBoundsLTRB": [
+        697,
+        115,
+        1122,
+        580
+      ],
+      "alphaBoundsLTRB": [
+        54,
+        63,
+        326,
+        361
+      ],
+      "groundAnchorXY": [
+        192,
+        361
+      ],
+      "atlasRectXYWH": [
+        384,
+        0,
+        384,
+        384
+      ],
+      "sourceScale": 0.639921722113503,
+      "opaqueMeanLuma": 174.95
+    },
+    {
+      "file": "assets/creatures/spring-festival-normal-defeat-v1/defeat-03.png",
+      "sha256": "c21698d8902578901b1f0b3791733cdfca37bbcb1c8789ded047a0ece00e7706",
+      "phase": "Eyes close",
+      "previewDurationMs": 155,
+      "sourceCellLTRB": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "sourceBoundsLTRB": [
+        111,
+        715,
+        564,
+        1203
+      ],
+      "alphaBoundsLTRB": [
+        56,
+        71,
+        326,
+        361
+      ],
+      "groundAnchorXY": [
+        192,
+        361
+      ],
+      "atlasRectXYWH": [
+        0,
+        384,
+        384,
+        384
+      ],
+      "sourceScale": 0.5951272015655578,
+      "opaqueMeanLuma": 179.5
+    },
+    {
+      "file": "assets/creatures/spring-festival-normal-defeat-v1/defeat-04.png",
+      "sha256": "6febd4a5e6d2dcc040ae391245d954333116445ca5f2323927bef8576131d52d",
+      "phase": "Glow fades",
+      "previewDurationMs": 275,
+      "sourceCellLTRB": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "sourceBoundsLTRB": [
+        691,
+        741,
+        1150,
+        1203
+      ],
+      "alphaBoundsLTRB": [
+        52,
+        80,
+        331,
+        361
+      ],
+      "groundAnchorXY": [
+        192,
+        361
+      ],
+      "atlasRectXYWH": [
+        384,
+        384,
+        384,
+        384
+      ],
+      "sourceScale": 0.6079256360078278,
+      "opaqueMeanLuma": 149.93
+    }
+  ],
+  "atlas": {
+    "file": "assets/creatures/spring-festival-normal-defeat-v1/defeat-atlas.png",
+    "sha256": "11dcda8e64b257594c2e1e50be9267964e2b7f2a321a13df81e7316d9049d53a",
+    "size": [
+      768,
+      768
+    ]
+  },
+  "preview": {
+    "contact": {
+      "file": "assets/creatures/spring-festival-normal-defeat-v1/defeat-contact.png",
+      "sha256": "f5d9564c11bcb70216e340f9b1d5069fa2b752f971324654d6a12c5256835e2a"
+    },
+    "animation": {
+      "file": "assets/creatures/spring-festival-normal-defeat-v1/defeat-preview.apng",
+      "sha256": "89c1f5dd0599eb73150b212caad8a9b9eb19823abdd320978ab2991c7ae8d5d0"
+    },
+    "durationMs": 625,
+    "playCount": 1,
+    "seamInputs": [
+      {
+        "file": "assets/creatures/spring-festival-v1/normal.png",
+        "sha256": "449cfdf0e5c56103740390b28d36ceb440b98694f29eb6d4152dcb5e92338d79"
+      }
+    ]
+  },
+  "userVisualAccepted": false,
+  "runtimeVerified": false
+}
