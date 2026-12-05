@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "type": "result-intermediate-poses",
+  "identity": "lin-chong",
+  "anchorTopLeftPx": [
+    128,
+    224
+  ],
+  "anchorBottomLeftNormalized": [
+    0.5,
+    0.125
+  ],
+  "sourceScale": 0.248,
+  "master": {
+    "file": "assets/characters/classics-lin-chong-result-transitions-v1/master-v1.png",
+    "sha256": "11947213c13f07fed0283aacc860e92443d6eb9be75b4f1a9b6a794264b82406",
+    "size": [
+      1774,
+      887
+    ],
+    "mode": "RGBA"
+  },
+  "imageInputs": [
+    {
+      "file": "assets/characters/classics-result-poses-v1/lin-chong/victory-01.png",
+      "sha256": "63870c9e03c5684ceb2687f5157e60e5284515d8f2968255f8caa7d9c8e1b016"
+    },
+    {
+      "file": "assets/characters/classics-result-poses-v1/lin-chong/victory-02.png",
+      "sha256": "281a2e98295c630fe8d8c00e9644a290267a0f9f850808796397cb5ad9986973"
+    },
+    {
+      "file": "assets/characters/classics-result-poses-v1/lin-chong/defeat-01.png",
+      "sha256": "5bac727faae36bb34b3a10f0a58a45f558a76655887ce91650c35ccb00e8a195"
+    },
+    {
+      "file": "assets/characters/classics-result-poses-v1/lin-chong/defeat-02.png",
+      "sha256": "340e26f262f6ca26df53f64f6675c29297c54170500f5290e4a43b5115c2e39c"
+    }
+  ],
+  "buildDependencies": [
+    {
+      "file": "assets/characters/classics-hurt-directions-v1/prepare.py",
+      "sha256": "84193d562c4046175b0fe75565de687b8f31e7c7cd458fb4144df4db561e4ef5"
+    }
+  ],
+  "frames": [
+    {
+      "file": "assets/characters/classics-lin-chong-result-transitions-v1/victory-mid.png",
+      "sha256": "81e7fd17de82dcaf2ecb2da89712dc65878f7a3b7c439d033a703298645ff358",
+      "id": "victory-mid",
+      "outcome": "victory",
+      "phase": 2,
+      "size": [
+        256,
+        256
+      ],
+      "anchorTopLeftPx": [
+        128,
+        224
+      ],
+      "sheetRectTopLeftPx": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "sourceRectLTRB": [
+        0,
+        0,
+        887,
+        887
+      ],
+      "sourceAlpha8BoxLTRB": [
+        216,
+        94,
+        685,
+        811
+      ],
+      "sourceAnchorXYRelativeToCell": [
+        506,
+        809
+      ],
+      "sourceBootXYRelativeToCell": [
+        420,
+        809
+      ],
+      "visibleTopLeftLTRB": [
+        56,
+        46,
+        173,
+        224
+      ]
+    },
+    {
+      "file": "assets/characters/classics-lin-chong-result-transitions-v1/defeat-mid.png",
+      "sha256": "41201ceedb540d45a15a0e1dcfb50a075b50de3f16bf36b1d2cc15a3d1eef9b5",
+      "id": "defeat-mid",
+      "outcome": "defeat",
+      "phase": 2,
+      "size": [
+        256,
+        256
+      ],
+      "anchorTopLeftPx": [
+        128,
+        224
+      ],
+      "sheetRectTopLeftPx": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "sourceRectLTRB": [
+        887,
+        0,
+        1774,
+        887
+      ],
+      "sourceAlpha8BoxLTRB": [
+        190,
+        98,
+        615,
+        811
+      ],
+      "sourceAnchorXYRelativeToCell": [
+        468,
+        809
+      ],
+      "sourceBootXYRelativeToCell": [
+        384,
+        809
+      ],
+      "visibleTopLeftLTRB": [
+        59,
+        47,
+        165,
+        224
+      ]
+    }
+  ],
+  "atlas": {
+    "file": "assets/characters/classics-lin-chong-result-transitions-v1/result-mid-2x1.png",
+    "sha256": "6a0d632d2767804679368183650053b3c23362bc83e5890ca403f100a14d55c1",
+    "width": 512,
+    "height": 256,
+    "mode": "RGBA"
+  },
+  "preview": {
+    "file": "assets/characters/classics-lin-chong-result-transitions-v1/contact.png",
+    "sha256": "7fbbeadaf7d31da1ac88f544c39c758771dfc754a33454122074d85c063cfc8b",
+    "animated": [
+      {
+        "file": "assets/characters/classics-lin-chong-result-transitions-v1/victory-preview.gif",
+        "sha256": "6de261898c24f7c529a75ade5c01a015926fac676a31aae3d574b2bad359868c",
+        "outcome": "victory"
+      },
+      {
+        "file": "assets/characters/classics-lin-chong-result-transitions-v1/defeat-preview.gif",
+        "sha256": "c3cba0e39d5f0e38c680073621f5f42c56472e88936d4db707f8a00423d8a480",
+        "outcome": "defeat"
+      }
+    ],
+    "seamInputs": [
+      {
+        "file": "assets/characters/classics-result-poses-v1/lin-chong/victory-01.png",
+        "sha256": "63870c9e03c5684ceb2687f5157e60e5284515d8f2968255f8caa7d9c8e1b016",
+        "outcome": "victory",
+        "phase": "start"
+      },
+      {
+        "file": "assets/characters/classics-result-poses-v1/lin-chong/victory-02.png",
+        "sha256": "281a2e98295c630fe8d8c00e9644a290267a0f9f850808796397cb5ad9986973",
+        "outcome": "victory",
+        "phase": "finish"
+      },
+      {
+        "file": "assets/characters/classics-result-poses-v1/lin-chong/defeat-01.png",
+        "sha256": "5bac727faae36bb34b3a10f0a58a45f558a76655887ce91650c35ccb00e8a195",
+        "outcome": "defeat",
+        "phase": "start"
+      },
+      {
+        "file": "assets/characters/classics-result-poses-v1/lin-chong/defeat-02.png",
+        "sha256": "340e26f262f6ca26df53f64f6675c29297c54170500f5290e4a43b5115c2e39c",
+        "outcome": "defeat",
+        "phase": "finish"
+      }
+    ],
+    "frameMs": [
+      260,
+      220,
+      720
+    ]
+  },
+  "playbackDurationAssigned": false,
+  "userVisualAccepted": false
+}

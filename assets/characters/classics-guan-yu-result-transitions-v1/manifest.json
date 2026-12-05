@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "identity": "guan-yu",
+  "sourceImage": {
+    "file": "assets/characters/classics-guan-yu-result-transitions-v1/master-v1.png",
+    "sha256": "f8fb8cd390ec99fe50353ca9960cc5f6ef8679136e39ca30d80d5edef22b283f",
+    "size": [
+      1774,
+      887
+    ]
+  },
+  "imageInputs": [
+    {
+      "file": "assets/characters/classics-result-poses-v1/guan-yu/victory-01.png",
+      "sha256": "6da3fc85acd7d706553113286f361cc2a81d192e012ba8d78d694b36a0332f41",
+      "role": "Reference role specified in the exact submitted prompt"
+    },
+    {
+      "file": "assets/characters/classics-result-poses-v1/guan-yu/victory-02.png",
+      "sha256": "de931be915fac6be2914972e2f44aed9346819ecd71e66b80f6b800e1494755c",
+      "role": "Reference role specified in the exact submitted prompt"
+    },
+    {
+      "file": "assets/characters/classics-result-poses-v1/guan-yu/defeat-01.png",
+      "sha256": "e90c60482778f65bdc0944e48c775405342885c236b9baf1dafea99791f5c66d",
+      "role": "Reference role specified in the exact submitted prompt"
+    },
+    {
+      "file": "assets/characters/classics-result-poses-v1/guan-yu/defeat-02.png",
+      "sha256": "bd5dcd2fa368f1786f10f02d688aeabd827bd07c69d471f4a1d51cc0e588ce7c",
+      "role": "Reference role specified in the exact submitted prompt"
+    }
+  ],
+  "groundAnchorTopLeftPx": [
+    128,
+    224
+  ],
+  "pivotBottomLeftNormalized": [
+    0.5,
+    0.125
+  ],
+  "registrationScale": 0.242,
+  "frames": [
+    {
+      "file": "assets/characters/classics-guan-yu-result-transitions-v1/victory-mid.png",
+      "sha256": "2b385202b91da2ed32a98594cd4ecf7ec700e0a586b9b5b1cdc7ed26a6acd4e2",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "state": "victory",
+      "phase": "between-01-and-02",
+      "sourceCellLTRB": [
+        0,
+        0,
+        887,
+        887
+      ],
+      "sourceRegistrationXY": [
+        525,
+        803
+      ],
+      "atlasRectXYWH": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "visibleLTRB": [
+        56,
+        50,
+        180,
+        225
+      ]
+    },
+    {
+      "file": "assets/characters/classics-guan-yu-result-transitions-v1/defeat-mid.png",
+      "sha256": "85597737ef996ad8f482b1230841c9fe0fefb75598d4d84b925d73368d0a9a1f",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "state": "defeat",
+      "phase": "between-01-and-02",
+      "sourceCellLTRB": [
+        887,
+        0,
+        1774,
+        887
+      ],
+      "sourceRegistrationXY": [
+        1328,
+        803
+      ],
+      "atlasRectXYWH": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "visibleLTRB": [
+        55,
+        50,
+        172,
+        225
+      ]
+    }
+  ],
+  "atlas": {
+    "file": "assets/characters/classics-guan-yu-result-transitions-v1/result-mid-atlas.png",
+    "sha256": "aca6a049b7cfc3a66ad2f5c2dbeb1f79fd5bd27d2e19ffd5590c9b47fd1baddc",
+    "size": [
+      512,
+      256
+    ],
+    "mode": "RGBA"
+  },
+  "preview": {
+    "contact": {
+      "file": "assets/characters/classics-guan-yu-result-transitions-v1/three-phase-preview.png",
+      "sha256": "4bf4fb0b2325a0aecf484a0b0818865bab58d37f7da0189623dbb044de0d8058",
+      "size": [
+        456,
+        304
+      ],
+      "mode": "RGB"
+    },
+    "animations": [
+      {
+        "file": "assets/characters/classics-guan-yu-result-transitions-v1/victory-loop.gif",
+        "sha256": "636526f149f68070117fc59f0bfdcbe83f1278f61cb80cde170fa67da1d55839",
+        "phaseOrder": [
+          "victory-01.png",
+          "victory-mid.png",
+          "victory-02.png"
+        ],
+        "previewDurationMs": [
+          180,
+          120,
+          200
+        ]
+      },
+      {
+        "file": "assets/characters/classics-guan-yu-result-transitions-v1/defeat-loop.gif",
+        "sha256": "924ef1437d032a86f896f765ee67924f526eef639ecb85c1f8dcdfdf8ad15c8c",
+        "phaseOrder": [
+          "defeat-01.png",
+          "defeat-mid.png",
+          "defeat-02.png"
+        ],
+        "previewDurationMs": [
+          180,
+          120,
+          200
+        ]
+      }
+    ],
+    "seamInputs": [
+      {
+        "file": "assets/characters/classics-result-poses-v1/guan-yu/victory-01.png",
+        "sha256": "6da3fc85acd7d706553113286f361cc2a81d192e012ba8d78d694b36a0332f41"
+      },
+      {
+        "file": "assets/characters/classics-result-poses-v1/guan-yu/victory-02.png",
+        "sha256": "de931be915fac6be2914972e2f44aed9346819ecd71e66b80f6b800e1494755c"
+      },
+      {
+        "file": "assets/characters/classics-result-poses-v1/guan-yu/defeat-01.png",
+        "sha256": "e90c60482778f65bdc0944e48c775405342885c236b9baf1dafea99791f5c66d"
+      },
+      {
+        "file": "assets/characters/classics-result-poses-v1/guan-yu/defeat-02.png",
+        "sha256": "bd5dcd2fa368f1786f10f02d688aeabd827bd07c69d471f4a1d51cc0e588ce7c"
+      }
+    ]
+  },
+  "userVisualAccepted": false,
+  "liveTimingAssigned": false
+}
