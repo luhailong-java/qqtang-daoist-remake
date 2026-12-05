@@ -1,0 +1,257 @@
+{
+  "schemaVersion": 1,
+  "displayName": "团子灯灵",
+  "motion": "contact-nudge",
+  "view": "front-slightly-screen-right",
+  "style": "original Daoist chibi Spring Festival",
+  "artUse": {
+    "condition": "existing close-range monster hit",
+    "boss": false,
+    "rootMovementFromAsset": false
+  },
+  "canvasWH": [
+    384,
+    384
+  ],
+  "groundAnchorXY": [
+    192,
+    361
+  ],
+  "groundAnchorOrigin": "top-left, bottom boundary exclusive",
+  "normalizedPivotBottomLeft": [
+    0.5,
+    0.059895833333333336
+  ],
+  "commonSourceScale": 0.6411764705882353,
+  "source": {
+    "file": "assets/creatures/spring-festival-normal-bump-v1/master-v1.png",
+    "sha256": "65be30d8e04320a72f1ef7e0a3c2c0ecb6834d2ba29f67eada2c54381fe2f7cc",
+    "generationRecord": {
+      "file": "assets/creatures/spring-festival-normal-bump-v1/master-v1.png.generation.json",
+      "sha256": "dc54f13e4a21d1e474149b26637a9568dbd2afa8f7da44069395a3ba7fdfbc91"
+    },
+    "actualInputs": [
+      {
+        "file": "assets/creatures/spring-festival-v1/normal.png",
+        "sha256": "449cfdf0e5c56103740390b28d36ceb440b98694f29eb6d4152dcb5e92338d79",
+        "role": "Reference role specified in the exact submitted prompt",
+        "purpose": "延续团子灯灵微偏右的正视角、暖玉灯芯、朱砂灯壳、冠珠和短足",
+        "actualInputAbsolutePath": "E:/work/qqtang-daoist-remake/assets/creatures/spring-festival-v1/normal.png"
+      },
+      {
+        "file": "assets/creatures/spring-festival-normal-animation-v1/walk-02.png",
+        "sha256": "8266c4807a937b045967b72d3934f442388a65c70d7e584b2dab970b6f0d3ebe",
+        "role": "Reference role specified in the exact submitted prompt",
+        "purpose": "参考小脚承重、另一侧髋部与脚步的关系",
+        "actualInputAbsolutePath": "E:/work/qqtang-daoist-remake/assets/creatures/spring-festival-normal-animation-v1/walk-02.png"
+      },
+      {
+        "file": "assets/creatures/spring-festival-normal-hit-v1/hit-01.png",
+        "sha256": "d82f74f46b699e0c3bd8429aad30a4430de910859981f342cfc93a3dcd8b57cc",
+        "role": "Reference role specified in the exact submitted prompt",
+        "purpose": "参考灯团压低时的圆身弹性、壳纹和团手",
+        "actualInputAbsolutePath": "E:/work/qqtang-daoist-remake/assets/creatures/spring-festival-normal-hit-v1/hit-01.png"
+      }
+    ]
+  },
+  "buildDependencies": [
+    {
+      "file": "assets/creatures/spring-festival-normal-animation-v1/prepare.py",
+      "sha256": "d0fb0a22b976066cc644a96104bde948405a7945c45b293a12a7f41659bfd109"
+    }
+  ],
+  "frames": [
+    {
+      "file": "assets/creatures/spring-festival-normal-bump-v1/bump-01.png",
+      "sha256": "37a7bb6b8f24cdfe3d86dd9d466069ca75858abb68b6d09d4dc52da716ab1b3a",
+      "phase": "Brace",
+      "groundAnchorXY": [
+        192,
+        361
+      ],
+      "previewDurationMs": 120,
+      "visualSwayXPx": -8,
+      "alphaBoundsLTRB": [
+        46,
+        53,
+        322,
+        361
+      ],
+      "alpha96BoundsLTRB": [
+        48,
+        55,
+        320,
+        359
+      ],
+      "sourceCellLTRB": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "sourceBoundsLTRB": [
+        94,
+        79,
+        524,
+        559
+      ],
+      "atlasRectXYWH": [
+        0,
+        0,
+        384,
+        384
+      ]
+    },
+    {
+      "file": "assets/creatures/spring-festival-normal-bump-v1/bump-02.png",
+      "sha256": "e2d951b3875032c56188413b76afff2a3b09174a0808e919f87a1a6bc7d4caf4",
+      "phase": "Forward nudge",
+      "groundAnchorXY": [
+        192,
+        361
+      ],
+      "previewDurationMs": 80,
+      "visualSwayXPx": 19,
+      "alphaBoundsLTRB": [
+        66,
+        54,
+        355,
+        361
+      ],
+      "alpha96BoundsLTRB": [
+        68,
+        55,
+        353,
+        360
+      ],
+      "sourceCellLTRB": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "sourceBoundsLTRB": [
+        715,
+        77,
+        1166,
+        556
+      ],
+      "atlasRectXYWH": [
+        384,
+        0,
+        384,
+        384
+      ]
+    },
+    {
+      "file": "assets/creatures/spring-festival-normal-bump-v1/bump-03.png",
+      "sha256": "866863361c0ef0eea05301caef3334d7d822233795b004487ba7e026d249d786",
+      "phase": "Retract",
+      "groundAnchorXY": [
+        192,
+        361
+      ],
+      "previewDurationMs": 95,
+      "visualSwayXPx": 5,
+      "alphaBoundsLTRB": [
+        56,
+        51,
+        336,
+        361
+      ],
+      "alpha96BoundsLTRB": [
+        58,
+        52,
+        334,
+        360
+      ],
+      "sourceCellLTRB": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "sourceBoundsLTRB": [
+        100,
+        704,
+        536,
+        1187
+      ],
+      "atlasRectXYWH": [
+        0,
+        384,
+        384,
+        384
+      ]
+    },
+    {
+      "file": "assets/creatures/spring-festival-normal-bump-v1/bump-04.png",
+      "sha256": "eac362f8ecea422bd15bcbb53a4bf55ec6b0b60d3ccdaa6a217c546dbd2542a4",
+      "phase": "Settle",
+      "groundAnchorXY": [
+        192,
+        361
+      ],
+      "previewDurationMs": 115,
+      "visualSwayXPx": 0,
+      "alphaBoundsLTRB": [
+        48,
+        34,
+        336,
+        361
+      ],
+      "alpha96BoundsLTRB": [
+        50,
+        36,
+        335,
+        359
+      ],
+      "sourceCellLTRB": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "sourceBoundsLTRB": [
+        703,
+        680,
+        1152,
+        1190
+      ],
+      "atlasRectXYWH": [
+        384,
+        384,
+        384,
+        384
+      ]
+    }
+  ],
+  "atlas": {
+    "file": "assets/creatures/spring-festival-normal-bump-v1/bump-atlas.png",
+    "sha256": "d00790b280fe605cd419d00b7b0c362bc6d86cb622ed259c12a958741c339f44",
+    "size": [
+      768,
+      768
+    ]
+  },
+  "preview": {
+    "contact": {
+      "file": "assets/creatures/spring-festival-normal-bump-v1/bump-contact.png",
+      "sha256": "55736dd04129591c61752255df6e4feca7e9ac5f869b4a64f4fc8439d222b1e0"
+    },
+    "animation": {
+      "file": "assets/creatures/spring-festival-normal-bump-v1/bump-preview.apng",
+      "sha256": "8661f64993964fb66693cac2b23164b8384c143bc67f4e4a34914667ba664217"
+    },
+    "durationMs": 410,
+    "playCount": 1,
+    "seamInputs": [
+      {
+        "file": "assets/creatures/spring-festival-v1/normal.png",
+        "sha256": "449cfdf0e5c56103740390b28d36ceb440b98694f29eb6d4152dcb5e92338d79"
+      }
+    ]
+  },
+  "userVisualAccepted": false,
+  "runtimeVerified": false
+}
