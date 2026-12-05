@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 1,
+  "artId": "spring-desert-windbell-marker",
+  "source": {
+    "file": "assets/maps/spring-festival-desert-object-states-v1/master-v1.png",
+    "sha256": "ce861dbe77603881e02f6afa30d19a971e59c394e41176a62d1f9146ed5410af",
+    "sizePx": [
+      1266,
+      1243
+    ],
+    "imageInputs": [
+      {
+        "file": "assets/maps/desert/pieces/1001-sand-ground.png",
+        "sha256": "d7380fa82e9ddb2cc303a18dd37c55eaab6c6635558cd9817073531231e305be",
+        "role": "Reference role specified in the exact submitted prompt"
+      },
+      {
+        "file": "assets/maps/desert/pieces/1004-cloud-stone-block.png",
+        "sha256": "d1796d9dc698d486dd0da3873b66b7afc3da7a61f63d0c0a35d8bb8707c79afa",
+        "role": "Reference role specified in the exact submitted prompt"
+      },
+      {
+        "file": "assets/maps/spring-festival-water-states-v1/lotus-pier-stone-intact.png",
+        "sha256": "7e0d5c3d31357787a77a59d1149fd3b1e82fdfae1604d1f9050e2763b093e30c",
+        "role": "Reference role specified in the exact submitted prompt"
+      }
+    ]
+  },
+  "exportScale": 0.4400977995110024,
+  "layout": {
+    "footprintCells": [
+      1,
+      1
+    ],
+    "groundAnchorPxTopLeft": [
+      128,
+      220
+    ],
+    "pivotNormalizedBottomLeft": [
+      0.5,
+      0.140625
+    ],
+    "mapPreviewTileSizesPx": [
+      40,
+      64
+    ],
+    "collisionAndStatePlacementDefinedByHost": true
+  },
+  "states": [
+    {
+      "state": "intact",
+      "file": "assets/maps/spring-festival-desert-object-states-v1/desert-windbell-intact.png",
+      "sha256": "d32916ec1db7b2707c4d73fdfdfca1f0a97b890aaa29c3a453f9e561060a550c",
+      "sizePx": [
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        0,
+        0,
+        633,
+        621
+      ],
+      "sourceBoundsLTRB": [
+        133,
+        95,
+        541,
+        550
+      ],
+      "discardedAlpha1To7Pixels": 13038,
+      "atlasRectXYWH": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "alpha8BoundsLTRB": [
+        39,
+        20,
+        218,
+        220
+      ],
+      "placementXY": [
+        38,
+        20
+      ],
+      "groundAnchorPxTopLeft": [
+        128,
+        220
+      ]
+    },
+    {
+      "state": "cracked",
+      "file": "assets/maps/spring-festival-desert-object-states-v1/desert-windbell-cracked.png",
+      "sha256": "bf4001e3e96239fa85921ee1869032e3be2abfd52c4aeaeba3613e0cd43ad88b",
+      "sizePx": [
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        633,
+        0,
+        1266,
+        621
+      ],
+      "sourceBoundsLTRB": [
+        717,
+        97,
+        1126,
+        550
+      ],
+      "discardedAlpha1To7Pixels": 11777,
+      "atlasRectXYWH": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "alpha8BoundsLTRB": [
+        38,
+        21,
+        218,
+        220
+      ],
+      "placementXY": [
+        38,
+        21
+      ],
+      "groundAnchorPxTopLeft": [
+        128,
+        220
+      ]
+    },
+    {
+      "state": "fallen",
+      "file": "assets/maps/spring-festival-desert-object-states-v1/desert-windbell-fallen.png",
+      "sha256": "e0cc562564d793ea1cf41dfc97792b39dfd5ba5cadc399be4d4623ac250fc20d",
+      "sizePx": [
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        0,
+        621,
+        633,
+        1243
+      ],
+      "sourceBoundsLTRB": [
+        130,
+        809,
+        535,
+        1117
+      ],
+      "discardedAlpha1To7Pixels": 16319,
+      "atlasRectXYWH": [
+        0,
+        256,
+        256,
+        256
+      ],
+      "alpha8BoundsLTRB": [
+        39,
+        84,
+        217,
+        220
+      ],
+      "placementXY": [
+        39,
+        84
+      ],
+      "groundAnchorPxTopLeft": [
+        128,
+        220
+      ]
+    },
+    {
+      "state": "remnant",
+      "file": "assets/maps/spring-festival-desert-object-states-v1/desert-windbell-remnant.png",
+      "sha256": "a18b81427e0c366116ee628aa9048109b4a6bad3928917ac91788e168cd5f728",
+      "sizePx": [
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        633,
+        621,
+        1266,
+        1243
+      ],
+      "sourceBoundsLTRB": [
+        768,
+        962,
+        1047,
+        1055
+      ],
+      "discardedAlpha1To7Pixels": 12352,
+      "atlasRectXYWH": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "alpha8BoundsLTRB": [
+        67,
+        179,
+        190,
+        220
+      ],
+      "placementXY": [
+        67,
+        179
+      ],
+      "groundAnchorPxTopLeft": [
+        128,
+        220
+      ]
+    }
+  ],
+  "atlas": {
+    "file": "assets/maps/spring-festival-desert-object-states-v1/desert-windbell-atlas.png",
+    "sha256": "bd2142e90f6fed9d6553ea14dcceaf9fe3b9044f7b12271903d44636bb646d9e",
+    "sizePx": [
+      512,
+      512
+    ]
+  },
+  "preview": {
+    "file": "assets/maps/spring-festival-desert-object-states-v1/desert-windbell-preview.png",
+    "sha256": "11275d99915d31af92561daa17e12c3d6e2366a18beaf41e0329849af1a9cd31",
+    "sizePx": [
+      498,
+      267
+    ],
+    "groundImage": {
+      "file": "assets/maps/desert/pieces/1001-sand-ground.png",
+      "sha256": "d7380fa82e9ddb2cc303a18dd37c55eaab6c6635558cd9817073531231e305be"
+    },
+    "sizesPx": [
+      100,
+      64,
+      40
+    ],
+    "adjacentChangedPixelsAtRgbDelta25": {
+      "64": [
+        370,
+        1087,
+        941
+      ],
+      "40": [
+        118,
+        405,
+        392
+      ]
+    }
+  },
+  "buildDependencies": [
+    {
+      "file": "assets/maps/spring-festival-snow-braziers-v1/prepare.py",
+      "sha256": "f54fd95425d724edcb00d15dee75f77ed613c5b5ffca055388cca8abefe16c03"
+    }
+  ],
+  "uprightOpeningAlpha0SamplePx": [
+    2435,
+    2403
+  ],
+  "userVisualAccepted": false
+}
