@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "effect": "spring-sky-bubble-landing",
+  "style": "original Daoist chibi Spring Festival",
+  "event": "sky-bubble",
+  "eventCoordinates": [
+    "x",
+    "y"
+  ],
+  "anchorMeaning": "event tile center",
+  "anchorOrigin": "top-left, positive y down",
+  "tileCenterXY": [
+    128,
+    128
+  ],
+  "pivotNormalized": [
+    0.5,
+    0.5
+  ],
+  "paintedGroundContactXY": [
+    128,
+    196
+  ],
+  "canvasWH": [
+    256,
+    256
+  ],
+  "sourceScale": 0.47,
+  "source": {
+    "file": "assets/effects/spring-sky-bubble-landing-v1/master-v1.png",
+    "sha256": "1e96e6a6f2956796a8961c8cfe5c035043d2eec0d34e9ae4b6036f8a167e868b",
+    "generationRecord": {
+      "file": "assets/effects/spring-sky-bubble-landing-v1/master-v1.png.generation.json",
+      "sha256": "9fdeade7ce4f0156ac735f60bfe54bb1deca557982588671f94d3a1916ba0ecd"
+    },
+    "actualInputs": [
+      {
+        "file": "assets/effects/bubbles/bomb-1/00.png",
+        "sha256": "e87f966f273c0b9fe9a568d1c2295f72c329661e90cb576de4f2866d5d640c08",
+        "role": "Reference role specified in the exact submitted prompt",
+        "purpose": "沿用青玉泡体、暖金边和祥云高光的色泽，检查真实糖泡叠放",
+        "actualInputAbsolutePath": "E:/work/qqtang-daoist-remake/assets/effects/bubbles/bomb-1/00.png"
+      },
+      {
+        "file": "assets/effects/spring-festival-player-events-v1/respawn.png",
+        "sha256": "98de3124744e8142efe08c8314f572ff240c6a2ea10fcdf0413a428e7aad27cf",
+        "role": "Reference role specified in the exact submitted prompt",
+        "purpose": "借鉴现有春节青金云脚和金边转折",
+        "actualInputAbsolutePath": "E:/work/qqtang-daoist-remake/assets/effects/spring-festival-player-events-v1/respawn.png"
+      },
+      {
+        "file": "assets/effects/spring-bubble-break-v1/04-fade.png",
+        "sha256": "90040b7363c58ab4bfa8aa171c7fe09c1030e472e12018ebecd4d89ae0316340",
+        "role": "Reference role specified in the exact submitted prompt",
+        "purpose": "借鉴薄玉半透明尾迹的退场质感",
+        "actualInputAbsolutePath": "E:/work/qqtang-daoist-remake/assets/effects/spring-bubble-break-v1/04-fade.png"
+      }
+    ]
+  },
+  "buildDependencies": [
+    {
+      "file": "assets/effects/spring-bubble-break-v1/prepare.py",
+      "sha256": "cc4a6cbb5a0ff13556e15075d8b54acd85812fa9073b410a1f2bd555a014059f"
+    }
+  ],
+  "frames": [
+    {
+      "file": "assets/effects/spring-sky-bubble-landing-v1/01-cue.png",
+      "sha256": "c10948d3f09a5a2e96bc52f231de77baa7af0331345edd91e2e541347faecec6",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "phase": "Landing cue",
+      "previewDurationMs": 80,
+      "atlasRectXYWH": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "sourceAnchorXY": [
+        316,
+        424
+      ],
+      "sourceAlphaBoundsLTRB": [
+        132,
+        337,
+        505,
+        507
+      ],
+      "paintedContactXY": [
+        128,
+        196
+      ],
+      "visibleLTRB": [
+        41,
+        156,
+        216,
+        235
+      ],
+      "peakAlpha": 211,
+      "visiblePixelsIn48pxPreview": 188,
+      "opacityScale": 0.8
+    },
+    {
+      "file": "assets/effects/spring-sky-bubble-landing-v1/02-descend.png",
+      "sha256": "fe11efe15025a6d9336862e86b4f097eb2fce585065d9d7f8d0ee8975cccd435",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "phase": "Descent",
+      "previewDurationMs": 85,
+      "atlasRectXYWH": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "sourceAnchorXY": [
+        931,
+        428
+      ],
+      "sourceAlphaBoundsLTRB": [
+        705,
+        52,
+        1156,
+        461
+      ],
+      "paintedContactXY": [
+        128,
+        196
+      ],
+      "visibleLTRB": [
+        22,
+        20,
+        234,
+        211
+      ],
+      "peakAlpha": 232,
+      "visiblePixelsIn48pxPreview": 250,
+      "opacityScale": 0.9
+    },
+    {
+      "file": "assets/effects/spring-sky-bubble-landing-v1/03-contact.png",
+      "sha256": "da13aab98f7070caa2968b89fb94c504b83c5e717754c209c9462804d0825de6",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "phase": "Ground contact",
+      "previewDurationMs": 90,
+      "atlasRectXYWH": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "sourceAnchorXY": [
+        316,
+        1036
+      ],
+      "sourceAlphaBoundsLTRB": [
+        99,
+        908,
+        532,
+        1094
+      ],
+      "paintedContactXY": [
+        128,
+        196
+      ],
+      "visibleLTRB": [
+        26,
+        136,
+        229,
+        224
+      ],
+      "peakAlpha": 255,
+      "visiblePixelsIn48pxPreview": 286,
+      "opacityScale": 1.0
+    },
+    {
+      "file": "assets/effects/spring-sky-bubble-landing-v1/04-ripple.png",
+      "sha256": "9d0ae001888868c57c7dd6595ba6aa43348a499d3341aa45cbe1a1f9cec877b5",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "phase": "Dissipating ripple",
+      "previewDurationMs": 130,
+      "atlasRectXYWH": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "sourceCellLTRB": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "sourceAnchorXY": [
+        923,
+        1030
+      ],
+      "sourceAlphaBoundsLTRB": [
+        715,
+        980,
+        1132,
+        1063
+      ],
+      "paintedContactXY": [
+        128,
+        196
+      ],
+      "visibleLTRB": [
+        31,
+        174,
+        226,
+        211
+      ],
+      "peakAlpha": 129,
+      "visiblePixelsIn48pxPreview": 67,
+      "opacityScale": 0.5
+    }
+  ],
+  "atlas": {
+    "file": "assets/effects/spring-sky-bubble-landing-v1/landing-atlas.png",
+    "sha256": "9c1380bd163cfde316723915929f445eddcfd6abaaf09ac404ad00a25a68d9b3",
+    "size": [
+      1024,
+      256
+    ],
+    "mode": "RGBA"
+  },
+  "preview": {
+    "contact": {
+      "file": "assets/effects/spring-sky-bubble-landing-v1/scale-preview.png",
+      "sha256": "7fa8b2d0c1350065567d977ad28e87df9557bae3c7452d22ac7bdd53a8e57aff",
+      "size": [
+        624,
+        310
+      ],
+      "mode": "RGB"
+    },
+    "animation": {
+      "file": "assets/effects/spring-sky-bubble-landing-v1/landing-preview.apng",
+      "sha256": "67797c8cfd95e049cb38c0f897467159eb75b2884f50e1d50d57d7d9b598961b",
+      "playCount": 1,
+      "frameDurationMs": [
+        80,
+        85,
+        90,
+        130
+      ],
+      "totalDurationMs": 385
+    },
+    "tileSizesPx": [
+      64,
+      32
+    ],
+    "seamInputs": [
+      {
+        "file": "assets/effects/bubbles/bomb-1/00.png",
+        "sha256": "e87f966f273c0b9fe9a568d1c2295f72c329661e90cb576de4f2866d5d640c08"
+      }
+    ]
+  },
+  "userVisualAccepted": false,
+  "runtimeVerified": false
+}

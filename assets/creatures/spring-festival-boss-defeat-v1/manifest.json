@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "displayName": "盘龙铜灯兽",
+  "motion": "defeat",
+  "view": "front-three-quarter-facing-screen-left",
+  "style": "original Daoist chibi Spring Festival",
+  "canvasWH": [
+    384,
+    384
+  ],
+  "groundAnchorXY": [
+    192,
+    361
+  ],
+  "groundAnchorOrigin": "top-left, bottom boundary exclusive",
+  "normalizedPivotBottomLeft": [
+    0.5,
+    0.059895833333333336
+  ],
+  "commonSourceScale": 0.6129032258064516,
+  "artUse": {
+    "event": "monster-defeated",
+    "boss": true,
+    "removeAfterPlayback": true
+  },
+  "source": {
+    "file": "assets/creatures/spring-festival-boss-defeat-v1/master-v1.png",
+    "sha256": "942eff3d24b80ae594961fc87259482293ab5668aed2a539015b9cdc4c32e2c7",
+    "generationRecord": {
+      "file": "assets/creatures/spring-festival-boss-defeat-v1/master-v1.png.generation.json",
+      "sha256": "2aac88725f4cd98fd91339d6c5843bac2dd234b962ce7c136f7cf0dd8053d8e6"
+    },
+    "actualInputs": [
+      {
+        "file": "assets/creatures/spring-festival-v1/boss.png",
+        "sha256": "5ef4cf70ff61aafb50916593e1d58fb7f218f5ac99bcaab86fee4cb551998fdc",
+        "role": "Reference role specified in the exact submitted prompt",
+        "purpose": "锁定左前三分之四视向、整身铜灯兽设计和原地面锚点",
+        "actualInputAbsolutePath": "E:/work/qqtang-daoist-remake/assets/creatures/spring-festival-v1/boss.png"
+      },
+      {
+        "file": "assets/creatures/spring-festival-boss-hit-v1/hit-01.png",
+        "sha256": "7ac1ea5d036025a54f15eea1979a4152d1e7db05221c4ab9df6ac7ddc407ae3c",
+        "role": "Reference role specified in the exact submitted prompt",
+        "purpose": "低伏时的铜爪支撑、龙面和绢腹遮挡",
+        "actualInputAbsolutePath": "E:/work/qqtang-daoist-remake/assets/creatures/spring-festival-boss-hit-v1/hit-01.png"
+      },
+      {
+        "file": "assets/creatures/spring-festival-boss-hit-v1/hit-02.png",
+        "sha256": "78d91ad32867b565b7c834c1431a9039d3523b10117068d8f7c96c18e1312051",
+        "role": "Reference role specified in the exact submitted prompt",
+        "purpose": "临终一击的后坐、近爪抬起和尾部轮廓",
+        "actualInputAbsolutePath": "E:/work/qqtang-daoist-remake/assets/creatures/spring-festival-boss-hit-v1/hit-02.png"
+      }
+    ]
+  },
+  "buildDependencies": [
+    {
+      "file": "assets/creatures/spring-festival-boss-movement-v1/prepare.py",
+      "sha256": "606c62a641c58bb56a70737111ac345203d73c8cb6b85cf85b728adea14096fc"
+    }
+  ],
+  "exports": [
+    {
+      "file": "assets/creatures/spring-festival-boss-defeat-v1/defeat-01.png",
+      "sha256": "6ac5d8d0e8796bb3e186cac6f57f8bb9fcb3ad0530416967a74844d24f7f4409",
+      "phase": "Final recoil",
+      "previewDurationMs": 95,
+      "atlasRectXYWH": [
+        0,
+        0,
+        384,
+        384
+      ],
+      "sourceCellLTRB": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "sourceBoundsLTRB": [
+        66,
+        28,
+        577,
+        586
+      ],
+      "alphaBoundsLTRB": [
+        29,
+        19,
+        342,
+        361
+      ],
+      "groundAnchorXY": [
+        192,
+        361
+      ],
+      "visualOffsetXPx": 0
+    },
+    {
+      "file": "assets/creatures/spring-festival-boss-defeat-v1/defeat-02.png",
+      "sha256": "f3a844293eaf4422b2962f0434b44c7715bb8a34f519e13e999c4e2d0931a409",
+      "phase": "Buckling",
+      "previewDurationMs": 115,
+      "atlasRectXYWH": [
+        384,
+        0,
+        384,
+        384
+      ],
+      "sourceCellLTRB": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "sourceBoundsLTRB": [
+        678,
+        93,
+        1188,
+        586
+      ],
+      "alphaBoundsLTRB": [
+        38,
+        59,
+        351,
+        361
+      ],
+      "groundAnchorXY": [
+        192,
+        361
+      ],
+      "visualOffsetXPx": -2
+    },
+    {
+      "file": "assets/creatures/spring-festival-boss-defeat-v1/defeat-03.png",
+      "sha256": "ad1590e2cc63a1befc45d381c7d6c6f19bea7e8921312bd258cf5a29fbf88a45",
+      "phase": "Settling",
+      "previewDurationMs": 155,
+      "atlasRectXYWH": [
+        0,
+        384,
+        384,
+        384
+      ],
+      "sourceCellLTRB": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "sourceBoundsLTRB": [
+        64,
+        743,
+        577,
+        1179
+      ],
+      "alphaBoundsLTRB": [
+        37,
+        94,
+        351,
+        361
+      ],
+      "groundAnchorXY": [
+        192,
+        361
+      ],
+      "visualOffsetXPx": -5
+    },
+    {
+      "file": "assets/creatures/spring-festival-boss-defeat-v1/defeat-04.png",
+      "sha256": "0116e6732b063c05ad97cc4298ff067e417043238d0413f46b47525f8723c04a",
+      "phase": "Lights out",
+      "previewDurationMs": 290,
+      "atlasRectXYWH": [
+        384,
+        384,
+        384,
+        384
+      ],
+      "sourceCellLTRB": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "sourceBoundsLTRB": [
+        669,
+        773,
+        1197,
+        1179
+      ],
+      "alphaBoundsLTRB": [
+        31,
+        112,
+        355,
+        361
+      ],
+      "groundAnchorXY": [
+        192,
+        361
+      ],
+      "visualOffsetXPx": -6
+    }
+  ],
+  "atlas": {
+    "file": "assets/creatures/spring-festival-boss-defeat-v1/defeat-atlas.png",
+    "sha256": "defede6bee38f4f9528daddf2080b578f308049da5f9529f54f7abab629be1e4",
+    "size": [
+      768,
+      768
+    ]
+  },
+  "preview": {
+    "contact": {
+      "file": "assets/creatures/spring-festival-boss-defeat-v1/defeat-contact.png",
+      "sha256": "0912bceff9dd2f40a1a8118c79a6141a4468ae65fe26afc36df5208f1b2329d1"
+    },
+    "animation": {
+      "file": "assets/creatures/spring-festival-boss-defeat-v1/defeat-preview.apng",
+      "sha256": "1eff5814b6d5deeaaab65262b0ee47753e8fc9b0142291c690f910e6b7bd3fdf"
+    },
+    "playCount": 1,
+    "durationMs": 655,
+    "seamInputs": [
+      {
+        "file": "assets/creatures/spring-festival-v1/boss.png",
+        "sha256": "5ef4cf70ff61aafb50916593e1d58fb7f218f5ac99bcaab86fee4cb551998fdc"
+      }
+    ]
+  },
+  "userVisualAccepted": false,
+  "runtimeVerified": false
+}
