@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "identity": "guan-yu",
+  "state": "carrying bun",
+  "selector": "player.carrying",
+  "anchorTopLeftPx": [
+    128,
+    224
+  ],
+  "anchorBottomLeftNormalized": [
+    0.5,
+    0.125
+  ],
+  "source": {
+    "file": "assets/characters/classics-guan-yu-carry-bun-v1/master-v1.png",
+    "sha256": "9c3b6ce9c3dfa56ad49d3a2a1f89504b36d338c6f491e3cf91066039be49e65a",
+    "approvalRecord": {
+      "file": "assets/characters/classics-preview-v1/approval-20261129.json",
+      "sha256": "64ec86dc25c3d08e4ea1450dde342857b39d98dd20cf29b0fadb219f6ed26e0f"
+    },
+    "generationRecord": {
+      "file": "assets/characters/classics-guan-yu-carry-bun-v1/master-v1.png.generation.json",
+      "sha256": "25917be4ff74855cede038781eb8330ace19a59b538d4a3941fa7be12227dbe8"
+    },
+    "prompt": {
+      "file": "assets/characters/classics-guan-yu-carry-bun-v1/prompt-v1.txt",
+      "sha256": "385bd057d604e87fb8731cec561a37e637f7d4eeb1ca6da05f5bacb9a065ab22"
+    },
+    "registration": {
+      "file": "assets/characters/classics-guan-yu-carry-bun-v1/source-registration.json",
+      "sha256": "5e87ef8620b50c57f8c40abef99746f7d0a88fcb7beb97c687539d82080402f1"
+    },
+    "references": [
+      {
+        "file": "assets/characters/classics-preview-v1/preview-three-heroes-v1.png",
+        "sha256": "0e39335d663af3ac5f9bc0cd5e99b0421f3f698c4480f6aa570c66a09cf4cc5a"
+      },
+      {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/e.png",
+        "sha256": "3957fab4a167119d50ec70168a63f59664da2982bf2f384f15dd1fb3795abbe9"
+      },
+      {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/n.png",
+        "sha256": "37fc32ef65be7b021b9821c294d3bdb419275e05cb282589f4151a918042cb65"
+      },
+      {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/w.png",
+        "sha256": "b8d3a90ddc207090d467b98389f9efd183055f95ce2a00cbd6c712f279f6d677"
+      },
+      {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/s.png",
+        "sha256": "9032780868559c0efe0500b4e4d3bac299f311b3b536f665a14c642b9c72b012"
+      },
+      {
+        "file": "assets/runtime/battle-props-20261112/bun.png",
+        "sha256": "f95efe6fc7a7b817f2a123f0d9ebc67db00fdc46a78ec53496df8a0e467e9e83"
+      }
+    ]
+  },
+  "buildDependencies": [
+    {
+      "file": "assets/effects/spring-bubble-break-v1/prepare.py",
+      "sha256": "cc4a6cbb5a0ff13556e15075d8b54acd85812fa9073b410a1f2bd555a014059f"
+    },
+    {
+      "file": "assets/characters/classics-preview-v1/approval-20261129.json",
+      "sha256": "64ec86dc25c3d08e4ea1450dde342857b39d98dd20cf29b0fadb219f6ed26e0f"
+    }
+  ],
+  "frames": [
+    {
+      "file": "assets/characters/classics-guan-yu-carry-bun-v1/carry-e.png",
+      "sha256": "480123153f6e1ddb61d0371ba2a031a9f8d6039a1cb6803afb4bf1efa6efb18f",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceCellLTRB": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "sourceInkBoundsInCellLTRB": [
+        126,
+        39,
+        412,
+        473
+      ],
+      "outputInkBoundsLTRB": [
+        59,
+        50,
+        174,
+        225
+      ],
+      "groundFootPivotTopLeftPx": [
+        128,
+        224
+      ],
+      "visibleBootPointsTopLeftPx": [
+        [
+          111,
+          222
+        ],
+        [
+          147,
+          221
+        ]
+      ],
+      "visibleBunPointTopLeftPx": [
+        159,
+        141
+      ],
+      "visibleHandBunContactTopLeftPx": [
+        156,
+        153
+      ],
+      "observation": "The right-facing bun rests on the visible upturned hand.",
+      "direction": "E",
+      "standing": {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/e.png",
+        "sha256": "3957fab4a167119d50ec70168a63f59664da2982bf2f384f15dd1fb3795abbe9"
+      },
+      "atlasRectXYWH": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "preview": {
+        "file": "assets/characters/classics-guan-yu-carry-bun-v1/e-pose-preview.apng",
+        "sha256": "d590c2b4e36dc472933d6e43cf26c28dd1a4e749d3309a54252c9664f69b3d9f",
+        "durationMs": [
+          180,
+          540,
+          180
+        ],
+        "order": [
+          "standing",
+          "carry",
+          "standing"
+        ]
+      }
+    },
+    {
+      "file": "assets/characters/classics-guan-yu-carry-bun-v1/carry-n.png",
+      "sha256": "f842156674ecebd25ec2a456dc2e8ee9f664d8fdc438ed873689872ce0d8e2a5",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceCellLTRB": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "sourceInkBoundsInCellLTRB": [
+        99,
+        42,
+        384,
+        471
+      ],
+      "outputInkBoundsLTRB": [
+        79,
+        53,
+        193,
+        225
+      ],
+      "groundFootPivotTopLeftPx": [
+        128,
+        224
+      ],
+      "visibleBootPointsTopLeftPx": [
+        [
+          109,
+          222
+        ],
+        [
+          148,
+          222
+        ]
+      ],
+      "visibleBunPointTopLeftPx": [
+        87,
+        132
+      ],
+      "visibleHandBunContactTopLeftPx": null,
+      "observation": "The bun protrudes at screen left; the shoulder obscures the supporting contact.",
+      "direction": "N",
+      "standing": {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/n.png",
+        "sha256": "37fc32ef65be7b021b9821c294d3bdb419275e05cb282589f4151a918042cb65"
+      },
+      "atlasRectXYWH": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "preview": {
+        "file": "assets/characters/classics-guan-yu-carry-bun-v1/n-pose-preview.apng",
+        "sha256": "ee661d770270bd2253debfb4416cccf550278404d63ea50634c9a1400b609f5a",
+        "durationMs": [
+          180,
+          540,
+          180
+        ],
+        "order": [
+          "standing",
+          "carry",
+          "standing"
+        ]
+      }
+    },
+    {
+      "file": "assets/characters/classics-guan-yu-carry-bun-v1/carry-w.png",
+      "sha256": "322b4831cc3891493cee7e7ec3aa8bbb4beae28b0f876d2f887ff6ef4ae3fdd5",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceCellLTRB": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "sourceInkBoundsInCellLTRB": [
+        130,
+        32,
+        408,
+        463
+      ],
+      "outputInkBoundsLTRB": [
+        85,
+        53,
+        197,
+        225
+      ],
+      "groundFootPivotTopLeftPx": [
+        128,
+        224
+      ],
+      "visibleBootPointsTopLeftPx": [
+        [
+          107,
+          222
+        ],
+        [
+          148,
+          223
+        ]
+      ],
+      "visibleBunPointTopLeftPx": [
+        101,
+        146
+      ],
+      "visibleHandBunContactTopLeftPx": [
+        99,
+        156
+      ],
+      "observation": "The left-facing bun rests on the visible palm beneath its lower edge.",
+      "direction": "W",
+      "standing": {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/w.png",
+        "sha256": "b8d3a90ddc207090d467b98389f9efd183055f95ce2a00cbd6c712f279f6d677"
+      },
+      "atlasRectXYWH": [
+        0,
+        256,
+        256,
+        256
+      ],
+      "preview": {
+        "file": "assets/characters/classics-guan-yu-carry-bun-v1/w-pose-preview.apng",
+        "sha256": "4a01edbe9193bfaf3ddd2665fcb3793836b606fe9fea5768527ac6a221d33b84",
+        "durationMs": [
+          180,
+          540,
+          180
+        ],
+        "order": [
+          "standing",
+          "carry",
+          "standing"
+        ]
+      }
+    },
+    {
+      "file": "assets/characters/classics-guan-yu-carry-bun-v1/carry-s.png",
+      "sha256": "8a65cc1f83a6948fee9cb6816431e98b73d642b27163f97d3bdc22d7aa0649a8",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceCellLTRB": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "sourceInkBoundsInCellLTRB": [
+        89,
+        30,
+        368,
+        461
+      ],
+      "outputInkBoundsLTRB": [
+        67,
+        52,
+        179,
+        225
+      ],
+      "groundFootPivotTopLeftPx": [
+        128,
+        224
+      ],
+      "visibleBootPointsTopLeftPx": [
+        [
+          104,
+          222
+        ],
+        [
+          152,
+          222
+        ]
+      ],
+      "visibleBunPointTopLeftPx": [
+        145,
+        148
+      ],
+      "visibleHandBunContactTopLeftPx": [
+        148,
+        158
+      ],
+      "observation": "The bun and the supporting fingers are both visible at screen right.",
+      "direction": "S",
+      "standing": {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/s.png",
+        "sha256": "9032780868559c0efe0500b4e4d3bac299f311b3b536f665a14c642b9c72b012"
+      },
+      "atlasRectXYWH": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "preview": {
+        "file": "assets/characters/classics-guan-yu-carry-bun-v1/s-pose-preview.apng",
+        "sha256": "d15b382353cac323f6ed6feec46312888c3659c1bc67b65f1731db9f31b8033f",
+        "durationMs": [
+          180,
+          540,
+          180
+        ],
+        "order": [
+          "standing",
+          "carry",
+          "standing"
+        ]
+      }
+    }
+  ],
+  "atlas": {
+    "file": "assets/characters/classics-guan-yu-carry-bun-v1/carry-atlas.png",
+    "sha256": "92c3434ebbf9e64319ab306444c2be1be8bbbfa90b878a7dd601a285c513d300",
+    "size": [
+      512,
+      512
+    ],
+    "mode": "RGBA"
+  },
+  "applicationLayeringVerified": false,
+  "preview": {
+    "contact": {
+      "file": "assets/characters/classics-guan-yu-carry-bun-v1/scale-preview.png",
+      "sha256": "4550e9e5d93d3b12d05c73e49fb61997141167cbeb7aa75375f11f437abe6b11",
+      "size": [
+        1008,
+        277
+      ],
+      "mode": "RGB"
+    },
+    "seamInputs": [
+      {
+        "file": "assets/ui/spring-festival-v1/arena/master-v1.png",
+        "sha256": "4d2fd88bc38da11275d1152e5c2aa39134d80b2e25131571c6e55c1be4b5690d"
+      }
+    ],
+    "spriteDisplaySizesPx": [
+      110,
+      55
+    ]
+  },
+  "userVisualAccepted": false,
+  "runtimeVerified": false
+}

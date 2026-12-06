@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "size_requested": "1024x1024",
+  "background_requested": "transparent",
+  "key_source": "dpapi_slot_1",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "references": [
+    "assets/characters/classics-preview-v1/preview-three-heroes-v1.png",
+    "assets/characters/classics-independent-battle-v1/guan-yu/e.png",
+    "assets/characters/classics-independent-battle-v1/guan-yu/n.png",
+    "assets/characters/classics-independent-battle-v1/guan-yu/w.png",
+    "assets/characters/classics-independent-battle-v1/guan-yu/s.png",
+    "assets/runtime/battle-props-20261112/bun.png"
+  ],
+  "output_path": "assets/characters/classics-guan-yu-carry-bun-v1/master-v1.png",
+  "sha256": "9c3b6ce9c3dfa56ad49d3a2a1f89504b36d338c6f491e3cf91066039be49e65a",
+  "bytes": 1466945,
+  "created_utc": "2026-12-06T05:42:24Z",
+  "usage": {
+    "input_tokens": 3558,
+    "input_tokens_details": {
+      "image_tokens": 2816,
+      "text_tokens": 742
+    },
+    "output_tokens": 7024,
+    "output_tokens_details": {
+      "image_tokens": 7024,
+      "text_tokens": 0
+    },
+    "total_tokens": 10582
+  }
+}
