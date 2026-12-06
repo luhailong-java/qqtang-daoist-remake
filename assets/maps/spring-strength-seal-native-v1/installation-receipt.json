@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "verifiedOn": "2026-12-06",
+  "clientRootAlias": "QQTang-Local/runtime/client-patched",
+  "verification": "Static file readback, native image decode and source index comparison; no client executed",
+  "batches": [
+    {
+      "manifest": {
+        "file": "assets/native-client-bundle/review-v1/manifest.json",
+        "sha256": "7daa06bfd6abf407da7df5a6e9b8f734ac32b29c5f3c1644f203423edaae5c4f"
+      },
+      "nativeResources": 4604,
+      "sourcePositions": 6968,
+      "originalDeclaredPositions": 6969,
+      "nonemptyPositions": 6965
+    },
+    {
+      "manifest": {
+        "file": "assets/native-client-ui/spring-tutorial-map-previews-v1/manifest.json",
+        "sha256": "d1ad3e6a1abe9845f82109cffb0b3af4411ae5a96a9d2d2a1d76b6642a2a1572"
+      },
+      "nativeResources": 4,
+      "sourcePositions": 4,
+      "originalDeclaredPositions": 4,
+      "nonemptyPositions": 4
+    },
+    {
+      "manifest": {
+        "file": "assets/maps/spring-red-five-point-seal-v1/seal26-overlay-v1/manifest.json",
+        "sha256": "aa2b4822afbba95fe9bb1ea45fc1bdfb6d17e9dc659fcfea475f7340c1f0356a"
+      },
+      "nativeResources": 1,
+      "sourcePositions": 4,
+      "originalDeclaredPositions": 4,
+      "nonemptyPositions": 4
+    },
+    {
+      "manifest": {
+        "file": "assets/maps/spring-native-ritual-overlay-v1/manifest.json",
+        "sha256": "5512ab368587d4c438abdb67280f24df42480e7d7f24dcb36f35f3a479f4c142"
+      },
+      "nativeResources": 2,
+      "sourcePositions": 7,
+      "originalDeclaredPositions": 7,
+      "nonemptyPositions": 7
+    },
+    {
+      "manifest": {
+        "file": "assets/maps/spring-strength-seal-native-v1/seal25-overlay-v1/manifest.json",
+        "sha256": "35439face6774c7c98b6d7169c6734ad60eb4e346141c23fc04b2335e575ca60"
+      },
+      "nativeResources": 1,
+      "sourcePositions": 3,
+      "originalDeclaredPositions": 3,
+      "nonemptyPositions": 3
+    }
+  ],
+  "nativeResources": 4612,
+  "sourcePositions": 6986,
+  "sourcePositionsMeaning": "Records listed in manifests, which can include empty records; use nonemptyPositions for decoded image coverage.",
+  "originalDeclaredPositions": 6987,
+  "nonemptyPositions": 6983,
+  "packedResources": 1113,
+  "looseResources": 3499,
+  "unchangedPackedResources": 2369,
+  "originalPackagePrefixPreserved": true,
+  "installedPackageSha256": "525e6f05f3103c12da2dc7967c2034e3580f7b9102e5af8c6c148f8f0edf201e",
+  "installedIndexSha256": "d639a498b2336e615c4e0176c22ddab415ea37b5a8d822668f6c3c51001d2d38",
+  "clientExeSha256": "670af4f24b3db6bac030a61d628cedc8e4522468f4ef4cb88a2239ad6b946f74",
+  "clientExeUnchanged": true,
+  "nativeRuntimeVerified": false,
+  "userVisualAccepted": false,
+  "newPackedResources": [
+    {
+      "nativePath": "object/mapElem/common/elem25_stand.img",
+      "sourceSha256": "173fc804021d7f4d8eab831c376fdedb24e680717b749383af60c8cf6ef0d9c1",
+      "installedSha256": "2e58c630dbe31965063fb32297cd94a5458342b84f6c8d29571d1a440e960302",
+      "sourcePacked": true,
+      "sourceLoose": false,
+      "sourcePositions": 3,
+      "originalDeclaredPositions": 3,
+      "nonemptyPositions": 3,
+      "containerNormalization": null
+    }
+  ],
+  "manifest": {
+    "file": "assets/maps/spring-strength-seal-native-v1/seal25-overlay-v1/manifest.json",
+    "sha256": "35439face6774c7c98b6d7169c6734ad60eb4e346141c23fc04b2335e575ca60"
+  },
+  "fixture": {
+    "applied": true,
+    "secondApplyIdempotent": true,
+    "rollbackExact": true,
+    "changedPackedEntries": [
+      "object/mapelem/common/elem25_stand.img"
+    ],
+    "appendedBytes": 23967,
+    "originalPackagePrefixPreserved": true
+  },
+  "actualInstallation": true
+}
