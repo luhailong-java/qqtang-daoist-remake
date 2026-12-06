@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "size_requested": "1024x1024",
+  "background_requested": "transparent",
+  "key_source": "dpapi_slot_1",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "references": [
+    "assets/maps/common/pieces/17028-electric-ritual-skull.png",
+    "assets/ui/spring-festival-v1/ornaments/lantern.png"
+  ],
+  "output_path": "assets/maps/spring-electric-ritual-skull-v1/master-v1.png",
+  "sha256": "e07b83bac7ed2ae7b64cfefbe9f1bbaacc94bd7807874d8899d0c39ca09cca93",
+  "bytes": 958678,
+  "created_utc": "2026-12-06T07:03:52Z",
+  "usage": {
+    "input_tokens": 1262,
+    "input_tokens_details": {
+      "image_tokens": 858,
+      "text_tokens": 404
+    },
+    "output_tokens": 7024,
+    "output_tokens_details": {
+      "image_tokens": 7024,
+      "text_tokens": 0
+    },
+    "total_tokens": 8286
+  }
+}
