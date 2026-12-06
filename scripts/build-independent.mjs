@@ -2,7 +2,7 @@ import {createHash} from 'node:crypto';
 import {lstat,mkdir,mkdtemp,readFile,realpath,rename,rm,writeFile} from 'node:fs/promises';
 import path from 'node:path';
 import {CLASSIC_CHARACTER_APPEARANCES,CLASSIC_PROFILE_PORTRAITS,matchesClassicCharacterFrame} from '../src/classic-character-identity.js';
-import {SPRING_INTERFACE_ART} from '../src/spring-interface-art.js';
+import {SPRING_INTERFACE_ART,SPRING_WARDROBE_ART,SPRING_WARDROBE_FOLDER} from '../src/spring-interface-art.js';
 import {
   SPRING_RESULT_MOTION,SPRING_RESULT_CHARACTER_MANIFEST,SPRING_RESULT_CHARACTER_TRANSITIONS,resultCharacterClips,
 } from '../src/result-art.js';
@@ -182,6 +182,16 @@ for(const [folder,key,icons] of SPRING_INTERFACE_ART){
   for(const icon of Object.values(icons)){
     const file=`${prefix}${icon}.png`;
     trackAsset(file,select(manifest[key],'file',file).sha256);
+  }
+}
+const wardrobe=await readJson(SPRING_WARDROBE_FOLDER+'manifest.json');
+for(const [identity,looks] of Object.entries(SPRING_WARDROBE_ART)){
+  for(const skin of ['sunset','moon']){
+    const frame=select(wardrobe.frames,'file',looks[skin]);
+    if(frame.identity!==identity||frame.skin!==skin||frame.width!==512||frame.height!==512){
+      throw new Error('Wardrobe asset differs from its appearance contract: '+looks[skin]);
+    }
+    trackAsset(frame.file,frame.sha256);
   }
 }
 const springMotionGroups={

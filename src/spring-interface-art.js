@@ -1,3 +1,14 @@
+import {CLASSIC_CHARACTER_APPEARANCES} from './classic-character-identity.js';
+
+export const SPRING_WARDROBE_FOLDER = 'assets/ui/spring-wardrobe-portraits-v1/';
+export const SPRING_WARDROBE_ART = Object.freeze(Object.fromEntries(
+  Object.values(CLASSIC_CHARACTER_APPEARANCES).map(({slug})=>[slug,Object.freeze({
+    jade:`assets/characters/classics-independent-battle-v1/${slug}/s.png`,
+    sunset:`${SPRING_WARDROBE_FOLDER}${slug}/sunset.png`,
+    moon:`${SPRING_WARDROBE_FOLDER}${slug}/moon.png`,
+  })]),
+));
+
 export const SPRING_INTERFACE_ART = [
   ['spring-mode-badges-v1', 'frames', {
     classic: 'classic', brawl: 'brawl', bun: 'bun',
@@ -17,6 +28,9 @@ export const SPRING_INTERFACE_ART = [
   }],
   ['spring-sound-toggle-v1', 'exports', {
     soundOn: 'sound-on', soundMuted: 'muted',
+  }],
+  ['spring-wardrobe-tryon-states-v1', 'exports', {
+    wardrobeInUse: 'in-use', wardrobeTryOn: 'try-on',
   }],
 ];
 
