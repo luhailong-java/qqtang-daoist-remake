@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "size_requested": "1024x1024",
+  "background_requested": "transparent",
+  "key_source": "dpapi_slot_1",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "references": [
+    "assets/characters/classics-independent-battle-v1/zhao-yun/e.png",
+    "assets/characters/classics-independent-battle-v1/zhao-yun/n.png",
+    "assets/characters/classics-independent-battle-v1/zhao-yun/w.png",
+    "assets/characters/classics-independent-battle-v1/zhao-yun/s.png",
+    "assets/characters/classics-independent-trapped-v1/zhao-yun.png",
+    "assets/runtime/battle-props-20261112/needle.png"
+  ],
+  "output_path": "assets/characters/classics-zhao-yun-needle-escape-v1/ready-master-v1.png",
+  "sha256": "33f3238349687cdf3f67e236ab06b47040f7b920e08ec1adc37765f5756d8b29",
+  "bytes": 1460782,
+  "created_utc": "2026-12-06T06:51:15Z",
+  "usage": {
+    "input_tokens": 2002,
+    "input_tokens_details": {
+      "image_tokens": 1536,
+      "text_tokens": 466
+    },
+    "output_tokens": 7024,
+    "output_tokens_details": {
+      "image_tokens": 7024,
+      "text_tokens": 0
+    },
+    "total_tokens": 9026
+  }
+}
