@@ -41,7 +41,7 @@ def registry(block, ident):
         raise ValueError('Map element does not select the declared native art family')
 
 
-def native_sources(selected):
+def native_sources(selected, *, independently_registered=False):
     index = (SOURCE / 'object.idx').read_bytes()
     package = (SOURCE / 'object.pkg').read_bytes()
     entries = {key(r['path']): r for r in READER.parse_index(index, len(package))['entries']}
@@ -79,7 +79,7 @@ def native_sources(selected):
                 raise ValueError('The object does not occupy a supported non-terrain layer')
             path = key(row['candidatePath'])
             entry = entries[path]
-            if not path.endswith('_stand.img') or aliases[row.get('dimgSha256')] != 1:
+            if not path.endswith('_stand.img') or (not independently_registered and aliases[row.get('dimgSha256')] != 1):
                 raise ValueError('Path is not a unique standing resource')
             raw, compressed = READER.unpack_resource(package, entry)
             meta, _ = CODEC['inspect_native'](raw, metadata_only=True)
