@@ -66,11 +66,12 @@ def inspect(client, action):
                 raise ValueError('Startup media changed during verification')
             atomic(target, desired)
             if target.read_bytes() != desired:
-                atomic(target, current)
-                raise ValueError('Startup media readback differed; prior bytes were restored')
+                raise ValueError('Startup media changed concurrently after the atomic replacement')
             changed = True
 
     final_sha = sha(target.read_bytes())
+    if final_sha not in (SOURCE_SHA, installed_sha):
+        raise ValueError('Unrecognized media at final readback')
     final_client_sha = sha(executable.read_bytes())
     return {
         'schemaVersion': 1,
