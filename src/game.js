@@ -215,7 +215,7 @@ function shoot(g,p){
   g.grid[y][x]=0;let last={x,y};for(let n=1;n<=Math.max(g.width,g.height);n++){
     const nx=x+dx*n,ny=y+dy*n;if(!inside(g,nx,ny)||g.grid[ny][nx]!==0||g.bombs.some(b=>b.x===nx&&b.y===ny))break;
     const target=g.players.find(other=>other.alive&&other.x===nx&&other.y===ny);if(target){damage(g,target,p.id);break;}last={x:nx,y:ny};
-  }g.grid[last.y][last.x]=2;emit(g,'box-shot',{playerId:p.id,from:{x,y},to:last});return true;
+  }g.grid[last.y][last.x]=2;emit(g,'box-shot',{playerId:p.id,x:p.x,y:p.y,dx,dy,from:{x,y},to:last});return true;
 }
 export function placeBomb(g,id){
   const p=byId(g,id);if(!active(g,p)||p.trappedUntil!==null||g.time<p._actionAt)return false;

@@ -48,6 +48,13 @@ test('the actual game rules select each pose only for its matching original role
   assert.deepEqual(poseFor(push),{action:'push',direction:'E',age:0});
   assert.equal(poseFor(push,{...pusher,x:6}),null);
   assert.equal(poseFor(push,{...pusher,character:'maomao'}),null);
+  push.grid[4][7]=2;
+  assert.ok(placeBomb(push,pusher.id));
+  const shot=push.events.at(-1);
+  assert.equal(shot.type,'box-shot');
+  assert.deepEqual(shot.from,shot.to);
+  assert.deepEqual(poseFor(push,{...pusher,facing:{dx:0,dy:-1}}),{action:'push',direction:'E',age:0});
+  assert.equal(poseFor(push,{...pusher,y:3}),null);
 
   const soccer=gameFor('soccer','wukong'),kicker=soccer.players[0];
   Object.assign(kicker,{x:4,y:4,facing:{dx:0,dy:-1}});

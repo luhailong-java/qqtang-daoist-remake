@@ -56,7 +56,7 @@ export function currentGameplayPoseEvents(events) {
   const active=new Map();
   for(const event of events){
     if(!event.playerId||!Number.isFinite(event.time))continue;
-    if(event.type==='box-pushed'||event.type==='bubble-kicked'||(event.type==='rescued'&&event.by===event.playerId)){
+    if(event.type==='box-pushed'||event.type==='box-shot'||event.type==='bubble-kicked'||(event.type==='rescued'&&event.by===event.playerId)){
       active.set(event.playerId,event);
     }else if(['trapped','respawn','eliminated'].includes(event.type)){
       active.delete(event.playerId);
@@ -80,10 +80,14 @@ export function selectGameplayPose(mode,player,event,gameTime) {
   }
   if(!event||event.playerId!==player.id||!Number.isFinite(gameTime-event.time)||gameTime<event.time)return null;
   const age=gameTime-event.time;
-  if(mode==='push'&&player.character===specs.push.character&&event.type==='box-pushed'){
-    const {from,to}=event;
-    if(from?.x!==player.x||from?.y!==player.y||!to)return null;
-    const direction=cardinalDelta({dx:to.x-from.x,dy:to.y-from.y});
+  if(mode==='push'&&player.character===specs.push.character){
+    const {from,to,type}=event;
+    let direction=null;
+    if(type==='box-pushed'&&from?.x===player.x&&from?.y===player.y&&to){
+      direction=cardinalDelta({dx:to.x-from.x,dy:to.y-from.y});
+    }else if(type==='box-shot'&&eventAtPlayer(event,player)){
+      direction=cardinalDelta(event);
+    }
     return direction?{action:'push',direction,age}:null;
   }
   if(mode==='soccer'&&player.character===specs.kick.character&&event.type==='bubble-kicked'&&eventAtPlayer(event,player)){
