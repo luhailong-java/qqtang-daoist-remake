@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "size_requested": "1536x1024",
+  "background_requested": "transparent",
+  "key_source": "dpapi_slot_1",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "references": [
+    "assets/maps/exploration/creatures/30005-master-v1.png",
+    "assets/creatures/spring-festival-normal-animation-v1/walk-02.png",
+    "assets/creatures/spring-festival-normal-bump-v1/bump-02.png"
+  ],
+  "output_path": "assets/creatures/spring-terracotta-jar-states-v1/master-v1.png",
+  "sha256": "22ea0c6651705f0cd8c6630258c642a8ff31044d3e83df4a3bdba62eb63a30f5",
+  "bytes": 2431498,
+  "created_utc": "2026-12-06T06:17:07Z",
+  "usage": {
+    "input_tokens": 3187,
+    "input_tokens_details": {
+      "image_tokens": 2673,
+      "text_tokens": 514
+    },
+    "output_tokens": 5488,
+    "output_tokens_details": {
+      "image_tokens": 5488,
+      "text_tokens": 0
+    },
+    "total_tokens": 8675
+  }
+}
