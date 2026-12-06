@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "anchorTopLeftPx": [
+    128,
+    128
+  ],
+  "anchorBottomLeftNormalized": [
+    0.5,
+    0.5
+  ],
+  "binding": {
+    "mode": "push",
+    "events": [
+      "box-pushed",
+      "box-shot"
+    ],
+    "coordinateFields": [
+      "from",
+      "to"
+    ],
+    "pathCells": "From inclusive and to exclusive, only with cardinal nonzero displacement",
+    "layer": "ground",
+    "logicalCellSizePx": 64
+  },
+  "source": {
+    "file": "assets/effects/spring-box-movement-v1/master-v1.png",
+    "sha256": "1d572fba34286cba05ec7bc8dfcddb640b7364416160a4cb11652e79d6d2a830",
+    "receipt": {
+      "file": "assets/effects/spring-box-movement-v1/master-v1.png.generation.json",
+      "sha256": "537b8ebd21607f75cbc53cbc2950b25eb6aee9c097b8c678d1f7934aa9246919"
+    },
+    "prompt": {
+      "file": "assets/effects/spring-box-movement-v1/prompt-v1.txt",
+      "sha256": "26b58055f56e29b5c7112743ac5e97152a2eb5c4645a6a9b6b374a3f56f4c3a9"
+    },
+    "references": [
+      {
+        "file": "assets/ui/spring-festival-v4/court-props/gift-crate.png",
+        "sha256": "c8743acb02db88914b13ca4fe7bd5e57147cc05c21c3280d5bce33c5f44a4eea"
+      },
+      {
+        "file": "assets/maps/spring-festival-gift-crate-break-v1/debris.png",
+        "sha256": "a04fd4c5c62d1c9966d8fcacaafa7991a471e795ef3ec2c44133ed0c3e68e6ac"
+      },
+      {
+        "file": "assets/effects/spring-bubble-kick-trails-v1/kick-e.png",
+        "sha256": "754782c2cd32681c1af0ee004bde63dc98221c91ba1e5a22fe28092c2e53dbbb"
+      }
+    ]
+  },
+  "buildDependency": {
+    "file": "assets/effects/spring-bubble-break-v1/prepare.py",
+    "sha256": "cc4a6cbb5a0ff13556e15075d8b54acd85812fa9073b410a1f2bd555a014059f"
+  },
+  "previewInputs": [
+    {
+      "file": "assets/ui/spring-festival-v1/arena/master-v1.png",
+      "sha256": "4d2fd88bc38da11275d1152e5c2aa39134d80b2e25131571c6e55c1be4b5690d"
+    }
+  ],
+  "frames": [
+    {
+      "file": "assets/effects/spring-box-movement-v1/trail-east.png",
+      "sha256": "9b78514ce6147046eee9e3513e73aebdb1e004f82371d420d93131f96bc50c3d",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "sourceVisibleLTRBInRegion": [
+        60,
+        197,
+        466,
+        326
+      ],
+      "visiblePixelsAt32Px": 120,
+      "leadingMinusTrailingAlphaMass": 908974,
+      "movementDeltaXY": [
+        1,
+        0
+      ],
+      "atlasRectXYWH": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/effects/spring-box-movement-v1/trail-north.png",
+      "sha256": "ed7e298e757b6fbbfa36e9167df34389c1a5b278a0e490a183e8ed61f20c1af8",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "sourceVisibleLTRBInRegion": [
+        172,
+        81,
+        348,
+        467
+      ],
+      "visiblePixelsAt32Px": 104,
+      "leadingMinusTrailingAlphaMass": 911524,
+      "movementDeltaXY": [
+        0,
+        -1
+      ],
+      "atlasRectXYWH": [
+        256,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/effects/spring-box-movement-v1/trail-west.png",
+      "sha256": "63fd57670d258aee5f1f8529f446e0f30df124716b2a7cdd67ea3056fcc84213",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "sourceVisibleLTRBInRegion": [
+        52,
+        191,
+        456,
+        322
+      ],
+      "visiblePixelsAt32Px": 116,
+      "leadingMinusTrailingAlphaMass": 892756,
+      "movementDeltaXY": [
+        -1,
+        0
+      ],
+      "atlasRectXYWH": [
+        512,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/effects/spring-box-movement-v1/trail-south.png",
+      "sha256": "995e29e485a5cdf4c281226c53969cbe07d909631df3f2fe83990c90ebc471aa",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "sourceVisibleLTRBInRegion": [
+        160,
+        60,
+        354,
+        411
+      ],
+      "visiblePixelsAt32Px": 124,
+      "leadingMinusTrailingAlphaMass": 1106926,
+      "movementDeltaXY": [
+        0,
+        1
+      ],
+      "atlasRectXYWH": [
+        768,
+        0,
+        256,
+        256
+      ]
+    }
+  ],
+  "atlas": {
+    "file": "assets/effects/spring-box-movement-v1/box-movement-atlas.png",
+    "sha256": "192950652b2fae2a3c875c78be4e5e52486864cdf2776997e283c0a6bb203620",
+    "size": [
+      1024,
+      256
+    ],
+    "mode": "RGBA"
+  },
+  "contextPreview": {
+    "file": "assets/effects/spring-box-movement-v1/scale-preview.png",
+    "sha256": "e40c379aed53bc6671c8c70c6c67e5c4f2bd7a31fc1d6c244b16e060d3bdb3c8",
+    "size": [
+      920,
+      428
+    ],
+    "mode": "RGB"
+  },
+  "userVisualAccepted": false
+}

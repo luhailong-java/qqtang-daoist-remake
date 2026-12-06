@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "size_requested": "1024x1024",
+  "background_requested": "transparent",
+  "key_source": "dpapi_slot_1",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "references": [
+    "assets/ui/spring-festival-v4/court-props/gift-crate.png",
+    "assets/maps/spring-festival-gift-crate-break-v1/debris.png",
+    "assets/effects/spring-bubble-kick-trails-v1/kick-e.png"
+  ],
+  "output_path": "assets/effects/spring-box-movement-v1/master-v1.png",
+  "sha256": "1d572fba34286cba05ec7bc8dfcddb640b7364416160a4cb11652e79d6d2a830",
+  "bytes": 1035293,
+  "created_utc": "2026-12-06T05:17:23Z",
+  "usage": {
+    "input_tokens": 1319,
+    "input_tokens_details": {
+      "image_tokens": 768,
+      "text_tokens": 551
+    },
+    "output_tokens": 7024,
+    "output_tokens_details": {
+      "image_tokens": 7024,
+      "text_tokens": 0
+    },
+    "total_tokens": 8343
+  }
+}
