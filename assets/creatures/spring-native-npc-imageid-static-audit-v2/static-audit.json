@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "scope": "Fixed v1.3.4 community sample, static metadata search",
+  "inputs": {
+    "file": "assets/creatures/spring-native-npc-binding-inputs-v1/art-inputs.json",
+    "sha256": "0683364cca4d7b54c3f3bab90ddcb52cee70a7a29f97e852130c231b9d21151b"
+  },
+  "configFrames": {
+    "battlefieldFiles": 49,
+    "experienceFiles": 1,
+    "leadingByte": "0xa2"
+  },
+  "standardDeflateProbe": {
+    "variants": [
+      "zlib",
+      "raw deflate",
+      "gzip"
+    ],
+    "offsetsInclusive": [
+      0,
+      31
+    ],
+    "singleByteXorInclusive": [
+      0,
+      255
+    ],
+    "matchingStreams": 0
+  },
+  "requiredFields": {
+    "NPCID": {
+      "readerCallVa": "0x005e7a80",
+      "recordByteOffset": 4
+    },
+    "ImageID": {
+      "readerCallVa": "0x005e7b17",
+      "recordByteOffset": 32
+    }
+  },
+  "failedFieldReadExitVa": "0x005e7c28",
+  "battlefieldParserEntryVa": "0x00892588",
+  "publicDecoderEnvironment": "Initialized 32-bit client process",
+  "publicDecoderReferences": [
+    "https://github.com/kuuhaku1314/qqtang/blob/4b3a245fd985cabd4abd68ade6c282cc163d9edb/internal/tooling/winlaunch/client_file_decode_windows.go",
+    "https://github.com/kuuhaku1314/qqtang/blob/4b3a245fd985cabd4abd68ade6c282cc163d9edb/internal/tooling/winlaunch/client_resource_decode_windows.go"
+  ],
+  "maps": [
+    {
+      "mapId": 1603,
+      "entityId": 30005,
+      "archiveMember": "QQTang-Local/runtime/client-patched/config/battlefield_map1603.dat",
+      "encodedSha256": "b8a3cc5f8cf879e95c32f2ba79f6ff27a90e0f3cf887dfffcd090cccd98d705e",
+      "encodedBytes": 1033,
+      "declaredDecodedBytes": 14433,
+      "nativeImageId": null
+    },
+    {
+      "mapId": 1606,
+      "entityId": 30014,
+      "archiveMember": "QQTang-Local/runtime/client-patched/config/battlefield_map1606.dat",
+      "encodedSha256": "dfcb16d0c193b7203a96c12ac22878b03d638788e71d384ec06122425b8e5834",
+      "encodedBytes": 627,
+      "declaredDecodedBytes": 5614,
+      "nativeImageId": null
+    }
+  ]
+}
