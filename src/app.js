@@ -771,4 +771,13 @@ if(!independentBuild){
   loadCharacterIdle();
   artLoads.push(loadMapArt(),loadCharacterMotion().catch(()=>null));
 }
-await Promise.all(artLoads);if(await network.restore(accept,setConnection))view=room()?.game?'battle':room()?'room':independentBuild?'lobby':'channels';render();requestAnimationFrame(animate);
+const startupProgress=$('#spring-startup-progress');
+if(startupProgress)startupProgress.max=artLoads.length+1;
+const artStatus=await Promise.allSettled(artLoads.map(load=>load.finally(()=>{
+  if(startupProgress)startupProgress.value++;
+})));
+if(await network.restore(accept,setConnection))view=room()?.game?'battle':room()?'room':independentBuild?'lobby':'channels';
+if(startupProgress)startupProgress.value=startupProgress.max;
+render();
+if(artStatus.some(result=>result.status==='rejected'))toast('部分图件加载失败，可刷新后重试。');
+requestAnimationFrame(animate);

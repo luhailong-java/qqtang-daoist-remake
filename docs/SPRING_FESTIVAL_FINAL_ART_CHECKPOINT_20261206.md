@@ -2,12 +2,13 @@
 
 ## 独立版
 
-独立发行包包含 611 个运行文件。113 项自动测试通过。508 张 PNG 与 APNG 经成包的 HTTP 路径逐图比对并核对 MIME，ZIP 内的 611 个文件均与构建输出一致。ZIP SHA-256 为 `498a846718e9dd3bc50b8e2e40dafcbb3c46b3df284c365c939a113f5a3063db`。 [运行文件逐项清单](../release-file-list.json) · [对局和界面逐项装配](SPRING_FESTIVAL_RUNTIME_COVERAGE_20261206.md)
+独立发行包包含 616 个运行文件。113 项自动测试通过。513 张 PNG 与 APNG 经成包的 HTTP 路径逐图比对并核对 MIME，ZIP 内的 616 个文件均与构建输出一致。ZIP SHA-256 为 `c031ca9309f83f2101c57b8c16ca6360df6b6e27cc712c18f663cfd07af03868`。 [运行文件逐项清单](../release-file-list.json) · [对局和界面逐项装配](SPRING_FESTIVAL_RUNTIME_COVERAGE_20261206.md)
 
 - 关羽、林冲、孙悟空、赵云的东、北、西、南跑步、放泡、受击恢复和离场共 64 条，208 个帧位。画面从相应对局事件取得朝向，人物共用脚底锚点。 [逐帧路径、尺寸与时长](../assets/characters/classics-battle-motion-timelines-v1/manifest.json)
 - 四位角色的入泡、困中和出泡各有独立原画。泡体保留读秒，角色在同一位置获救时播出泡动作。 [关羽入泡](../assets/characters/classics-guan-yu-bubble-capture-v1/README.md) · [林冲入泡](../assets/characters/classics-lin-chong-bubble-capture-v1/README.md) · [孙悟空入泡](../assets/characters/classics-sun-wukong-bubble-capture-v1/README.md) · [赵云入泡](../assets/characters/classics-zhao-yun-bubble-capture-v1/README.md)
 - 四位角色的胜利与落败图共八段和 24 帧。同一张结算窗口保留原有输赢徽章及成绩。合作探险失败使用落败画面，平局仍按平局显示。 [首尾帧](../assets/characters/classics-result-poses-v1/README.md) · [实际结算入口与源图路径](../src/result-art.js)
 - 关羽抱包、林冲推箱、孙悟空踢泡和赵云持针自救各按对应玩法触发，使用 20 个原有方向画稿。「普通竞技图解」同时启用放泡、营救和持针三张教程图。 [关羽抱包](../assets/characters/classics-guan-yu-carry-bun-v1/README.md) · [林冲推箱](../assets/characters/classics-lin-chong-box-push-v1/README.md) · [孙悟空踢泡](../assets/characters/classics-sun-wukong-soccer-kick-v1/README.md) · [赵云持针](../assets/characters/classics-zhao-yun-needle-escape-v1/README.md) · [教程画稿与用途](../assets/native-client-ui/spring-tutorial-bubble-art-v1/README.md)
+- 原创灯桥启动画面按视口选取三种构图之一，进度条按实际资源就绪和会话恢复更新。个别资源加载失败时进入游戏并显示提示。 [三个画幅和进度条逐图入口](../assets/ui/spring-festival-entry-controls-v1/README.md)
 
 ## 原生客户端
 
@@ -19,4 +20,4 @@
 
 ## 全量上线验收
 
-原生客户端仍缺其余地图与装扮动作、探险怪物正式绑定，以及全流程的实机画面和目标设备检查。赤陶罐妖、云角玉犀已有 14 张原创动作，当前取证仍缺地图 1603、1606 的授权配置导出，无法确定两者的实际原生图像编号。原生素材录入、像素回读与用户目验分别记录。 [怪物接入输入](../assets/creatures/spring-native-npc-binding-inputs-v1/README.md) · [全量接入缺项](SPRING_FESTIVAL_NATIVE_INTEGRATION_20261206.md)
+原生客户端仍缺其余地图与装扮动作、探险怪物正式绑定，以及全流程的实机画面和目标设备检查。赤陶罐妖、云角玉犀已有 14 张原创动作，当前取证仍缺地图 1603、1606 的授权配置导出，无法确定两者的实际原生图像编号。矿洞边界下一组涉及额外五个关联图元与 281 个跨组接点，需要作为同一组核对原有透明间隔。 [怪物接入输入](../assets/creatures/spring-native-npc-binding-inputs-v1/README.md) · [矿洞接点证据](../assets/maps/spring-native-mine-boundary-junctions-v1/README.md) · [全量接入缺项](SPRING_FESTIVAL_NATIVE_INTEGRATION_20261206.md)

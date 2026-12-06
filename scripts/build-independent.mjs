@@ -306,8 +306,30 @@ for(const id of ['01-bubble-and-escape','02-team-rescue','03-needle-escape']){
   if(page.file!==tutorialArt+id+'.png')throw new Error('Unexpected tutorial art '+id);
   tutorialImages.set(trackAsset('assets/ui/spring-tutorial/'+id+'.png',page.sha256),page.file);
 }
+const entryArt='assets/ui/spring-festival-entry-controls-v1/';
+const [startupArt,loadingArt]=await Promise.all([
+  readJson(entryArt+'startup/manifest.json'),readJson(entryArt+'loading/manifest.json'),
+]);
+for(const id of ['4x3','16x9','20x9']){
+  const file=entryArt+'startup/startup-'+id+'.png';
+  trackAsset(file,select(startupArt.outputs,'file',file).sha256);
+}
+for(const part of ['track','fill']){
+  const file=entryArt+'loading/progress-'+part+'.png';
+  trackAsset(file,select(loadingArt.exports,'file',file).sha256);
+}
+const independentEntry=index.replace('</head>','<meta name="linghu-build" content="independent"></head>')
+  .replace('<div id="app"></div>',`<div id="app"><section class="spring-startup" aria-label="灵葫大作战正在载入">
+    <picture class="spring-startup-scene">
+      <source media="(min-aspect-ratio: 2/1)" srcset="./${entryArt}startup/startup-20x9.png">
+      <source media="(min-aspect-ratio: 3/2)" srcset="./${entryArt}startup/startup-16x9.png">
+      <img src="./${entryArt}startup/startup-4x3.png" alt="" width="800" height="600" fetchpriority="high">
+    </picture>
+    <div class="spring-startup-status"><h1>灵葫大作战</h1><label for="spring-startup-progress">载入游戏</label>
+    <progress id="spring-startup-progress" value="0" max="1"></progress></div>
+  </section></div>`);
 const generated=new Map([
-  ['index.html',index.replace('</head>','<meta name="linghu-build" content="independent"></head>')],
+  ['index.html',independentEntry],
   ['package.json',{name:'linghu-independent-preview',private:true,type:'module',
     scripts:{start:'node scripts/serve-independent.mjs'},engines:{node:'>=22'}}],
   ['assets/audio/original-v1/manifest.json',await selectedAudio('assets/audio/original-v1/manifest.json')],
