@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "size_requested": "1024x1024",
+  "background_requested": "transparent",
+  "key_source": "dpapi_slot_1",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "references": [
+    "assets/characters/classics-zhuge-liang-stand-directions-v1/e.png",
+    "assets/characters/classics-zhuge-liang-stand-directions-v1/n.png",
+    "assets/characters/classics-zhuge-liang-stand-directions-v1/w.png",
+    "assets/characters/classics-zhuge-liang-stand-directions-v1/s.png",
+    "assets/characters/classics-guan-yu-hurt-recovery-v1/recover-e.png"
+  ],
+  "output_path": "assets/characters/classics-zhuge-liang-hurt-motion-v1/recover-master-v1.png",
+  "sha256": "f33375ef414ad2cfaf8288ed792199fc73a40b86b0eea628406ba0eecd5d69d7",
+  "bytes": 1250860,
+  "created_utc": "2026-12-06T05:39:14Z",
+  "usage": {
+    "input_tokens": 1760,
+    "input_tokens_details": {
+      "image_tokens": 1280,
+      "text_tokens": 480
+    },
+    "output_tokens": 7024,
+    "output_tokens_details": {
+      "image_tokens": 7024,
+      "text_tokens": 0
+    },
+    "total_tokens": 8784
+  }
+}
