@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "mode": "bun",
+  "anchorTopLeftPx": [
+    128,
+    128
+  ],
+  "anchorBottomLeftNormalized": [
+    0.5,
+    0.5
+  ],
+  "clearCenterHalfExtentPx": 28,
+  "source": {
+    "file": "assets/effects/spring-bun-objective-cues-v1/master-v1.png",
+    "sha256": "965689177f52352f33ae81966afc6b9ee50e60cace9da4996e82c84246d38282",
+    "receipt": {
+      "file": "assets/effects/spring-bun-objective-cues-v1/master-v1.png.generation.json",
+      "sha256": "e5ba70716b6bcd247d66fd04b03e8a285c6c0f030f924fc027f249ce32713079"
+    },
+    "prompt": {
+      "file": "assets/effects/spring-bun-objective-cues-v1/prompt-v1.txt",
+      "sha256": "19e7f411078c2fc7ea414ad5c51d58d37d0ba31639655b12c5e646fa5f1c3185"
+    },
+    "references": [
+      {
+        "file": "assets/runtime/battle-props-20261112/bun.png",
+        "sha256": "f95efe6fc7a7b817f2a123f0d9ebc67db00fdc46a78ec53496df8a0e467e9e83"
+      },
+      {
+        "file": "assets/effects/spring-festival-player-events-v1/rescued.png",
+        "sha256": "d9257b40b3c2dcc1efb33e81a146cd142bfb0bbb38b31e3f6e182bb8de0165df"
+      },
+      {
+        "file": "assets/ui/spring-festival-v1/ornaments/lantern.png",
+        "sha256": "4e7cd56d11eebab0e905cc2d80bb0ee1fd496242d19d43c4cbabfd6ffb61300c"
+      }
+    ]
+  },
+  "buildDependency": {
+    "file": "assets/effects/spring-bubble-break-v1/prepare.py",
+    "sha256": "cc4a6cbb5a0ff13556e15075d8b54acd85812fa9073b410a1f2bd555a014059f"
+  },
+  "previewInputs": [
+    {
+      "file": "assets/ui/spring-festival-v1/arena/master-v1.png",
+      "sha256": "4d2fd88bc38da11275d1152e5c2aa39134d80b2e25131571c6e55c1be4b5690d"
+    }
+  ],
+  "frames": [
+    {
+      "file": "assets/effects/spring-bun-objective-cues-v1/bun-taken.png",
+      "sha256": "c07b11781b361a6c685b3927d5199ab2e7395e034f2ef0475c1b950a4ad5c2b3",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "sourceVisibleLTRBInRegion": [
+        31,
+        95,
+        486,
+        481
+      ],
+      "renderedVisibleLTRB": [
+        21,
+        52,
+        237,
+        235
+      ],
+      "visiblePixelsAt32Px": 171,
+      "event": "bun-taken",
+      "anchor": "player",
+      "eventFields": [
+        "playerId",
+        "team"
+      ],
+      "atlasRectXYWH": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/effects/spring-bun-objective-cues-v1/bun-dropped.png",
+      "sha256": "e50e5962cf7a81bf2f8dab044a207d5f488ce515030a9120646d331508750e04",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "sourceVisibleLTRBInRegion": [
+        12,
+        194,
+        485,
+        465
+      ],
+      "renderedVisibleLTRB": [
+        12,
+        98,
+        237,
+        227
+      ],
+      "visiblePixelsAt32Px": 165,
+      "event": "bun-dropped",
+      "anchor": "event-cell",
+      "eventFields": [
+        "playerId",
+        "team",
+        "x",
+        "y"
+      ],
+      "atlasRectXYWH": [
+        256,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/effects/spring-bun-objective-cues-v1/bun-returned.png",
+      "sha256": "820f9c9e1ceae14e74e724e18ea5b48cc27a6012e77c9a8d1ed6646aa6989d30",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "sourceVisibleLTRBInRegion": [
+        18,
+        115,
+        496,
+        389
+      ],
+      "renderedVisibleLTRB": [
+        14,
+        61,
+        243,
+        191
+      ],
+      "visiblePixelsAt32Px": 179,
+      "event": "bun-returned",
+      "anchor": "player",
+      "eventFields": [
+        "playerId",
+        "team"
+      ],
+      "atlasRectXYWH": [
+        512,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/effects/spring-bun-objective-cues-v1/bun-delivered.png",
+      "sha256": "10e0112d819da963993a4844aab518d659cddc27604e7d69e0143cb72e67d05b",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "sourceVisibleLTRBInRegion": [
+        4,
+        82,
+        495,
+        443
+      ],
+      "renderedVisibleLTRB": [
+        7,
+        46,
+        243,
+        217
+      ],
+      "visiblePixelsAt32Px": 269,
+      "event": "bun-delivered",
+      "anchor": "scoring-team-base",
+      "eventFields": [
+        "playerId",
+        "team",
+        "score"
+      ],
+      "atlasRectXYWH": [
+        768,
+        0,
+        256,
+        256
+      ]
+    }
+  ],
+  "atlas": {
+    "file": "assets/effects/spring-bun-objective-cues-v1/bun-cues-atlas.png",
+    "sha256": "a9e5440316ed600e606346ae554d1e3786351189d060d1ef7c8d5fde002a37c0",
+    "size": [
+      1024,
+      256
+    ],
+    "mode": "RGBA"
+  },
+  "scalePreview": {
+    "file": "assets/effects/spring-bun-objective-cues-v1/scale-preview.png",
+    "sha256": "1eda4f45db189b7361035ded44f03c7bf4956d82dbc0a8c017509a202e5a039f",
+    "size": [
+      736,
+      390
+    ],
+    "mode": "RGB"
+  },
+  "minSilhouettePixelDifferenceAt32Px": 124,
+  "userVisualAccepted": false
+}

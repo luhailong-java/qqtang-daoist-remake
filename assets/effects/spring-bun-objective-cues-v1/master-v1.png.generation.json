@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "size_requested": "1024x1024",
+  "background_requested": "transparent",
+  "key_source": "dpapi_slot_1",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "references": [
+    "assets/runtime/battle-props-20261112/bun.png",
+    "assets/effects/spring-festival-player-events-v1/rescued.png",
+    "assets/ui/spring-festival-v1/ornaments/lantern.png"
+  ],
+  "output_path": "assets/effects/spring-bun-objective-cues-v1/master-v1.png",
+  "sha256": "965689177f52352f33ae81966afc6b9ee50e60cace9da4996e82c84246d38282",
+  "bytes": 1299090,
+  "created_utc": "2026-12-06T05:10:27Z",
+  "usage": {
+    "input_tokens": 1765,
+    "input_tokens_details": {
+      "image_tokens": 1216,
+      "text_tokens": 549
+    },
+    "output_tokens": 7024,
+    "output_tokens_details": {
+      "image_tokens": 7024,
+      "text_tokens": 0
+    },
+    "total_tokens": 8789
+  }
+}
