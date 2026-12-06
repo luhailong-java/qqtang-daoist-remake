@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "clientRootAlias": "QQTang-Local/runtime/client-patched",
+  "nativeCfgLayout": {
+    "clientExeSha256": "670af4f24b3db6bac030a61d628cedc8e4522468f4ef4cb88a2239ad6b946f74",
+    "cfgPathTemplate": "object/player/player%d.cfg",
+    "byteLength": 532,
+    "intSizeBytes": 4,
+    "layerCount": 19,
+    "actionColumns": [
+      "stand",
+      "walk",
+      "trigger",
+      "die",
+      "win",
+      "lose",
+      "wait"
+    ],
+    "actionCodes": {
+      "stand": 1,
+      "walk": 4,
+      "trigger": 2,
+      "die": 6,
+      "win": 10,
+      "lose": 8,
+      "wait": 11
+    },
+    "clothLayerIndex": 13,
+    "clothStandOffset": 364,
+    "clothWalkOffset": 368,
+    "clothResourceType": 22,
+    "loaderVa": "0x00453927",
+    "fallbackStorageVa": "0x00453834",
+    "consumerVa": "0x00453a60",
+    "typedIdFormula": "(22 << 24) | ((id & 65535) << 8) | (action & 127)"
+  },
+  "role10ActiveCfg": {
+    "file": "object/player/player10.cfg",
+    "sha256": "37eb5e5278ce045047a2f1b5ffde8ebd32d3a385785f7c397344b34dca95b365",
+    "bytes": 532,
+    "nativeClothRow": [
+      11001,
+      11001,
+      11002,
+      11005,
+      11004,
+      11005,
+      11006
+    ],
+    "extraActiveStandOrWalkLayers": 0
+  },
+  "numberedRolesChecked": 109,
+  "numberedCfgFilesChecked": 7,
+  "activeDefaultBindings": {
+    "stand": [
+      {
+        "roleId": 10,
+        "file": "object/player/player10.cfg"
+      }
+    ],
+    "walk": [
+      {
+        "roleId": 10,
+        "file": "object/player/player10.cfg"
+      }
+    ]
+  },
+  "typedResources": {
+    "stand": "0x162af901",
+    "walk": "0x162af904"
+  },
+  "clientExecuted": false
+}
