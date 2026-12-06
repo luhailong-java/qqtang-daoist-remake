@@ -130,6 +130,46 @@
   color: #e0c793;
 }
 
+.spring-wave-banner {
+  position: relative;
+  width: min(100%, 340px);
+  aspect-ratio: 768 / 176;
+  margin: -4px auto 1px;
+  color: #fff2d2;
+  background: url('../assets/ui/spring-wave-banner-motion-v1/03-settled.png') center / 100% 100%;
+  font-size: clamp(12px, 3.4vw, 16px);
+  font-weight: 700;
+}
+
+.spring-wave-banner img {
+  position: absolute;
+  left: 11.85%;
+  top: 32.39%;
+  width: 11.46%;
+  height: 50%;
+  object-fit: contain;
+}
+
+.spring-wave-banner span {
+  position: absolute;
+  left: 25.9%;
+  width: 50.65%;
+  top: 57.67%;
+  transform: translateY(-50%);
+  white-space: nowrap;
+  text-align: center;
+  text-shadow: 0 1px 2px #102e26;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .spring-wave-banner[data-phase="folded"] {
+    background-image: url('../assets/ui/spring-wave-banner-motion-v1/01-folded.png');
+  }
+  .spring-wave-banner[data-phase="unfurl"] {
+    background-image: url('../assets/ui/spring-wave-banner-motion-v1/02-unfurl.png');
+  }
+}
+
 .festival-shell.playing .arena-panel #arena {
   display: block;
   width: min(100%, 940px, max(280px, calc((100dvh - 184px) * var(--map-ratio, 1.3))));

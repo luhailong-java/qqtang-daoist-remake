@@ -4,6 +4,9 @@ import path from 'node:path';
 import {CLASSIC_CHARACTER_APPEARANCES,CLASSIC_PROFILE_PORTRAITS,matchesClassicCharacterFrame} from '../src/classic-character-identity.js';
 import {SPRING_INTERFACE_ART} from '../src/spring-interface-art.js';
 import {SPRING_RESULT_MOTION} from '../src/result-art.js';
+import {SPRING_BATTLE_EFFECT_MANIFESTS,battleEffectClips} from '../src/spring-battle-effects.js';
+import {INDEPENDENT_BATTLE_TIMELINE_MANIFEST,independentBattleTimelines} from '../src/character-motion.js';
+import {SPRING_MONSTER_MOTION_MANIFESTS,springMonsterMotionFrames} from '../src/render-battle-art.js';
 
 const root=await realpath(path.resolve(import.meta.dirname,'..'));
 const output=path.join(root,'dist-independent');
@@ -12,6 +15,7 @@ const {files}=JSON.parse(await readFile(path.join(root,listFile),'utf8'));
 const allowed=new Set(Array.isArray(files)?files:[]);
 const resultAnimations=new Set(Object.values(SPRING_RESULT_MOTION));
 const springBossArrival='assets/creatures/spring-festival-boss-arrival-v1/manifest.json';
+const springMonsterMotion=Object.values(SPRING_MONSTER_MOTION_MANIFESTS).flatMap(clips=>Object.values(clips));
 const fixedFiles=new Set(['index.html','启动灵葫大作战.cmd','package.json',listFile,'scripts/serve-independent.mjs',
   'server/app.mjs','server/independent-map-catalog.mjs']);
 const runtimeJson=new Set(['assets/art.json','assets/audio/original-v1/manifest.json',
@@ -24,7 +28,8 @@ const runtimeJson=new Set(['assets/art.json','assets/audio/original-v1/manifest.
   'assets/characters/classics-independent-run-v2/manifest.json',
   'assets/characters/classics-independent-hurt-v1/manifest.json',
   'assets/effects/spring-festival-player-events-v1/manifest.json',
-  'assets/characters/classics-independent-trapped-v1/manifest.json',springBossArrival]);
+  'assets/characters/classics-independent-trapped-v1/manifest.json',springBossArrival,
+  INDEPENDENT_BATTLE_TIMELINE_MANIFEST,...Object.values(SPRING_BATTLE_EFFECT_MANIFESTS),...springMonsterMotion]);
 const forbidden=/qqtang|native-client|provenance|references?|candidates?|source-(?:decoded|preview)|\b(?:native|legacy|backup|history)\b/i;
 const isRuntimeFile=file=>typeof file==='string' && !forbidden.test(file)
   && (fixedFiles.has(file) || runtimeJson.has(file) || resultAnimations.has(file) || /^src\/[a-z0-9-]+\.(?:js|css)$/.test(file)
@@ -172,6 +177,22 @@ for(const [folder,key,icons] of SPRING_INTERFACE_ART){
     trackAsset(file,select(manifest[key],'file',file).sha256);
   }
 }
+const springMotionGroups={
+  'spring-readiness-motion-v1':['frames',['ready-still','not-ready-still','ready-ack','ready-settle','cancel-ack','cancel-settle']],
+  'spring-reconnect-motion-v1':['frames',['online-still','reconnecting-still','retry-n','retry-se','retry-sw','online-ack']],
+  'spring-room-host-handoff-v1':['sharedSpritesAt160Canvas',['arrival','contact','settle','host-still']],
+  'spring-toast-ornament-motion-v1':['frames',['enter','hold','exit']],
+  'spring-wave-banner-motion-v1':['frames',['01-folded','02-unfurl','03-settled']],
+  'spring-adventure-wave-badges-v1':['exports',['wave-1','wave-2','wave-3']],
+};
+for(const [folder,[key,ids]] of Object.entries(springMotionGroups)){
+  const prefix='assets/ui/'+folder+'/';
+  const manifest=await readJson(prefix+'manifest.json');
+  for(const id of ids){
+    const file=prefix+id+'.png';
+    trackAsset(file,select(Object.values(manifest[key]),'file',file).sha256);
+  }
+}
 const idleFile='assets/characters/classics-independent-battle-v1/manifest.json';
 const runFile='assets/characters/classics-independent-run-v1/manifest.json';
 const alternateRunFile='assets/characters/classics-independent-run-v2/manifest.json';
@@ -243,6 +264,18 @@ const [publishedTrapped,publishedHurt,publishedCues,rosterIcons]=await Promise.a
 ]);
 validateCueExports(publishedCues,cueFile,256);
 validateCueExports(rosterIcons,rosterFile,96);
+const publishedEffects=await Promise.all(Object.entries(SPRING_BATTLE_EFFECT_MANIFESTS).map(async ([group,file])=>{
+  const clips=battleEffectClips(group,await readJson(file));
+  for(const clip of clips)for(const frame of clip.frames)trackAsset(frame.file,frame.sha256);
+  return [file,{schemaVersion:1,clips}];
+}));
+const publishedHeroTimelines=independentBattleTimelines(await readJson(INDEPENDENT_BATTLE_TIMELINE_MANIFEST));
+for(const clip of publishedHeroTimelines.clips)for(const frame of clip.frames)trackAsset(frame.file,frame.sha256);
+const publishedMonsters=await Promise.all(springMonsterMotion.map(async file=>{
+  const clip=springMonsterMotionFrames(await readJson(file),file);
+  for(const frame of clip.frames)trackAsset(frame.file,frame.sha256);
+  return [file,clip];
+}));
 const generated=new Map([
   ['index.html',index.replace('</head>','<meta name="linghu-build" content="independent"></head>')],
   ['package.json',{name:'linghu-independent-preview',private:true,type:'module',
@@ -266,6 +299,9 @@ const generated=new Map([
   [trappedFile,publishedTrapped],
   [hurtFile,publishedHurt],
   [cueFile,publishedCues],
+  [INDEPENDENT_BATTLE_TIMELINE_MANIFEST,publishedHeroTimelines],
+  ...publishedEffects,
+  ...publishedMonsters,
   ['assets/runtime/battle-props-20261112/manifest.json',await selectedImages('assets/runtime/battle-props-20261112/manifest.json',
     'pieces','slot',['needle','shield','bun'])],
 ]);

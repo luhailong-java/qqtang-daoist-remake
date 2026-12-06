@@ -10,6 +10,13 @@ const MANIFESTS = Object.freeze({
   springCreatures: 'assets/creatures/spring-festival-v1/manifest.json',
   springBossArrival: 'assets/creatures/spring-festival-boss-arrival-v1/manifest.json',
 });
+const springMonsterManifest = name => `assets/creatures/spring-festival-${name}-v1/manifest.json`;
+export const SPRING_MONSTER_MOTION_MANIFESTS = Object.freeze({
+  normal: Object.freeze({walk: springMonsterManifest('normal-animation'), hit: springMonsterManifest('normal-hit'),
+    defeat: springMonsterManifest('normal-defeat'), bump: springMonsterManifest('normal-bump')}),
+  boss: Object.freeze({walk: springMonsterManifest('boss-movement'), hit: springMonsterManifest('boss-hit'),
+    defeat: springMonsterManifest('boss-defeat'), bump: springMonsterManifest('boss-bump')}),
+});
 const PICKUP_SCENES = Object.freeze({capacity: 1, range: 2, speed: 3});
 // These are original appearances for the synthetic draft waves, not native wave/entity assignments.
 const DRAFT_SKINS = Object.freeze({ordinary: 30000, boss: 30006});
@@ -38,10 +45,79 @@ function asset(entry, manifest, extra = {}) {
     ...extra, rect: Object.freeze([...rect])});
 }
 
+export function springMonsterMotionFrames(data, path) {
+  const {canvasWH, groundAnchorXY, schemaVersion} = data;
+  const entries = data.frames ?? data.exports;
+  const prefix = path.slice(0, path.lastIndexOf('/') + 1);
+  if (schemaVersion !== 1 || canvasWH?.[0] !== 384 || canvasWH?.[1] !== 384
+    || groundAnchorXY?.[0] !== 192 || groundAnchorXY?.[1] !== 361
+    || !Array.isArray(entries) || entries.length !== 4) {
+    throw new Error('Invalid Spring monster motion contract: ' + path);
+  }
+  const frames = entries.map(entry => {
+    const {file, sha256} = entry;
+    const durationMs = entry.durationMs ?? entry.previewDurationMs;
+    if (!safePath(file) || !file.startsWith(prefix) || !/^[a-z]+-[0-9]+\.png$/.test(file.slice(prefix.length))
+      || !/^[a-f0-9]{64}$/.test(sha256) || !Number.isInteger(durationMs) || durationMs < 1 || durationMs > 700
+      || (entry.groundAnchorXY && (entry.groundAnchorXY[0] !== 192 || entry.groundAnchorXY[1] !== 361))) {
+      throw new Error('Invalid Spring monster motion frame: ' + path);
+    }
+    return {file, sha256, durationMs};
+  });
+  if (new Set(frames.map(frame => frame.file)).size !== frames.length) {
+    throw new Error('Duplicate Spring monster motion frame: ' + path);
+  }
+  return {schemaVersion: 1, canvasWH: [384, 384], groundAnchorXY: [192, 361], frames};
+}
+
+function springEncounter(game) {
+  return game?.map === 'spring-lantern-court' && game.mapKind === 'draft-map' && game.mode === 'adventure';
+}
+
+function isSpringMonster(game, monster) {
+  return springEncounter(game) && monster.entityId == null && monster.sourceEntityId == null
+    && /^wave-\d+-monster-\d+$/.test(monster.id);
+}
+
+export function observeSpringMonsterMotion(game, history, now, reducedMotion = false) {
+  const result = new Map();
+  if (!springEncounter(game)) return result;
+  const contact = new Map(), defeat = new Map();
+  for (const event of game.events) {
+    if (event.type === 'damage' && event.by) contact.set(event.by, event.time);
+    if (event.type === 'monster-defeated' && event.monsterId) defeat.set(event.monsterId, event.time);
+  }
+  const present = new Set();
+  for (const monster of game.monsters) {
+    if (!isSpringMonster(game, monster)) continue;
+    present.add(monster.id);
+    let previous = history.get(monster.id);
+    if (!previous) {
+      previous = {x: monster.x, y: monster.y, hp: monster.hp, walkAt: -Infinity, hitAt: -Infinity, finishAt: null};
+      history.set(monster.id, previous);
+    }
+    if (monster.x !== previous.x || monster.y !== previous.y) previous.walkAt = game.time;
+    if (monster.hp < previous.hp) previous.hitAt = game.time;
+    Object.assign(previous, {x: monster.x, y: monster.y, hp: monster.hp});
+    if (game.status === 'finished') previous.finishAt ??= now;
+    const defeatAge = game.time - (defeat.get(monster.id) ?? Infinity)
+      + (previous.finishAt === null ? 0 : Math.max(0, now - previous.finishAt));
+    const stages = !monster.alive ? [['defeat', defeatAge]] : [
+      ['hit', game.time - previous.hitAt],
+      ['bump', game.time - (contact.get(monster.id) ?? Infinity)],
+      ['walk', game.time - previous.walkAt],
+    ];
+    result.set(monster.id, {stages, reducedMotion});
+  }
+  for (const id of history.keys()) if (!present.has(id)) history.delete(id);
+  return result;
+}
+
 export function createBattleArtRuntime({fetchImpl = globalThis.fetch,
   createImage = () => new globalThis.Image(), springFestival = false} = {}) {
   const pickups = new Map(), creatures = new Map(), props = new Map(), images = new Map(), errors = [];
   const spring = new Map();
+  const springMonsterMotions = new Map();
   let bossArrival = [];
   let bubble = null, blast = null, heldShield = null, rescueLower = null, rescueUpper = null, loading;
 
@@ -72,6 +148,13 @@ export function createBattleArtRuntime({fetchImpl = globalThis.fetch,
       ...(springFestival ? [
         readSpring(MANIFESTS.springEffects, ['burst', 'held-shield']),
         readSpring(MANIFESTS.springCreatures, ['normal', 'boss']),
+        ...Object.entries(SPRING_MONSTER_MOTION_MANIFESTS).flatMap(([role, motions]) =>
+          Object.entries(motions).map(([motion, manifest]) => read(manifest, data => {
+            const {frames} = springMonsterMotionFrames(data, manifest);
+            const descriptors = frames.map(entry => asset({...entry, width: 384, height: 384}, manifest,
+              {durationMs: entry.durationMs}));
+            springMonsterMotions.set(role + '/' + motion, descriptors);
+          }))),
         read(MANIFESTS.springBossArrival, ({exports,canvasWH,groundAnchorXY}) => {
           const [width,height] = canvasWH;
           if (width!==384 || height!==384 || groundAnchorXY?.[0]!==192 || groundAnchorXY?.[1]!==361
@@ -192,12 +275,29 @@ export function createBattleArtRuntime({fetchImpl = globalThis.fetch,
     if (!bossArrival.length || game?.map!=='spring-lantern-court' || game.mapKind!=='draft-map'
         || game.mode!=='adventure' || game.wave!==3 || monster?.id!=='wave-3-monster-1'
         || !monster.boss || monster.entityId!=null || monster.sourceEntityId!=null) return null;
-    const wave=game.events?.findLast(event=>event.type==='wave'&&event.wave===3);
+    const wave=game.events?.find(event=>event.type==='wave'&&event.wave===3);
     let elapsed=game.time-wave?.time;
     if (!Number.isFinite(elapsed) || elapsed<0) return null;
     for (const frame of bossArrival) {
       if (elapsed<frame.durationMs) return frame;
       elapsed-=frame.durationMs;
+    }
+    return null;
+  }
+  function motionFrame(monster, game, motion) {
+    if (!motion || !isSpringMonster(game, monster)) return null;
+    const role = monster.boss ? 'boss' : 'normal';
+    for (const [stage, age] of motion.stages) {
+      if (!Number.isFinite(age) || age < 0 || (stage === 'walk' && motion.reducedMotion)) continue;
+      const frames = springMonsterMotions.get(role + '/' + stage);
+      if (!frames) continue;
+      let elapsed = age;
+      for (const frame of frames) {
+        if (elapsed < frame.durationMs) {
+          return motion.reducedMotion ? frames[stage === 'hit' ? 0 : 1] : frame;
+        }
+        elapsed -= frame.durationMs;
+      }
     }
     return null;
   }
@@ -229,7 +329,8 @@ export function createBattleArtRuntime({fetchImpl = globalThis.fetch,
   async function preloadDefaults() {
     await load();
     await Promise.all([pickups.get(1), pickups.get(2), pickups.get(3), bubble, blast, heldShield,
-      rescueLower, rescueUpper, ...props.values(), ...spring.values(), ...bossArrival]
+      rescueLower, rescueUpper, ...props.values(), ...spring.values(), ...bossArrival,
+      ...[...springMonsterMotions.values()].flat()]
       .filter(Boolean).map(descriptor => requestImage(descriptor).promise));
     return status();
   }
@@ -247,9 +348,11 @@ export function createBattleArtRuntime({fetchImpl = globalThis.fetch,
     drawRescueCue,
     drawPickup: (ctx, pickup, ...bounds) => draw(ctx, pickupDescriptor(pickup), ...bounds),
     drawProp: (ctx, slot, ...bounds) => draw(ctx, props.get(slot), ...bounds),
-    drawMonster: (ctx, monster, game, ...bounds) => {
-      const arrival=arrivalFrame(monster,game);
-      return (arrival&&draw(ctx,arrival,...bounds)) || draw(ctx,monsterDescriptor(monster,game)?.asset,...bounds);
+    drawMonster: (ctx, monster, game, x, y, width, height, motion) => {
+      const arrival = monster?.alive !== false ? arrivalFrame(monster, game) : null;
+      const animated = arrival || motionFrame(monster, game, motion);
+      if (animated && draw(ctx, animated, x, y, width, height)) return true;
+      return monster?.alive !== false && draw(ctx, monsterDescriptor(monster, game)?.asset, x, y, width, height);
     },
     drawBubble: (ctx, ...bounds) => draw(ctx, bubble, ...bounds),
     drawBlast: (ctx, ...bounds) => draw(ctx, spring.get('burst'), ...bounds) || draw(ctx, blast, ...bounds),

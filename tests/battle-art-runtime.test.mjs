@@ -3,7 +3,7 @@ import {createHash} from 'node:crypto';
 import {readFile} from 'node:fs/promises';
 import {setImmediate} from 'node:timers/promises';
 import test from 'node:test';
-import {createBattleArtRuntime} from '../src/render-battle-art.js';
+import {createBattleArtRuntime, observeSpringMonsterMotion, SPRING_MONSTER_MOTION_MANIFESTS} from '../src/render-battle-art.js';
 import {createGame} from '../src/game.js';
 import {createAppServer} from '../server/app.mjs';
 import {ART_RUNTIME_FALLBACK, PICKUP_FALLBACK_SLOTS} from '../src/battle-art-fallback-data.js';
@@ -81,9 +81,11 @@ test('synthetic normal/Boss appearances remain distinct from exact native entity
 test('Spring preview selects its paintings without remapping established creature identities', async () => {
   const files = ['assets/effects/spring-festival-v1/manifest.json','assets/creatures/spring-festival-v1/manifest.json',
     'assets/creatures/spring-festival-boss-arrival-v1/manifest.json'];
-  const season = new Map(await Promise.all(files.map(async file => [file, JSON.parse(await readFile(rootFile(file), 'utf8'))])));
+  const motions = Object.values(SPRING_MONSTER_MOTION_MANIFESTS).flatMap(Object.values);
+  const season = new Map(await Promise.all([...files, ...motions].map(async file =>
+    [file, JSON.parse(await readFile(rootFile(file), 'utf8'))])));
   const arts = new Map();
-  for (const entries of season.values()) for (const entry of entries.exports) {
+  for (const entries of season.values()) for (const entry of entries.frames ?? entries.exports) {
     const bytes = await readFile(rootFile(entry.file));
     const [width,height]=entries.canvasWH||[entry.width,entry.height];
     assert.equal(createHash('sha256').update(bytes).digest('hex'), entry.sha256);
@@ -129,6 +131,40 @@ test('Spring preview selects its paintings without remapping established creatur
   assert.deepEqual(wave,before);
   assert.equal(runtime.monsterDescriptor({entityId: 30006}, game).asset.artworkCatalogEntityId, 30006);
   assert.equal(runtime.monsterDescriptor({boss: true}, {...game, map: 'courtyard'}).asset.artworkCatalogEntityId, 30006);
+
+  const actor = game.monsters[0], history = new Map();
+  actor.hp = 3;
+  function drawMotion(now, reducedMotion = false) {
+    return runtime.drawMonster(ctx, actor, game, 0, 0, 84, 84,
+      observeSpringMonsterMotion(game, history, now, reducedMotion).get(actor.id));
+  }
+  drawMotion(0);
+  game.time = 1000;
+  actor.x++;
+  assert.ok(drawMotion(1000));
+  assert.match(drawn.at(-1), /normal-animation-v1\/walk-01\.png$/);
+  game.time = 1160;
+  assert.ok(drawMotion(1160));
+  assert.match(drawn.at(-1), /normal-animation-v1\/walk-02\.png$/);
+  assert.ok(drawMotion(1160, true));
+  assert.equal(drawn.at(-1), season.get(files[1]).exports[0].file);
+  game.time = 1230;
+  game.events.push({type:'damage', by:actor.id, time:game.time});
+  assert.ok(drawMotion(1230));
+  assert.match(drawn.at(-1), /normal-bump-v1\/bump-01\.png$/);
+  game.time = 1240;
+  actor.hp--;
+  assert.ok(drawMotion(1240));
+  assert.match(drawn.at(-1), /normal-hit-v1\/hit-01\.png$/);
+  game.time = 1250;
+  game.status = 'finished';
+  actor.alive = false;
+  game.events.push({type:'monster-defeated', monsterId:actor.id, time:game.time});
+  assert.ok(drawMotion(1250));
+  assert.match(drawn.at(-1), /normal-defeat-v1\/defeat-01\.png$/);
+  assert.ok(drawMotion(1550));
+  assert.match(drawn.at(-1), /normal-defeat-v1\/defeat-03\.png$/);
+  assert.equal(drawMotion(1875), false);
 });
 
 test('currently used paintings have exact PNG hashes, dimensions and a present generation/provenance chain', async () => {

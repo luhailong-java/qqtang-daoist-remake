@@ -11,12 +11,16 @@ let manifestError = null;
 const idleFrames = new Map();
 const runPoses = new Map();
 const alternateRunPoses = new Map();
+const independentTimelines = new Map();
+const independentTimelineImages = new Map();
 let idlePromise;
 let runPosePromise;
+let independentTimelinePromise;
 const IDLE_MANIFEST = 'assets/characters/idle/v1/manifest.json';
 const INDEPENDENT_IDLE_MANIFEST = 'assets/characters/classics-independent-battle-v1/manifest.json';
 const INDEPENDENT_RUN_MANIFEST = 'assets/characters/classics-independent-run-v1/manifest.json';
 const ALTERNATE_RUN_MANIFEST = 'assets/characters/classics-independent-run-v2/manifest.json';
+export const INDEPENDENT_BATTLE_TIMELINE_MANIFEST = 'assets/characters/classics-battle-motion-timelines-v1/manifest.json';
 const STEP_POSE_DURATION_MS = 150;
 
 export function characterMotionId(id) { return aliases[id] || id; }
@@ -80,6 +84,74 @@ export function loadIndependentRunPoses() {
     loadPoses(ALTERNATE_RUN_MANIFEST, alternateRunPoses, true),
   ]);
   return runPosePromise;
+}
+
+export function independentBattleTimelines(data) {
+  const directions = ['N', 'E', 'S', 'W'];
+  const actions = {run: {replay: 'loop', count: 4}, 'bubble-place': {replay: 'once', count: 3}};
+  const identities = new Set(Object.values(aliases));
+  const anchor = data?.groundAnchorTopLeftPx;
+  const canvas = data?.canvasWH;
+  if (data?.schemaVersion !== 1 || !Array.isArray(data.clips)
+    || canvas?.[0] !== 256 || canvas?.[1] !== 256 || anchor?.[0] !== 128 || anchor?.[1] !== 224) {
+    throw new Error('Invalid independent character timeline contract');
+  }
+  const clips = [];
+  const seen = new Set();
+  for (const {identity, action, direction, replay, durationMs, frames} of data.clips) {
+    if (!identities.has(identity) || !Object.hasOwn(actions, action)) continue;
+    const spec = actions[action];
+    const key = `${identity}/${action}/${direction}`;
+    if (seen.has(key) || !directions.includes(direction) || replay !== spec.replay || frames?.length !== spec.count) {
+      throw new Error(`Invalid independent character timeline: ${key}`);
+    }
+    let offset = 0;
+    const projected = frames.map(({file, sha256, startMs, durationMs: frameMs}) => {
+      if (startMs !== offset || !Number.isInteger(frameMs) || frameMs <= 0
+        || typeof file !== 'string' || !/^assets\/characters\/classics-[a-z0-9-]+\/(?:[a-z0-9-]+\/)?[a-z0-9-]+\.png$/.test(file)
+        || typeof sha256 !== 'string' || !/^[a-f0-9]{64}$/.test(sha256)) {
+        throw new Error(`Invalid independent character timeline frame: ${key}`);
+      }
+      offset += frameMs;
+      return {file, sha256, startMs, durationMs: frameMs};
+    });
+    if (offset !== durationMs) throw new Error(`Invalid independent character timeline duration: ${key}`);
+    seen.add(key);
+    clips.push({identity, action, direction, replay, durationMs, frames: projected});
+  }
+  if (clips.length !== identities.size * directions.length * Object.keys(actions).length) {
+    throw new Error('Incomplete independent character timelines');
+  }
+  return {schemaVersion: 1, canvasWH: [256, 256], groundAnchorTopLeftPx: [128, 224], clips};
+}
+
+export function loadIndependentBattleTimelines() {
+  independentTimelinePromise ??= (async () => {
+    const response = await fetch('./' + INDEPENDENT_BATTLE_TIMELINE_MANIFEST);
+    if (!response.ok) return;
+    const data = independentBattleTimelines(await response.json());
+    const files = new Set();
+    for (const clip of data.clips) {
+      independentTimelines.set(`${clip.identity}/${clip.action}/${clip.direction}`, {
+        ...clip, width: data.canvasWH[0], anchor: data.groundAnchorTopLeftPx,
+      });
+      for (const frame of clip.frames) files.add(frame.file);
+    }
+    await Promise.all([...files].map(async file => {
+      const image = await loadFrame(file);
+      if (image) independentTimelineImages.set(file, image);
+    }));
+  })().catch(() => {});
+  return independentTimelinePromise;
+}
+
+export function drawIndependentTimelinePose(ctx, id, facing, x, y, size, action, elapsedMs) {
+  const clip = independentTimelines.get(`${characterMotionId(id)}/${action}/${motionDirection(facing)}`);
+  if (!clip || !Number.isFinite(elapsedMs) || elapsedMs < 0 || !(size > 0)) return false;
+  if (clip.replay === 'once' && elapsedMs >= clip.durationMs) return false;
+  const phase = elapsedMs % clip.durationMs;
+  const frame = clip.frames.find(frame => phase < frame.startMs + frame.durationMs);
+  return drawPose(ctx, {...frame, width: clip.width, anchor: clip.anchor}, x, y, size);
 }
 
 function clipFor(id, { action = 'run', direction = 'S', allowCandidate = false } = {}) {
@@ -192,9 +264,10 @@ export function drawIndependentRunPose(ctx, id, facing, x, y, size, elapsedMs, p
 function drawPose(ctx, frame, x, y, size) {
   if (!frame || !(size > 0)) return false;
   const entry = imageCache.get(frame.file);
-  if (!entry?.ready) { void loadFrame(frame.file); return false; }
-  touch(frame.file, entry);
+  const image = independentTimelineImages.get(frame.file) || (entry?.ready ? entry.image : null);
+  if (!image) { void loadFrame(frame.file); return false; }
+  if (entry?.ready) touch(frame.file, entry);
   const scale = size / frame.width;
-  ctx.drawImage(entry.image, x - frame.anchor[0] * scale, y - frame.anchor[1] * scale, size, size);
+  ctx.drawImage(image, x - frame.anchor[0] * scale, y - frame.anchor[1] * scale, size, size);
   return true;
 }

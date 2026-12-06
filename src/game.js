@@ -153,7 +153,11 @@ function contacts(g){
 function damage(g,p,ownerId=null){if(!p.alive||p.invulnerableUntil>g.time)return;p.hp=Math.max(0,p.hp-1);p.invulnerableUntil=g.time+1000;emit(g,'damage',{playerId:p.id,hp:p.hp,by:ownerId});if(p.hp<=0)eliminate(g,p,ownerId);}
 function hitPlayer(g,p){
   if(!p.alive||p.trappedUntil!==null||p.invulnerableUntil>g.time)return;const blast=g.blasts.find(b=>b.x===p.x&&b.y===p.y);if(!blast)return;
-  if(p.shield){p.shield=false;p.invulnerableUntil=g.time+1000;return;}
+  if(p.shield){
+    p.shield=false;p.invulnerableUntil=g.time+1000;
+    emit(g,'shield-broken',{playerId:p.id,text:'护盾抵消伤害'});
+    return;
+  }
   if(g.mode==='push'||g.mode==='adventure'){damage(g,p,blast.ownerId);return;}
   p.trappedUntil=g.time+5000;p._trappedBy=blast.ownerId||null;emit(g,'trapped',{playerId:p.id,by:blast.ownerId||null,until:p.trappedUntil});
 }
@@ -208,7 +212,7 @@ export function placeBomb(g,id){
   if(g.mode==='push'){if(!shoot(g,p))return false;p._actionAt=g.time+400;return true;}
   if(g.sourceMap?.collision[p.y*g.width+p.x]?.occupied)return false;
   if(g.bombs.filter(b=>b.ownerId===id).length>=p.capacity||g.bombs.some(b=>b.x===p.x&&b.y===p.y))return false;
-  g.bombs.push({id:`bubble-${++g._bombId}`,x:p.x,y:p.y,ownerId:id,explodeAt:g.time+5000,range:p.range});p._actionAt=g.time+160;emit(g,'bubble-placed',{playerId:id,x:p.x,y:p.y});return true;
+  g.bombs.push({id:`bubble-${++g._bombId}`,x:p.x,y:p.y,ownerId:id,explodeAt:g.time+5000,range:p.range});p._actionAt=g.time+160;emit(g,'bubble-placed',{playerId:id,x:p.x,y:p.y,dx:p.facing.dx,dy:p.facing.dy});return true;
 }
 export function useItem(g,id){const p=byId(g,id);if(!active(g,p)||p.trappedUntil===null||p.inventory.needle<1||g.time>=p.trappedUntil)return false;p.inventory.needle--;rescue(g,p,id);return true;}
 function explode(g,b,queue,queued){

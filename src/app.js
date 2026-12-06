@@ -5,12 +5,13 @@ import {GameAudio} from './game-audio.js';
 import {loadMapArt,prepareMapArt,paintSourceMap} from './map-art.js';
 import {
   loadCharacterMotion,drawCharacterMotion,loadCharacterIdle,drawCharacterIdle,
-  loadIndependentRunPoses,drawIndependentRunPose,
+  loadIndependentRunPoses,drawIndependentRunPose,loadIndependentBattleTimelines,drawIndependentTimelinePose,
 } from './character-motion.js';
 import {GAME_NAME,GAME_TAGLINE} from './branding.js';
 import {resultPresentation,SPRING_RESULT_MOTION} from './result-art.js';
 import {loadTrappedArt,drawTrappedArt} from './trapped-art.js';
-import {loadBattleArt,drawBattlePickup,drawBattleProp,drawBattleMonster,drawBattleBubble,drawBattleBlast,drawHeldShield,drawRescueCue} from './render-battle-art.js';
+import {loadBattleArt,drawBattlePickup,drawBattleProp,drawBattleMonster,drawBattleBubble,drawBattleBlast,drawHeldShield,drawRescueCue,observeSpringMonsterMotion} from './render-battle-art.js';
+import {createSpringBattleEffects} from './spring-battle-effects.js';
 import {PICKUP_FALLBACK_SLOTS} from './battle-art-fallback-data.js';
 import {CLASSIC_PROFILE_PORTRAITS} from './classic-character-identity.js';
 import {loadSpringPlayerArt,currentSpringPlayerEvents,drawSpringHurtPose,drawSpringPlayerCue} from './spring-player-art.js';
@@ -43,9 +44,17 @@ function ico(name) {
     ? `<span class="ui-icon painted-icon" aria-hidden="true"><img src="./assets/ui/${path}" alt=""></span>`
     : '';
 }
+const springMarkDurations={ready:385,cancelled:370,host:460,recovered:280};
+function springMotionMark(mark,motion){
+  const elapsed=motion?Math.floor(performance.now()-motion.at):Infinity;
+  const active=motion&&elapsed>=0&&elapsed<springMarkDurations[motion.name];
+  return `<span class="ui-icon painted-icon spring-motion-mark mark-${mark}" aria-hidden="true"${active?` data-motion="${motion.name}" style="--motion-delay:-${elapsed}ms"`:''}></span>`;
+}
 function connectionLabel(online) {
-  const icon=independentBuild?ico(online?'networkOnline':'networkReconnect'):'';
-  return icon+(online?'本地服务已连接':'连接恢复中 · 点此重连');
+  const label=online?'本地服务已连接':'连接恢复中 · 点此重连';
+  if(!independentBuild)return label;
+  const motion=online&&connectionRecoveredAt!==null?{name:'recovered',at:connectionRecoveredAt}:null;
+  return `${springMotionMark(online?'online':'reconnecting',motion)}<span class="connection-label">${label}</span>`;
 }
 function soundButtonArt(){return ico(independentBuild?(prefs.sound?'soundOn':'soundMuted'):'sound');}
 function updateSoundButton(){
@@ -102,7 +111,10 @@ if(!CHARACTERS.some(c=>c.id===prefs.character))prefs.character='maomao';
 if(!cosmetics.some(c=>c.id===prefs.skin))prefs.skin='jade';
 prefs.records=mergeRecords(prefs.records);
 prefs.volume=Math.max(0,Math.min(1,Number(prefs.volume)||0));
-let state=null,view='login',channel='free',modeFilter='all',connected=false,modal='',modalGameId=null,lastFocus=null,toastTimer,lastFingerprint='',draftCharacter=prefs.character,busy=false,pressed=new Set(),held=null,lastInput=0,lastRoomId=null,lastChat='';
+let state=null,view='login',channel='free',modeFilter='all',connected=false,modal='',modalGameId=null,lastFocus=null,lastFingerprint='',draftCharacter=prefs.character,busy=false,pressed=new Set(),held=null,lastInput=0,lastRoomId=null,lastChat='';
+let connectionRecoveredAt=null;
+let toastTimers=[];
+const roomFeedback=new Map();
 const finishSeen=new Set();
 const playerName=p=>p.isBot?char(p.character).name+' · AI':p.name;
 const characterDisplayName=name=>({毛毛:'关羽',道童:'关羽',阿莎:'林冲',月影:'林冲',悟空:'孙悟空',山岳:'孙悟空',泰坦:'赵云',莲花:'赵云'})[name]||name;
@@ -125,7 +137,23 @@ function save(){
   const persist=()=>{try{const latest=JSON.parse(localStorage.getItem(STORAGE_KEY)||'{}')||{};prefs.records=mergeRecords(latest.records,pendingRecords,prefs.records);localStorage.setItem(STORAGE_KEY,JSON.stringify(prefs));}catch{}};
   if(navigator.locks?.request)navigator.locks.request(STORAGE_KEY+'-write',persist).catch(persist);else persist();
 }
-function toast(text){$('#toast').textContent=text;$('#toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('#toast').classList.remove('show'),3200);}
+function toast(text){
+  const notice=$('#toast');
+  for(const timer of toastTimers)clearTimeout(timer);
+  notice.textContent=text;
+  notice.classList.add('show');
+  toastTimers=[setTimeout(()=>{
+    notice.classList.remove('show');
+    delete notice.dataset.phase;
+  },3200)];
+  if(independentBuild){
+    notice.dataset.phase='enter';
+    toastTimers.push(
+      setTimeout(()=>delete notice.dataset.phase,140),
+      setTimeout(()=>notice.dataset.phase='exit',3020),
+    );
+  }
+}
 function syncAudio(){if(!room()?.game)gameAudio.resetEvents();gameAudio.setPreferences(prefs);gameAudio.setScene(view==='battle'?'battle':'lobby',{paused:Boolean(room()?.paused||room()?.game?.status==='finished'),hidden:document.hidden});}
 function sound(){void gameAudio.unlock().then(ready=>{if(ready)void gameAudio.play('ui-click');});}
 function attributes(c){return `<div class="attribute-bars">${[['糖泡',c.capacity,c.maxCapacity],['威力',c.range,c.maxRange],['速度',c.speed,c.maxSpeed]].map(([name,n,max])=>`<div class="attribute"><span>${name}</span><span class="bar"><i style="width:${n/max*100}%"></i></span><b>${n}<small> / ${max}</small></b></div>`).join('')}</div>`;}
@@ -148,6 +176,7 @@ function render(){
   if(view==='login'){app.innerHTML=loginPage();return;}
   const active=document.activeElement;
   const chatDraft=active?.id==='chat-input'?{value:active.value,start:active.selectionStart,end:active.selectionEnd}:null;
+  const restoreReadyFocus=view==='room'&&active?.matches('.festival-ready-action [data-action="ready"]');
   const matchNotesOpen=$('.festival-match-notes')?.open;
   const pages={channels:channelsPage,lobby:independentBuild?festivalLobbyPage:lobbyPage,
     room:independentBuild?festivalRoomPage:roomPage,battle:battlePage,characters:charactersPage,
@@ -156,6 +185,7 @@ function render(){
   lastChat='';
   if(view==='room'){
     drawPreview();
+    if(restoreReadyFocus)$('.festival-ready-action [data-action="ready"]')?.focus({preventScroll:true});
     updateChat();
     if(chatDraft&&$('#chat-input')){
       const input=$('#chat-input');
@@ -213,6 +243,12 @@ function festivalLobbyPage(){
   </div>`;
 }
 
+function festivalMemberMark(member,r){
+  if(member.isBot)return ico('aiCompanion');
+  const mark=member.id===r.ownerId?'host':member.ready?'ready':'not-ready';
+  return springMotionMark(mark,roomFeedback.get(member.id));
+}
+
 function festivalTeam(r,team,title){
   const members=r.members.filter(m=>r.mode==='adventure'||m.team===team);
   return `<section class="festival-team panel festival-team-${team}" aria-labelledby="festival-team-${team}">
@@ -220,10 +256,9 @@ function festivalTeam(r,team,title){
     ${members.length?`<ul>${members.map(m=>{
       const hero=char(m.character);
       const label=m.id===r.ownerId?'房主':m.isBot?'AI 陪练':m.ready?'已准备':'待准备';
-      const mark=m.id===r.ownerId?'roomHost':m.isBot?'aiCompanion':m.ready?'roomReady':'roomNotReady';
       return `<li><div class="festival-team-portrait">${profilePortrait(hero)}</div><div>
         <strong>${esc(playerName(m))}${m.id===state.session.id?' · 你':''}</strong>
-        <small>${hero.name}</small><span class="festival-team-status">${ico(mark)}${label}</span>
+        <small>${hero.name}</small><span class="festival-team-status">${festivalMemberMark(m,r)}${label}</span>
       </div></li>`;
     }).join('')}</ul>`:'<p class="festival-team-empty">等待伙伴入席</p>'}
   </section>`;
@@ -260,7 +295,7 @@ function festivalRoomPage(){
         <button class="btn secondary" data-action="choose">更换角色</button>
       </div>
       <div class="festival-ready-action">
-        ${isOwner?`<button class="btn primary large" data-action="start">${ico('play')}开始对局</button>`:`<button class="btn ${self?.ready?'secondary':'primary'} large" data-action="ready" data-ready="${!self?.ready}" aria-pressed="${!!self?.ready}">${ico('check')}${self?.ready?'取消准备':'准备入场'}</button>`}
+        ${isOwner?`<button class="btn primary large" data-action="start">${ico('play')}开始对局</button>`:`<button class="btn ${self?.ready?'secondary':'primary'} large" data-action="ready" data-ready="${!self?.ready}" aria-pressed="${!!self?.ready}">${self?festivalMemberMark(self,r):ico('check')}${self?.ready?'取消准备':'准备入场'}</button>`}
       </div>
     </section>
     <div class="festival-room-utilities">
@@ -273,9 +308,34 @@ function festivalRoomPage(){
   </div>`;
 }
 
+function captureRoomFeedback(previous,next){
+  if(!previous||!next||previous.id!==next.id||previous.game||next.game){
+    roomFeedback.clear();
+    return;
+  }
+  const now=performance.now();
+  const before=new Map(previous.members.filter(m=>!m.isBot).map(m=>[m.id,m]));
+  const after=new Set(next.members.map(m=>m.id));
+  for(const [id,motion] of roomFeedback){
+    if(!after.has(id)||now-motion.at>=springMarkDurations[motion.name])roomFeedback.delete(id);
+  }
+  const handoff=previous.ownerId!==next.ownerId&&before.has(previous.ownerId);
+  for(const member of next.members){
+    const initial=before.get(member.id);
+    if(member.isBot||!initial)continue;
+    if(member.id===next.ownerId){
+      if(handoff)roomFeedback.set(member.id,{name:'host',at:now});
+    }else if(initial.ready!==member.ready){
+      roomFeedback.set(member.id,{name:member.ready?'ready':'cancelled',at:now});
+    }
+  }
+}
+
 function accept(snapshot){
   if(!snapshot?.session)return;
-  state=snapshot;connected=true;const r=room(),had=lastRoomId;lastRoomId=r?.id||null;gameAudio.consumeGame(r?.game);
+  if(independentBuild)captureRoomFeedback(room(),snapshot.currentRoom);
+  setConnection(true);
+  state=snapshot;const r=room(),had=lastRoomId;lastRoomId=r?.id||null;gameAudio.consumeGame(r?.game);
   if(['result','paused'].includes(modal)&&(!r?.game||r.game.id!==modalGameId||(modal==='result'&&r.game.status!=='finished')||(modal==='paused'&&!r.paused)))closeModal();
   if(r){if(r.game)view='battle';else if(!['characters','shop','records'].includes(view)||had!==r.id)view='room';}else if(['room','battle','login'].includes(view))view='lobby';
   const fingerprint=JSON.stringify([view,state.session,state.rooms,r?{id:r.id,name:r.name,mode:r.mode,map:r.map,duration:r.duration,ownerId:r.ownerId,members:r.members,lockedSeats:r.lockedSeats,paused:r.paused,game:r.game?{id:r.game.id,status:r.game.status}:null}:null]);
@@ -285,6 +345,8 @@ function accept(snapshot){
   if(r?.game&&r.paused&&modal!=='paused'&&!modal)showPaused();
 }
 function setConnection(value){
+  if(!value)connectionRecoveredAt=null;
+  else if(!connected&&state&&view!=='login')connectionRecoveredAt=performance.now();
   connected=value;
   if(!value)gameAudio.resetEvents();
   const el=$('.top-status .connection');
@@ -339,9 +401,35 @@ function battlePlayerStatus(player){
   const icon=independentBuild?`<img src="./assets/ui/spring-festival-battle-status-v1/${id}.png" width="19" height="19" alt="">`:'';
   return `<span class="player-status${icon?' festival-player-status':''}">${icon}${label}</span>`;
 }
+function updateAdventureBanner(game, canvas) {
+  if (!independentBuild || game.mode !== 'adventure') return;
+  const wave = game.events.find(event => event.type === 'wave' && event.wave === game.wave);
+  let banner = canvas.previousElementSibling;
+  if (!banner?.matches('.spring-wave-banner')) {
+    banner = document.createElement('div');
+    banner.className = 'spring-wave-banner';
+    banner.setAttribute('role', 'status');
+    banner.innerHTML = '<img alt=""><span></span>';
+    canvas.before(banner);
+  }
+  const age = game.time - wave?.time;
+  const phase = age >= 0 && age < 75 ? 'folded'
+    : age >= 75 && age < 175 ? 'unfurl' : 'settled';
+  if (banner.dataset.phase !== phase) banner.dataset.phase = phase;
+  if (banner.dataset.wave === String(game.wave)) return;
+  banner.dataset.wave = game.wave;
+  const badge = banner.querySelector('img');
+  if ([1, 2, 3].includes(game.wave)) badge.src = `./assets/ui/spring-adventure-wave-badges-v1/wave-${game.wave}.png`;
+  const total = wave?.monsters ?? game.monsters.length;
+  banner.querySelector('span').textContent = game.wave === 3
+    ? `首领波 · ${total} 只怪物` : `第 ${game.wave} 波 · ${total} 只怪物`;
+}
 const actorPaintState=new WeakMap();
 const RUN_PHASE_RESET_MS=520;
+const RUN_STEP_ART_MS=200;
 const springCourtArt={};
+const springBattleEffects=createSpringBattleEffects();
+const reducedBattleMotion=matchMedia('(prefers-reduced-motion: reduce)');
 function loadSpringCourtArt(){
   const files={
     floor:'assets/ui/spring-festival-v1/arena/master-v1.png',
@@ -357,6 +445,7 @@ function loadSpringCourtArt(){
 }
 function paintBoard(canvas,g,preview=false){
   if(!canvas)return;
+  if(!preview)updateAdventureBanner(g,canvas);
   const ctx=canvas.getContext('2d'),cell=g.sourceMap?40:64,unit=cell/64,now=performance.now(),density=2;
   const logicalWidth=g.width*cell,logicalHeight=g.height*cell;
   if(canvas.width!==logicalWidth*density)canvas.width=logicalWidth*density;
@@ -366,35 +455,43 @@ function paintBoard(canvas,g,preview=false){
   canvas.style.setProperty('--map-ratio',g.width/g.height);
   ctx.clearRect(0,0,logicalWidth,logicalHeight);ctx.fillStyle='#e5e9d6';ctx.fillRect(0,0,logicalWidth,logicalHeight);
   let history=actorPaintState.get(canvas);
-  if(!history||history.gameId!==g.id){history={gameId:g.id,players:new Map()};actorPaintState.set(canvas,history);}
+  if(!history||history.gameId!==g.id){history={gameId:g.id,players:new Map(),monsters:new Map()};actorPaintState.set(canvas,history);}
   const drawScaled=draw=>{ctx.save();ctx.scale(unit,unit);draw();ctx.restore();};
+  const festivalEffects=independentBuild&&!preview&&g.map===SPRING_LANTERN_COURT.id
+    ?springBattleEffects.forBoard(g,reducedBattleMotion.matches):null;
   const drawGroundEffects=()=>drawScaled(()=>{
     if(g.mode==='bun')for(const team of ['red','blue']){
       const b=g.objectives[team];if(!b)continue;
       ctx.fillStyle=team==='red'?'#c7655c66':'#5a8fc166';ctx.fillRect(b.x*64-5,b.y*64-5,74,74);
       if(!drawBattleProp(ctx,'bun',b.x*64-8,b.y*64-10,80,80))drawSprite(ctx,5,b.x*64-8,b.y*64-10,80,80);ctx.fillStyle='#335749';ctx.font='bold 20px Microsoft YaHei';ctx.textAlign='center';ctx.fillText(String(b.buns),b.x*64+32,b.y*64+55);
     }
+    festivalEffects?.ground(ctx);
     for(const p of g.pickups){if(p.availableAt>g.time)continue;
       const inset=p.type==='bun'?0:5,size=p.type==='bun'?64:54;
       if(drawBattlePickup(ctx,p,p.x*64+inset,p.y*64+inset,size,size))continue;
       if(p.sceneId==null&&Object.hasOwn(PICKUP_FALLBACK_SLOTS,p.type))drawSprite(ctx,PICKUP_FALLBACK_SLOTS[p.type],p.x*64+inset,p.y*64+inset,size,size,'pickups');
     }
-    for(const b of g.blasts){if(drawBattleBlast(ctx,b.x*64-10,b.y*64-10,84,84)||drawSprite(ctx,0,b.x*64-10,b.y*64-10,84,84,'effects'))continue;const grad=ctx.createRadialGradient(b.x*64+32,b.y*64+32,3,b.x*64+32,b.y*64+32,42);grad.addColorStop(0,'#fff9dfee');grad.addColorStop(.4,'#f7bb4fcc');grad.addColorStop(1,'#f6ca5c00');ctx.fillStyle=grad;ctx.fillRect(b.x*64-10,b.y*64-10,84,84);}
+    for(const b of g.blasts){if(festivalEffects?.hazard(ctx,b)||drawBattleBlast(ctx,b.x*64-10,b.y*64-10,84,84)||drawSprite(ctx,0,b.x*64-10,b.y*64-10,84,84,'effects'))continue;const grad=ctx.createRadialGradient(b.x*64+32,b.y*64+32,3,b.x*64+32,b.y*64+32,42);grad.addColorStop(0,'#fff9dfee');grad.addColorStop(.4,'#f7bb4fcc');grad.addColorStop(1,'#f6ca5c00');ctx.fillStyle=grad;ctx.fillRect(b.x*64-10,b.y*64-10,84,84);}
   });
   const rescueTimes = new Map();
+  const bubblePlacements = new Map();
   const actorEvents = independentBuild&&!preview?currentSpringPlayerEvents(g.events,g.time):null;
   if (!preview) {
     for (const event of g.events) {
       if (event.type === 'rescued') rescueTimes.set(event.playerId, event.time);
+      if (independentBuild && event.type === 'bubble-placed') bubblePlacements.set(event.playerId, event);
     }
   }
   const entities=[];
   for(const b of g.bombs)entities.push({sortY:(b.y+.8)*cell,draw:()=>{
+    festivalEffects?.behindBubble(ctx,b);
     if(!drawBattleBubble(ctx,b.x*64-5,b.y*64-5,74,74))drawSprite(ctx,3,b.x*64-5,b.y*64-5,74,74,'tiles');
     if(!preview){ctx.fillStyle='#165e58';ctx.font='bold 16px sans-serif';ctx.textAlign='center';ctx.fillText(Math.max(.1,(b.explodeAt-g.time)/1000).toFixed(1),b.x*64+32,b.y*64+52);}
   }});
-  for(const m of g.monsters)if(m.alive)entities.push({sortY:(m.y+.8)*cell,draw:()=>{
-    const painted=drawBattleMonster(ctx,m,g,m.x*64-10,m.y*64-20,84,84);
+  const monsterMotion=independentBuild&&!preview?observeSpringMonsterMotion(g,history.monsters,now,reducedBattleMotion.matches):null;
+  for(const m of g.monsters)if(m.alive||monsterMotion?.has(m.id))entities.push({sortY:(m.y+.8)*cell,draw:()=>{
+    const painted=drawBattleMonster(ctx,m,g,m.x*64-10,m.y*64-20,84,84,monsterMotion?.get(m.id));
+    if(!m.alive)return;
     if(!painted&&g.mapKind==='draft-map'&&g.mode==='adventure'&&m.entityId==null&&m.sourceEntityId==null)drawSprite(ctx,m.boss?6:4,m.x*64-10,m.y*64-20,84,84);ctx.fillStyle='#ae5565';ctx.fillRect(m.x*64+6,m.y*64-7,52*m.hp/m.maxHp,4);
     if(m.boss){ctx.fillStyle='#8c455a';ctx.font='bold 14px sans-serif';ctx.textAlign='center';ctx.fillText('BOSS',m.x*64+32,m.y*64-12);}
   }});
@@ -403,7 +500,7 @@ function paintBoard(canvas,g,preview=false){
     if(!p.alive){history.players.delete(p.id);continue;}
     let motion=history.players.get(p.id);
     if(!motion){
-      motion={x:p.x,y:p.y,lastMove:-Infinity,start:now,stepAt:-Infinity,stepFacing:null,stepPhase:0};
+      motion={x:p.x,y:p.y,lastMove:-Infinity,start:now,stepAt:-Infinity,stepFacing:null,stepPhase:0,runStartedAt:now};
       history.players.set(p.id,motion);
     }
     if(motion.x!==p.x||motion.y!==p.y){
@@ -411,6 +508,7 @@ function paintBoard(canvas,g,preview=false){
       const singleStep=Math.abs(dx)+Math.abs(dy)===1;
       const continuous=singleStep&&now-motion.stepAt<=RUN_PHASE_RESET_MS&&motion.stepFacing?.dx===dx&&motion.stepFacing?.dy===dy;
       motion.stepPhase=continuous?1-motion.stepPhase:0;
+      if(!continuous)motion.runStartedAt=now;
       motion.stepAt=singleStep?now:-Infinity;
       motion.stepFacing=singleStep?{dx,dy}:null;
       if(now-motion.lastMove>220)motion.start=now;
@@ -423,18 +521,28 @@ function paintBoard(canvas,g,preview=false){
       const actorCue=actorEvents?.get(p.id);
       const rootX=p.x*64+32,rootY=p.y*64+59;
       const paintedHurt=!paintedTrapped&&!p.trappedUntil&&actorCue?.type==='damage'&&drawSpringHurtPose(ctx,p.character,rootX,rootY,110);
-      if(!paintedTrapped&&!paintedHurt){
+      const placement=bubblePlacements.get(p.id);
+      const placementFacing=placement&&Number.isInteger(placement.dx)&&Number.isInteger(placement.dy)
+        ?{dx:placement.dx,dy:placement.dy}:p.facing;
+      const paintedPlacement=!paintedTrapped&&!paintedHurt&&!p.trappedUntil
+        &&placement&&placement.x===p.x&&placement.y===p.y
+        &&drawIndependentTimelinePose(ctx,p.character,placementFacing,rootX,rootY,110,'bubble-place',g.time-placement.time);
+      if(!paintedTrapped&&!paintedHurt&&!paintedPlacement){
+        const stepAge=now-motion.stepAt;
         const animated=!preview&&!p.trappedUntil&&(independentBuild
-          ?drawIndependentRunPose(ctx,p.character,motion.stepFacing,rootX,rootY,110,now-motion.stepAt,motion.stepPhase)
+          ?(stepAge<RUN_STEP_ART_MS&&!reducedBattleMotion.matches
+            &&drawIndependentTimelinePose(ctx,p.character,motion.stepFacing,rootX,rootY,110,'run',now-motion.runStartedAt))
+            ||drawIndependentRunPose(ctx,p.character,motion.stepFacing,rootX,rootY,110,stepAge,motion.stepPhase)
           :now-motion.lastMove<190&&drawCharacterMotion(ctx,p.character,rootX,rootY,110,
             {action:'run',direction:p.facing,elapsedMs:now-motion.start,allowCandidate:true}));
         const directional=!animated&&(independentBuild||!p.trappedUntil)&&drawCharacterIdle(ctx,p.character,p.facing,p.x*64+32,p.y*64+59,110);
         if(!animated&&!directional)drawSprite(ctx,char(p.character).sprite,p.x*64-9,p.y*64-27,82,90);
       }
       if (!preview) {
-        drawHeldShield(ctx,p,p.x*64-22,p.y*64-50,108,108);
+        if(!festivalEffects?.shield(ctx,p,rootX,p.y*64+4))drawHeldShield(ctx,p,p.x*64-22,p.y*64-50,108,108);
         const rescuedAt = rescueTimes.get(p.id);
-        const paintedCue=p.trappedUntil==null&&drawSpringPlayerCue(ctx,actorCue,rootX,p.y*64+28);
+        const paintedCue=festivalEffects?.player(ctx,p,actorCue,rootX,p.y*64+28)
+          ||(p.trappedUntil==null&&drawSpringPlayerCue(ctx,actorCue,rootX,p.y*64+28));
         if (!paintedCue && rescuedAt !== undefined && p.trappedUntil == null) {
           drawRescueCue(ctx, g.time - rescuedAt, p.x * 64 + 32, p.y * 64 + 12);
         }
@@ -572,7 +680,10 @@ function animate(now){if(view==='battle'&&room()?.game){paintBoard($('#arena'),r
 for(const event of ['pointerdown','keydown'])document.addEventListener(event,()=>{void gameAudio.unlock();},{once:true});
 void gameAudio.loadManifest();
 const artLoads=[loadArt(),loadBattleArt({springFestival:independentBuild}),loadMapDirectory().catch(()=>null)];
-if(independentBuild)artLoads.push(loadSpringCourtArt(),loadCharacterIdle({independent:true}),loadIndependentRunPoses(),loadTrappedArt({independent:true}),loadSpringPlayerArt());
+if(independentBuild){
+  void loadIndependentBattleTimelines();
+  artLoads.push(loadSpringCourtArt(),loadCharacterIdle({independent:true}),loadIndependentRunPoses(),loadTrappedArt({independent:true}),loadSpringPlayerArt(),springBattleEffects.load());
+}
 if(!independentBuild){
   loadTrappedArt();
   loadCharacterIdle();

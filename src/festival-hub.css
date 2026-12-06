@@ -126,8 +126,70 @@
 .festival-invite-info .btn { justify-self: start; margin-top: 4px; }
 .festival-invite-meta { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 5px; font-size: 12px; color: #6c543b; }
 .festival-mode-label { display: inline-flex; align-items: center; gap: 5px; }
-.festival-shell .top-status .connection .ui-icon,
 .festival-preview-status .ui-icon { margin-inline-end: 4px; }
+.festival-shell .top-status .connection::before { content: none; }
+.festival-shell .top-status .connection { gap: 4px; }
+.festival-shell .connection .spring-motion-mark,
+.festival-team-status .spring-motion-mark,
+.festival-ready-action .spring-motion-mark { width: 24px; height: 24px; flex-basis: 24px; }
+.festival-team-status .mark-host { width: 36px; height: 24px; flex-basis: 36px; background-size: 36px; }
+
+.spring-motion-mark {
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+}
+.mark-ready { background-image: url('../assets/ui/spring-readiness-motion-v1/ready-still.png'); }
+.mark-not-ready { background-image: url('../assets/ui/spring-readiness-motion-v1/not-ready-still.png'); }
+.mark-host { background-image: url('../assets/ui/spring-room-host-handoff-v1/host-still.png'); }
+.mark-online { background-image: url('../assets/ui/spring-reconnect-motion-v1/online-still.png'); }
+.mark-reconnecting { background-image: url('../assets/ui/spring-reconnect-motion-v1/reconnecting-still.png'); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .spring-motion-mark[data-motion] {
+    animation-delay: var(--motion-delay, 0ms);
+    animation-timing-function: steps(1, end);
+  }
+  .mark-ready[data-motion="ready"] { animation-name: ready-mark; animation-duration: 385ms; }
+  .mark-not-ready[data-motion="cancelled"] { animation-name: cancelled-mark; animation-duration: 370ms; }
+  .mark-host[data-motion="host"] { animation-name: host-mark; animation-duration: 460ms; }
+  .mark-online[data-motion="recovered"] { animation-name: recovered-mark; animation-duration: 280ms; }
+  .mark-reconnecting { animation: reconnecting-mark 630ms steps(1, end) infinite; }
+}
+@keyframes ready-mark {
+  from { background-image: url('../assets/ui/spring-readiness-motion-v1/not-ready-still.png'); }
+  22.08% { background-image: url('../assets/ui/spring-readiness-motion-v1/ready-ack.png'); }
+  46.75% { background-image: url('../assets/ui/spring-readiness-motion-v1/ready-settle.png'); }
+  68.83%, to { background-image: url('../assets/ui/spring-readiness-motion-v1/ready-still.png'); }
+}
+@keyframes cancelled-mark {
+  from { background-image: url('../assets/ui/spring-readiness-motion-v1/ready-still.png'); }
+  22.97% { background-image: url('../assets/ui/spring-readiness-motion-v1/cancel-ack.png'); }
+  47.30% { background-image: url('../assets/ui/spring-readiness-motion-v1/cancel-settle.png'); }
+  67.57%, to { background-image: url('../assets/ui/spring-readiness-motion-v1/not-ready-still.png'); }
+}
+@keyframes host-mark {
+  from { background-image: url('../assets/ui/spring-room-host-handoff-v1/arrival.png'); }
+  18.48% { background-image: url('../assets/ui/spring-room-host-handoff-v1/contact.png'); }
+  41.30% { background-image: url('../assets/ui/spring-room-host-handoff-v1/settle.png'); }
+  65.22%, to { background-image: url('../assets/ui/spring-room-host-handoff-v1/host-still.png'); }
+}
+@keyframes recovered-mark {
+  from { background-image: url('../assets/ui/spring-reconnect-motion-v1/online-ack.png'); }
+  51.79%, to { background-image: url('../assets/ui/spring-reconnect-motion-v1/online-still.png'); }
+}
+@keyframes reconnecting-mark {
+  from { background-image: url('../assets/ui/spring-reconnect-motion-v1/retry-n.png'); }
+  33.33% { background-image: url('../assets/ui/spring-reconnect-motion-v1/retry-se.png'); }
+  66.67%, to { background-image: url('../assets/ui/spring-reconnect-motion-v1/retry-sw.png'); }
+}
+@media (max-width:900px) {
+  .festival-shell .top-status > .connection {
+    display: inline-flex; justify-content: center; position: relative;
+    min-width: 44px; min-height: 44px; padding: 0;
+  }
+  .festival-shell .connection-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
 .festival-team-selected { display: inline-flex; width: 11px; justify-content: center; }
 .festival-team-selected .ui-icon { width: 11px; height: 11px; }
 .festival-signal { display: inline-flex; align-items: center; gap: 4px; color: #365443; font-weight: 700; }
@@ -199,7 +261,7 @@
 .festival-team li strong { color: #344c38; line-height: 1.3; }
 .festival-team li small, .festival-team-empty { color: #6d644c; }
 .festival-team-status { display: inline-flex; align-items: center; gap: 4px; font-size: 12px; color: #4f5b40; }
-.festival-team-status .painted-icon { width: 19px; height: 19px; flex-basis: 19px; }
+.festival-team-status .painted-icon:not(.spring-motion-mark) { width: 19px; height: 19px; flex-basis: 19px; }
 .festival-team-empty { margin: 10px 0 2px; }
 
 .festival-ready-bar,

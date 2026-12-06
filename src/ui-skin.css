@@ -428,10 +428,18 @@ html:has(meta[name="linghu-build"][content="independent"]) #toast{
   color:#fff2cf;
   background:transparent;
   border:1px solid transparent;
-  border-image:url('../assets/ui/spring-festival-settings-v1/toast/plate.png') 26 67 fill / 9px 21px stretch;
+  border-image:url('../assets/ui/spring-toast-ornament-motion-v1/hold.png') 26 67 fill / 9px 21px stretch;
   box-shadow:none;
   font-size:13px;
   line-height:1.5;
+}
+@media(prefers-reduced-motion:no-preference){
+  html:has(meta[name="linghu-build"][content="independent"]) #toast[data-phase="enter"]{
+    border-image-source:url('../assets/ui/spring-toast-ornament-motion-v1/enter.png');
+  }
+  html:has(meta[name="linghu-build"][content="independent"]) #toast[data-phase="exit"]{
+    border-image-source:url('../assets/ui/spring-toast-ornament-motion-v1/exit.png');
+  }
 }
 @media(max-width:900px),(pointer:coarse){
   html:has(meta[name="linghu-build"][content="independent"]):has(.festival-shell.playing) #toast{
