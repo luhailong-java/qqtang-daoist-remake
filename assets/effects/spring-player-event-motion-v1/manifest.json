@@ -1,0 +1,436 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "file": "assets/effects/spring-player-event-motion-v1/master-v1.png",
+    "sha256": "ba9823670999d100a129ee5aaeb6a307884d3ad261a03db8f06a6e971fb934e1",
+    "references": [
+      {
+        "file": "assets/effects/spring-festival-player-events-v1/damage.png",
+        "sha256": "fc75d56dd61fd5c9eba69a50a6b3f01755aeb0f1246ea0c250930d5e0f214d72"
+      },
+      {
+        "file": "assets/effects/spring-festival-player-events-v1/rescued.png",
+        "sha256": "d9257b40b3c2dcc1efb33e81a146cd142bfb0bbb38b31e3f6e182bb8de0165df"
+      },
+      {
+        "file": "assets/effects/spring-festival-player-events-v1/respawn.png",
+        "sha256": "98de3124744e8142efe08c8314f572ff240c6a2ea10fcdf0413a428e7aad27cf"
+      }
+    ],
+    "receipt": {
+      "file": "assets/effects/spring-player-event-motion-v1/master-v1.png.generation.json",
+      "sha256": "4c56f26a2bba01a45677febfd7089f511072c9e84ace5e380ac04cecb550660a"
+    },
+    "prompt": {
+      "file": "assets/effects/spring-player-event-motion-v1/prompt-v1.txt",
+      "sha256": "e32a9cd738c1b2463e22c1d789261d56958f171f27197538a985b55a9f30c0d6"
+    }
+  },
+  "anchorTopLeftPx": [
+    128,
+    128
+  ],
+  "buildDependencies": [
+    {
+      "file": "assets/effects/spring-bubble-break-v1/prepare.py",
+      "sha256": "cc4a6cbb5a0ff13556e15075d8b54acd85812fa9073b410a1f2bd555a014059f"
+    },
+    {
+      "file": "assets/characters/classics-independent-battle-v1/sun-wukong/s.png",
+      "sha256": "9cf06f320cde0e16421b8bbf3cabb8b1dde5a893d6f0f5eeb6f67e6a1adb4e63"
+    }
+  ],
+  "events": [
+    {
+      "event": "damage",
+      "durationMs": 230,
+      "displaySizePx": 43,
+      "offsetYPx": -37,
+      "checkedCenterRadiusPx": 0,
+      "frames": [
+        {
+          "file": "assets/effects/spring-player-event-motion-v1/damage-01-enter.png",
+          "sha256": "f76c9dc1318d7fb9f9e6b186abdcabd6b8a8a755322737f8988e6307c3404f7d",
+          "size": [
+            256,
+            256
+          ],
+          "mode": "RGBA",
+          "sourceRegionLTRB": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "sourceInkBoundsInRegion": [
+            149,
+            134,
+            413,
+            386
+          ],
+          "registrationIn256PxCell": {
+            "pivot": [
+              140,
+              129
+            ],
+            "scale": 1.0
+          },
+          "inkBoundsLTRB": [
+            60,
+            63,
+            197,
+            194
+          ],
+          "visiblePixelsAtDisplaySize": 211,
+          "atlasRectXYWH": [
+            0,
+            0,
+            256,
+            256
+          ],
+          "durationMs": 55
+        },
+        {
+          "file": "assets/effects/spring-player-event-motion-v1/damage-02-peak.png",
+          "sha256": "fc75d56dd61fd5c9eba69a50a6b3f01755aeb0f1246ea0c250930d5e0f214d72",
+          "size": [
+            256,
+            256
+          ],
+          "mode": "RGBA",
+          "sourceFrame": {
+            "file": "assets/effects/spring-festival-player-events-v1/damage.png",
+            "sha256": "fc75d56dd61fd5c9eba69a50a6b3f01755aeb0f1246ea0c250930d5e0f214d72"
+          },
+          "inkBoundsLTRB": [
+            14,
+            12,
+            241,
+            244
+          ],
+          "visiblePixelsAtDisplaySize": 631,
+          "atlasRectXYWH": [
+            256,
+            0,
+            256,
+            256
+          ],
+          "durationMs": 80
+        },
+        {
+          "file": "assets/effects/spring-player-event-motion-v1/damage-03-release.png",
+          "sha256": "eff923955e029575cdddc450d732ba6bb4564abe86d61964d9ddd7272589a14b",
+          "size": [
+            256,
+            256
+          ],
+          "mode": "RGBA",
+          "sourceRegionLTRB": [
+            0,
+            512,
+            512,
+            1024
+          ],
+          "sourceInkBoundsInRegion": [
+            97,
+            69,
+            458,
+            393
+          ],
+          "registrationIn256PxCell": {
+            "pivot": [
+              138,
+              115
+            ],
+            "scale": 1.0
+          },
+          "inkBoundsLTRB": [
+            36,
+            45,
+            221,
+            212
+          ],
+          "visiblePixelsAtDisplaySize": 191,
+          "atlasRectXYWH": [
+            512,
+            0,
+            256,
+            256
+          ],
+          "durationMs": 95
+        }
+      ],
+      "preview": {
+        "file": "assets/effects/spring-player-event-motion-v1/damage-preview.apng",
+        "sha256": "a79bd09de50c5b929823cd0392afed213c20ac006aedd763696f29455a5cb465"
+      }
+    },
+    {
+      "event": "rescued",
+      "durationMs": 470,
+      "displaySizePx": 95,
+      "offsetYPx": -15,
+      "checkedCenterRadiusPx": 56,
+      "frames": [
+        {
+          "file": "assets/effects/spring-player-event-motion-v1/rescued-01-enter.png",
+          "sha256": "0c2659637beb992cfcb295212b0083271b9b45bc2aafed0fe568d6210379936e",
+          "size": [
+            256,
+            256
+          ],
+          "mode": "RGBA",
+          "sourceRegionLTRB": [
+            512,
+            0,
+            1024,
+            512
+          ],
+          "sourceInkBoundsInRegion": [
+            102,
+            96,
+            418,
+            397
+          ],
+          "registrationIn256PxCell": {
+            "pivot": [
+              132,
+              121
+            ],
+            "scale": 1.28
+          },
+          "inkBoundsLTRB": [
+            22,
+            33,
+            229,
+            230
+          ],
+          "visiblePixelsAtDisplaySize": 1308,
+          "atlasRectXYWH": [
+            0,
+            256,
+            256,
+            256
+          ],
+          "durationMs": 100
+        },
+        {
+          "file": "assets/effects/spring-player-event-motion-v1/rescued-02-peak.png",
+          "sha256": "d9257b40b3c2dcc1efb33e81a146cd142bfb0bbb38b31e3f6e182bb8de0165df",
+          "size": [
+            256,
+            256
+          ],
+          "mode": "RGBA",
+          "sourceFrame": {
+            "file": "assets/effects/spring-festival-player-events-v1/rescued.png",
+            "sha256": "d9257b40b3c2dcc1efb33e81a146cd142bfb0bbb38b31e3f6e182bb8de0165df"
+          },
+          "inkBoundsLTRB": [
+            12,
+            14,
+            244,
+            241
+          ],
+          "visiblePixelsAtDisplaySize": 1947,
+          "atlasRectXYWH": [
+            256,
+            256,
+            256,
+            256
+          ],
+          "durationMs": 145
+        },
+        {
+          "file": "assets/effects/spring-player-event-motion-v1/rescued-03-release.png",
+          "sha256": "b34cd5b3df58672473b66530fffd07f7b5a675a4fb38ff6a6150fb4a0dac3bb3",
+          "size": [
+            256,
+            256
+          ],
+          "mode": "RGBA",
+          "sourceRegionLTRB": [
+            512,
+            512,
+            1024,
+            1024
+          ],
+          "sourceInkBoundsInRegion": [
+            94,
+            73,
+            417,
+            376
+          ],
+          "registrationIn256PxCell": {
+            "pivot": [
+              125,
+              116
+            ],
+            "scale": 1.3
+          },
+          "inkBoundsLTRB": [
+            25,
+            22,
+            239,
+            224
+          ],
+          "visiblePixelsAtDisplaySize": 1131,
+          "atlasRectXYWH": [
+            512,
+            256,
+            256,
+            256
+          ],
+          "durationMs": 225
+        }
+      ],
+      "preview": {
+        "file": "assets/effects/spring-player-event-motion-v1/rescued-preview.apng",
+        "sha256": "e0b52f02a4c7dafd45d7d69a4622132ad7159160ae2756c11e019b03751b321b"
+      }
+    },
+    {
+      "event": "respawn",
+      "durationMs": 540,
+      "displaySizePx": 105,
+      "offsetYPx": 0,
+      "checkedCenterRadiusPx": 28,
+      "frames": [
+        {
+          "file": "assets/effects/spring-player-event-motion-v1/respawn-01-enter.png",
+          "sha256": "6f8d402613625e7b2e394d504b026e33f4fb8863a30aed9d209bb4421df189cc",
+          "size": [
+            256,
+            256
+          ],
+          "mode": "RGBA",
+          "sourceRegionLTRB": [
+            1024,
+            0,
+            1536,
+            512
+          ],
+          "sourceInkBoundsInRegion": [
+            36,
+            206,
+            415,
+            400
+          ],
+          "registrationIn256PxCell": {
+            "pivot": [
+              113,
+              128
+            ],
+            "scale": 1.0
+          },
+          "inkBoundsLTRB": [
+            31,
+            101,
+            225,
+            202
+          ],
+          "visiblePixelsAtDisplaySize": 1316,
+          "atlasRectXYWH": [
+            0,
+            512,
+            256,
+            256
+          ],
+          "durationMs": 110
+        },
+        {
+          "file": "assets/effects/spring-player-event-motion-v1/respawn-02-peak.png",
+          "sha256": "98de3124744e8142efe08c8314f572ff240c6a2ea10fcdf0413a428e7aad27cf",
+          "size": [
+            256,
+            256
+          ],
+          "mode": "RGBA",
+          "sourceFrame": {
+            "file": "assets/effects/spring-festival-player-events-v1/respawn.png",
+            "sha256": "98de3124744e8142efe08c8314f572ff240c6a2ea10fcdf0413a428e7aad27cf"
+          },
+          "inkBoundsLTRB": [
+            12,
+            25,
+            244,
+            230
+          ],
+          "visiblePixelsAtDisplaySize": 2154,
+          "atlasRectXYWH": [
+            256,
+            512,
+            256,
+            256
+          ],
+          "durationMs": 165
+        },
+        {
+          "file": "assets/effects/spring-player-event-motion-v1/respawn-03-release.png",
+          "sha256": "e99115cad4453a86289777b8798bb4f344ac236de302559e881718540dc157e8",
+          "size": [
+            256,
+            256
+          ],
+          "mode": "RGBA",
+          "sourceRegionLTRB": [
+            1024,
+            512,
+            1536,
+            1024
+          ],
+          "sourceInkBoundsInRegion": [
+            28,
+            266,
+            422,
+            395
+          ],
+          "registrationIn256PxCell": {
+            "pivot": [
+              118,
+              111
+            ],
+            "scale": 1.0
+          },
+          "inkBoundsLTRB": [
+            22,
+            148,
+            223,
+            217
+          ],
+          "visiblePixelsAtDisplaySize": 743,
+          "atlasRectXYWH": [
+            512,
+            512,
+            256,
+            256
+          ],
+          "durationMs": 265
+        }
+      ],
+      "preview": {
+        "file": "assets/effects/spring-player-event-motion-v1/respawn-preview.apng",
+        "sha256": "63877ecf538b72fd5213603dac909181c182955d1626d3e874aca34932a79fbc"
+      }
+    }
+  ],
+  "atlas": {
+    "file": "assets/effects/spring-player-event-motion-v1/cue-atlas.png",
+    "sha256": "27a38002e57e1214d802c4715f3d4cb85d5c4aa62ffbc4574510ec5cedc14bf0",
+    "size": [
+      768,
+      768
+    ],
+    "mode": "RGBA"
+  },
+  "scalePreview": {
+    "file": "assets/effects/spring-player-event-motion-v1/scale-preview.png",
+    "sha256": "3f94d6064eab636175494eb276b81e7b94dfdc0383544323d67ad4a61bcb4890",
+    "size": [
+      728,
+      445
+    ],
+    "mode": "RGB"
+  },
+  "userVisualAccepted": false
+}
