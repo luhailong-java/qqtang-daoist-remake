@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "size_requested": "1024x1024",
+  "background_requested": "transparent",
+  "key_source": "dpapi_slot_1",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "references": [
+    "assets/effects/spring-cloudfire-burst-v1/03-disperse.png",
+    "assets/ui/spring-festival-v1/ornaments/lantern.png"
+  ],
+  "output_path": "assets/effects/spring-box-fire-row-v1/master-v1.png",
+  "sha256": "70a24ecdaca6d593db60e48327fd8296ab75c4041ad417ceae73d843d898eab4",
+  "bytes": 900138,
+  "created_utc": "2026-12-06T05:02:11Z",
+  "usage": {
+    "input_tokens": 1411,
+    "input_tokens_details": {
+      "image_tokens": 960,
+      "text_tokens": 451
+    },
+    "output_tokens": 7024,
+    "output_tokens_details": {
+      "image_tokens": 7024,
+      "text_tokens": 0
+    },
+    "total_tokens": 8435
+  }
+}

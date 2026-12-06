@@ -1,0 +1,217 @@
+{
+  "schemaVersion": 1,
+  "anchorTopLeftPx": [
+    128,
+    128
+  ],
+  "visualGroundYPx": 168,
+  "anchorBottomLeftNormalized": [
+    0.5,
+    0.5
+  ],
+  "binding": {
+    "mode": "push",
+    "event": "fire-row",
+    "blastType": "fire",
+    "hazardLifetimeMs": 850,
+    "logicalCellSizePx": 64
+  },
+  "source": {
+    "file": "assets/effects/spring-box-fire-row-v1/master-v1.png",
+    "sha256": "70a24ecdaca6d593db60e48327fd8296ab75c4041ad417ceae73d843d898eab4",
+    "receipt": {
+      "file": "assets/effects/spring-box-fire-row-v1/master-v1.png.generation.json",
+      "sha256": "30cca4417fc609c3bc7fc4010e597a9fa43967c95ec931e2e2f969abaf2cb54a"
+    },
+    "prompt": {
+      "file": "assets/effects/spring-box-fire-row-v1/prompt-v1.txt",
+      "sha256": "342faa3bd6fc2414712ababf1c996f5b00303254e20741c90e1891f241fa54e7"
+    },
+    "references": [
+      {
+        "file": "assets/effects/spring-cloudfire-burst-v1/03-disperse.png",
+        "sha256": "64b6b3d3b93a7a54effe83eac36810a3eee493ca68d7cd505332460e5b3dd33a"
+      },
+      {
+        "file": "assets/ui/spring-festival-v1/ornaments/lantern.png",
+        "sha256": "4e7cd56d11eebab0e905cc2d80bb0ee1fd496242d19d43c4cbabfd6ffb61300c"
+      }
+    ]
+  },
+  "buildDependency": {
+    "file": "assets/effects/spring-bubble-break-v1/prepare.py",
+    "sha256": "cc4a6cbb5a0ff13556e15075d8b54acd85812fa9073b410a1f2bd555a014059f"
+  },
+  "previewInputs": [
+    {
+      "file": "assets/ui/spring-festival-v1/arena/master-v1.png",
+      "sha256": "4d2fd88bc38da11275d1152e5c2aa39134d80b2e25131571c6e55c1be4b5690d"
+    }
+  ],
+  "frames": [
+    {
+      "file": "assets/effects/spring-box-fire-row-v1/01-lit.png",
+      "sha256": "e278f155ba023087436c1262150fdfe1aa0db4893203f84fb40e1b96b8b8a397",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "sourceVisibleLTRBInRegion": [
+        36,
+        261,
+        476,
+        327
+      ],
+      "renderedVisibleLTRB": [
+        12,
+        133,
+        244,
+        168
+      ],
+      "alpha60PixelsAt32": 80,
+      "durationMs": 110,
+      "atlasRectXYWH": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/effects/spring-box-fire-row-v1/02-rise.png",
+      "sha256": "3a1a0ec757b1cb5b26fdf7f4c34f43b040cdc55b53a46e5ce965240ba249c628",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "sourceVisibleLTRBInRegion": [
+        33,
+        226,
+        477,
+        328
+      ],
+      "renderedVisibleLTRB": [
+        12,
+        115,
+        244,
+        168
+      ],
+      "alpha60PixelsAt32": 103,
+      "durationMs": 155,
+      "atlasRectXYWH": [
+        256,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/effects/spring-box-fire-row-v1/03-active.png",
+      "sha256": "8b8d6519774dd7df9559245a87a09f3e09b0a147276451f6c226c854f45321ce",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "sourceVisibleLTRBInRegion": [
+        24,
+        170,
+        490,
+        282
+      ],
+      "renderedVisibleLTRB": [
+        12,
+        112,
+        244,
+        168
+      ],
+      "alpha60PixelsAt32": 117,
+      "durationMs": 365,
+      "atlasRectXYWH": [
+        512,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/effects/spring-box-fire-row-v1/04-cooling.png",
+      "sha256": "020d340f61e62de2047c0baa7f05a6eb78b204af9d3c08b18984b51409db3868",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "sourceVisibleLTRBInRegion": [
+        33,
+        224,
+        480,
+        280
+      ],
+      "renderedVisibleLTRB": [
+        12,
+        139,
+        244,
+        168
+      ],
+      "alpha60PixelsAt32": 69,
+      "durationMs": 220,
+      "atlasRectXYWH": [
+        768,
+        0,
+        256,
+        256
+      ]
+    }
+  ],
+  "atlas": {
+    "file": "assets/effects/spring-box-fire-row-v1/fire-row-atlas.png",
+    "sha256": "866581be22516ecf776b984d2ab70f3fe9d5dd8da29b1c8ae023c2b4306ef88e",
+    "size": [
+      1024,
+      256
+    ],
+    "mode": "RGBA"
+  },
+  "preview": {
+    "file": "assets/effects/spring-box-fire-row-v1/fire-row-preview.apng",
+    "sha256": "99c692330e44ad84b1db41c3bce5ca42bc4e7977ab47047f895d0be71df40bd7",
+    "durationMs": 850
+  },
+  "rowContext": {
+    "file": "assets/effects/spring-box-fire-row-v1/row-context.png",
+    "sha256": "29bcae211c3bd313416b175e14567a2d0bb969d9d2fdbe4923cf80a21b8e806a",
+    "size": [
+      1394,
+      414
+    ],
+    "mode": "RGB"
+  },
+  "userVisualAccepted": false
+}
