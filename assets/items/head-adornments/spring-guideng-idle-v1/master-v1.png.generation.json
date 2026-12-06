@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "size_requested": "1024x1024",
+  "background_requested": "transparent",
+  "key_source": "dpapi_slot_1",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "references": [
+    "assets/items/head-adornments/world/1539/frame-010-1539-phase10-fix-v2.png",
+    "assets/items/head-adornments/world/1539/frame-009-1539-e-v1.png",
+    "assets/items/head-adornments/references/world/1539/own-appearance-master-reference.png"
+  ],
+  "output_path": "assets/items/head-adornments/spring-guideng-idle-v1/master-v1.png",
+  "sha256": "b32847edf332b959035e6087e6b8ab190887d044b83baf3ab2d43c512179056b",
+  "bytes": 1252835,
+  "created_utc": "2026-12-06T05:40:00Z",
+  "usage": {
+    "input_tokens": 1667,
+    "input_tokens_details": {
+      "image_tokens": 1114,
+      "text_tokens": 553
+    },
+    "output_tokens": 7024,
+    "output_tokens_details": {
+      "image_tokens": 7024,
+      "text_tokens": 0
+    },
+    "total_tokens": 8691
+  }
+}
