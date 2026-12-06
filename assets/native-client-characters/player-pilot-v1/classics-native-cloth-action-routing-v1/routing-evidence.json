@@ -1,0 +1,437 @@
+{
+  "schemaVersion": 1,
+  "scope": "Pinned Role10 and Role11 ordinary cloth bank; static read-only",
+  "sourceClientSha256": "670af4f24b3db6bac030a61d628cedc8e4522468f4ef4cb88a2239ad6b946f74",
+  "sourcePackageIndexSha256": "7f26487ceef121ab4352fab8d26051ddb88c8db8fc591c4ac4f267ac5c6e355e",
+  "namedScriptActionSourceSha256": "b8360a982ee80938b147f1a6c704ec5fe99e56495ceab4237401b1393b0e3d66",
+  "sourceCodeWindows": [
+    {
+      "identifier": "text_config_reader",
+      "va": 4536144,
+      "byteLength": 269,
+      "sha256": "76de98088efce5d9f30ac0be4c8ba1d4a4fea0d5200596f65c60bc62daa06795"
+    },
+    {
+      "identifier": "binary_config_reader",
+      "va": 4536496,
+      "byteLength": 172,
+      "sha256": "2beb651e407d612b976d189f18571435279e007cfd1df2387b9f61c60e21e0d3"
+    },
+    {
+      "identifier": "layer_action_cell_getter",
+      "va": 4536928,
+      "byteLength": 104,
+      "sha256": "b2ae2b24772b9589d8f1f3a17dd1e33c4ad135d6548b8968e80b044c0497845b"
+    },
+    {
+      "identifier": "cloth_layer_registration",
+      "va": 4343344,
+      "byteLength": 134,
+      "sha256": "f742e41f5fab7171dfb3cd95f8987767acb165f78d418a24003857837a62af59"
+    },
+    {
+      "identifier": "layer_constructor",
+      "va": 4347696,
+      "byteLength": 371,
+      "sha256": "0ef2312bc6030d75743aa5094970f1424890f1fcdf4c1eeedf0f1e9c1ebbafcd"
+    },
+    {
+      "identifier": "layer_virtual_table",
+      "va": 7958616,
+      "byteLength": 64,
+      "sha256": "43d04d3996656e280f1771e5c85a249d0e5e48f487ec0df7b70874a08cf272f6"
+    },
+    {
+      "identifier": "layer_bank_initializer",
+      "va": 4349280,
+      "byteLength": 335,
+      "sha256": "790d74352d5ba0f9c813470e79240e68e8b8ef11e16bff82b435690cd3fda59d"
+    },
+    {
+      "identifier": "layer_bank_slot_creation",
+      "va": 4349712,
+      "byteLength": 189,
+      "sha256": "e505fbdd786fb0086edc64c71cc714c2eeb5a0cc0339e4848b859274b7097b98"
+    },
+    {
+      "identifier": "typed_resource_encoding",
+      "va": 4346880,
+      "byteLength": 49,
+      "sha256": "b8bc13fd3d099f85b4296f24efbe092d47c3fbec5542c7896adc210a4f902283"
+    },
+    {
+      "identifier": "cloth_layer_typed_dispatch",
+      "va": 4352830,
+      "byteLength": 20,
+      "sha256": "c928ad22ed530a309dbd04c4fc23e66ea0d746c3c64c37708c0b14995c1bf833"
+    },
+    {
+      "identifier": "typed_resource_action_replace",
+      "va": 4353984,
+      "byteLength": 109,
+      "sha256": "351443e789a02842d7784501078f7f6df0390bbe6f96d7ea46df372ac5e6f5e6"
+    },
+    {
+      "identifier": "typed_resource_item_extraction",
+      "va": 4354176,
+      "byteLength": 61,
+      "sha256": "4054800a4d6c47ff460d5d3a05d7bd393bd1e2c1e72a9c0f57796548943f3c2c"
+    },
+    {
+      "identifier": "typed_resource_action_extraction",
+      "va": 4486928,
+      "byteLength": 43,
+      "sha256": "7f8dc4f30d384b742124d828f42ee58340c8c083badaace5882a3535e13aec3c"
+    },
+    {
+      "identifier": "action_label_reader",
+      "va": 4486864,
+      "byteLength": 45,
+      "sha256": "7580bf1797a2b8669a06f1594a4625dbf9e57538ff402d4b7fcd378749ac3ff3"
+    },
+    {
+      "identifier": "cloth_label_reader",
+      "va": 4487238,
+      "byteLength": 7,
+      "sha256": "3539ec903acdff324202593e14929094aecacdb5dd54509bd3c01a331c726143"
+    },
+    {
+      "identifier": "cloth_filename_format",
+      "va": 4488444,
+      "byteLength": 126,
+      "sha256": "80904e15aa0563bd6c7794f126531dcf8cca085cca56adc44b41fe6f58cfd56a"
+    },
+    {
+      "identifier": "animation_resource_creation",
+      "va": 4750048,
+      "byteLength": 127,
+      "sha256": "dcc62453464f4e2a52f96301af8ce21fc232123c70d49309f1f5cf7753ddbb85"
+    },
+    {
+      "identifier": "resource_path_lookup",
+      "va": 4721200,
+      "byteLength": 202,
+      "sha256": "fe3b9f5689e1343d11ed3179291c67561116673e17153e744f70df53ef303d63"
+    }
+  ],
+  "clothType": 22,
+  "filenameFormat": "object/cloth/cloth<standClothId>_<nativeAction>.img",
+  "configuredFieldUse": "For each slot a positive CFG value enables the action. The checked layer path combines the stand cloth ID with the native action code.",
+  "scriptCryAlias": {
+    "name": "actCry",
+    "eventId": 8,
+    "rendererSuffix": "lose",
+    "separatePackedCryBindingVerified": false
+  },
+  "optionalVariant": {
+    "format": "object/cloth/cloth<standClothId>_<nativeAction>_m.img",
+    "modifierBit": 128,
+    "runtimeSelectionVerified": false
+  },
+  "runtimeExecuted": false,
+  "clientModified": false,
+  "items": [
+    {
+      "roleId": 10,
+      "layerIndex": 13,
+      "baseIdFromStand": 11001,
+      "iniPath": "object/player/player10.ini",
+      "iniSha256": "85895e65b146a9a5f375a6e16d5dc548bef53f6d416fc282419f46e35fa0b847",
+      "cfgPath": "object/player/player10.cfg",
+      "expectedCfgBytes": 532,
+      "expectedCfgSha256": "37eb5e5278ce045047a2f1b5ffde8ebd32d3a385785f7c397344b34dca95b365",
+      "cfgAbsentFromPinnedZip": true,
+      "enabledSlots": [
+        {
+          "id": 1,
+          "slot": "stand",
+          "configuredGate": 11001,
+          "typedAssetId": 371915009,
+          "lookalikeFromGate": "object/cloth/cloth11001_stand.img",
+          "lookalikeExists": true,
+          "nativePath": "object/cloth/cloth11001_stand.img",
+          "stockSha256": "11296d4c816952eb30f3f5aefc32ffc669b822e215c6f12b8e2f7928b3e04f77",
+          "declaredCanvas": [
+            100,
+            100
+          ],
+          "directions": 4,
+          "framePositions": 4,
+          "nonemptyPositions": 4,
+          "distinctRgbaFrames": 4
+        },
+        {
+          "id": 4,
+          "slot": "walk",
+          "configuredGate": 11001,
+          "typedAssetId": 371915012,
+          "lookalikeFromGate": "object/cloth/cloth11001_walk.img",
+          "lookalikeExists": true,
+          "nativePath": "object/cloth/cloth11001_walk.img",
+          "stockSha256": "9c5e8a1a84e94029439bab005d7e1af8141ec7a8743545d6a605c4671a28fdfd",
+          "declaredCanvas": [
+            100,
+            100
+          ],
+          "directions": 4,
+          "framePositions": 24,
+          "nonemptyPositions": 24,
+          "distinctRgbaFrames": 23
+        },
+        {
+          "id": 2,
+          "slot": "trigger",
+          "configuredGate": 11002,
+          "typedAssetId": 371915010,
+          "lookalikeFromGate": "object/cloth/cloth11002_trigger.img",
+          "lookalikeExists": false,
+          "nativePath": "object/cloth/cloth11001_trigger.img",
+          "stockSha256": "b1dbeef22bc601ac1c3fc15b75c03d413ff0f24ed6de6b506b67eaf1327ff409",
+          "declaredCanvas": [
+            85,
+            85
+          ],
+          "directions": 1,
+          "framePositions": 23,
+          "nonemptyPositions": 23,
+          "distinctRgbaFrames": 11
+        },
+        {
+          "id": 6,
+          "slot": "die",
+          "configuredGate": 11005,
+          "typedAssetId": 371915014,
+          "lookalikeFromGate": "object/cloth/cloth11005_die.img",
+          "lookalikeExists": false,
+          "nativePath": "object/cloth/cloth11001_die.img",
+          "stockSha256": "b5f11e791a3eea90bf9bb56a521967be65e8bb89a8770808a5cbdd8bf82b1ece",
+          "declaredCanvas": [
+            100,
+            100
+          ],
+          "directions": 1,
+          "framePositions": 4,
+          "nonemptyPositions": 4,
+          "distinctRgbaFrames": 2
+        },
+        {
+          "id": 10,
+          "slot": "win",
+          "configuredGate": 11004,
+          "typedAssetId": 371915018,
+          "lookalikeFromGate": "object/cloth/cloth11004_win.img",
+          "lookalikeExists": false,
+          "nativePath": "object/cloth/cloth11001_win.img",
+          "stockSha256": "b3c357bbaf1a81a18121a86c67e41535ace9b9a0147f2595b94bc524e4fdbcd4",
+          "declaredCanvas": [
+            100,
+            100
+          ],
+          "directions": 1,
+          "framePositions": 3,
+          "nonemptyPositions": 3,
+          "distinctRgbaFrames": 3
+        },
+        {
+          "id": 8,
+          "slot": "lose",
+          "configuredGate": 11005,
+          "typedAssetId": 371915016,
+          "lookalikeFromGate": "object/cloth/cloth11005_lose.img",
+          "lookalikeExists": false,
+          "nativePath": "object/cloth/cloth11001_lose.img",
+          "stockSha256": "b5f11e791a3eea90bf9bb56a521967be65e8bb89a8770808a5cbdd8bf82b1ece",
+          "declaredCanvas": [
+            100,
+            100
+          ],
+          "directions": 1,
+          "framePositions": 4,
+          "nonemptyPositions": 4,
+          "distinctRgbaFrames": 2
+        },
+        {
+          "id": 11,
+          "slot": "wait",
+          "configuredGate": 11006,
+          "typedAssetId": 371915019,
+          "lookalikeFromGate": "object/cloth/cloth11006_wait.img",
+          "lookalikeExists": false,
+          "nativePath": "object/cloth/cloth11001_wait.img",
+          "stockSha256": "cb12cf5997422777d523bd39aca100050ce8d68e41045f3406cfc48948cfb779",
+          "declaredCanvas": [
+            100,
+            100
+          ],
+          "directions": 1,
+          "framePositions": 12,
+          "nonemptyPositions": 12,
+          "distinctRgbaFrames": 9
+        }
+      ],
+      "separateCryStockEntry": {
+        "nativePath": "object/cloth/cloth11001_cry.img",
+        "stockSha256": "b5f11e791a3eea90bf9bb56a521967be65e8bb89a8770808a5cbdd8bf82b1ece",
+        "declaredCanvas": [
+          100,
+          100
+        ],
+        "directions": 1,
+        "framePositions": 4,
+        "nonemptyPositions": 4,
+        "distinctRgbaFrames": 2
+      }
+    },
+    {
+      "roleId": 11,
+      "layerIndex": 13,
+      "baseIdFromStand": 11101,
+      "iniPath": "object/player/player11.ini",
+      "iniSha256": "3292e34f35c2d730275dc5c49f19e493498d83edef78892177d741ad4d552e57",
+      "cfgPath": "object/player/player11.cfg",
+      "expectedCfgBytes": 532,
+      "expectedCfgSha256": "f8335ee1dfadcba4de972f459b2a471f028ea0edda3841d9c05b1c43148c6ec1",
+      "cfgAbsentFromPinnedZip": true,
+      "enabledSlots": [
+        {
+          "id": 1,
+          "slot": "stand",
+          "configuredGate": 11101,
+          "typedAssetId": 371940609,
+          "lookalikeFromGate": "object/cloth/cloth11101_stand.img",
+          "lookalikeExists": true,
+          "nativePath": "object/cloth/cloth11101_stand.img",
+          "stockSha256": "5019ec3c62c2797a0b7281a7035603f3043e5f858c2112e9d222637b67849f0e",
+          "declaredCanvas": [
+            100,
+            100
+          ],
+          "directions": 4,
+          "framePositions": 4,
+          "nonemptyPositions": 4,
+          "distinctRgbaFrames": 4
+        },
+        {
+          "id": 4,
+          "slot": "walk",
+          "configuredGate": 11101,
+          "typedAssetId": 371940612,
+          "lookalikeFromGate": "object/cloth/cloth11101_walk.img",
+          "lookalikeExists": true,
+          "nativePath": "object/cloth/cloth11101_walk.img",
+          "stockSha256": "044ca77c251a3f14086ad57f4ba66b162f56ca380bca297a8d5a9dd4f25bd008",
+          "declaredCanvas": [
+            100,
+            100
+          ],
+          "directions": 4,
+          "framePositions": 24,
+          "nonemptyPositions": 24,
+          "distinctRgbaFrames": 24
+        },
+        {
+          "id": 2,
+          "slot": "trigger",
+          "configuredGate": 11102,
+          "typedAssetId": 371940610,
+          "lookalikeFromGate": "object/cloth/cloth11102_trigger.img",
+          "lookalikeExists": false,
+          "nativePath": "object/cloth/cloth11101_trigger.img",
+          "stockSha256": "8090368a57e58ff7113f59505fc83cda7a1136f59e6b8f3f3e034602c961174b",
+          "declaredCanvas": [
+            100,
+            100
+          ],
+          "directions": 1,
+          "framePositions": 16,
+          "nonemptyPositions": 16,
+          "distinctRgbaFrames": 11
+        },
+        {
+          "id": 6,
+          "slot": "die",
+          "configuredGate": 11105,
+          "typedAssetId": 371940614,
+          "lookalikeFromGate": "object/cloth/cloth11105_die.img",
+          "lookalikeExists": false,
+          "nativePath": "object/cloth/cloth11101_die.img",
+          "stockSha256": "a53f3ffc3209ad6915b0d2b9133f0e88182e3f88bd4d83173bf89c04c160bd90",
+          "declaredCanvas": [
+            100,
+            100
+          ],
+          "directions": 1,
+          "framePositions": 4,
+          "nonemptyPositions": 4,
+          "distinctRgbaFrames": 4
+        },
+        {
+          "id": 10,
+          "slot": "win",
+          "configuredGate": 11104,
+          "typedAssetId": 371940618,
+          "lookalikeFromGate": "object/cloth/cloth11104_win.img",
+          "lookalikeExists": false,
+          "nativePath": "object/cloth/cloth11101_win.img",
+          "stockSha256": "cc768ee2e38730bac6e6b6fc253149ae71401b26372577f5b4a90789519f0c6e",
+          "declaredCanvas": [
+            100,
+            100
+          ],
+          "directions": 1,
+          "framePositions": 11,
+          "nonemptyPositions": 11,
+          "distinctRgbaFrames": 7
+        },
+        {
+          "id": 8,
+          "slot": "lose",
+          "configuredGate": 11105,
+          "typedAssetId": 371940616,
+          "lookalikeFromGate": "object/cloth/cloth11105_lose.img",
+          "lookalikeExists": false,
+          "nativePath": "object/cloth/cloth11101_lose.img",
+          "stockSha256": "a53f3ffc3209ad6915b0d2b9133f0e88182e3f88bd4d83173bf89c04c160bd90",
+          "declaredCanvas": [
+            100,
+            100
+          ],
+          "directions": 1,
+          "framePositions": 4,
+          "nonemptyPositions": 4,
+          "distinctRgbaFrames": 4
+        },
+        {
+          "id": 11,
+          "slot": "wait",
+          "configuredGate": 11106,
+          "typedAssetId": 371940619,
+          "lookalikeFromGate": "object/cloth/cloth11106_wait.img",
+          "lookalikeExists": false,
+          "nativePath": "object/cloth/cloth11101_wait.img",
+          "stockSha256": "98c4202a68ac6054133d94ffb6927d8793ad4ac2f62bf53e1982ba2b2f1e1ee9",
+          "declaredCanvas": [
+            100,
+            100
+          ],
+          "directions": 1,
+          "framePositions": 6,
+          "nonemptyPositions": 6,
+          "distinctRgbaFrames": 4
+        }
+      ],
+      "separateCryStockEntry": {
+        "nativePath": "object/cloth/cloth11101_cry.img",
+        "stockSha256": "a53f3ffc3209ad6915b0d2b9133f0e88182e3f88bd4d83173bf89c04c160bd90",
+        "declaredCanvas": [
+          100,
+          100
+        ],
+        "directions": 1,
+        "framePositions": 4,
+        "nonemptyPositions": 4,
+        "distinctRgbaFrames": 4
+      }
+    }
+  ]
+}
