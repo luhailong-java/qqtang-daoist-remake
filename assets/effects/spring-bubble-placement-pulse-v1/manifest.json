@@ -1,0 +1,278 @@
+{
+  "schemaVersion": 1,
+  "effect": "spring-bubble-placement-pulse",
+  "event": "bubble-placed",
+  "eventCoordinates": [
+    "x",
+    "y"
+  ],
+  "drawLayer": "behind bubble",
+  "anchorTopLeftPx": [
+    128,
+    128
+  ],
+  "anchorBottomLeftNormalized": [
+    0.5,
+    0.5
+  ],
+  "paintedGroundCenterTopLeftPx": [
+    128,
+    200
+  ],
+  "clearBubbleCoreLTRB": [
+    80,
+    76,
+    176,
+    161
+  ],
+  "source": {
+    "file": "assets/effects/spring-bubble-placement-pulse-v1/master-v1.png",
+    "sha256": "5eb0b51fb756005fe1a0a1cab8d809482fce8ed9e9833b3dc9a627eb41de5938",
+    "generationRecord": {
+      "file": "assets/effects/spring-bubble-placement-pulse-v1/master-v1.png.generation.json",
+      "sha256": "53f729551e102f7b412d00690fc39a70c17c649b3e339ba0440a4aff9bc74bdf"
+    },
+    "prompt": {
+      "file": "assets/effects/spring-bubble-placement-pulse-v1/prompt-v1.txt",
+      "sha256": "f584de221ca7046b9f798855bf219c35bf15dab788a6c4c510aa74f9c0e7cfb9"
+    },
+    "references": [
+      {
+        "file": "assets/effects/bubbles/bomb-1/00.png",
+        "sha256": "e87f966f273c0b9fe9a568d1c2295f72c329661e90cb576de4f2866d5d640c08"
+      },
+      {
+        "file": "assets/effects/spring-sky-bubble-landing-v1/04-ripple.png",
+        "sha256": "9d0ae001888868c57c7dd6595ba6aa43348a499d3341aa45cbe1a1f9cec877b5"
+      }
+    ]
+  },
+  "buildDependencies": [
+    {
+      "file": "assets/effects/spring-bubble-break-v1/prepare.py",
+      "sha256": "cc4a6cbb5a0ff13556e15075d8b54acd85812fa9073b410a1f2bd555a014059f"
+    }
+  ],
+  "frames": [
+    {
+      "file": "assets/effects/spring-bubble-placement-pulse-v1/01-onset.png",
+      "sha256": "1c00af2354f1eac8e795343b4e4c62b68300cc4c4af09d16c49bf737cf65ea82",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "sourceInkBoundsInRegionLTRB": [
+        183,
+        233,
+        330,
+        320
+      ],
+      "scaledArtWH": [
+        148,
+        59
+      ],
+      "inkBoundsLTRB": [
+        54,
+        171,
+        202,
+        230
+      ],
+      "peakAlpha": 194,
+      "smallPreviewInkPixels": 133,
+      "phase": "Onset",
+      "previewDurationMs": 50,
+      "atlasRectXYWH": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/effects/spring-bubble-placement-pulse-v1/02-pulse.png",
+      "sha256": "ffafa8c9b7ec170d0948a1830fe6e12108b8cf2911a33e7849ea67b09ad90b9e",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "sourceInkBoundsInRegionLTRB": [
+        64,
+        220,
+        424,
+        338
+      ],
+      "scaledArtWH": [
+        214,
+        70
+      ],
+      "inkBoundsLTRB": [
+        21,
+        165,
+        235,
+        235
+      ],
+      "peakAlpha": 255,
+      "smallPreviewInkPixels": 229,
+      "phase": "Pulse",
+      "previewDurationMs": 65,
+      "atlasRectXYWH": [
+        256,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/effects/spring-bubble-placement-pulse-v1/03-release.png",
+      "sha256": "04827f627eea34084c899057719929aaf0e6c5a768a8c9199aa45b7bbcbb959b",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "sourceInkBoundsInRegionLTRB": [
+        66,
+        220,
+        435,
+        294
+      ],
+      "scaledArtWH": [
+        222,
+        45
+      ],
+      "inkBoundsLTRB": [
+        17,
+        178,
+        239,
+        223
+      ],
+      "peakAlpha": 217,
+      "smallPreviewInkPixels": 146,
+      "phase": "Release",
+      "previewDurationMs": 75,
+      "atlasRectXYWH": [
+        512,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/effects/spring-bubble-placement-pulse-v1/04-tail.png",
+      "sha256": "629ede43becfa5721241806e145e599e7a20255e69662966fbf96ba18e5aa535",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "sourceInkBoundsInRegionLTRB": [
+        41,
+        236,
+        445,
+        286
+      ],
+      "scaledArtWH": [
+        228,
+        28
+      ],
+      "inkBoundsLTRB": [
+        14,
+        186,
+        242,
+        214
+      ],
+      "peakAlpha": 168,
+      "smallPreviewInkPixels": 64,
+      "phase": "Tail",
+      "previewDurationMs": 105,
+      "atlasRectXYWH": [
+        768,
+        0,
+        256,
+        256
+      ]
+    }
+  ],
+  "atlas": {
+    "file": "assets/effects/spring-bubble-placement-pulse-v1/placement-atlas.png",
+    "sha256": "9718bb98b5e53d28572fadac5169d49d1e2d760a40055b9a79bfe4303d310994",
+    "size": [
+      1024,
+      256
+    ],
+    "mode": "RGBA"
+  },
+  "preview": {
+    "animation": {
+      "file": "assets/effects/spring-bubble-placement-pulse-v1/placement-preview.apng",
+      "sha256": "e913813f2ba3c33a28750882f1805f55f2f2407debad0d7c2de03d0e5362e6fe",
+      "playCount": 1,
+      "totalDurationMs": 295
+    },
+    "tileSizesPx": [
+      64,
+      32
+    ],
+    "seamInputs": [
+      {
+        "file": "assets/effects/bubbles/bomb-1/00.png",
+        "sha256": "e87f966f273c0b9fe9a568d1c2295f72c329661e90cb576de4f2866d5d640c08"
+      },
+      {
+        "file": "assets/ui/spring-festival-v1/arena/master-v1.png",
+        "sha256": "4d2fd88bc38da11275d1152e5c2aa39134d80b2e25131571c6e55c1be4b5690d"
+      }
+    ],
+    "visibleBeyondBubblePx": {
+      "64": [
+        268,
+        518,
+        389,
+        211
+      ],
+      "32": [
+        80,
+        151,
+        99,
+        51
+      ]
+    },
+    "contact": {
+      "file": "assets/effects/spring-bubble-placement-pulse-v1/scale-preview.png",
+      "sha256": "cc7bacab9ccb48a10ff8f1c1ec687fc5e6318e917ccee9ca0f80424c4abbfd8f",
+      "size": [
+        674,
+        318
+      ],
+      "mode": "RGB"
+    }
+  },
+  "userVisualAccepted": false,
+  "runtimeVerified": false
+}
