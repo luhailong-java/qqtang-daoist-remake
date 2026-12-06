@@ -1,0 +1,485 @@
+{
+  "schemaVersion": 1,
+  "identity": "zhuge-liang",
+  "direction": "S",
+  "runtimeEvents": {
+    "bubble-capture": "trapped",
+    "bubble-hold": "trappedUntil",
+    "bubble-escape": "rescued"
+  },
+  "canvasWH": [
+    256,
+    256
+  ],
+  "groundAnchorTopLeftPx": [
+    128,
+    224
+  ],
+  "anchorBottomLeftNormalized": [
+    0.5,
+    0.125
+  ],
+  "closedBubbleCenterTopLeftPx": [
+    128,
+    120
+  ],
+  "equipmentAnchors": null,
+  "userVisualAccepted": false,
+  "runtimeAdopted": false,
+  "sources": [
+    {
+      "file": "assets/characters/classics-zhuge-liang-bubble-motion-v1/capture-master-v1.png",
+      "sha256": "7cc58cbfcf447c703e41a33a60cd83da354d87e00bec5fd75def53d6588be949",
+      "actualInputs": [
+        {
+          "file": "assets/characters/classics-zhuge-liang-stand-directions-v1/s.png",
+          "sha256": "0b48f07521629c4f4f6299f678966fcff6b8273a99bdbe9d3b11145770ce6059"
+        },
+        {
+          "file": "assets/characters/classics-masters-v1/zhuge-liang/diagnostic-128.png",
+          "sha256": "338729975b13bb1eca8201e2632a4f114a800a9194f49b2a47247f61b7ef2a4b"
+        },
+        {
+          "file": "assets/characters/classics-guan-yu-bubble-capture-v1/capture-atlas.png",
+          "sha256": "30dc39d9c500fbcf382763cdb8f151ee2ad00fdf1edea1afc8fbf4eb5f1e4b64"
+        }
+      ],
+      "receipt": {
+        "file": "assets/characters/classics-zhuge-liang-bubble-motion-v1/capture-master-v1.png.generation.json",
+        "sha256": "b8a46c9cc0d4c9915370f6ebab83d467f2ed19b29b123c299a92fa8e359ed67d"
+      }
+    },
+    {
+      "file": "assets/characters/classics-zhuge-liang-bubble-motion-v1/escape-master-v1.png",
+      "sha256": "90d5803870d7651dc59325f03775e51991fc17deb9a2bd4c6d5a65c81ade020e",
+      "actualInputs": [
+        {
+          "file": "assets/characters/classics-zhuge-liang-bubble-motion-v1/capture-master-v1.png",
+          "sha256": "7cc58cbfcf447c703e41a33a60cd83da354d87e00bec5fd75def53d6588be949"
+        },
+        {
+          "file": "assets/characters/classics-zhuge-liang-stand-directions-v1/s.png",
+          "sha256": "0b48f07521629c4f4f6299f678966fcff6b8273a99bdbe9d3b11145770ce6059"
+        },
+        {
+          "file": "assets/characters/classics-guan-yu-bubble-escape-v1/escape-4x1.png",
+          "sha256": "f65f4e60e327aa6b207bf0a458d9344dba29ba23a0f9ebb5d5cc5431d74043ab"
+        }
+      ],
+      "receipt": {
+        "file": "assets/characters/classics-zhuge-liang-bubble-motion-v1/escape-master-v1.png.generation.json",
+        "sha256": "87d4c8bdd93dd3d42bbccb2e3f9d33b7d2857fc4d771aed55a992e64768ecac4"
+      }
+    }
+  ],
+  "frames": [
+    {
+      "file": "assets/characters/classics-zhuge-liang-bubble-motion-v1/enclose.png",
+      "sha256": "46c48785e96d5eeae4bc728f468da9926a720ffd837499d8aba77b4777ba975d",
+      "phase": "enclose",
+      "sourceCellLTRB": [
+        0,
+        0,
+        603,
+        651
+      ],
+      "sourceVisibleLTRB": [
+        88,
+        99,
+        524,
+        558
+      ],
+      "targetVisibleLTRB": [
+        40,
+        36,
+        218,
+        224
+      ],
+      "sourcePivotXY": [
+        305,
+        557
+      ],
+      "framePivotXY": [
+        128,
+        223
+      ],
+      "sourceScale": 0.408,
+      "atlasRectXYWH": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/characters/classics-zhuge-liang-bubble-motion-v1/sealed.png",
+      "sha256": "e7e966e3513b28cd0a1c59af8d33db7a70e4209313818485b0d97ee8ee80b993",
+      "phase": "sealed",
+      "sourceCellLTRB": [
+        603,
+        0,
+        1206,
+        651
+      ],
+      "sourceVisibleLTRB": [
+        57,
+        69,
+        533,
+        575
+      ],
+      "targetVisibleLTRB": [
+        31,
+        21,
+        225,
+        228
+      ],
+      "sourcePivotXY": [
+        295,
+        312
+      ],
+      "framePivotXY": [
+        128,
+        120
+      ],
+      "sourceScale": 0.408,
+      "atlasRectXYWH": [
+        256,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/characters/classics-zhuge-liang-bubble-motion-v1/lean-left.png",
+      "sha256": "b4508789392368173a825dd045618990826d5f44c641a3feb2b9944494d69a0c",
+      "phase": "lean-left",
+      "sourceCellLTRB": [
+        0,
+        651,
+        603,
+        1302
+      ],
+      "sourceVisibleLTRB": [
+        55,
+        41,
+        540,
+        557
+      ],
+      "targetVisibleLTRB": [
+        29,
+        20,
+        227,
+        231
+      ],
+      "sourcePivotXY": [
+        297,
+        287
+      ],
+      "framePivotXY": [
+        128,
+        120
+      ],
+      "sourceScale": 0.408,
+      "atlasRectXYWH": [
+        512,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/characters/classics-zhuge-liang-bubble-motion-v1/lean-right.png",
+      "sha256": "594a35204cb5629a8d1dfb62bd4f2b1c974b6e652eb806e43dc2cfbe1c55c6e9",
+      "phase": "lean-right",
+      "sourceCellLTRB": [
+        603,
+        651,
+        1206,
+        1302
+      ],
+      "sourceVisibleLTRB": [
+        48,
+        43,
+        541,
+        560
+      ],
+      "targetVisibleLTRB": [
+        28,
+        19,
+        229,
+        231
+      ],
+      "sourcePivotXY": [
+        294,
+        289
+      ],
+      "framePivotXY": [
+        128,
+        120
+      ],
+      "sourceScale": 0.408,
+      "atlasRectXYWH": [
+        768,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/characters/classics-zhuge-liang-bubble-motion-v1/crack.png",
+      "sha256": "10aafbd35dbcb612dd51ab9dfb015e604ec02f18e5b857ecf76eee24801f1381",
+      "phase": "crack",
+      "sourceCellLTRB": [
+        0,
+        0,
+        604,
+        651
+      ],
+      "sourceVisibleLTRB": [
+        51,
+        71,
+        538,
+        589
+      ],
+      "targetVisibleLTRB": [
+        29,
+        20,
+        227,
+        232
+      ],
+      "sourcePivotXY": [
+        294,
+        315
+      ],
+      "framePivotXY": [
+        128,
+        120
+      ],
+      "sourceScale": 0.408,
+      "atlasRectXYWH": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/characters/classics-zhuge-liang-bubble-motion-v1/open.png",
+      "sha256": "0b0fd50dcccdbb9ccf3b5efd503f679345dbecb5c125a7370208b4638ae30da7",
+      "phase": "open",
+      "sourceCellLTRB": [
+        604,
+        0,
+        1208,
+        651
+      ],
+      "sourceVisibleLTRB": [
+        3,
+        93,
+        543,
+        575
+      ],
+      "targetVisibleLTRB": [
+        20,
+        41,
+        236,
+        234
+      ],
+      "sourcePivotXY": [
+        272,
+        521
+      ],
+      "framePivotXY": [
+        128,
+        212
+      ],
+      "sourceScale": 0.399,
+      "atlasRectXYWH": [
+        256,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/characters/classics-zhuge-liang-bubble-motion-v1/land.png",
+      "sha256": "412879b34dc84425f07886904081e7a3df33001ba09019653aac37baaf207dba",
+      "phase": "land",
+      "sourceCellLTRB": [
+        0,
+        651,
+        604,
+        1302
+      ],
+      "sourceVisibleLTRB": [
+        137,
+        109,
+        494,
+        512
+      ],
+      "targetVisibleLTRB": [
+        58,
+        70,
+        195,
+        224
+      ],
+      "sourcePivotXY": [
+        318,
+        511
+      ],
+      "framePivotXY": [
+        128,
+        224
+      ],
+      "sourceScale": 0.383,
+      "atlasRectXYWH": [
+        512,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/characters/classics-zhuge-liang-bubble-motion-v1/recovery.png",
+      "sha256": "5dc904b9ae44108a56e3b42c8101fe7c5f22dc8da5cab69d4f4494179289a5a0",
+      "phase": "recovery",
+      "sourceCellLTRB": [
+        604,
+        651,
+        1208,
+        1302
+      ],
+      "sourceVisibleLTRB": [
+        152,
+        55,
+        410,
+        513
+      ],
+      "targetVisibleLTRB": [
+        80,
+        49,
+        179,
+        225
+      ],
+      "sourcePivotXY": [
+        277,
+        512
+      ],
+      "framePivotXY": [
+        128,
+        224
+      ],
+      "sourceScale": 0.383,
+      "atlasRectXYWH": [
+        768,
+        0,
+        256,
+        256
+      ]
+    }
+  ],
+  "atlases": [
+    {
+      "stage": "capture",
+      "file": "assets/characters/classics-zhuge-liang-bubble-motion-v1/capture-atlas.png",
+      "sha256": "790b5bd6134c86ae2a1468b04b4eb268af819f714476f03ffcf200655f8522cb"
+    },
+    {
+      "stage": "escape",
+      "file": "assets/characters/classics-zhuge-liang-bubble-motion-v1/escape-atlas.png",
+      "sha256": "ca342a6dab1e4862ff2bbb244648f1258c2fff90454dc64fd3ea02ced1a35c26"
+    }
+  ],
+  "preview": {
+    "seamInputs": [
+      {
+        "file": "assets/characters/classics-zhuge-liang-stand-directions-v1/s.png",
+        "sha256": "0b48f07521629c4f4f6299f678966fcff6b8273a99bdbe9d3b11145770ce6059"
+      }
+    ],
+    "clips": [
+      {
+        "file": "assets/characters/classics-zhuge-liang-bubble-motion-v1/bubble-capture-s.apng",
+        "sha256": "5a36c4cccf38982fabdcdb31998ce4cf206333af2cfd90768d9641bcf5e0989c",
+        "action": "bubble-capture",
+        "direction": "S",
+        "frameTimesMs": [
+          100,
+          115,
+          125
+        ],
+        "replay": "once",
+        "order": [
+          "assets/characters/classics-zhuge-liang-stand-directions-v1/s.png",
+          "assets/characters/classics-zhuge-liang-bubble-motion-v1/enclose.png",
+          "assets/characters/classics-zhuge-liang-bubble-motion-v1/sealed.png"
+        ],
+        "phases": [
+          "standing",
+          "enclose",
+          "sealed"
+        ]
+      },
+      {
+        "file": "assets/characters/classics-zhuge-liang-bubble-motion-v1/bubble-hold-s.apng",
+        "sha256": "ae10aa66579876fb9253475c6ffc94485f046893f60c0833d8eb346291a1d544",
+        "action": "bubble-hold",
+        "direction": "S",
+        "frameTimesMs": [
+          180,
+          165,
+          180,
+          165
+        ],
+        "replay": "loop",
+        "order": [
+          "assets/characters/classics-zhuge-liang-bubble-motion-v1/sealed.png",
+          "assets/characters/classics-zhuge-liang-bubble-motion-v1/lean-left.png",
+          "assets/characters/classics-zhuge-liang-bubble-motion-v1/sealed.png",
+          "assets/characters/classics-zhuge-liang-bubble-motion-v1/lean-right.png"
+        ],
+        "phases": [
+          "sealed",
+          "lean-left",
+          "sealed",
+          "lean-right"
+        ]
+      },
+      {
+        "file": "assets/characters/classics-zhuge-liang-bubble-motion-v1/bubble-escape-s.apng",
+        "sha256": "adc5fae780a97bebfdda95e1cba06713e1a6351a7c32bd1494d4534a5987ebbb",
+        "action": "bubble-escape",
+        "direction": "S",
+        "frameTimesMs": [
+          90,
+          100,
+          125,
+          145,
+          140,
+          155
+        ],
+        "replay": "once",
+        "order": [
+          "assets/characters/classics-zhuge-liang-bubble-motion-v1/sealed.png",
+          "assets/characters/classics-zhuge-liang-bubble-motion-v1/crack.png",
+          "assets/characters/classics-zhuge-liang-bubble-motion-v1/open.png",
+          "assets/characters/classics-zhuge-liang-bubble-motion-v1/land.png",
+          "assets/characters/classics-zhuge-liang-bubble-motion-v1/recovery.png",
+          "assets/characters/classics-zhuge-liang-stand-directions-v1/s.png"
+        ],
+        "phases": [
+          "sealed",
+          "crack",
+          "open",
+          "land",
+          "recovery",
+          "standing"
+        ]
+      }
+    ],
+    "contact": {
+      "file": "assets/characters/classics-zhuge-liang-bubble-motion-v1/sequence-contact.png",
+      "sha256": "46bc2588b09fa012f37c993cb83e20873d7ecabc59d0dc968ff3978e71509321"
+    }
+  }
+}

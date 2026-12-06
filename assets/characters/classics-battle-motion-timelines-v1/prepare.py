@@ -78,7 +78,7 @@ def verify_preview(path, frames, durations):
 
 
 def make_clip(identity, action, direction, folder, names, phases, preview, durations, seam_inputs,
-              declared_order=None):
+              declared_order=None, *, replay=None):
     manifest_path, source = source_manifest(folder)
     siblings = f'{CHARACTERS}/{folder}'
     if 'characters' in source:
@@ -87,7 +87,8 @@ def make_clip(identity, action, direction, folder, names, phases, preview, durat
         sprite_source = source
     require(sprite_source['identity'] == identity, f'Wrong source identity: {manifest_path}')
     anchor = source.get('groundAnchorTopLeftPx', source.get('anchorTopLeftPx'))
-    pivot = source.get('pivotBottomLeftNormalized', source.get('anchorBottomLeftNormalized'))
+    normalized_ground = source.get('anchorBottomLeftNormalized', source.get('groundAnchorBottomLeftNormalized'))
+    pivot = source.get('pivotBottomLeftNormalized', normalized_ground)
     require(anchor == GROUND and pivot == UNITY_PIVOT, f'Wrong sprite anchor: {manifest_path}')
     index = {item['file']: item['sha256'] for item in [*sprite_source['frames'], *seam_inputs]}
     if declared_order is not None:
@@ -96,6 +97,8 @@ def make_clip(identity, action, direction, folder, names, phases, preview, durat
         require(order == names, f'Source frame order disagreement: {preview["file"]}')
     frames = [static_frame(name) for name in names]
     loops, exact = verify_preview(preview['file'], frames, durations)
+    if replay is not None:
+        require(loops == {'loop': 0, 'once': 1}[replay], f'Wrong preview playback: {preview["file"]}')
     clock = 0
     rows = []
     for filename, duration, phase in zip(names, durations, phases, strict=True):
@@ -104,7 +107,7 @@ def make_clip(identity, action, direction, folder, names, phases, preview, durat
         clock += duration
     return {
         'id': f'{identity}-{action}-{direction}', 'identity': identity, 'action': action,
-        'direction': direction.upper(), 'replay': 'loop' if action == 'run' else 'once',
+        'direction': direction.upper(), 'replay': replay or ('loop' if action == 'run' else 'once'),
         'durationMs': clock, 'frames': rows,
         'source': {'manifest': file_record(manifest_path),
                    'preview': file_record(preview['file'], preview['sha256']),
@@ -163,6 +166,19 @@ def hurt_clip(hero, direction):
                      preview, preview['previewDurationMs'], authored['seamInputs'])
 
 
+def zhuge_hurt_clip(direction):
+    hero = 'zhuge-liang'
+    folder = f'classics-{hero}-hurt-motion-v1'
+    _, source = source_manifest(folder)
+    preview = by_direction(source['offlineReplays'], direction)
+    standing_frame = f'{CHARACTERS}/classics-{hero}-stand-directions-v1/{direction}.png'
+    names = [standing_frame, f'{CHARACTERS}/{folder}/hurt-{direction}.png',
+             f'{CHARACTERS}/{folder}/recover-{direction}.png', standing_frame]
+    return make_clip(hero, 'hurt-recovery', direction, folder, names,
+                     ['standing', 'hurt', 'recovery', 'standing'], preview,
+                     preview['frameTimesMs'], source['standingFrames'], replay='once')
+
+
 def eliminate_clip(hero, direction):
     folder = f'classics-{hero}-elimination-motion-v1'
     _, source = source_manifest(folder)
@@ -204,11 +220,42 @@ def bubble_clip(hero, direction):
                      preview, timing, [preview['order'][0]], preview['order'])
 
 
+def zhuge_front_motion_clips(family, phases_by_action):
+    hero = 'zhuge-liang'
+    folder = f'classics-{hero}-{family}-motion-v1'
+    _, source = source_manifest(folder)
+    authored = source['preview']
+    frames_by_phase = {frame['phase']: frame['file'] for frame in source['frames']}
+    frames_by_phase['standing'] = f'{CHARACTERS}/classics-{hero}-stand-directions-v1/s.png'
+    require([clip['action'] for clip in authored['clips']] == list(phases_by_action),
+            f'Unexpected action list or order: {folder}')
+    clips = []
+    for preview in authored['clips']:
+        action, direction = preview['action'], preview['direction'].lower()
+        replay, phases = phases_by_action[action]
+        require(direction == 's' and preview['replay'] == replay and preview['phases'] == phases,
+                f'Wrong direction, phases or playback: {preview["file"]}')
+        names = [frames_by_phase[phase] for phase in phases]
+        clips.append(make_clip(hero, action, direction, folder, names, phases, preview,
+                               preview['frameTimesMs'], authored['seamInputs'], preview['order'], replay=replay))
+    return clips
+
+
 def assemble():
     clips = [run_clip(hero, direction) for hero in (*HEROES, 'zhuge-liang') for direction in DIRECTIONS]
-    for action in (hurt_clip, eliminate_clip):
-        clips.extend(action(hero, direction) for hero in HEROES for direction in DIRECTIONS)
+    clips.extend(hurt_clip(hero, direction) for hero in HEROES for direction in DIRECTIONS)
+    clips.extend(zhuge_hurt_clip(direction) for direction in DIRECTIONS)
+    clips.extend(eliminate_clip(hero, direction) for hero in HEROES for direction in DIRECTIONS)
     clips.extend(bubble_clip(hero, direction) for hero in (*HEROES, 'zhuge-liang') for direction in DIRECTIONS)
+    clips.extend(zhuge_front_motion_clips('bubble', {
+        'bubble-capture': ('once', ['standing', 'enclose', 'sealed']),
+        'bubble-hold': ('loop', ['sealed', 'lean-left', 'sealed', 'lean-right']),
+        'bubble-escape': ('once', ['sealed', 'crack', 'open', 'land', 'recovery', 'standing']),
+    }))
+    clips.extend(zhuge_front_motion_clips('result', {
+        'result-victory': ('once', ['victory-gather', 'victory-salute', 'victory-settle']),
+        'result-defeat': ('once', ['defeat-lower', 'defeat-bow', 'defeat-settle']),
+    }))
     return {'schemaVersion': 1, 'timingBasis': 'authored-offline-preview', 'approvedRuntimeTiming': None,
             'userVisualAccepted': False, 'canvasWH': list(SIZE), 'groundAnchorTopLeftPx': GROUND,
             'unityPivotBottomLeftNormalized': UNITY_PIVOT, 'equipmentAnchors': None, 'clips': clips}

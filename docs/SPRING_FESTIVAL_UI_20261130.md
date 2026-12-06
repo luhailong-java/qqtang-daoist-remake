@@ -64,6 +64,10 @@
 
 12 月 6 日为大厅、房间与玩法筛选补画六枚春节玩法徽章。普通竞技、比武、抢包山、热血足球、推箱子与合作探险各有独立剪影，附 16、24、32 像素深浅底检查。 [六枚徽章、图集及逐图实际参考](../assets/ui/spring-mode-badges-v1/README.md)
 
+12 月 6 日补齐诸葛亮正面入泡、泡中左右挣动和出泡共八帧，另绘胜利收扇见礼及落败低首共六帧。将这五条正面片段与已有四向受击复原并入总时间轴，共新增 9 条、35 个帧位。 [困泡与获救](../assets/characters/classics-zhuge-liang-bubble-motion-v1/README.md) · [胜负动作](../assets/characters/classics-zhuge-liang-result-motion-v1/README.md) · [总时间轴](../assets/characters/classics-battle-motion-timelines-v1/README.md)
+
+春灯道场合作探险第三波补齐盘龙铜灯兽落爪、立身、昂首和收势四帧，附实际道场底图上的 64、84 像素对照。 [首领登场、逐图参考与回放](../assets/creatures/spring-festival-boss-arrival-v1/README.md)
+
 ## 整款美术状态
 
 | 范围 | 已有验收或交付 | 待制作或待审核 |

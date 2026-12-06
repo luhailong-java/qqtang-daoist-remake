@@ -1,0 +1,287 @@
+{
+  "schemaVersion": 1,
+  "displayName": "盘龙铜灯兽",
+  "motion": "wave-3-arrival",
+  "candidateTrigger": {
+    "event": "wave",
+    "wave": 3,
+    "mapId": "spring-lantern-court",
+    "mode": "adventure",
+    "monsterId": "wave-3-monster-1",
+    "boss": true
+  },
+  "view": "front-three-quarter-facing-screen-left",
+  "rawGeneration": {
+    "master": {
+      "file": "assets/creatures/spring-festival-boss-arrival-v1/master-v1.png",
+      "sha256": "7e2a104baf3693fd572d7d35bc1c44e457704aabee268f6aee9801fa06b32500"
+    },
+    "generationRecord": {
+      "file": "assets/creatures/spring-festival-boss-arrival-v1/master-v1.png.generation.json",
+      "sha256": "d9d91e41317073838030e51256b3416e293d88e4e2b96f70bd4847a591d7a30f"
+    },
+    "actualInputs": [
+      {
+        "file": "assets/creatures/spring-festival-v1/boss.png",
+        "sha256": "5ef4cf70ff61aafb50916593e1d58fb7f218f5ac99bcaab86fee4cb551998fdc",
+        "actualInputAbsolutePath": "E:/work/qqtang-daoist-remake/assets/creatures/spring-festival-v1/boss.png",
+        "purpose": "已采用首领站姿，固定左前三分之四视角、朱砂绢腹、玉角与铜爪、脚底和角色体量"
+      },
+      {
+        "file": "assets/creatures/spring-festival-boss-movement-v1/walk-02.png",
+        "sha256": "d640a167bea8580dfa1322b26d1e2ed6121dd05953f9126329531e863fec6c23",
+        "actualInputAbsolutePath": "E:/work/qqtang-daoist-remake/assets/creatures/spring-festival-boss-movement-v1/walk-02.png",
+        "purpose": "既有步行步态，参考支撑爪的形状、身体承重和绢铜玉材质"
+      },
+      {
+        "file": "assets/creatures/spring-festival-boss-bump-v1/bump-01.png",
+        "sha256": "d02d0deddb76ddfadae2679ba168f47028a473abcfdb4c4952ebe2efb3993ad8",
+        "actualInputAbsolutePath": "E:/work/qqtang-daoist-remake/assets/creatures/spring-festival-boss-bump-v1/bump-01.png",
+        "purpose": "既有近身蓄势相，参考身体受压和短爪撑地后的体块收窄；登场动作仍按本次提示绘制"
+      }
+    ]
+  },
+  "buildDependencies": [
+    {
+      "file": "assets/creatures/spring-festival-boss-movement-v1/prepare.py",
+      "sha256": "606c62a641c58bb56a70737111ac345203d73c8cb6b85cf85b728adea14096fc"
+    },
+    {
+      "file": "assets/ui/spring-festival-v1/arena/master-v1.png",
+      "sha256": "4d2fd88bc38da11275d1152e5c2aa39134d80b2e25131571c6e55c1be4b5690d"
+    }
+  ],
+  "canvasWH": [
+    384,
+    384
+  ],
+  "alphaExtrema": [
+    0,
+    255
+  ],
+  "groundAnchorXY": [
+    192,
+    361
+  ],
+  "groundAnchorOrigin": "top-left, bottom boundary exclusive",
+  "normalizedPivotBottomLeft": [
+    0.5,
+    0.059895833333333336
+  ],
+  "previewPlaybackMode": "one-shot",
+  "previewDurationMs": 540,
+  "sourceScale": 0.6284153005464481,
+  "sourceAlphaFloor": 8,
+  "smallScaleChecks": {
+    "64": {
+      "standVisiblePixels": 2017,
+      "arrivalVisiblePixels": [
+        1717,
+        1844,
+        2011,
+        1977
+      ]
+    },
+    "84": {
+      "standVisiblePixels": 3454,
+      "arrivalVisiblePixels": [
+        2951,
+        3159,
+        3453,
+        3403
+      ]
+    }
+  },
+  "exports": [
+    {
+      "file": "assets/creatures/spring-festival-boss-arrival-v1/arrival-01.png",
+      "sha256": "995f8696c23179586a80859e0faf7644e4841703e47be4a752c789395f9e8af6",
+      "phase": "Landing",
+      "previewDurationMs": 110,
+      "atlasRectXYWH": [
+        0,
+        0,
+        384,
+        384
+      ],
+      "sourceCellLTRB": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "sourceBoundsLTRB": [
+        42,
+        109,
+        591,
+        543
+      ],
+      "alphaBoundsLTRB": [
+        25,
+        88,
+        370,
+        361
+      ],
+      "groundAnchorXY": [
+        192,
+        361
+      ],
+      "derivedFrom": {
+        "file": "assets/creatures/spring-festival-boss-arrival-v1/master-v1.png",
+        "sha256": "7e2a104baf3693fd572d7d35bc1c44e457704aabee268f6aee9801fa06b32500"
+      },
+      "generationRecord": {
+        "file": "assets/creatures/spring-festival-boss-arrival-v1/master-v1.png.generation.json",
+        "sha256": "d9d91e41317073838030e51256b3416e293d88e4e2b96f70bd4847a591d7a30f"
+      },
+      "operation": "quadrant crop, low-alpha cleanup, uniform resample and anchor alignment"
+    },
+    {
+      "file": "assets/creatures/spring-festival-boss-arrival-v1/arrival-02.png",
+      "sha256": "51baeb5e04a1c3df756a00befdadb7ea172afecac35e2ba40c93ba611d23fc26",
+      "phase": "Rise",
+      "previewDurationMs": 110,
+      "atlasRectXYWH": [
+        384,
+        0,
+        384,
+        384
+      ],
+      "sourceCellLTRB": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "sourceBoundsLTRB": [
+        674,
+        53,
+        1199,
+        544
+      ],
+      "alphaBoundsLTRB": [
+        33,
+        52,
+        363,
+        361
+      ],
+      "groundAnchorXY": [
+        192,
+        361
+      ],
+      "derivedFrom": {
+        "file": "assets/creatures/spring-festival-boss-arrival-v1/master-v1.png",
+        "sha256": "7e2a104baf3693fd572d7d35bc1c44e457704aabee268f6aee9801fa06b32500"
+      },
+      "generationRecord": {
+        "file": "assets/creatures/spring-festival-boss-arrival-v1/master-v1.png.generation.json",
+        "sha256": "d9d91e41317073838030e51256b3416e293d88e4e2b96f70bd4847a591d7a30f"
+      },
+      "operation": "quadrant crop, low-alpha cleanup, uniform resample and anchor alignment"
+    },
+    {
+      "file": "assets/creatures/spring-festival-boss-arrival-v1/arrival-03.png",
+      "sha256": "1bce544f4a4efa23791202af4d1feec83457570726b64916687fc0c71c006f14",
+      "phase": "Roar",
+      "previewDurationMs": 180,
+      "atlasRectXYWH": [
+        0,
+        384,
+        384,
+        384
+      ],
+      "sourceCellLTRB": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "sourceBoundsLTRB": [
+        56,
+        645,
+        570,
+        1189
+      ],
+      "alphaBoundsLTRB": [
+        28,
+        19,
+        351,
+        361
+      ],
+      "groundAnchorXY": [
+        192,
+        361
+      ],
+      "derivedFrom": {
+        "file": "assets/creatures/spring-festival-boss-arrival-v1/master-v1.png",
+        "sha256": "7e2a104baf3693fd572d7d35bc1c44e457704aabee268f6aee9801fa06b32500"
+      },
+      "generationRecord": {
+        "file": "assets/creatures/spring-festival-boss-arrival-v1/master-v1.png.generation.json",
+        "sha256": "d9d91e41317073838030e51256b3416e293d88e4e2b96f70bd4847a591d7a30f"
+      },
+      "operation": "quadrant crop, low-alpha cleanup, uniform resample and anchor alignment"
+    },
+    {
+      "file": "assets/creatures/spring-festival-boss-arrival-v1/arrival-04.png",
+      "sha256": "1ab69fbe0f22eb2e480d2b28605433cb0d590d9b80485b1dc0df54ef2c0d57d1",
+      "phase": "Settle",
+      "previewDurationMs": 140,
+      "atlasRectXYWH": [
+        384,
+        384,
+        384,
+        384
+      ],
+      "sourceCellLTRB": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "sourceBoundsLTRB": [
+        684,
+        660,
+        1194,
+        1190
+      ],
+      "alphaBoundsLTRB": [
+        33,
+        28,
+        353,
+        361
+      ],
+      "groundAnchorXY": [
+        192,
+        361
+      ],
+      "derivedFrom": {
+        "file": "assets/creatures/spring-festival-boss-arrival-v1/master-v1.png",
+        "sha256": "7e2a104baf3693fd572d7d35bc1c44e457704aabee268f6aee9801fa06b32500"
+      },
+      "generationRecord": {
+        "file": "assets/creatures/spring-festival-boss-arrival-v1/master-v1.png.generation.json",
+        "sha256": "d9d91e41317073838030e51256b3416e293d88e4e2b96f70bd4847a591d7a30f"
+      },
+      "operation": "quadrant crop, low-alpha cleanup, uniform resample and anchor alignment"
+    }
+  ],
+  "atlas": {
+    "file": "assets/creatures/spring-festival-boss-arrival-v1/arrival-atlas.png",
+    "sha256": "59482fe26c9f3f0871cca38f91b7caa4e35209047ac4f2e217e2809efb5951f3",
+    "size": [
+      768,
+      768
+    ]
+  },
+  "preview": {
+    "file": "assets/creatures/spring-festival-boss-arrival-v1/arrival-contact.png",
+    "sha256": "73970a4d7c080eeccdf9107d7afefa04507d022842de667cb9e314e9decc5e5b"
+  },
+  "animatedPreview": {
+    "file": "assets/creatures/spring-festival-boss-arrival-v1/arrival-preview.apng",
+    "sha256": "9c0013293067bbbbcf165fefd9354ddb9d8012c9c874fab9ce8e4026a0cd298c"
+  },
+  "userVisualAccepted": false,
+  "runtimeVerified": false
+}
