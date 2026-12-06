@@ -37,7 +37,7 @@ def visible_alpha(img):
     return img.getchannel('A').point(lambda opacity: 255 if opacity >= 8 else 0)
 
 
-def authored_window(source, native):
+def authored_window(source, native, *, additional_radii=()):
     picture, region = source
     with Image.open(picture) as sheet:
         crop = sheet.crop(region)
@@ -46,7 +46,7 @@ def authored_window(source, native):
     limit_x, limit_y = native.size
     best = None
     # Test slight registration changes and prefilter the export matte only.
-    for kernel in (0, -1, 1, -2, 2, -4, 4, -6, 6, -9, 9):
+    for kernel in (0, -1, 1, -2, 2, -4, 4, -6, 6, -9, 9, *additional_radii):
         layer = crop
         if kernel:
             layer = crop.copy()
