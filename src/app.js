@@ -6,10 +6,11 @@ import {loadMapArt,prepareMapArt,paintSourceMap} from './map-art.js';
 import {
   loadCharacterMotion,drawCharacterMotion,loadCharacterIdle,drawCharacterIdle,
   loadIndependentRunPoses,drawIndependentRunPose,loadIndependentBattleTimelines,drawIndependentTimelinePose,
+  independentActorTimelineEvents,independentEliminationDelay,
 } from './character-motion.js';
 import {GAME_NAME,GAME_TAGLINE} from './branding.js';
-import {resultPresentation,SPRING_RESULT_MOTION} from './result-art.js';
-import {loadTrappedArt,drawTrappedArt} from './trapped-art.js';
+import {loadSpringResultCharacters,resultCharacterMarkup,resultPresentation,SPRING_RESULT_MOTION} from './result-art.js';
+import {loadTrappedArt,drawTrappedArt,independentBubbleMotion} from './trapped-art.js';
 import {loadBattleArt,drawBattlePickup,drawBattleProp,drawBattleMonster,drawBattleBubble,drawBattleBlast,drawHeldShield,drawRescueCue,observeSpringMonsterMotion} from './render-battle-art.js';
 import {createSpringBattleEffects} from './spring-battle-effects.js';
 import {PICKUP_FALLBACK_SLOTS} from './battle-art-fallback-data.js';
@@ -333,6 +334,7 @@ function captureRoomFeedback(previous,next){
 
 function accept(snapshot){
   if(!snapshot?.session)return;
+  const previousGame=room()?.game;
   if(independentBuild)captureRoomFeedback(room(),snapshot.currentRoom);
   setConnection(true);
   state=snapshot;const r=room(),had=lastRoomId;lastRoomId=r?.id||null;gameAudio.consumeGame(r?.game);
@@ -341,7 +343,11 @@ function accept(snapshot){
   const fingerprint=JSON.stringify([view,state.session,state.rooms,r?{id:r.id,name:r.name,mode:r.mode,map:r.map,duration:r.duration,ownerId:r.ownerId,members:r.members,lockedSeats:r.lockedSeats,paused:r.paused,game:r.game?{id:r.game.id,status:r.game.status}:null}:null]);
   if(fingerprint!==lastFingerprint){lastFingerprint=fingerprint;render();}else if(view==='battle')updateBattle();
   syncAudio();if(view==='room')updateChat();
-  if(r?.game?.status==='finished'&&!finishSeen.has(r.game.id)&&showResult(r.game))finishSeen.add(r.game.id);
+  if(r?.game?.status==='finished'&&!finishSeen.has(r.game.id)){
+    const revealDelay=independentBuild&&!reducedBattleMotion.matches&&previousGame?.id===r.game.id
+      &&previousGame.status==='playing'?independentEliminationDelay(r.game):0;
+    if(showResult(r.game,revealDelay))finishSeen.add(r.game.id);
+  }
   if(r?.game&&r.paused&&modal!=='paused'&&!modal)showPaused();
 }
 function setConnection(value){
@@ -391,7 +397,33 @@ function resultCrest(result){
   const animation=SPRING_RESULT_MOTION[result.id];
   return `<picture><source type="image/apng" media="(prefers-reduced-motion: no-preference)" srcset="./${animation}">${still}</picture>`;
 }
-function showResult(g){const p=g.players.find(p=>p.id===state.session.id);if(!p)return false;const result=resultPresentation(g.winnerTeam,p.team);if(!result)return false;const won=result.id==='victory',draw=result.id==='draw';if(!prefs.records.some(record=>record.gameId===g.id&&record.playerId===p.id))prefs.records.unshift({gameId:g.id,playerId:p.id,playerName:p.name,finishedAt:new Date().toISOString(),mode:mode(g.mode).name,character:char(p.character).name,won,draw,score:p.score,elapsed:Math.round(g.time/1000),date:new Date().toLocaleString('zh-CN')});prefs.records=prefs.records.slice(0,30);save();showModal('本局结算',`<div class="result-banner result-${result.id}">${resultCrest(result)}<span class="result-outcome">${result.label}</span><h3>${mode(g.mode).name}</h3><p>${esc(endReasonText(g.endReason))} · ${clock(g.time/1000)}</p></div><table class="result-table"><thead><tr><th scope="col">玩家</th><th scope="col">队伍</th><th scope="col">表现分</th></tr></thead><tbody>${[...g.players].sort((a,b)=>b.score-a.score).map(p=>`<tr${p.id===state.session.id?' class="self"':''}><td>${esc(playerName(p))}${p.id===state.session.id?' · 你':''}</td><td>${p.team==='red'?'红队':'蓝队'}</td><td>${p.score}</td></tr>`).join('')}</tbody></table><p class="muted">本局成绩已保存在当前浏览器。</p>`,'<button class="btn secondary" data-action="leave">返回大厅</button><button class="btn primary" data-action="return-room">返回房间</button>','result');void gameAudio.play(result.id);return true;}
+function showResult(g,revealDelay=0){
+  const p=g.players.find(p=>p.id===state.session.id);
+  if(!p)return false;
+  const result=resultPresentation(g.winnerTeam,p.team,g.mode);
+  if(!result)return false;
+  const won=result.id==='victory',draw=result.id==='draw';
+  if(!prefs.records.some(record=>record.gameId===g.id&&record.playerId===p.id)){
+    prefs.records.unshift({gameId:g.id,playerId:p.id,playerName:p.name,finishedAt:new Date().toISOString(),
+      mode:mode(g.mode).name,character:char(p.character).name,won,draw,score:p.score,
+      elapsed:Math.round(g.time/1000),date:new Date().toLocaleString('zh-CN')});
+  }
+  prefs.records=prefs.records.slice(0,30);
+  save();
+  const present=()=>{
+    if(view!=='battle'||room()?.game?.id!==g.id)return;
+    const ranking=[...g.players].sort((a,b)=>b.score-a.score).map(player=>
+      `<tr${player.id===p.id?' class="self"':''}><td>${esc(playerName(player))}${player.id===p.id?' · 你':''}</td><td>${player.team==='red'?'红队':'蓝队'}</td><td>${player.score}</td></tr>`).join('');
+    const crest=resultCrest(result),pose=independentBuild?resultCharacterMarkup(p.character,result.id):'';
+    const art=pose?`<div class="result-art-pair">${pose}${crest}</div>`:crest;
+    showModal('本局结算',`<div class="result-banner result-${result.id}">${art}<span class="result-outcome">${result.label}</span><h3>${mode(g.mode).name}</h3><p>${esc(endReasonText(g.endReason))} · ${clock(g.time/1000)}</p></div><table class="result-table"><thead><tr><th scope="col">玩家</th><th scope="col">队伍</th><th scope="col">表现分</th></tr></thead><tbody>${ranking}</tbody></table><p class="muted">本局成绩已保存在当前浏览器。</p>`,
+      '<button class="btn secondary" data-action="leave">返回大厅</button><button class="btn primary" data-action="return-room">返回房间</button>','result');
+    void gameAudio.play(result.id);
+  };
+  if(revealDelay>0)setTimeout(present,revealDelay);
+  else present();
+  return true;
+}
 function updateChat(){const el=$('.chat-messages');if(!el||!room())return;const signature=JSON.stringify(room().chat);if(signature!==lastChat){el.innerHTML=chatLines();el.scrollTop=el.scrollHeight;lastChat=signature;}}
 function updateBattle(){const g=room()?.game;if(!g||!$('#arena'))return;const self=g.players.find(p=>p.id===state.session.id);$('#clock').textContent=clock(g.duration-g.time/1000);$('#red-score').textContent=g.scores.red;$('#blue-score').textContent=g.mode==='adventure'?`${g.wave}/${g.totalWaves}`:g.scores.blue;$('#alive-count').textContent=`${g.players.filter(p=>p.alive).length} 人在场`;$('#battle-roster').innerHTML=g.players.map(p=>`<div class="battle-player ${p.team} ${p.alive?'':'out'}"><span class="avatar">${profilePortrait(char(p.character))}</span><span class="player-copy"><strong>${esc(playerName(p))}${p.id===state.session.id?' · 你':''}</strong><small>${char(p.character).name} · ${p.score}分</small></span>${battlePlayerStatus(p)}</div>`).join('');$('#my-stats').innerHTML=self?[['糖泡',self.capacity],['威力',self.range],['速度',self.speed],['针',self.inventory?.needle||0],...(g.mode==='push'||g.mode==='adventure'?[['生命',self.hp]]:[])].map(([n,v])=>`<div class="stat"><small>${n}</small><strong>${v}</strong></div>`).join(''):'';$('#event-list').textContent=g.events.slice(-3).map(e=>e.text).join(' · ');const status=room().paused?'全房暂停':self?.trappedUntil?'被困中：等待队友接触营救，或有针时按1':!self?.alive?self?.respawnAt?'等待复活':'你已离场，正在观战':self?.carrying?'携带包子，返回本方基地！':'对局进行中';if($('#match-state').textContent!==status)$('#match-state').textContent=status;}
 function battlePlayerStatus(player){
@@ -427,6 +459,10 @@ function updateAdventureBanner(game, canvas) {
 const actorPaintState=new WeakMap();
 const RUN_PHASE_RESET_MS=520;
 const RUN_STEP_ART_MS=200;
+function eventFacing(event,fallback){
+  return Number.isInteger(event?.dx)&&Number.isInteger(event.dy)&&Math.abs(event.dx)+Math.abs(event.dy)===1
+    ? {dx:event.dx,dy:event.dy}:fallback;
+}
 const springCourtArt={};
 const springBattleEffects=createSpringBattleEffects();
 const reducedBattleMotion=matchMedia('(prefers-reduced-motion: reduce)');
@@ -455,7 +491,8 @@ function paintBoard(canvas,g,preview=false){
   canvas.style.setProperty('--map-ratio',g.width/g.height);
   ctx.clearRect(0,0,logicalWidth,logicalHeight);ctx.fillStyle='#e5e9d6';ctx.fillRect(0,0,logicalWidth,logicalHeight);
   let history=actorPaintState.get(canvas);
-  if(!history||history.gameId!==g.id){history={gameId:g.id,players:new Map(),monsters:new Map()};actorPaintState.set(canvas,history);}
+  if(!history||history.gameId!==g.id){history={gameId:g.id,players:new Map(),monsters:new Map(),finishedAt:null};actorPaintState.set(canvas,history);}
+  if(g.status==='finished')history.finishedAt??=now;
   const drawScaled=draw=>{ctx.save();ctx.scale(unit,unit);draw();ctx.restore();};
   const festivalEffects=independentBuild&&!preview&&g.map===SPRING_LANTERN_COURT.id
     ?springBattleEffects.forBoard(g,reducedBattleMotion.matches):null;
@@ -473,12 +510,14 @@ function paintBoard(canvas,g,preview=false){
     }
     for(const b of g.blasts){if(festivalEffects?.hazard(ctx,b)||drawBattleBlast(ctx,b.x*64-10,b.y*64-10,84,84)||drawSprite(ctx,0,b.x*64-10,b.y*64-10,84,84,'effects'))continue;const grad=ctx.createRadialGradient(b.x*64+32,b.y*64+32,3,b.x*64+32,b.y*64+32,42);grad.addColorStop(0,'#fff9dfee');grad.addColorStop(.4,'#f7bb4fcc');grad.addColorStop(1,'#f6ca5c00');ctx.fillStyle=grad;ctx.fillRect(b.x*64-10,b.y*64-10,84,84);}
   });
-  const rescueTimes = new Map();
+  const rescueEvents = new Map(), trapStarts = new Map();
   const bubblePlacements = new Map();
   const actorEvents = independentBuild&&!preview?currentSpringPlayerEvents(g.events,g.time):null;
+  const actorTimelines=independentBuild&&!preview?independentActorTimelineEvents(g.events):null;
   if (!preview) {
     for (const event of g.events) {
-      if (event.type === 'rescued') rescueTimes.set(event.playerId, event.time);
+      if (event.type === 'rescued') rescueEvents.set(event.playerId, event);
+      if (event.type === 'trapped') trapStarts.set(event.playerId, event);
       if (independentBuild && event.type === 'bubble-placed') bubblePlacements.set(event.playerId, event);
     }
   }
@@ -497,7 +536,19 @@ function paintBoard(canvas,g,preview=false){
   }});
   const paused=!preview&&independentBuild&&room()?.paused;
   for(const p of g.players){
-    if(!p.alive){history.players.delete(p.id);continue;}
+    const battleEvent=actorTimelines?.get(p.id);
+    if(!p.alive){
+      history.players.delete(p.id);
+      if(battleEvent?.type==='eliminated'){
+        const age=g.time-battleEvent.time+(history.finishedAt===null?0:now-history.finishedAt);
+        const x=battleEvent.x??p.x,y=battleEvent.y??p.y;
+        entities.push({sortY:(y+.8)*cell,draw:()=>{
+          drawIndependentTimelinePose(ctx,p.character,eventFacing(battleEvent,p.facing),x*64+32,y*64+59,110,
+            'elimination',age,{still:reducedBattleMotion.matches?2:undefined});
+        }});
+      }
+      continue;
+    }
     let motion=history.players.get(p.id);
     if(!motion){
       motion={x:p.x,y:p.y,lastMove:-Infinity,start:now,stepAt:-Infinity,stepFacing:null,stepPhase:0,runStartedAt:now};
@@ -517,17 +568,30 @@ function paintBoard(canvas,g,preview=false){
     if(paused||p.trappedUntil)motion.stepAt=-Infinity;
     entities.push({sortY:(p.y+.8)*cell,draw:()=>{
       ctx.fillStyle=p.team==='red'?'#d77972':'#659ac1';ctx.beginPath();ctx.ellipse(p.x*64+32,p.y*64+51,22,8,0,0,Math.PI*2);ctx.fill();
-      const paintedTrapped=!preview&&p.trappedUntil&&drawTrappedArt(ctx,p.character,p.x*64+32,p.y*64+26,{independent:independentBuild});
       const actorCue=actorEvents?.get(p.id);
       const rootX=p.x*64+32,rootY=p.y*64+59;
-      const paintedHurt=!paintedTrapped&&!p.trappedUntil&&actorCue?.type==='damage'&&drawSpringHurtPose(ctx,p.character,rootX,rootY,110);
+      const trap=trapStarts.get(p.id);
+      const trapAge=trap&&trap.until===p.trappedUntil?g.time-trap.time:260;
+      const paintedTrapped=!preview&&p.trappedUntil&&(
+        independentBuild&&independentBubbleMotion.draw(ctx,p.character,'capture',trapAge,rootX,rootY,110,reducedBattleMotion.matches)
+        ||drawTrappedArt(ctx,p.character,rootX,p.y*64+26,{independent:independentBuild}));
+      const hurtHere=battleEvent?.type==='damage'&&(battleEvent.x==null||battleEvent.x===p.x&&battleEvent.y===p.y);
+      const hurtAge=hurtHere?g.time-battleEvent.time:Infinity;
+      const paintedHurt=!paintedTrapped&&!p.trappedUntil&&hurtHere
+        &&(drawIndependentTimelinePose(ctx,p.character,eventFacing(battleEvent,p.facing),rootX,rootY,110,
+          'hurt-recovery',hurtAge,{still:reducedBattleMotion.matches?0:undefined})
+          ||actorCue?.type==='damage'&&drawSpringHurtPose(ctx,p.character,rootX,rootY,110));
+      const rescue=rescueEvents.get(p.id);
+      const escapeAge=g.time-rescue?.time;
+      const paintedEscape=independentBuild&&!preview&&!p.trappedUntil&&!paintedHurt
+        &&rescue&&(rescue.x==null||rescue.x===p.x&&rescue.y===p.y)
+        &&independentBubbleMotion.draw(ctx,p.character,'escape',escapeAge,rootX,rootY,110,reducedBattleMotion.matches);
       const placement=bubblePlacements.get(p.id);
-      const placementFacing=placement&&Number.isInteger(placement.dx)&&Number.isInteger(placement.dy)
-        ?{dx:placement.dx,dy:placement.dy}:p.facing;
-      const paintedPlacement=!paintedTrapped&&!paintedHurt&&!p.trappedUntil
+      const placementFacing=eventFacing(placement,p.facing);
+      const paintedPlacement=!paintedTrapped&&!paintedHurt&&!paintedEscape&&!p.trappedUntil
         &&placement&&placement.x===p.x&&placement.y===p.y
         &&drawIndependentTimelinePose(ctx,p.character,placementFacing,rootX,rootY,110,'bubble-place',g.time-placement.time);
-      if(!paintedTrapped&&!paintedHurt&&!paintedPlacement){
+      if(!paintedTrapped&&!paintedHurt&&!paintedEscape&&!paintedPlacement){
         const stepAge=now-motion.stepAt;
         const animated=!preview&&!p.trappedUntil&&(independentBuild
           ?(stepAge<RUN_STEP_ART_MS&&!reducedBattleMotion.matches
@@ -540,11 +604,11 @@ function paintBoard(canvas,g,preview=false){
       }
       if (!preview) {
         if(!festivalEffects?.shield(ctx,p,rootX,p.y*64+4))drawHeldShield(ctx,p,p.x*64-22,p.y*64-50,108,108);
-        const rescuedAt = rescueTimes.get(p.id);
-        const paintedCue=festivalEffects?.player(ctx,p,actorCue,rootX,p.y*64+28)
+        const paintedCue=(paintedEscape&&escapeAge<210)
+          ||festivalEffects?.player(ctx,p,actorCue,rootX,p.y*64+28,{compositeBubble:paintedEscape})
           ||(p.trappedUntil==null&&drawSpringPlayerCue(ctx,actorCue,rootX,p.y*64+28));
-        if (!paintedCue && rescuedAt !== undefined && p.trappedUntil == null) {
-          drawRescueCue(ctx, g.time - rescuedAt, p.x * 64 + 32, p.y * 64 + 12);
+        if (!paintedCue && rescue && p.trappedUntil == null) {
+          drawRescueCue(ctx,escapeAge,rootX,p.y*64+12);
         }
       }
       if(p.trappedUntil){
@@ -682,7 +746,9 @@ void gameAudio.loadManifest();
 const artLoads=[loadArt(),loadBattleArt({springFestival:independentBuild}),loadMapDirectory().catch(()=>null)];
 if(independentBuild){
   void loadIndependentBattleTimelines();
-  artLoads.push(loadSpringCourtArt(),loadCharacterIdle({independent:true}),loadIndependentRunPoses(),loadTrappedArt({independent:true}),loadSpringPlayerArt(),springBattleEffects.load());
+  void loadSpringResultCharacters();
+  artLoads.push(loadSpringCourtArt(),loadCharacterIdle({independent:true}),loadIndependentRunPoses(),
+    loadTrappedArt({independent:true}),loadSpringPlayerArt(),springBattleEffects.load(),independentBubbleMotion.load());
 }
 if(!independentBuild){
   loadTrappedArt();

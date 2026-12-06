@@ -88,7 +88,12 @@ export function loadIndependentRunPoses() {
 
 export function independentBattleTimelines(data) {
   const directions = ['N', 'E', 'S', 'W'];
-  const actions = {run: {replay: 'loop', count: 4}, 'bubble-place': {replay: 'once', count: 3}};
+  const actions = {
+    run: {replay: 'loop', count: 4},
+    'bubble-place': {replay: 'once', count: 3},
+    'hurt-recovery': {replay: 'once', count: 3},
+    elimination: {replay: 'once', count: 3},
+  };
   const identities = new Set(Object.values(aliases));
   const anchor = data?.groundAnchorTopLeftPx;
   const canvas = data?.canvasWH;
@@ -137,21 +142,53 @@ export function loadIndependentBattleTimelines() {
       });
       for (const frame of clip.frames) files.add(frame.file);
     }
-    await Promise.all([...files].map(async file => {
-      const image = await loadFrame(file);
-      if (image) independentTimelineImages.set(file, image);
-    }));
+    const pending = files.values();
+    const decode = async () => {
+      for (const file of pending) {
+        const image = await loadFrame(file);
+        if (image) independentTimelineImages.set(file, image);
+      }
+    };
+    await Promise.all(Array.from({length: 8}, decode));
   })().catch(() => {});
   return independentTimelinePromise;
 }
 
-export function drawIndependentTimelinePose(ctx, id, facing, x, y, size, action, elapsedMs) {
+export function drawIndependentTimelinePose(ctx, id, facing, x, y, size, action, elapsedMs, {still} = {}) {
   const clip = independentTimelines.get(`${characterMotionId(id)}/${action}/${motionDirection(facing)}`);
   if (!clip || !Number.isFinite(elapsedMs) || elapsedMs < 0 || !(size > 0)) return false;
   if (clip.replay === 'once' && elapsedMs >= clip.durationMs) return false;
   const phase = elapsedMs % clip.durationMs;
-  const frame = clip.frames.find(frame => phase < frame.startMs + frame.durationMs);
+  const frame = clip.frames[still] ?? clip.frames.find(frame => phase < frame.startMs + frame.durationMs);
   return drawPose(ctx, {...frame, width: clip.width, anchor: clip.anchor}, x, y, size);
+}
+
+export function independentActorTimelineEvents(events) {
+  const active = new Map();
+  for (const event of events) {
+    if (!event.playerId || !Number.isFinite(event.time)) continue;
+    if (event.type === 'eliminated' || (event.type === 'damage' && event.hp > 0)) {
+      active.set(event.playerId, event);
+    } else if (event.type === 'respawn') {
+      active.delete(event.playerId);
+    }
+  }
+  return active;
+}
+
+export function independentEliminationDelay(game) {
+  const events = independentActorTimelineEvents(game.events);
+  let delay = 0;
+  for (const player of game.players) {
+    const event = events.get(player.id);
+    if (player.alive || event?.type !== 'eliminated') continue;
+    const direction = motionDirection(event) ?? motionDirection(player.facing);
+    const clip = independentTimelines.get(characterMotionId(player.character) + '/elimination/' + direction);
+    if (!clip || !clip.frames.every(frame => independentTimelineImages.has(frame.file))) continue;
+    const age = game.time - event.time;
+    if (age >= 0) delay = Math.max(delay, clip.durationMs - age);
+  }
+  return delay;
 }
 
 function clipFor(id, { action = 'run', direction = 'S', allowCandidate = false } = {}) {

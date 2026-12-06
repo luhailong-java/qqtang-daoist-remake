@@ -190,7 +190,7 @@ export function createSpringBattleEffects({fetchImpl = globalThis.fetch,
         }
         return false;
       },
-      player(ctx, player, cue, x, y) {
+      player(ctx, player, cue, x, y, {compositeBubble = false} = {}) {
         const extra = actorCues.get(player.id)?.get('item');
         if (extra?.type === 'pickup') {
           draw(ctx, 'pickup', extra.item, extra.age, x, y - 54, 38,
@@ -199,7 +199,7 @@ export function createSpringBattleEffects({fetchImpl = globalThis.fetch,
           draw(ctx, 'bun', extra.type, extra.age, x + 15, y - 14, 62);
         }
         if (!cue || player.trappedUntil != null) return false;
-        if (cue.type === 'rescued' && !reducedMotion) {
+        if (cue.type === 'rescued' && !reducedMotion && !compositeBubble) {
           draw(ctx, 'breakBubble', 'breakBubble', cue.age, x, y, 94);
         }
         const [size, offset] = playerCues[cue.type];

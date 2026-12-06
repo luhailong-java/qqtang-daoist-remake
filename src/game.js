@@ -140,9 +140,10 @@ function eliminate(g,p,killerId=null){
   if(!p.alive)return;const killer=byId(g,killerId||p._trappedBy);p.alive=false;p.trappedUntil=null;p._trappedBy=null;dropBun(g,p);
   p.respawnAt=g.mode==='brawl'?g.time+3000:g.mode==='bun'?g.time+10000:null;
   if(killer&&killer!==p&&killer.team!==p.team){killer.score+=100;if(g.mode==='brawl')g.scores[killer.team]++;}
-  emit(g,'eliminated',{playerId:p.id,by:killer?.id||null,respawnAt:p.respawnAt});
+  emit(g,'eliminated',{playerId:p.id,by:killer?.id||null,respawnAt:p.respawnAt,
+    x:p.x,y:p.y,dx:p.facing.dx,dy:p.facing.dy});
 }
-function rescue(g,p,rescuerId){p.trappedUntil=null;p._trappedBy=null;p.invulnerableUntil=g.time+1000;const rescuer=byId(g,rescuerId);if(rescuer&&rescuer!==p)rescuer.score+=30;emit(g,'rescued',{playerId:p.id,by:rescuerId});}
+function rescue(g,p,rescuerId){p.trappedUntil=null;p._trappedBy=null;p.invulnerableUntil=g.time+1000;const rescuer=byId(g,rescuerId);if(rescuer&&rescuer!==p)rescuer.score+=30;emit(g,'rescued',{playerId:p.id,by:rescuerId,x:p.x,y:p.y});}
 function contacts(g){
   const free=g.players.filter(p=>p.alive&&p.trappedUntil===null);
   for(const p of g.players.filter(p=>p.alive&&p.trappedUntil!==null)){
@@ -150,7 +151,12 @@ function contacts(g){
     if(enemy){eliminate(g,p,enemy.id);continue;}const friend=nearby.find(other=>other.team===p.team);if(friend)rescue(g,p,friend.id);
   }
 }
-function damage(g,p,ownerId=null){if(!p.alive||p.invulnerableUntil>g.time)return;p.hp=Math.max(0,p.hp-1);p.invulnerableUntil=g.time+1000;emit(g,'damage',{playerId:p.id,hp:p.hp,by:ownerId});if(p.hp<=0)eliminate(g,p,ownerId);}
+function damage(g,p,ownerId=null){
+  if(!p.alive||p.invulnerableUntil>g.time)return;
+  p.hp=Math.max(0,p.hp-1);p.invulnerableUntil=g.time+1000;
+  emit(g,'damage',{playerId:p.id,hp:p.hp,by:ownerId,x:p.x,y:p.y,dx:p.facing.dx,dy:p.facing.dy});
+  if(p.hp<=0)eliminate(g,p,ownerId);
+}
 function hitPlayer(g,p){
   if(!p.alive||p.trappedUntil!==null||p.invulnerableUntil>g.time)return;const blast=g.blasts.find(b=>b.x===p.x&&b.y===p.y);if(!blast)return;
   if(p.shield){

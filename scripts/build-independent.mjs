@@ -3,10 +3,13 @@ import {lstat,mkdir,mkdtemp,readFile,realpath,rename,rm,writeFile} from 'node:fs
 import path from 'node:path';
 import {CLASSIC_CHARACTER_APPEARANCES,CLASSIC_PROFILE_PORTRAITS,matchesClassicCharacterFrame} from '../src/classic-character-identity.js';
 import {SPRING_INTERFACE_ART} from '../src/spring-interface-art.js';
-import {SPRING_RESULT_MOTION} from '../src/result-art.js';
+import {
+  SPRING_RESULT_MOTION,SPRING_RESULT_CHARACTER_MANIFEST,SPRING_RESULT_CHARACTER_TRANSITIONS,resultCharacterClips,
+} from '../src/result-art.js';
 import {SPRING_BATTLE_EFFECT_MANIFESTS,battleEffectClips} from '../src/spring-battle-effects.js';
 import {INDEPENDENT_BATTLE_TIMELINE_MANIFEST,independentBattleTimelines} from '../src/character-motion.js';
 import {SPRING_MONSTER_MOTION_MANIFESTS,springMonsterMotionFrames} from '../src/render-battle-art.js';
+import {INDEPENDENT_BUBBLE_MOTION,independentBubbleMotionClip} from '../src/trapped-art.js';
 
 const root=await realpath(path.resolve(import.meta.dirname,'..'));
 const output=path.join(root,'dist-independent');
@@ -16,6 +19,7 @@ const allowed=new Set(Array.isArray(files)?files:[]);
 const resultAnimations=new Set(Object.values(SPRING_RESULT_MOTION));
 const springBossArrival='assets/creatures/spring-festival-boss-arrival-v1/manifest.json';
 const springMonsterMotion=Object.values(SPRING_MONSTER_MOTION_MANIFESTS).flatMap(clips=>Object.values(clips));
+const springBubbleMotion=Object.values(INDEPENDENT_BUBBLE_MOTION).flatMap(clips=>Object.values(clips));
 const fixedFiles=new Set(['index.html','启动灵葫大作战.cmd','package.json',listFile,'scripts/serve-independent.mjs',
   'server/app.mjs','server/independent-map-catalog.mjs']);
 const runtimeJson=new Set(['assets/art.json','assets/audio/original-v1/manifest.json',
@@ -29,7 +33,8 @@ const runtimeJson=new Set(['assets/art.json','assets/audio/original-v1/manifest.
   'assets/characters/classics-independent-hurt-v1/manifest.json',
   'assets/effects/spring-festival-player-events-v1/manifest.json',
   'assets/characters/classics-independent-trapped-v1/manifest.json',springBossArrival,
-  INDEPENDENT_BATTLE_TIMELINE_MANIFEST,...Object.values(SPRING_BATTLE_EFFECT_MANIFESTS),...springMonsterMotion]);
+  INDEPENDENT_BATTLE_TIMELINE_MANIFEST,SPRING_RESULT_CHARACTER_MANIFEST,
+  ...Object.values(SPRING_BATTLE_EFFECT_MANIFESTS),...springMonsterMotion,...springBubbleMotion]);
 const forbidden=/qqtang|native-client|provenance|references?|candidates?|source-(?:decoded|preview)|\b(?:native|legacy|backup|history)\b/i;
 const isRuntimeFile=file=>typeof file==='string' && !forbidden.test(file)
   && (fixedFiles.has(file) || runtimeJson.has(file) || resultAnimations.has(file) || /^src\/[a-z0-9-]+\.(?:js|css)$/.test(file)
@@ -276,6 +281,16 @@ const publishedMonsters=await Promise.all(springMonsterMotion.map(async file=>{
   for(const frame of clip.frames)trackAsset(frame.file,frame.sha256);
   return [file,clip];
 }));
+const publishedBubbleMotion=await Promise.all(springBubbleMotion.map(async file=>{
+  const clip=independentBubbleMotionClip(await readJson(file),file);
+  for(const frame of clip.frames)trackAsset(frame.file,frame.sha256);
+  return [file,clip];
+}));
+const resultTransitionSources=Object.fromEntries(await Promise.all(
+  Object.entries(SPRING_RESULT_CHARACTER_TRANSITIONS).map(async ([identity,path])=>[identity,await readJson(path)]),
+));
+const publishedResultCharacters=resultCharacterClips(await readJson(SPRING_RESULT_CHARACTER_MANIFEST),resultTransitionSources);
+for(const clip of publishedResultCharacters.clips)for(const frame of clip.frames)trackAsset(frame.file,frame.sha256);
 const generated=new Map([
   ['index.html',index.replace('</head>','<meta name="linghu-build" content="independent"></head>')],
   ['package.json',{name:'linghu-independent-preview',private:true,type:'module',
@@ -302,6 +317,8 @@ const generated=new Map([
   [INDEPENDENT_BATTLE_TIMELINE_MANIFEST,publishedHeroTimelines],
   ...publishedEffects,
   ...publishedMonsters,
+  ...publishedBubbleMotion,
+  [SPRING_RESULT_CHARACTER_MANIFEST,publishedResultCharacters],
   ['assets/runtime/battle-props-20261112/manifest.json',await selectedImages('assets/runtime/battle-props-20261112/manifest.json',
     'pieces','slot',['needle','shield','bun'])],
 ]);
