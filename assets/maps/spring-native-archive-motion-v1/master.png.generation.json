@@ -1,0 +1,36 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "size_requested": "1536x1024",
+  "background_requested": "transparent",
+  "key_source": "dpapi_slot_1",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "references": [
+    "assets/maps/spring-exploration-boulder-16005-v1/00-boulder.png",
+    "assets/maps/spring-flame-ritual-skull-v1/03-crest.png",
+    "assets/maps/spring-electric-ritual-skull-v1/00-paired.png"
+  ],
+  "output_path": "assets/maps/spring-native-archive-motion-v1/master.png",
+  "sha256": "5d8ff0df4716f4df864eee52dfc46d8095dff2070680693b0c86a32d2c84d263",
+  "bytes": 1904173,
+  "created_utc": "2026-12-06T12:52:42Z",
+  "usage": {
+    "input_tokens": 881,
+    "input_tokens_details": {
+      "image_tokens": 440,
+      "text_tokens": 441
+    },
+    "output_tokens": 5488,
+    "output_tokens_details": {
+      "image_tokens": 5488,
+      "text_tokens": 0
+    },
+    "total_tokens": 6369
+  }
+}
