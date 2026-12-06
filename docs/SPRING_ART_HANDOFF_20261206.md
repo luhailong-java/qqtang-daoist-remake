@@ -1,0 +1,23 @@
+# 《灵葫大作战》春节美术交付与验收
+
+## 独立版
+
+`linghu-spring-preview-20261206.zip` 包含 626 个运行文件，SHA-256 为 `f584e9f2d62f883df4a16874f87952ba86535491005ed98ff91689af17d32e81`。成包逐文件核对，523 张 PNG 与 APNG 从实际 HTTP 入口读回并校验字节和类型。113 项自动测试全部通过。 [发行清单](../release-file-list.json)
+
+- 关羽、林冲、孙悟空和赵云各有朱绢暖金与靛绢银边两张原创试穿图，连同原有服饰覆盖 12 种可选组合，浏览器刷新后保留选择。 [逐图路径和界面用途](../assets/ui/spring-wardrobe-portraits-v1/README.md)
+- 普通竞技、比武、推箱、抢包山、足球和合作探险均走查实际对局。桌面和触屏覆盖登录、建房、准备、对局及胜负结算。合作探险进入第三波并绘制首领三帧登场。林冲推射根据服务器确认的方向绘制现有四向推箱画稿，箱子被挡和实际位移均已实测。 [角色对局画稿](../assets/characters/classics-battle-motion-timelines-v1/README.md) · [推箱画稿](../assets/characters/classics-lin-chong-box-push-v1/README.md)
+
+## 原生客户端
+
+在指定客户端 `QQTang-Local/runtime/client-patched` 对 79 份清单做联合静态读回，确认 5,333 个图形资源、8,219 个非空帧位，其中 1,523 个包内资源和 3,810 个松散资源。固定留存地图共 377 张。已放置且能解码的 609 个站立资源中已替换 544 个，已有正生命期爆毁结构的 85 个资源中已替换 35 个。统计对应本次读回的安装快照，原生实机画面待验收。
+
+| 本次交付 | 逐图路径、用途与验收 |
+| --- | --- |
+| 张飞待机与机关触发，31 帧位 | [张飞动作](../assets/native-client-characters/player-pilot-v1/classics-zhang-fei-idle-trigger-v1/README.md) |
+| 关羽四向站立和行走的冠巾、脸谱，56 帧位 | [关羽动作](../assets/native-client-characters/player-pilot-v1/classics-guan-yu-native-head-motion-v1/README.md) |
+| 攻击、毒息、火、冰与雷五个预警，12 种战斗道具提示，15 种探险消耗品提示 | [战斗预警](../assets/native-client-effects/spring-native-combat-warnings-v1/README.md) · [对局道具](../assets/native-client-effects/spring-native-consumable-cues-v1/DELIVERY.md) · [探险消耗品](../assets/native-client-effects/spring-native-adventure-consumable-cues-v1/DELIVERY.md) |
+| 17 件高频场景物件，矿洞驿牌与地毯边，城镇朱门神龛 | [高频地图物件](../assets/maps/spring-native-frequent-props-v1/README.md) · [矿洞物件](../assets/maps/spring-native-mine-objects-v1/README.md) · [朱门神龛](../assets/maps/spring-native-preview-dependency-props-v1/README.md) |
+| 田野破坏与触发，机械破坏，赛场石座、矿石和冰棘牌破坏 | [田野](../assets/maps/spring-native-field-breaks-v1/README.md) · [机械](../assets/maps/spring-native-machine-breaks-v1/README.md) · [高频破坏](../assets/maps/spring-native-popular-breaks-v1/README.md) |
+| 50 个探险关卡共用的 12 张原创章节图，6 张矿洞图、随机地图卡和水面 01 | [探险选图](../assets/native-client-ui/spring-native-pve-map-previews-v1/README.md) · [矿洞选图](../assets/native-client-ui/spring-native-mine-room-previews-v1/README.md) · [随机入口](../assets/native-client-ui/spring-native-random-room-preview-v1/README.md) · [水面 01](../assets/native-client-ui/spring-native-water01-room-preview-v1/README.md) |
+
+赤陶罐妖和云角玉犀各有七张原创姿势，原生绑定仍需要同版本的 `battlefield_map1603.xml` 与 `battlefield_map1606.xml` 授权导出，以确定各自的 `ImageID`。其余原生角色的装备组合、待替换的地图资源及实机的遮挡、可读性和播放速度仍有验收工作。 [怪物绑定证据](../assets/creatures/spring-native-npc-imageid-static-audit-v2/README.md)
