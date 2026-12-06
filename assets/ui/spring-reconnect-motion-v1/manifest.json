@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "file": "assets/ui/spring-reconnect-motion-v1/master-v1.png",
+    "sha256": "3cb4a8caba7cb228811373487b89d949941ac6084a6978f6120865b81cde8ec3",
+    "receipt": {
+      "file": "assets/ui/spring-reconnect-motion-v1/master-v1.png.generation.json",
+      "sha256": "f4e91e7dcde7cc715fb1527c7c805703ddf66c1b13f958f4e1ff3dcd701e4b5b"
+    },
+    "prompt": {
+      "file": "assets/ui/spring-reconnect-motion-v1/prompt-v1.txt",
+      "sha256": "e698f57e0e065501f996cdcffcebe0036414718758e10566bcc082a7495aa7bc"
+    },
+    "references": [
+      {
+        "file": "assets/ui/spring-network-states-v1/reconnecting.png",
+        "sha256": "2fd0feb62921393a14928c9dac4bfec82cd310387981cbf90aff872931f5878c"
+      },
+      {
+        "file": "assets/ui/spring-network-states-v1/online.png",
+        "sha256": "73e3bfa2ed211f270d351c5977560327ba9211cc8be9b80fdf1b1acb6a3b0c59"
+      },
+      {
+        "file": "references/image/current-20261127/team-ui-v2.png",
+        "sha256": "bc2451d031e4c5bb30bdd80856587dcbbc12564f3bfda8706faa042958859e94"
+      }
+    ]
+  },
+  "buildDependencies": [
+    {
+      "file": "assets/effects/spring-bubble-break-v1/prepare.py",
+      "sha256": "cc4a6cbb5a0ff13556e15075d8b54acd85812fa9073b410a1f2bd555a014059f"
+    },
+    {
+      "file": "assets/ui/spring-network-states-v1/connection-lost.png",
+      "sha256": "268c0ac5899081fd4cbaa804b62eee9db8818dea5a5e46cfe0572144124cc0c4"
+    }
+  ],
+  "anchorTopLeftPx": [
+    82,
+    82
+  ],
+  "frames": {
+    "online-still": {
+      "file": "assets/ui/spring-reconnect-motion-v1/online-still.png",
+      "sha256": "75efd2e0e4010fa575016a207eefed37e6f402ac91b9daaed8225c1a896bfb77",
+      "size": [
+        164,
+        164
+      ],
+      "mode": "RGBA",
+      "sourceFrame": {
+        "file": "assets/ui/spring-network-states-v1/online.png",
+        "sha256": "73e3bfa2ed211f270d351c5977560327ba9211cc8be9b80fdf1b1acb6a3b0c59"
+      },
+      "atlasRectXYWH": [
+        0,
+        0,
+        164,
+        164
+      ]
+    },
+    "reconnecting-still": {
+      "file": "assets/ui/spring-reconnect-motion-v1/reconnecting-still.png",
+      "sha256": "7df8c1ba40cb36df5ec6ad67fa55fa9cabd7247ba0c079f3f7ca33212da20ff5",
+      "size": [
+        164,
+        164
+      ],
+      "mode": "RGBA",
+      "sourceFrame": {
+        "file": "assets/ui/spring-network-states-v1/reconnecting.png",
+        "sha256": "2fd0feb62921393a14928c9dac4bfec82cd310387981cbf90aff872931f5878c"
+      },
+      "atlasRectXYWH": [
+        164,
+        0,
+        164,
+        164
+      ]
+    },
+    "connection-lost-still": {
+      "file": "assets/ui/spring-reconnect-motion-v1/connection-lost-still.png",
+      "sha256": "66e2d81379a19b7d831febde402c3a532183ee6af738c028fd8c88f630f57863",
+      "size": [
+        164,
+        164
+      ],
+      "mode": "RGBA",
+      "sourceFrame": {
+        "file": "assets/ui/spring-network-states-v1/connection-lost.png",
+        "sha256": "268c0ac5899081fd4cbaa804b62eee9db8818dea5a5e46cfe0572144124cc0c4"
+      },
+      "atlasRectXYWH": [
+        328,
+        0,
+        164,
+        164
+      ]
+    },
+    "retry-n": {
+      "file": "assets/ui/spring-reconnect-motion-v1/retry-n.png",
+      "sha256": "f0c1804f1962f1ccee307df85b369f220e39999d66ec995ef55225546eb2d0d0",
+      "size": [
+        164,
+        164
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "nativeInkBoundsInRegionLTRB": [
+        156,
+        195,
+        392,
+        328
+      ],
+      "accentCenterTopLeftPx": [
+        82,
+        24
+      ],
+      "changedAt16PxDarkAndLight": [
+        8,
+        6
+      ],
+      "atlasRectXYWH": [
+        492,
+        0,
+        164,
+        164
+      ]
+    },
+    "retry-se": {
+      "file": "assets/ui/spring-reconnect-motion-v1/retry-se.png",
+      "sha256": "b2f3d26378ac8cd6e0eb8fcd0a38a619b5ef31186ec6ad3b4c499a7eba8890bd",
+      "size": [
+        164,
+        164
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "nativeInkBoundsInRegionLTRB": [
+        127,
+        194,
+        356,
+        327
+      ],
+      "accentCenterTopLeftPx": [
+        134,
+        112
+      ],
+      "changedAt16PxDarkAndLight": [
+        10,
+        10
+      ],
+      "atlasRectXYWH": [
+        0,
+        164,
+        164,
+        164
+      ]
+    },
+    "retry-sw": {
+      "file": "assets/ui/spring-reconnect-motion-v1/retry-sw.png",
+      "sha256": "df6cb35ce9fdf3dc2bbb42c270a807e03ae4532f0835efcf371ea7fa4b8d3928",
+      "size": [
+        164,
+        164
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "nativeInkBoundsInRegionLTRB": [
+        156,
+        161,
+        393,
+        297
+      ],
+      "accentCenterTopLeftPx": [
+        30,
+        112
+      ],
+      "changedAt16PxDarkAndLight": [
+        7,
+        5
+      ],
+      "atlasRectXYWH": [
+        164,
+        164,
+        164,
+        164
+      ]
+    },
+    "online-ack": {
+      "file": "assets/ui/spring-reconnect-motion-v1/online-ack.png",
+      "sha256": "ca22042b86e56abb1732e506dd3415024e489b892484d233c73c87950b9923ab",
+      "size": [
+        164,
+        164
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "nativeInkBoundsInRegionLTRB": [
+        77,
+        81,
+        405,
+        377
+      ],
+      "changedAt16PxDarkAndLight": [
+        11,
+        10
+      ],
+      "atlasRectXYWH": [
+        328,
+        164,
+        164,
+        164
+      ]
+    }
+  },
+  "atlas": {
+    "file": "assets/ui/spring-reconnect-motion-v1/reconnect-atlas.png",
+    "sha256": "d581335f1adb28ac6338a3dc95b7bb3a234b6e6326a8384247ac6fd8fb4e5905",
+    "size": [
+      656,
+      328
+    ],
+    "mode": "RGBA"
+  },
+  "clips": {
+    "retry": {
+      "file": "assets/ui/spring-reconnect-motion-v1/retry-preview.apng",
+      "sha256": "192ac76abd0e7a2fd645183b7855d4f4057fbbb2e5641ce1934e215bb465fd81",
+      "frames": [
+        [
+          "retry-n",
+          210
+        ],
+        [
+          "retry-se",
+          210
+        ],
+        [
+          "retry-sw",
+          210
+        ]
+      ],
+      "loop": "indefinite",
+      "durationMs": 630
+    },
+    "recovered": {
+      "file": "assets/ui/spring-reconnect-motion-v1/recovered-preview.apng",
+      "sha256": "68bfea773d9c9a3f93c5a5090175bd6f4161a89f7e46e3d8fbffe2901c421d9e",
+      "frames": [
+        [
+          "online-ack",
+          145
+        ],
+        [
+          "online-still",
+          135
+        ]
+      ],
+      "loop": "once",
+      "durationMs": 280
+    }
+  },
+  "reducedMotionFrames": {
+    "retry": "reconnecting-still",
+    "recovered": "online-still"
+  },
+  "scalePreview": {
+    "file": "assets/ui/spring-reconnect-motion-v1/scale-preview.png",
+    "sha256": "8514dea8135d91d7b0b319036e67172e56bdf20680b5a0b064be9c5acb12e67a",
+    "size": [
+      490,
+      177
+    ],
+    "mode": "RGB"
+  },
+  "userVisualAccepted": false
+}
