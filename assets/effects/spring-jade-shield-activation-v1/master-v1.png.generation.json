@@ -1,0 +1,35 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "size_requested": "1024x1024",
+  "background_requested": "transparent",
+  "key_source": "dpapi_slot_1",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "references": [
+    "assets/effects/spring-festival-v1/held-shield.png",
+    "assets/ui/spring-festival-v4/court-props/ward-stone.png"
+  ],
+  "output_path": "assets/effects/spring-jade-shield-activation-v1/master-v1.png",
+  "sha256": "f7ce7b4186c34c9b9917a968515b828c6512048bd2b69daa37913cc2dc0d971c",
+  "bytes": 1183764,
+  "created_utc": "2026-12-06T05:00:39Z",
+  "usage": {
+    "input_tokens": 953,
+    "input_tokens_details": {
+      "image_tokens": 512,
+      "text_tokens": 441
+    },
+    "output_tokens": 7024,
+    "output_tokens_details": {
+      "image_tokens": 7024,
+      "text_tokens": 0
+    },
+    "total_tokens": 7977
+  }
+}

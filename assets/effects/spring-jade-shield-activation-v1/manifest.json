@@ -1,0 +1,213 @@
+{
+  "schemaVersion": 1,
+  "trigger": {
+    "event": "pickup",
+    "item": "shield"
+  },
+  "anchorTopLeftPx": [
+    128,
+    128
+  ],
+  "clearOpeningRadiusPx": 72,
+  "anchorBottomLeftNormalized": [
+    0.5,
+    0.5
+  ],
+  "source": {
+    "file": "assets/effects/spring-jade-shield-activation-v1/master-v1.png",
+    "sha256": "f7ce7b4186c34c9b9917a968515b828c6512048bd2b69daa37913cc2dc0d971c",
+    "receipt": {
+      "file": "assets/effects/spring-jade-shield-activation-v1/master-v1.png.generation.json",
+      "sha256": "375aa906997f4f80175c17128b052d19a90df6593f6bf5b49f25f75597b306f0"
+    },
+    "prompt": {
+      "file": "assets/effects/spring-jade-shield-activation-v1/prompt-v1.txt",
+      "sha256": "0266c3e36e8a05a2fbe3d489924878f25fa3420acb00795b979701c65e391e70"
+    },
+    "references": [
+      {
+        "file": "assets/effects/spring-festival-v1/held-shield.png",
+        "sha256": "0e810bac8529c3abbd1ad77df0c2b72f14bd4d5cd4042c4ed03862df5bef97a0"
+      },
+      {
+        "file": "assets/ui/spring-festival-v4/court-props/ward-stone.png",
+        "sha256": "8cc2a3ff144e17ed81014f7621b384c40858b78882e64d6880de0cf5a328b61c"
+      }
+    ]
+  },
+  "buildDependencies": [
+    {
+      "file": "assets/effects/spring-bubble-break-v1/prepare.py",
+      "sha256": "cc4a6cbb5a0ff13556e15075d8b54acd85812fa9073b410a1f2bd555a014059f"
+    },
+    {
+      "file": "assets/characters/classics-independent-battle-v1/sun-wukong/s.png",
+      "sha256": "9cf06f320cde0e16421b8bbf3cabb8b1dde5a893d6f0f5eeb6f67e6a1adb4e63"
+    }
+  ],
+  "frames": [
+    {
+      "file": "assets/effects/spring-jade-shield-activation-v1/01-arrive.png",
+      "sha256": "6dc8f2cfd7c9aa192c3be928bf54130be7b87b76d12f768d4752cfcd94302257",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "sourceBoundsInRegionLTRB": [
+        55,
+        51,
+        456,
+        450
+      ],
+      "targetDiameterPx": 208,
+      "durationMs": 70,
+      "atlasRectXYWH": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "visibleBoundsLTRB": [
+        24,
+        24,
+        232,
+        231
+      ],
+      "visiblePixelsAt32Px": 216,
+      "openingEdgeNoiseClearedPx": 11
+    },
+    {
+      "file": "assets/effects/spring-jade-shield-activation-v1/02-close.png",
+      "sha256": "8aba3d9dc0eb2af116596b067ae007692d678daed60685be1e39d1364b44319b",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "sourceBoundsInRegionLTRB": [
+        54,
+        51,
+        456,
+        450
+      ],
+      "targetDiameterPx": 219,
+      "durationMs": 75,
+      "atlasRectXYWH": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "visibleBoundsLTRB": [
+        18,
+        19,
+        237,
+        236
+      ],
+      "visiblePixelsAt32Px": 283,
+      "openingEdgeNoiseClearedPx": 0
+    },
+    {
+      "file": "assets/effects/spring-jade-shield-activation-v1/03-latch.png",
+      "sha256": "b070c5e17f341d88a7758dd1fee3f2dbfcc4feb05caa4146c762cf08f5783ef4",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "sourceBoundsInRegionLTRB": [
+        55,
+        52,
+        456,
+        450
+      ],
+      "targetDiameterPx": 226,
+      "durationMs": 80,
+      "atlasRectXYWH": [
+        512,
+        0,
+        256,
+        256
+      ],
+      "visibleBoundsLTRB": [
+        15,
+        16,
+        241,
+        240
+      ],
+      "visiblePixelsAt32Px": 296,
+      "openingEdgeNoiseClearedPx": 0
+    },
+    {
+      "file": "assets/effects/spring-jade-shield-activation-v1/04-held.png",
+      "sha256": "0e810bac8529c3abbd1ad77df0c2b72f14bd4d5cd4042c4ed03862df5bef97a0",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceFrame": {
+        "file": "assets/effects/spring-festival-v1/held-shield.png",
+        "sha256": "0e810bac8529c3abbd1ad77df0c2b72f14bd4d5cd4042c4ed03862df5bef97a0"
+      },
+      "durationMs": 95,
+      "atlasRectXYWH": [
+        768,
+        0,
+        256,
+        256
+      ],
+      "visibleBoundsLTRB": [
+        13,
+        13,
+        239,
+        239
+      ],
+      "visiblePixelsAt32Px": 339,
+      "openingEdgeNoiseClearedPx": 0
+    }
+  ],
+  "atlas": {
+    "file": "assets/effects/spring-jade-shield-activation-v1/shield-activation-atlas.png",
+    "sha256": "b1cc5dacb5ce09bb7384a3fda2f7dd3cfe1a07464d2940fec92408fec0a244d4",
+    "size": [
+      1024,
+      256
+    ],
+    "mode": "RGBA"
+  },
+  "preview": {
+    "file": "assets/effects/spring-jade-shield-activation-v1/shield-activation-preview.apng",
+    "sha256": "760f643cbae337209317e617d80182ff406325481b4c1360502193d695b7b99b",
+    "durationMs": 320
+  },
+  "scalePreview": {
+    "file": "assets/effects/spring-jade-shield-activation-v1/scale-preview.png",
+    "sha256": "1b00b13a3ca324638623eb8b705e3e94f7ba484a28c381ec8da20fbeb650b0d2",
+    "size": [
+      564,
+      275
+    ],
+    "mode": "RGB"
+  },
+  "userVisualAccepted": false
+}
