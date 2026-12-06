@@ -2,12 +2,15 @@ import {createHash} from 'node:crypto';
 import {lstat,mkdir,mkdtemp,readFile,realpath,rename,rm,writeFile} from 'node:fs/promises';
 import path from 'node:path';
 import {CLASSIC_CHARACTER_APPEARANCES,CLASSIC_PROFILE_PORTRAITS,matchesClassicCharacterFrame} from '../src/classic-character-identity.js';
+import {SPRING_INTERFACE_ART} from '../src/spring-interface-art.js';
+import {SPRING_RESULT_MOTION} from '../src/result-art.js';
 
 const root=await realpath(path.resolve(import.meta.dirname,'..'));
 const output=path.join(root,'dist-independent');
 const listFile='release-file-list.json';
 const {files}=JSON.parse(await readFile(path.join(root,listFile),'utf8'));
 const allowed=new Set(Array.isArray(files)?files:[]);
+const resultAnimations=new Set(Object.values(SPRING_RESULT_MOTION));
 const fixedFiles=new Set(['index.html','启动灵葫大作战.cmd','package.json',listFile,'scripts/serve-independent.mjs',
   'server/app.mjs','server/independent-map-catalog.mjs']);
 const runtimeJson=new Set(['assets/art.json','assets/audio/original-v1/manifest.json',
@@ -23,7 +26,7 @@ const runtimeJson=new Set(['assets/art.json','assets/audio/original-v1/manifest.
   'assets/characters/classics-independent-trapped-v1/manifest.json']);
 const forbidden=/qqtang|native-client|provenance|references?|candidates?|source-(?:decoded|preview)|\b(?:native|legacy|backup|history)\b/i;
 const isRuntimeFile=file=>typeof file==='string' && !forbidden.test(file)
-  && (fixedFiles.has(file) || runtimeJson.has(file) || /^src\/[a-z0-9-]+\.(?:js|css)$/.test(file)
+  && (fixedFiles.has(file) || runtimeJson.has(file) || resultAnimations.has(file) || /^src\/[a-z0-9-]+\.(?:js|css)$/.test(file)
     || /^assets\/(?:[a-z0-9-]+\/)+[a-z0-9][a-z0-9-]*\.(?:png|wav)$/.test(file));
 if(!Array.isArray(files)||allowed.size!==files.length||!files.every(isRuntimeFile)
     ||[...fixedFiles,...runtimeJson].some(file=>!allowed.has(file))){
@@ -76,7 +79,7 @@ async function selectedAudio(file){
   return {schemaVersion:1,pieces:source.pieces.map(({cue,file,sha256})=>({cue,file:trackAsset(file,sha256),sha256}))};
 }
 function validateBytes(file,bytes){
-  if(file.endsWith('.png')&&!bytes.subarray(0,8).equals(Buffer.from('89504e470d0a1a0a','hex')))throw new Error('Expected a local PNG, not a pointer: '+file);
+  if(/\.a?png$/.test(file)&&!bytes.subarray(0,8).equals(Buffer.from('89504e470d0a1a0a','hex')))throw new Error('Expected a local PNG, not a pointer: '+file);
   if(file.endsWith('.wav')&&(bytes.toString('ascii',0,4)!=='RIFF'||bytes.toString('ascii',8,12)!=='WAVE'))throw new Error('Expected a local WAV, not a pointer: '+file);
   if(hashChecks.has(file)&&createHash('sha256').update(bytes).digest('hex')!==hashChecks.get(file))throw new Error('Runtime asset hash mismatch: '+file);
   if(file.endsWith('.css')){
@@ -117,6 +120,15 @@ const [springControls,springHud,springResults,springRoomStates,...springScenes]=
   ...['lobby','room','shop'].map(scene=>readJson(springUi+'/scenes/'+scene+'/master-v1.png.generation.json')),
 ]);
 for(const {file,sha256} of [...springControls.controls,...springResults.exports,...springScenes])trackAsset(file,sha256);
+const clipManifest=await readJson('assets/ui/spring-result-crest-motion-v1/manifest.json');
+for(const [id,file] of Object.entries(SPRING_RESULT_MOTION)){
+  const {animation,stillAndReducedMotion}=select(clipManifest.clips,'id',id);
+  const still=select(springResults.exports,'file',stillAndReducedMotion.file);
+  if(animation.file!==file||animation.playCount!==1||still.sha256!==stillAndReducedMotion.sha256){
+    throw new Error('Result animation differs from its supported static crest: '+id);
+  }
+  trackAsset(file,animation.sha256);
+}
 for(const {file,sha256} of springHud.exports)trackAsset(springUi+'/hud/'+file,sha256);
 for(const {file,sha256} of springRoomStates.exports)trackAsset(springUi+'/room-states/'+file,sha256);
 const springInterface='assets/ui/spring-festival-v3';
@@ -144,6 +156,14 @@ for(const [group,ids] of Object.entries(settingsAssets)){
   }
 }
 for(const {file,sha256} of Object.values(CLASSIC_PROFILE_PORTRAITS))trackAsset(file,sha256);
+for(const [folder,key,icons] of SPRING_INTERFACE_ART){
+  const prefix=`assets/ui/${folder}/`;
+  const manifest=await readJson(prefix+'manifest.json');
+  for(const icon of Object.values(icons)){
+    const file=`${prefix}${icon}.png`;
+    trackAsset(file,select(manifest[key],'file',file).sha256);
+  }
+}
 const idleFile='assets/characters/classics-independent-battle-v1/manifest.json';
 const runFile='assets/characters/classics-independent-run-v1/manifest.json';
 const alternateRunFile='assets/characters/classics-independent-run-v2/manifest.json';

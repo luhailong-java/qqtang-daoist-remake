@@ -13,8 +13,14 @@
 
 本地固定源的可查规格为 ASF、WMV2、640 × 480、24 fps、约 66.79 秒，音轨为 44.1 kHz 双声道 WMA2。成片解码 1603 帧及新建静音流，ASF 声明播放长度 66.838 秒。已用 Windows 文件属性核对 24 fps 声明和显示尺寸。固定源只用于读取容器和显示属性，构建输入为上述自有画稿。 [源规格与哈希](source-envelope.json) · [候选编码和独立解码证据](encoding-receipt.json) · [文件清单](manifest.json)
 
-在仓库根目录运行以下命令，可重放 4 张定帧和短版 APNG，并核对完整 ASF 字节、音视频流和时长。需要重编码时移除 `--check`，再用 `--ffmpeg` 指定 FFmpeg 7.1 可执行文件。加上 `--ffmpeg` 也能在复验时重新解完整 WMV。安装与原生宿主播放待验。 [编码工具的固定 Windows wheel](https://pypi.org/project/imageio-ffmpeg/0.6.0/) · [ASF 容器结构](https://learn.microsoft.com/en-us/windows/desktop/medfound/asf-file-structure)
+在仓库根目录运行以下命令，可重放 4 张定帧和短版 APNG，并核对完整 ASF 字节、音视频流和时长。需要重编码时移除 `--check`，再用 `--ffmpeg` 指定 FFmpeg 7.1 可执行文件。加上 `--ffmpeg` 也能在复验时重新解完整 WMV。原生宿主播放待验。 [编码工具的固定 Windows wheel](https://pypi.org/project/imageio-ffmpeg/0.6.0/) · [ASF 容器结构](https://learn.microsoft.com/en-us/windows/desktop/medfound/asf-file-structure)
 
 ```sh
 python -B assets/native-client-ui/spring-launch-intro-v1/prepare.py --check
 ```
+
+## 安装与恢复
+
+2026-12-06 已安装进用户的 `QQTang-Local/runtime/client-patched/QQT2.wmv`，静态回读与仓内成片完全一致。原片和回执保存在项目忽略的备份目录。原生播放待目验。 [安装回执](../../../docs/native-spring-intro-installation-20261206.json)
+
+`python -B assets/native-client-ui/spring-launch-intro-v1/install.py --client-root <QQTang-Local/runtime/client-patched>` 默认只核对文件。加 `--apply` 安装，加 `--restore` 恢复经哈希核对的原片。已在隔离目录复验安装、重复安装和恢复。
