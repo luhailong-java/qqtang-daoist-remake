@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 1,
+  "event": "box-broken",
+  "prop": "spring-court-gift-crate",
+  "canvasSize": [
+    256,
+    256
+  ],
+  "footprintTiles": [
+    1,
+    1
+  ],
+  "groundAnchorTopLeftPx": [
+    128,
+    220
+  ],
+  "anchorBottomLeftNormalized": [
+    0.5,
+    0.140625
+  ],
+  "previewFrameTimesMs": [
+    100,
+    110,
+    140,
+    180,
+    90
+  ],
+  "source": {
+    "file": "assets/maps/spring-festival-gift-crate-break-v1/master-v1.png",
+    "sha256": "3cbdee8593911f603321f19251090e9024c01d7f8e7a8823aa2c64a287332b1a"
+  },
+  "actualInputs": [
+    {
+      "file": "assets/ui/spring-festival-v4/court-props/gift-crate.png",
+      "sha256": "c8743acb02db88914b13ca4fe7bd5e57147cc05c21c3280d5bce33c5f44a4eea"
+    },
+    {
+      "file": "assets/ui/spring-festival-v1/arena/master-v1.png",
+      "sha256": "4d2fd88bc38da11275d1152e5c2aa39134d80b2e25131571c6e55c1be4b5690d"
+    },
+    {
+      "file": "assets/maps/spring-festival-violet-rootstone-v1/rootstone-fallen.png",
+      "sha256": "8d7cb0a89aa45cb9d4501fcc528f1e6b49d0de84102e9d27410329033c6487df"
+    },
+    {
+      "file": "assets/ui/spring-festival-v1/ornaments/lantern.png",
+      "sha256": "4e7cd56d11eebab0e905cc2d80bb0ee1fd496242d19d43c4cbabfd6ffb61300c"
+    }
+  ],
+  "exportScale": 0.378,
+  "dependencies": [
+    {
+      "file": "assets/characters/classics-hurt-directions-v1/prepare.py",
+      "sha256": "84193d562c4046175b0fe75565de687b8f31e7c7cd458fb4144df4db561e4ef5"
+    }
+  ],
+  "atlas": {
+    "file": "assets/maps/spring-festival-gift-crate-break-v1/break-atlas.png",
+    "sha256": "68b3479b9c49a5a09d677fba8ae4045b58f5e5350ae3293faac82795e326c6b7"
+  },
+  "frames": [
+    {
+      "file": "assets/maps/spring-festival-gift-crate-break-v1/cracked.png",
+      "sha256": "4fd53d6468682a5b597d03d8d5f28a074d924aefd86cd3f529f4108eb053304a",
+      "sourceAlpha24LTRB": [
+        97,
+        147,
+        661,
+        574
+      ],
+      "sourcePivotXY": [
+        379,
+        574
+      ],
+      "exportAlpha24LTRB": [
+        21,
+        58,
+        235,
+        221
+      ],
+      "phase": "cracked",
+      "sourceCellLTRB": [
+        0,
+        0,
+        724,
+        724
+      ],
+      "atlasRectXYWH": [
+        0,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/maps/spring-festival-gift-crate-break-v1/collapsed.png",
+      "sha256": "e096d8ea6c05941418f37669c6c797b1803b56a287b567b21c92aecbd52d33c6",
+      "sourceAlpha24LTRB": [
+        28,
+        272,
+        646,
+        604
+      ],
+      "sourcePivotXY": [
+        337,
+        604
+      ],
+      "exportAlpha24LTRB": [
+        11,
+        95,
+        246,
+        221
+      ],
+      "phase": "collapsed",
+      "sourceCellLTRB": [
+        724,
+        0,
+        1448,
+        724
+      ],
+      "atlasRectXYWH": [
+        256,
+        0,
+        256,
+        256
+      ]
+    },
+    {
+      "file": "assets/maps/spring-festival-gift-crate-break-v1/debris.png",
+      "sha256": "a04fd4c5c62d1c9966d8fcacaafa7991a471e795ef3ec2c44133ed0c3e68e6ac",
+      "sourceAlpha24LTRB": [
+        35,
+        428,
+        612,
+        592
+      ],
+      "sourcePivotXY": [
+        323,
+        592
+      ],
+      "exportAlpha24LTRB": [
+        19,
+        158,
+        238,
+        220
+      ],
+      "phase": "debris",
+      "sourceCellLTRB": [
+        1448,
+        0,
+        2172,
+        724
+      ],
+      "atlasRectXYWH": [
+        512,
+        0,
+        256,
+        256
+      ]
+    }
+  ],
+  "preview": {
+    "file": "assets/maps/spring-festival-gift-crate-break-v1/break-preview.apng",
+    "sha256": "7826658d818443365221d0781dc093390272acb6fe24a94e36027287594ac7ec",
+    "order": [
+      {
+        "file": "assets/ui/spring-festival-v4/court-props/gift-crate.png",
+        "sha256": "c8743acb02db88914b13ca4fe7bd5e57147cc05c21c3280d5bce33c5f44a4eea"
+      },
+      "assets/maps/spring-festival-gift-crate-break-v1/cracked.png",
+      "assets/maps/spring-festival-gift-crate-break-v1/collapsed.png",
+      "assets/maps/spring-festival-gift-crate-break-v1/debris.png",
+      null
+    ]
+  },
+  "comparison": {
+    "file": "assets/maps/spring-festival-gift-crate-break-v1/court-scale-preview.png",
+    "sha256": "6c9ac076cf2c938bededa03bb124ae388a998e857fe472b075690233e16bc4b9"
+  },
+  "userVisualAccepted": false,
+  "runtimeAdopted": false
+}
