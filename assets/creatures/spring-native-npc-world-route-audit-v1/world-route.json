@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "verifiedOn": "2026-12-06",
+  "status": "native-identity-field-and-role-resolver-confirmed-target-values-unresolved",
+  "inputEvidence": {
+    "file": "assets/creatures/spring-native-npc-binding-inputs-v1/art-inputs.json",
+    "sha256": "0683364cca4d7b54c3f3bab90ddcb52cee70a7a29f97e852130c231b9d21151b"
+  },
+  "fieldParserAudit": {
+    "file": "assets/creatures/spring-native-npc-imageid-static-audit-v2/prepare.py",
+    "sha256": "b6ba9ceb956d2ef06932d13a4da4c5fc34a336892e901dbdc85423b86e316763"
+  },
+  "sourceClientSha256": "670af4f24b3db6bac030a61d628cedc8e4522468f4ef4cb88a2239ad6b946f74",
+  "decodedClientEvent": {
+    "id": 5004,
+    "name": "NPC creation notification",
+    "bodyLayout": "little-endian record count followed by complete consecutive records",
+    "countBytes": 4,
+    "maximumRecordCount": 100,
+    "recordBytes": 72,
+    "npcIdOffsetWithinRecord": 4,
+    "imageIdOffsetWithinRecord": 32,
+    "mapIdIsExternalEvidence": true,
+    "doesNotSpecifyWireOrReplayContainerFraming": true
+  },
+  "npcActor": {
+    "constructorVa": "0x005ba4f2",
+    "imageIdArgument": "low byte of source field",
+    "appearanceOffset": "0x394",
+    "concreteInitializerDispatchVa": "0x005bc907",
+    "concreteInitializerHasProtectedControlFlow": true
+  },
+  "sharedRoleDisplayResolver": {
+    "constructorVa": "0x00424460",
+    "roleResolverVa": "0x00453690",
+    "primaryPath": "./object/player/player%d.cfg",
+    "fallbackPath": "./object/player/player%d.ini",
+    "scope": "shared world character display, before final per-layer action resource selection"
+  },
+  "qualifiedStaticCalls": [
+    {
+      "fromVa": "0x006163bd",
+      "toVa": "0x005e80b9",
+      "purpose": "Collect relevant battlefield NPC records"
+    },
+    {
+      "fromVa": "0x00616425",
+      "toVa": "0x006200b0",
+      "purpose": "Copy the complete record into the creation event"
+    },
+    {
+      "fromVa": "0x0061644d",
+      "toVa": "0x0087960b",
+      "purpose": "Submit the creation event on the message path"
+    },
+    {
+      "fromVa": "0x00616461",
+      "toVa": "0x005a2f4c",
+      "purpose": "Add the creation event to the local message path"
+    },
+    {
+      "fromVa": "0x005fd051",
+      "toVa": "0x005cb43c",
+      "purpose": "Construct the world actor from the event record"
+    },
+    {
+      "fromVa": "0x005cb477",
+      "toVa": "0x005ba4f2",
+      "purpose": "Pass the low byte of ImageID to the world actor constructor"
+    },
+    {
+      "fromVa": "0x005aff35",
+      "toVa": "0x005cb15c",
+      "purpose": "Shared world actor initialization creates role display"
+    },
+    {
+      "fromVa": "0x005ab6da",
+      "toVa": "0x005cb15c",
+      "purpose": "Shared world actor appearance change creates role display"
+    },
+    {
+      "fromVa": "0x005cb186",
+      "toVa": "0x00411577",
+      "purpose": "Role display factory passes the role to the display constructor"
+    },
+    {
+      "fromVa": "0x00424493",
+      "toVa": "0x004135ca",
+      "purpose": "Display constructor passes the role byte to the role resolver"
+    },
+    {
+      "fromVa": "0x004536b1",
+      "toVa": "0x00412fcb",
+      "purpose": "Role resolver opens the corresponding role configuration"
+    },
+    {
+      "fromVa": "0x00453920",
+      "toVa": "0x0040c3d8",
+      "purpose": "Unopened .cfg falls back to .ini"
+    }
+  ],
+  "targets": [
+    {
+      "mapId": 1603,
+      "npcId": 30005,
+      "imageId": null,
+      "matchedNativeActionPaths": [],
+      "sourceConfigSha256": "b8a3cc5f8cf879e95c32f2ba79f6ff27a90e0f3cf887dfffcd090cccd98d705e",
+      "expectedExportBytes": 14433
+    },
+    {
+      "mapId": 1606,
+      "npcId": 30014,
+      "imageId": null,
+      "matchedNativeActionPaths": [],
+      "sourceConfigSha256": "dfcb16d0c193b7203a96c12ac22878b03d638788e71d384ec06122425b8e5834",
+      "expectedExportBytes": 5614
+    }
+  ],
+  "clientExecuted": false
+}
