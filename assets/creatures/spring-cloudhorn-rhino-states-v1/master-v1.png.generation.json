@@ -1,0 +1,38 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "size_requested": "1024x1536",
+  "background_requested": "transparent",
+  "key_source": "dpapi_slot_1",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "references": [
+    "assets/maps/exploration/creatures/boss-extension/30014-master-v1.png",
+    "assets/creatures/spring-festival-boss-movement-v1/walk-03.png",
+    "assets/creatures/spring-festival-boss-bump-v1/bump-02.png",
+    "assets/creatures/spring-festival-boss-hit-v1/hit-01.png",
+    "assets/creatures/spring-festival-boss-defeat-v1/defeat-04.png"
+  ],
+  "output_path": "assets/creatures/spring-cloudhorn-rhino-states-v1/master-v1.png",
+  "sha256": "80279697506fb33f8d0a5c8564c92cf1eb38c1d1ef2c87cc5d812a3c1e32ade8",
+  "bytes": 2612066,
+  "created_utc": "2026-12-06T06:17:59Z",
+  "usage": {
+    "input_tokens": 4431,
+    "input_tokens_details": {
+      "image_tokens": 3825,
+      "text_tokens": 606
+    },
+    "output_tokens": 5488,
+    "output_tokens_details": {
+      "image_tokens": 5488,
+      "text_tokens": 0
+    },
+    "total_tokens": 9919
+  }
+}

@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "projectOriginalName": "云角玉犀",
+  "catalogEntityId": 30014,
+  "catalogEntityClass": "boss",
+  "catalog": {
+    "file": "assets/maps/exploration/creatures/boss-extension/art.json",
+    "sha256": "1813d27edecc9d00f7b5c9c88fb932ded9fc283b14231d604446a329db4e88b8"
+  },
+  "source": {
+    "file": "assets/creatures/spring-cloudhorn-rhino-states-v1/master-v1.png",
+    "sha256": "80279697506fb33f8d0a5c8564c92cf1eb38c1d1ef2c87cc5d812a3c1e32ade8",
+    "receipt": {
+      "file": "assets/creatures/spring-cloudhorn-rhino-states-v1/master-v1.png.generation.json",
+      "sha256": "2e59f4f35a084b06ae7691bb0857543ca91821d84611ca1b3195b58cdd7f0367"
+    },
+    "prompt": {
+      "file": "assets/creatures/spring-cloudhorn-rhino-states-v1/prompt-v1.txt",
+      "sha256": "bfeb000206d2c90a2da9746ddc0c0c1bd7cdcda68fc650365b205c8012d3f8c9"
+    },
+    "references": [
+      {
+        "file": "assets/maps/exploration/creatures/boss-extension/30014-master-v1.png",
+        "sha256": "66b325a3a1cdae7dc1cbdb7b296c4b0fe421f324a51f22176c790e64a7ef82d3"
+      },
+      {
+        "file": "assets/creatures/spring-festival-boss-movement-v1/walk-03.png",
+        "sha256": "3e96e20bda2ad8e9e08b21b51e6b3946a68bf490594d299f91476010ec1a5fc3"
+      },
+      {
+        "file": "assets/creatures/spring-festival-boss-bump-v1/bump-02.png",
+        "sha256": "34f9ffc42bed1637cb3d2ff3cbf743793d735d464c1bd3ab785c7a498fa1e8e4"
+      },
+      {
+        "file": "assets/creatures/spring-festival-boss-hit-v1/hit-01.png",
+        "sha256": "7ac1ea5d036025a54f15eea1979a4152d1e7db05221c4ab9df6ac7ddc407ae3c"
+      },
+      {
+        "file": "assets/creatures/spring-festival-boss-defeat-v1/defeat-04.png",
+        "sha256": "0116e6732b063c05ad97cc4298ff067e417043238d0413f46b47525f8723c04a"
+      }
+    ]
+  },
+  "registration": {
+    "file": "assets/creatures/spring-cloudhorn-rhino-states-v1/registration.json",
+    "sha256": "ed16217ed07637837a84f2889736824acad5886d68a092cc87c512878f90acec"
+  },
+  "anchorTopLeftPx": [
+    192,
+    361
+  ],
+  "anchorBottomLeftNormalized": [
+    0.5,
+    0.059895833333333336
+  ],
+  "frames": [
+    {
+      "file": "assets/creatures/spring-cloudhorn-rhino-states-v1/stand.png",
+      "sha256": "b25606b3fe8cb296e752e4fcc8bd4880322dea9bc8200968d6d0daae0559d511",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "scale": 0.277,
+      "sourceInkBoundsLTRB": [
+        88,
+        140,
+        1130,
+        1190
+      ],
+      "sourceGroundXY": [
+        690,
+        1189
+      ],
+      "sourceVisibleGroundContactXY": [
+        524,
+        1182
+      ],
+      "frameInkBoundsLTRB": [
+        25,
+        71,
+        314,
+        362
+      ],
+      "state": "stand",
+      "sourceRegionLTRB": [
+        0,
+        0,
+        1254,
+        1254
+      ],
+      "atlasRectXYWH": [
+        0,
+        0,
+        384,
+        384
+      ]
+    },
+    {
+      "file": "assets/creatures/spring-cloudhorn-rhino-states-v1/walk-a.png",
+      "sha256": "e5f52deb2c4e4411b6dde41de3fe1a1271e58e80d3db4533c523bc73a8ade4e2",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "scale": 0.69,
+      "sourceInkBoundsLTRB": [
+        37,
+        40,
+        447,
+        481
+      ],
+      "sourceGroundXY": [
+        270,
+        480
+      ],
+      "sourceVisibleGroundContactXY": [
+        250,
+        471
+      ],
+      "frameInkBoundsLTRB": [
+        31,
+        57,
+        314,
+        362
+      ],
+      "state": "walk-a",
+      "sourceRegionLTRB": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "atlasRectXYWH": [
+        384,
+        0,
+        384,
+        384
+      ]
+    },
+    {
+      "file": "assets/creatures/spring-cloudhorn-rhino-states-v1/walk-b.png",
+      "sha256": "530b6b141349551401aa1275e17ecec91add25e2981614f4209867cd91247c30",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "scale": 0.69,
+      "sourceInkBoundsLTRB": [
+        22,
+        38,
+        460,
+        478
+      ],
+      "sourceGroundXY": [
+        270,
+        477
+      ],
+      "sourceVisibleGroundContactXY": [
+        212,
+        468
+      ],
+      "frameInkBoundsLTRB": [
+        21,
+        58,
+        323,
+        362
+      ],
+      "state": "walk-b",
+      "sourceRegionLTRB": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "atlasRectXYWH": [
+        768,
+        0,
+        384,
+        384
+      ]
+    },
+    {
+      "file": "assets/creatures/spring-cloudhorn-rhino-states-v1/anticipate.png",
+      "sha256": "93b84694e7d025e1126ab6697d8679c6c2e9ac454147f5f2e039b97327f7b0a3",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "scale": 0.69,
+      "sourceInkBoundsLTRB": [
+        24,
+        42,
+        466,
+        470
+      ],
+      "sourceGroundXY": [
+        284,
+        469
+      ],
+      "sourceVisibleGroundContactXY": [
+        211,
+        462
+      ],
+      "frameInkBoundsLTRB": [
+        12,
+        66,
+        318,
+        361
+      ],
+      "state": "anticipate",
+      "sourceRegionLTRB": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "atlasRectXYWH": [
+        1152,
+        0,
+        384,
+        384
+      ]
+    },
+    {
+      "file": "assets/creatures/spring-cloudhorn-rhino-states-v1/contact.png",
+      "sha256": "2e04184ee096142134f6c99453e52344ebbb1f344e090a2424a0da3f666032ea",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "scale": 0.69,
+      "sourceInkBoundsLTRB": [
+        7,
+        49,
+        489,
+        470
+      ],
+      "sourceGroundXY": [
+        246,
+        469
+      ],
+      "sourceVisibleGroundContactXY": [
+        149,
+        462
+      ],
+      "frameInkBoundsLTRB": [
+        26,
+        71,
+        359,
+        361
+      ],
+      "state": "contact",
+      "sourceRegionLTRB": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "atlasRectXYWH": [
+        0,
+        384,
+        384,
+        384
+      ]
+    },
+    {
+      "file": "assets/creatures/spring-cloudhorn-rhino-states-v1/hit.png",
+      "sha256": "cb29496c96767834ff1aa01f5059d3eaf4e96e9af382514e9af2ff1105502e2e",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "scale": 0.69,
+      "sourceInkBoundsLTRB": [
+        47,
+        27,
+        466,
+        479
+      ],
+      "sourceGroundXY": [
+        259,
+        478
+      ],
+      "sourceVisibleGroundContactXY": [
+        248,
+        469
+      ],
+      "frameInkBoundsLTRB": [
+        45,
+        50,
+        334,
+        361
+      ],
+      "state": "hit",
+      "sourceRegionLTRB": [
+        0,
+        1024,
+        512,
+        1536
+      ],
+      "atlasRectXYWH": [
+        384,
+        384,
+        384,
+        384
+      ]
+    },
+    {
+      "file": "assets/creatures/spring-cloudhorn-rhino-states-v1/defeated.png",
+      "sha256": "79f095cb568b5884b5d03d62f5b18ccfff0e58455f23341c84b170b5388cd6bb",
+      "size": [
+        384,
+        384
+      ],
+      "mode": "RGBA",
+      "scale": 0.69,
+      "sourceInkBoundsLTRB": [
+        28,
+        51,
+        443,
+        485
+      ],
+      "sourceGroundXY": [
+        279,
+        484
+      ],
+      "sourceVisibleGroundContactXY": [
+        245,
+        474
+      ],
+      "frameInkBoundsLTRB": [
+        18,
+        62,
+        304,
+        362
+      ],
+      "state": "defeated",
+      "sourceRegionLTRB": [
+        512,
+        1024,
+        1024,
+        1536
+      ],
+      "atlasRectXYWH": [
+        768,
+        384,
+        384,
+        384
+      ]
+    }
+  ],
+  "atlas": {
+    "file": "assets/creatures/spring-cloudhorn-rhino-states-v1/state-atlas.png",
+    "sha256": "c8d417ad83f715a40bc12d130c3ebd497fb4408fde1c403a82a411eeb5ec558a",
+    "size": [
+      1536,
+      768
+    ],
+    "mode": "RGBA"
+  },
+  "previews": [
+    {
+      "file": "assets/creatures/spring-cloudhorn-rhino-states-v1/walk-preview.apng",
+      "sha256": "4347c2059d0cc0380ff983539ee664b1db832dc406ea3ea8c1f2e7796ea13fa5",
+      "states": [
+        "walk-a",
+        "walk-b"
+      ],
+      "durationMs": [
+        160,
+        160
+      ],
+      "loop": 0
+    },
+    {
+      "file": "assets/creatures/spring-cloudhorn-rhino-states-v1/contact-preview.apng",
+      "sha256": "bd7d10aa1922c318b5678f1d1279f0f97df685770ba402562dc226a0000d2349",
+      "states": [
+        "stand",
+        "anticipate",
+        "contact",
+        "stand"
+      ],
+      "durationMs": [
+        105,
+        150,
+        105,
+        160
+      ],
+      "loop": 1
+    },
+    {
+      "file": "assets/creatures/spring-cloudhorn-rhino-states-v1/hit-preview.apng",
+      "sha256": "83e27756cf4866f6d0fa0defb4f5130140d58a825e6069e57eaed92b1f178eb7",
+      "states": [
+        "stand",
+        "hit",
+        "stand"
+      ],
+      "durationMs": [
+        100,
+        120,
+        155
+      ],
+      "loop": 1
+    },
+    {
+      "file": "assets/creatures/spring-cloudhorn-rhino-states-v1/defeat-preview.apng",
+      "sha256": "cb446d03e241af8e90e3ce6ba5107e53584d0a7d2197f109c37b089cec33b9a1",
+      "states": [
+        "stand",
+        "hit",
+        "defeated"
+      ],
+      "durationMs": [
+        100,
+        110,
+        300
+      ],
+      "loop": 1
+    }
+  ],
+  "scalePreview": {
+    "file": "assets/creatures/spring-cloudhorn-rhino-states-v1/scale-preview.png",
+    "sha256": "b6fff0f8157b5f725c8b69bc1cf277e4283ed4224dc041a38b87c55954ce56e0",
+    "size": [
+      984,
+      255
+    ],
+    "mode": "RGB"
+  },
+  "buildDependencies": [
+    {
+      "file": "assets/effects/spring-bubble-break-v1/prepare.py",
+      "sha256": "cc4a6cbb5a0ff13556e15075d8b54acd85812fa9073b410a1f2bd555a014059f"
+    }
+  ],
+  "userVisualAccepted": false,
+  "runtimeAdopted": false,
+  "originalDirectionAndTimingVerified": false
+}
