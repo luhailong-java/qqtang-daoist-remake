@@ -1,4 +1,4 @@
-// Presentation-only candidates. This module never advances an animation or mutates game state.
+// Animation frames follow the game clock. Presentation never mutates game state.
 const MANIFESTS = Object.freeze({
   pickups: 'assets/items/battlefield/art.json',
   creatures: 'assets/maps/exploration/creatures/art.json',
@@ -8,6 +8,7 @@ const MANIFESTS = Object.freeze({
   props: 'assets/runtime/battle-props-20261112/manifest.json',
   springEffects: 'assets/effects/spring-festival-v1/manifest.json',
   springCreatures: 'assets/creatures/spring-festival-v1/manifest.json',
+  springBossArrival: 'assets/creatures/spring-festival-boss-arrival-v1/manifest.json',
 });
 const PICKUP_SCENES = Object.freeze({capacity: 1, range: 2, speed: 3});
 // These are original appearances for the synthetic draft waves, not native wave/entity assignments.
@@ -41,6 +42,7 @@ export function createBattleArtRuntime({fetchImpl = globalThis.fetch,
   createImage = () => new globalThis.Image(), springFestival = false} = {}) {
   const pickups = new Map(), creatures = new Map(), props = new Map(), images = new Map(), errors = [];
   const spring = new Map();
+  let bossArrival = [];
   let bubble = null, blast = null, heldShield = null, rescueLower = null, rescueUpper = null, loading;
 
   async function read(manifest, apply) {
@@ -70,6 +72,18 @@ export function createBattleArtRuntime({fetchImpl = globalThis.fetch,
       ...(springFestival ? [
         readSpring(MANIFESTS.springEffects, ['burst', 'held-shield']),
         readSpring(MANIFESTS.springCreatures, ['normal', 'boss']),
+        read(MANIFESTS.springBossArrival, ({exports,canvasWH,groundAnchorXY}) => {
+          const [width,height] = canvasWH;
+          if (width!==384 || height!==384 || groundAnchorXY?.[0]!==192 || groundAnchorXY?.[1]!==361
+              || exports.length!==4) throw new Error('Invalid Spring boss arrival geometry');
+          bossArrival = exports.map(entry => {
+            const durationMs = entry.previewDurationMs;
+            if (!Number.isInteger(durationMs) || durationMs<=0 || durationMs>700) {
+              throw new Error('Invalid Spring boss arrival timing');
+            }
+            return asset({...entry,width,height},MANIFESTS.springBossArrival,{durationMs});
+          });
+        }),
       ] : []),
       read(MANIFESTS.pickups, data => {
         const entries = new Map();
@@ -174,6 +188,19 @@ export function createBattleArtRuntime({fetchImpl = globalThis.fetch,
     })();
     return entry;
   }
+  function arrivalFrame(monster,game) {
+    if (!bossArrival.length || game?.map!=='spring-lantern-court' || game.mapKind!=='draft-map'
+        || game.mode!=='adventure' || game.wave!==3 || monster?.id!=='wave-3-monster-1'
+        || !monster.boss || monster.entityId!=null || monster.sourceEntityId!=null) return null;
+    const wave=game.events?.findLast(event=>event.type==='wave'&&event.wave===3);
+    let elapsed=game.time-wave?.time;
+    if (!Number.isFinite(elapsed) || elapsed<0) return null;
+    for (const frame of bossArrival) {
+      if (elapsed<frame.durationMs) return frame;
+      elapsed-=frame.durationMs;
+    }
+    return null;
+  }
   function draw(ctx, descriptor, x, y, width, height) {
     if (!descriptor) { void load(); return false; }
     if (![x, y, width, height].every(Number.isFinite) || width <= 0 || height <= 0) return false;
@@ -202,7 +229,7 @@ export function createBattleArtRuntime({fetchImpl = globalThis.fetch,
   async function preloadDefaults() {
     await load();
     await Promise.all([pickups.get(1), pickups.get(2), pickups.get(3), bubble, blast, heldShield,
-      rescueLower, rescueUpper, ...props.values(), ...spring.values()]
+      rescueLower, rescueUpper, ...props.values(), ...spring.values(), ...bossArrival]
       .filter(Boolean).map(descriptor => requestImage(descriptor).promise));
     return status();
   }
@@ -220,7 +247,10 @@ export function createBattleArtRuntime({fetchImpl = globalThis.fetch,
     drawRescueCue,
     drawPickup: (ctx, pickup, ...bounds) => draw(ctx, pickupDescriptor(pickup), ...bounds),
     drawProp: (ctx, slot, ...bounds) => draw(ctx, props.get(slot), ...bounds),
-    drawMonster: (ctx, monster, game, ...bounds) => draw(ctx, monsterDescriptor(monster, game)?.asset, ...bounds),
+    drawMonster: (ctx, monster, game, ...bounds) => {
+      const arrival=arrivalFrame(monster,game);
+      return (arrival&&draw(ctx,arrival,...bounds)) || draw(ctx,monsterDescriptor(monster,game)?.asset,...bounds);
+    },
     drawBubble: (ctx, ...bounds) => draw(ctx, bubble, ...bounds),
     drawBlast: (ctx, ...bounds) => draw(ctx, spring.get('burst'), ...bounds) || draw(ctx, blast, ...bounds),
     drawHeldShield: (ctx, player, ...bounds) => player?.alive === true && player.shield === true

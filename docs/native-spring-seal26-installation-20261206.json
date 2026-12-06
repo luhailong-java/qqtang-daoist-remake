@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "verifiedOn": "2026-12-06",
+  "clientRootAlias": "QQTang-Local/runtime/client-patched",
+  "verification": "Static file readback, native image decode and source index comparison; no client executed",
+  "batches": [
+    {
+      "manifest": {
+        "file": "assets/native-client-bundle/review-v1/manifest.json",
+        "sha256": "7daa06bfd6abf407da7df5a6e9b8f734ac32b29c5f3c1644f203423edaae5c4f"
+      },
+      "nativeResources": 4604,
+      "sourcePositions": 6968,
+      "originalDeclaredPositions": 6969,
+      "nonemptyPositions": 6965
+    },
+    {
+      "manifest": {
+        "file": "assets/native-client-ui/spring-tutorial-map-previews-v1/manifest.json",
+        "sha256": "d1ad3e6a1abe9845f82109cffb0b3af4411ae5a96a9d2d2a1d76b6642a2a1572"
+      },
+      "nativeResources": 4,
+      "sourcePositions": 4,
+      "originalDeclaredPositions": 4,
+      "nonemptyPositions": 4
+    },
+    {
+      "manifest": {
+        "file": "assets/maps/spring-red-five-point-seal-v1/seal26-overlay-v1/manifest.json",
+        "sha256": "aa2b4822afbba95fe9bb1ea45fc1bdfb6d17e9dc659fcfea475f7340c1f0356a"
+      },
+      "nativeResources": 1,
+      "sourcePositions": 4,
+      "originalDeclaredPositions": 4,
+      "nonemptyPositions": 4
+    }
+  ],
+  "nativeResources": 4609,
+  "sourcePositions": 6976,
+  "sourcePositionsMeaning": "Records listed in manifests, which can include empty records; use nonemptyPositions for decoded image coverage.",
+  "originalDeclaredPositions": 6977,
+  "nonemptyPositions": 6973,
+  "packedResources": 1110,
+  "looseResources": 3499,
+  "unchangedPackedResources": 2372,
+  "originalPackagePrefixPreserved": true,
+  "installedPackageSha256": "23ec2ea44ddcdfdbdb10dcbf18627f954c3fb30428c27e92d99dfa0b102eb786",
+  "installedIndexSha256": "2f4e6f12407bebd813cdd0936c63f7a09f066f264d9c36b024fb31ae6a02f033",
+  "clientExeSha256": "670af4f24b3db6bac030a61d628cedc8e4522468f4ef4cb88a2239ad6b946f74",
+  "clientExeUnchanged": true,
+  "nativeRuntimeVerified": false,
+  "userVisualAccepted": false,
+  "newPackedResource": {
+    "nativePath": "object/mapElem/common/elem26_stand.img",
+    "sourceSha256": "ffa14f2328dc6b5730e02b1f18f84de619dc0be2567ffdf092999e371274a9e2",
+    "installedSha256": "caa0795c9039168a1471ba25f67a3f5ebb54cb0ed99e331e5c5936faec7ae1c6",
+    "sourcePacked": true,
+    "sourceLoose": false,
+    "sourcePositions": 4,
+    "originalDeclaredPositions": 4,
+    "nonemptyPositions": 4,
+    "containerNormalization": null
+  }
+}

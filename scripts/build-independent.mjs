@@ -11,6 +11,7 @@ const listFile='release-file-list.json';
 const {files}=JSON.parse(await readFile(path.join(root,listFile),'utf8'));
 const allowed=new Set(Array.isArray(files)?files:[]);
 const resultAnimations=new Set(Object.values(SPRING_RESULT_MOTION));
+const springBossArrival='assets/creatures/spring-festival-boss-arrival-v1/manifest.json';
 const fixedFiles=new Set(['index.html','启动灵葫大作战.cmd','package.json',listFile,'scripts/serve-independent.mjs',
   'server/app.mjs','server/independent-map-catalog.mjs']);
 const runtimeJson=new Set(['assets/art.json','assets/audio/original-v1/manifest.json',
@@ -23,7 +24,7 @@ const runtimeJson=new Set(['assets/art.json','assets/audio/original-v1/manifest.
   'assets/characters/classics-independent-run-v2/manifest.json',
   'assets/characters/classics-independent-hurt-v1/manifest.json',
   'assets/effects/spring-festival-player-events-v1/manifest.json',
-  'assets/characters/classics-independent-trapped-v1/manifest.json']);
+  'assets/characters/classics-independent-trapped-v1/manifest.json',springBossArrival]);
 const forbidden=/qqtang|native-client|provenance|references?|candidates?|source-(?:decoded|preview)|\b(?:native|legacy|backup|history)\b/i;
 const isRuntimeFile=file=>typeof file==='string' && !forbidden.test(file)
   && (fixedFiles.has(file) || runtimeJson.has(file) || resultAnimations.has(file) || /^src\/[a-z0-9-]+\.(?:js|css)$/.test(file)
@@ -111,6 +112,13 @@ for(const key of ['characters','tiles','pickups','effects']){
 const spring=await readJson('assets/ui/spring-festival-v1/manifest.json');
 const arenaFloor=await readJson('assets/ui/spring-festival-v1/arena/master-v1.png.generation.json');
 for(const {file,sha256} of [spring.courtyard.master,...spring.exports,arenaFloor])trackAsset(file,sha256);
+const bossArrival=await readJson(springBossArrival);
+const bossFrames=bossArrival.exports.map(({file,sha256,previewDurationMs})=>({
+  file:trackAsset(file,sha256),sha256,previewDurationMs,
+}));
+if(bossFrames.length!==4||bossFrames.reduce((time,frame)=>time+frame.previewDurationMs,0)!==540){
+  throw new Error('Expected four authored Spring boss arrival frames in the 540 ms timeline');
+}
 const springUi='assets/ui/spring-festival-v2';
 const [springControls,springHud,springResults,springRoomStates,...springScenes]=await Promise.all([
   readJson(springUi+'/controls/manifest.json'),
@@ -251,6 +259,7 @@ const generated=new Map([
     'assets/effects/spring-festival-v1/manifest.json','exports','id',['burst','held-shield'])],
   ['assets/creatures/spring-festival-v1/manifest.json',await selectedImages(
     'assets/creatures/spring-festival-v1/manifest.json','exports','id',['normal','boss'])],
+  [springBossArrival,{schemaVersion:1,canvasWH:bossArrival.canvasWH,groundAnchorXY:bossArrival.groundAnchorXY,exports:bossFrames}],
   [idleFile,publishedIdle],
   [runFile,publishedRun],
   [alternateRunFile,publishedAlternateRun],

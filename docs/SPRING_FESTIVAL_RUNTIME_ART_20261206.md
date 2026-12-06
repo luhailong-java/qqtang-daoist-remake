@@ -16,7 +16,9 @@
 | 顶栏 | SSE 已连接或恢复中提示，以及当前声音状态。设置弹窗切换声音时也刷新顶栏 |
 | 结算 | 按现有胜、平、负数据播放一次徽章 APNG。系统减少动态效果或浏览器不支持 APNG 时用原徽章静图 |
 
-构建后的可移包为 266 个文件。对新增 19 张 PNG 和 3 张 APNG 逐一请求实际发布包的 HTTP 路径，核对 MIME 和字节。用真实房间服务执行创建、入席、准备和启动，并验证状态到图标的模板绑定。回执范围为本地 HTTP 和模板验证，桌面、触屏及用户实际画面待验。
+盘龙铜灯兽从春灯道场合作探险第三波的实际 `wave` 事件开始播放四张登场画稿。动画持续 540 毫秒，随后回到同地轴的原站姿。离线以原有事件时钟核对了 0、110、220、400、540 毫秒的选帧边界和普通怪的回退。 [首领入场与逐图参考](../assets/creatures/spring-festival-boss-arrival-v1/README.md)
+
+构建后的可移包为 271 个文件。对新增 19 张 PNG 和 3 张 APNG 逐一请求实际发布包的 HTTP 路径，核对 MIME 和字节。用真实房间服务执行创建、入席、准备和启动，并验证状态到图标的模板绑定。回执范围为本地 HTTP 和模板验证，桌面、触屏及用户实际画面待验。
 
 [六玩法画稿](../assets/ui/spring-mode-badges-v1/README.md) · [切队](../assets/ui/spring-room-team-choice-v1/README.md) · [成员准备](../assets/ui/spring-player-readiness-v1/README.md) · [地图状态](../assets/ui/spring-map-preview-states-v1/README.md) · [联网三态](../assets/ui/spring-network-states-v1/README.md) · [声音](../assets/ui/spring-sound-toggle-v1/README.md) · [结算帧序](../assets/ui/spring-result-crest-motion-v1/README.md)
 

@@ -79,14 +79,16 @@ test('synthetic normal/Boss appearances remain distinct from exact native entity
 });
 
 test('Spring preview selects its paintings without remapping established creature identities', async () => {
-  const files = ['assets/effects/spring-festival-v1/manifest.json','assets/creatures/spring-festival-v1/manifest.json'];
+  const files = ['assets/effects/spring-festival-v1/manifest.json','assets/creatures/spring-festival-v1/manifest.json',
+    'assets/creatures/spring-festival-boss-arrival-v1/manifest.json'];
   const season = new Map(await Promise.all(files.map(async file => [file, JSON.parse(await readFile(rootFile(file), 'utf8'))])));
   const arts = new Map();
   for (const entries of season.values()) for (const entry of entries.exports) {
     const bytes = await readFile(rootFile(entry.file));
+    const [width,height]=entries.canvasWH||[entry.width,entry.height];
     assert.equal(createHash('sha256').update(bytes).digest('hex'), entry.sha256);
-    assert.deepEqual([bytes.readUInt32BE(16), bytes.readUInt32BE(20), bytes[25]], [entry.width, entry.height, 6]);
-    arts.set(entry.id, entry);
+    assert.deepEqual([bytes.readUInt32BE(16), bytes.readUInt32BE(20), bytes[25]], [width,height,6]);
+    arts.set(entry.file, {width,height});
   }
   const runtime = createBattleArtRuntime({
     springFestival: true,
@@ -96,7 +98,7 @@ test('Spring preview selects its paintings without remapping established creatur
     },
     createImage: () => ({async decode() {
       const file = this.src.slice(2);
-      const entry = [...arts.values()].find(candidate => candidate.file === file);
+      const entry = arts.get(file);
       [this.naturalWidth, this.naturalHeight] = entry ? [entry.width, entry.height] : dimensions.get(file);
     }}),
   });
@@ -108,7 +110,23 @@ test('Spring preview selects its paintings without remapping established creatur
   assert.ok(runtime.drawHeldShield(ctx, {alive: true, shield: true}, 0, 0, 108, 108));
   const game = createGame({mode: 'adventure', map: 'spring-lantern-court'});
   for (const boss of [false, true]) assert.ok(runtime.drawMonster(ctx, {boss}, game, 0, 0, 84, 84));
-  assert.deepEqual(drawn, ['burst', 'held-shield', 'normal', 'boss'].map(id => arts.get(id).file));
+  assert.deepEqual(drawn, files.slice(0,2).flatMap(file=>season.get(file).exports.map(entry=>entry.file)));
+  const arrival=season.get(files[2]).exports;
+  const boss={id:'wave-3-monster-1',boss:true};
+  const wave={...game,wave:3,time:1000,events:[{type:'wave',wave:3,time:1000}]};
+  const before=structuredClone(wave);
+  const drawAt=(elapsed,actor=boss)=>{
+    assert.ok(runtime.drawMonster(ctx,actor,{...wave,time:1000+elapsed},0,0,84,84));
+    return drawn.at(-1);
+  };
+  for (const [elapsed,index] of [[0,0],[109,0],[110,1],[219,1],[220,2],[399,2],[400,3],[539,3]]) {
+    assert.equal(drawAt(elapsed),arrival[index].file);
+  }
+  const still=season.get(files[1]).exports.find(entry=>entry.id==='boss').file;
+  assert.equal(drawAt(-1),still);
+  assert.equal(drawAt(540),still);
+  assert.equal(drawAt(0,{...boss,id:'other'}),still);
+  assert.deepEqual(wave,before);
   assert.equal(runtime.monsterDescriptor({entityId: 30006}, game).asset.artworkCatalogEntityId, 30006);
   assert.equal(runtime.monsterDescriptor({boss: true}, {...game, map: 'courtyard'}).asset.artworkCatalogEntityId, 30006);
 });
