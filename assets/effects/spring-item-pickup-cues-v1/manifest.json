@@ -1,0 +1,241 @@
+{
+  "schemaVersion": 1,
+  "event": "pickup",
+  "discriminator": "item",
+  "placement": "above the visible actor silhouette",
+  "centerTopLeftPx": [
+    64,
+    64
+  ],
+  "source": {
+    "file": "assets/effects/spring-item-pickup-cues-v1/master-v1.png",
+    "sha256": "57aeddbb0acc25ad40f11d1fa54507b8310f765473d7dc6ab455890979c71cc7",
+    "generationRecord": {
+      "file": "assets/effects/spring-item-pickup-cues-v1/master-v1.png.generation.json",
+      "sha256": "c76632d069022ba30cde74867b4998f0ca17d96ca5df24ee27bd7675fee26ada"
+    },
+    "prompt": {
+      "file": "assets/effects/spring-item-pickup-cues-v1/prompt-v1.txt",
+      "sha256": "22e78578d9feaad7c1e5727b8ee6da0f984617ebd90c5f29ee10a1af65f9e5d8"
+    },
+    "references": [
+      {
+        "file": "assets/runtime/battle-props-20261112/needle.png",
+        "sha256": "b6a9df375b13ef9782793d9e5d930bd4cb3db3eede2d209b945af35f719d2d06"
+      },
+      {
+        "file": "assets/items/battlefield/masters/1-small-capacity.png",
+        "sha256": "452a29a18dffb49d1ef705c7b0e409a2f0c1e6f906d4a6b307496fd82ea04b26"
+      },
+      {
+        "file": "assets/items/battlefield/masters/2-small-power.png",
+        "sha256": "e4efc13cf9ad8684ed501307dafa99dfe666d53ec9b827d01ad775142ebb073a"
+      },
+      {
+        "file": "assets/items/battlefield/masters/3-speed-boot.png",
+        "sha256": "71eca149d597018e0b1122958763628d6fa49f5320e859de6a4569a42af291bc"
+      }
+    ]
+  },
+  "buildDependencies": [
+    {
+      "file": "assets/effects/spring-bubble-break-v1/prepare.py",
+      "sha256": "cc4a6cbb5a0ff13556e15075d8b54acd85812fa9073b410a1f2bd555a014059f"
+    }
+  ],
+  "cues": [
+    {
+      "file": "assets/effects/spring-item-pickup-cues-v1/needle.png",
+      "sha256": "5a6c5fa88fdd55dc87e4e030d9ddd453db84760726f97731d9010766ee780cf7",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        0,
+        512,
+        512
+      ],
+      "sourceInkBoundsInRegionLTRB": [
+        121,
+        68,
+        401,
+        431
+      ],
+      "item": "needle",
+      "atlasRectXYWH": [
+        0,
+        0,
+        128,
+        128
+      ]
+    },
+    {
+      "file": "assets/effects/spring-item-pickup-cues-v1/capacity.png",
+      "sha256": "531d5ec14878dca2125d490852625bd9b2c299c8aaa5a5bae21b1ce29a094f0e",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        512,
+        0,
+        1024,
+        512
+      ],
+      "sourceInkBoundsInRegionLTRB": [
+        85,
+        94,
+        404,
+        416
+      ],
+      "item": "capacity",
+      "atlasRectXYWH": [
+        128,
+        0,
+        128,
+        128
+      ]
+    },
+    {
+      "file": "assets/effects/spring-item-pickup-cues-v1/range.png",
+      "sha256": "20efda873340769c7db76edac1e2e7023460e28e0644f7e1bac067b0eef67e6c",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        512,
+        512,
+        1024
+      ],
+      "sourceInkBoundsInRegionLTRB": [
+        110,
+        84,
+        434,
+        411
+      ],
+      "item": "range",
+      "atlasRectXYWH": [
+        256,
+        0,
+        128,
+        128
+      ]
+    },
+    {
+      "file": "assets/effects/spring-item-pickup-cues-v1/speed.png",
+      "sha256": "c307e5c4fbad1d8f95fd926a7fea3a9143934f993ab31ab91c1379767d077de6",
+      "size": [
+        128,
+        128
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        512,
+        512,
+        1024,
+        1024
+      ],
+      "sourceInkBoundsInRegionLTRB": [
+        68,
+        119,
+        434,
+        385
+      ],
+      "item": "speed",
+      "atlasRectXYWH": [
+        384,
+        0,
+        128,
+        128
+      ]
+    }
+  ],
+  "atlas": {
+    "file": "assets/effects/spring-item-pickup-cues-v1/pickup-cues-atlas.png",
+    "sha256": "c7e26dfa64f2b8c2072614016691f8b1b4117f06f209a8f61edd20d419c869b3",
+    "size": [
+      512,
+      128
+    ],
+    "mode": "RGBA"
+  },
+  "preview": {
+    "motion": {
+      "file": "assets/effects/spring-item-pickup-cues-v1/pickup-cues-preview.apng",
+      "sha256": "ca53b4540351718f97192cbc0dc530612489a844e51a8ceabbc8fd5faa7085ac",
+      "previewPoseDurationMs": [
+        55,
+        70,
+        90,
+        100
+      ],
+      "riseAt64PxTile": [
+        0,
+        2,
+        7,
+        10
+      ],
+      "opacity": [
+        0.78,
+        1.0,
+        0.55,
+        0.0
+      ],
+      "playCount": 1
+    },
+    "contact": {
+      "file": "assets/effects/spring-item-pickup-cues-v1/scale-preview.png",
+      "sha256": "08565d1e137cbf05ca589e5fe566461bcd6cf5624484b82212709ba21cc1503e",
+      "size": [
+        674,
+        352
+      ],
+      "mode": "RGB"
+    },
+    "seamInputs": [
+      {
+        "file": "assets/characters/classics-independent-battle-v1/lin-chong/s.png",
+        "sha256": "c1f8e658113666906e4236df817ff27c177e6f0d1115eb8ac1841cc76688b403"
+      },
+      {
+        "file": "assets/ui/spring-festival-v1/arena/master-v1.png",
+        "sha256": "4d2fd88bc38da11275d1152e5c2aa39134d80b2e25131571c6e55c1be4b5690d"
+      }
+    ],
+    "cueWidthPxByTile": {
+      "64": 38,
+      "32": 19
+    },
+    "visibleContextPixels": {
+      "64": [
+        241,
+        770,
+        644,
+        540
+      ],
+      "32": [
+        72,
+        202,
+        176,
+        152
+      ]
+    },
+    "pairwiseBinarySilhouetteDeltaAt19Px": {
+      "needle/capacity": 143,
+      "needle/range": 166,
+      "needle/speed": 105,
+      "capacity/range": 93,
+      "capacity/speed": 76,
+      "range/speed": 75
+    }
+  },
+  "userVisualAccepted": false,
+  "runtimeVerified": false
+}
