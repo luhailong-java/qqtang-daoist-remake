@@ -1,0 +1,386 @@
+{
+  "schemaVersion": 1,
+  "component": "match result crest",
+  "anchorTopLeftPx": [
+    256,
+    256
+  ],
+  "anchorBottomLeftNormalized": [
+    0.5,
+    0.5
+  ],
+  "source": {
+    "file": "assets/ui/spring-result-crest-motion-v1/master-v1.png",
+    "sha256": "bb43ffc57b9375314edc03eec00acc351504e006ba10141d570fe476a37b3d22",
+    "generationRecord": {
+      "file": "assets/ui/spring-result-crest-motion-v1/master-v1.png.generation.json",
+      "sha256": "a73fd0fe7e60765ffb393f2ad0030e6dcfe80eb0a6b7949f75397bfc3212c022"
+    },
+    "prompt": {
+      "file": "assets/ui/spring-result-crest-motion-v1/prompt-v1.txt",
+      "sha256": "25c1600ffa0c22e9774c9931b10f01ec08c8071fad6257a7e15187eb67c75c8a"
+    },
+    "references": [
+      {
+        "file": "assets/ui/spring-festival-v2/results/victory.png",
+        "sha256": "931fd45c1e30ca23e20d56db5e447ce7685c32e7ccfb21138ae16621cc52cc5e"
+      },
+      {
+        "file": "assets/ui/spring-festival-v2/results/draw.png",
+        "sha256": "e589dc7a4e7e69efd3b96d612ee095052939b6e0465dc2e515470c28ab0e9168"
+      },
+      {
+        "file": "assets/ui/spring-festival-v2/results/defeat.png",
+        "sha256": "799790e2742f26db510199987251bd04c40c0d5ee731431cc227937a4a83169e"
+      }
+    ]
+  },
+  "buildDependencies": [
+    {
+      "file": "assets/effects/spring-bubble-break-v1/prepare.py",
+      "sha256": "cc4a6cbb5a0ff13556e15075d8b54acd85812fa9073b410a1f2bd555a014059f"
+    }
+  ],
+  "clips": [
+    {
+      "id": "victory",
+      "stillAndReducedMotion": {
+        "file": "assets/ui/spring-festival-v2/results/victory.png",
+        "sha256": "931fd45c1e30ca23e20d56db5e447ce7685c32e7ccfb21138ae16621cc52cc5e"
+      },
+      "flourish": {
+        "sourceRegionLTRB": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "sourceInkBoundsInRegionLTRB": [
+          47,
+          174,
+          468,
+          335
+        ],
+        "renderedFlourishWH": [
+          474,
+          176
+        ]
+      },
+      "frames": [
+        {
+          "file": "assets/ui/spring-result-crest-motion-v1/victory-01-appear.png",
+          "sha256": "edc66a4a39d47206e680b429b0e76a26aa3ff04cb069d64cf00e310cfc0ba8f0",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "phase": "Appear",
+          "durationMs": 55,
+          "atlasRectXYWH": [
+            0,
+            0,
+            512,
+            512
+          ],
+          "accentPixelsAt64Px": 163
+        },
+        {
+          "file": "assets/ui/spring-result-crest-motion-v1/victory-02-open.png",
+          "sha256": "0f855c46af167efd29017aec2a655125c664e033552a61a3e6a5e0d7e379f9f9",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "phase": "Open",
+          "durationMs": 65,
+          "atlasRectXYWH": [
+            512,
+            0,
+            512,
+            512
+          ],
+          "accentPixelsAt64Px": 211
+        },
+        {
+          "file": "assets/ui/spring-result-crest-motion-v1/victory-03-ease.png",
+          "sha256": "3318a984ef0eff6fb54ba7a47df6b3aa96bc09c4eb0c392ce93195e35fcccd29",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "phase": "Ease",
+          "durationMs": 75,
+          "atlasRectXYWH": [
+            1024,
+            0,
+            512,
+            512
+          ],
+          "accentPixelsAt64Px": 187
+        },
+        {
+          "file": "assets/ui/spring-result-crest-motion-v1/victory-04-rest.png",
+          "sha256": "1f6db8073551760fc898da3cae8713815338412d05d73a82400b6dd61354f1f8",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "phase": "Rest",
+          "durationMs": 140,
+          "atlasRectXYWH": [
+            1536,
+            0,
+            512,
+            512
+          ],
+          "accentPixelsAt64Px": null
+        }
+      ],
+      "animation": {
+        "file": "assets/ui/spring-result-crest-motion-v1/victory-preview.apng",
+        "sha256": "82302f47cf56088994a4d2ec73404c09dab910c494da18fd718d54a918d7d1e0",
+        "durationMs": 335,
+        "playCount": 1
+      }
+    },
+    {
+      "id": "draw",
+      "stillAndReducedMotion": {
+        "file": "assets/ui/spring-festival-v2/results/draw.png",
+        "sha256": "e589dc7a4e7e69efd3b96d612ee095052939b6e0465dc2e515470c28ab0e9168"
+      },
+      "flourish": {
+        "sourceRegionLTRB": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "sourceInkBoundsInRegionLTRB": [
+          36,
+          216,
+          474,
+          336
+        ],
+        "renderedFlourishWH": [
+          474,
+          130
+        ]
+      },
+      "frames": [
+        {
+          "file": "assets/ui/spring-result-crest-motion-v1/draw-01-appear.png",
+          "sha256": "6979f6c6a5da5b21950de488869e2c02b2ddb6bfea11914e7ae8883710ae413a",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "phase": "Appear",
+          "durationMs": 55,
+          "atlasRectXYWH": [
+            0,
+            512,
+            512,
+            512
+          ],
+          "accentPixelsAt64Px": 104
+        },
+        {
+          "file": "assets/ui/spring-result-crest-motion-v1/draw-02-open.png",
+          "sha256": "ea09d54714031cb36c41e200fb0263315ed99a8a482ceadf971b02f10e33c0d2",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "phase": "Open",
+          "durationMs": 65,
+          "atlasRectXYWH": [
+            512,
+            512,
+            512,
+            512
+          ],
+          "accentPixelsAt64Px": 189
+        },
+        {
+          "file": "assets/ui/spring-result-crest-motion-v1/draw-03-ease.png",
+          "sha256": "9baf9adcd0eea2c53d0f89a51bc2ae5e597ecf0706a0ebc22020a51e6f7c530c",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "phase": "Ease",
+          "durationMs": 75,
+          "atlasRectXYWH": [
+            1024,
+            512,
+            512,
+            512
+          ],
+          "accentPixelsAt64Px": 121
+        },
+        {
+          "file": "assets/ui/spring-result-crest-motion-v1/draw-04-rest.png",
+          "sha256": "9771f1f2b1fa44d1f2215e79c6606be4c371e6c5cc3cb13a6f42dc08f7f4380f",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "phase": "Rest",
+          "durationMs": 140,
+          "atlasRectXYWH": [
+            1536,
+            512,
+            512,
+            512
+          ],
+          "accentPixelsAt64Px": null
+        }
+      ],
+      "animation": {
+        "file": "assets/ui/spring-result-crest-motion-v1/draw-preview.apng",
+        "sha256": "de6228299c56ebbec30bf92af2a1f50c9142fe2d53509ab78d196cf712f33812",
+        "durationMs": 335,
+        "playCount": 1
+      }
+    },
+    {
+      "id": "defeat",
+      "stillAndReducedMotion": {
+        "file": "assets/ui/spring-festival-v2/results/defeat.png",
+        "sha256": "799790e2742f26db510199987251bd04c40c0d5ee731431cc227937a4a83169e"
+      },
+      "flourish": {
+        "sourceRegionLTRB": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "sourceInkBoundsInRegionLTRB": [
+          47,
+          204,
+          467,
+          317
+        ],
+        "renderedFlourishWH": [
+          474,
+          128
+        ]
+      },
+      "frames": [
+        {
+          "file": "assets/ui/spring-result-crest-motion-v1/defeat-01-appear.png",
+          "sha256": "d2c8abe273895dfe4ca9db1ca32ead77367b77c9ab23c352044f8822bfe3cbdd",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "phase": "Appear",
+          "durationMs": 55,
+          "atlasRectXYWH": [
+            0,
+            1024,
+            512,
+            512
+          ],
+          "accentPixelsAt64Px": 86
+        },
+        {
+          "file": "assets/ui/spring-result-crest-motion-v1/defeat-02-open.png",
+          "sha256": "bffac78641cd534973651adb26cc8b6d9866e986b7bddfe3e411df88d0784bdc",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "phase": "Open",
+          "durationMs": 65,
+          "atlasRectXYWH": [
+            512,
+            1024,
+            512,
+            512
+          ],
+          "accentPixelsAt64Px": 151
+        },
+        {
+          "file": "assets/ui/spring-result-crest-motion-v1/defeat-03-ease.png",
+          "sha256": "bcfaa873676482800bc96043e945c6e5041d64e3ae8ba2a49f5e617e9538bbeb",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "phase": "Ease",
+          "durationMs": 75,
+          "atlasRectXYWH": [
+            1024,
+            1024,
+            512,
+            512
+          ],
+          "accentPixelsAt64Px": 88
+        },
+        {
+          "file": "assets/ui/spring-result-crest-motion-v1/defeat-04-rest.png",
+          "sha256": "9d6e04cca6a8c6b9cfd474249f7500ce31f20de6b934b2289fa9b86bd460706f",
+          "size": [
+            512,
+            512
+          ],
+          "mode": "RGBA",
+          "phase": "Rest",
+          "durationMs": 140,
+          "atlasRectXYWH": [
+            1536,
+            1024,
+            512,
+            512
+          ],
+          "accentPixelsAt64Px": null
+        }
+      ],
+      "animation": {
+        "file": "assets/ui/spring-result-crest-motion-v1/defeat-preview.apng",
+        "sha256": "7e604bf930a46ad2ea8b645573a3263bf17a2fe8f13b004f5f5349519dfb294f",
+        "durationMs": 335,
+        "playCount": 1
+      }
+    }
+  ],
+  "atlas": {
+    "file": "assets/ui/spring-result-crest-motion-v1/crest-motion-atlas.png",
+    "sha256": "e6773dc6adb18a134487502b01c35b54aa06eccfbfa5015d0afb4ea4be71622a",
+    "size": [
+      2048,
+      1536
+    ],
+    "mode": "RGBA"
+  },
+  "preview": {
+    "file": "assets/ui/spring-result-crest-motion-v1/scale-preview.png",
+    "sha256": "724d13e3eaecd7dbdbc71dd9be42b049526d640bb9aad239f2a80f40c1ac76a8",
+    "size": [
+      815,
+      874
+    ],
+    "mode": "RGB",
+    "layoutSizesPx": [
+      144,
+      112
+    ],
+    "smallestMeasuredSizePx": 64
+  },
+  "userVisualAccepted": false,
+  "runtimeVerified": false
+}
