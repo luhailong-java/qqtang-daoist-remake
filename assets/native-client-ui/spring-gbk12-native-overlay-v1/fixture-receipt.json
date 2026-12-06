@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "scope": "Isolated fixture using four hash-pinned reference ZIP members",
+  "planSha256": "6e14926de0e7c79f35d962fca75f7e900e8b97b368ae15ca6617b41c97234742",
+  "referenceArchiveSha256": "fd9d80320605bebbe6c5d42fa182dfbe74486405fa3718093513b10969fabec7",
+  "verifiedGfxEvidenceWindows": 5,
+  "fontPathLiteralPresentInBothRenderers": true,
+  "steps": [
+    {
+      "action": "verify",
+      "state": "original",
+      "changed": false,
+      "actualSha256": "ceee89b86f39a900c1ab58ff49100edf716560c408806b28342ebe254ddc38a1",
+      "backupVerified": false
+    },
+    {
+      "action": "apply",
+      "state": "installed",
+      "changed": true,
+      "actualSha256": "455ceb20858fa271ec1a4416f32a34ed8217e6526dfe0b473c354e0f4d4f405d",
+      "backupVerified": true
+    },
+    {
+      "action": "verify",
+      "state": "installed",
+      "changed": false,
+      "actualSha256": "455ceb20858fa271ec1a4416f32a34ed8217e6526dfe0b473c354e0f4d4f405d",
+      "backupVerified": true
+    },
+    {
+      "action": "apply",
+      "state": "installed",
+      "changed": false,
+      "actualSha256": "455ceb20858fa271ec1a4416f32a34ed8217e6526dfe0b473c354e0f4d4f405d",
+      "backupVerified": true
+    },
+    {
+      "action": "restore",
+      "state": "original",
+      "changed": true,
+      "actualSha256": "ceee89b86f39a900c1ab58ff49100edf716560c408806b28342ebe254ddc38a1",
+      "backupVerified": true
+    },
+    {
+      "action": "restore",
+      "state": "original",
+      "changed": false,
+      "actualSha256": "ceee89b86f39a900c1ab58ff49100edf716560c408806b28342ebe254ddc38a1",
+      "backupVerified": true
+    }
+  ],
+  "unknownTargetRejected": true,
+  "wrongRendererRejected": true,
+  "restoreWithoutBackupRejected": true,
+  "allFourMembersRestoredByteForByte": true,
+  "sourceProgramsExecuted": false,
+  "liveClientModified": false,
+  "nativeRuntimeVerified": false,
+  "userVisualAccepted": false
+}
