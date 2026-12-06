@@ -1,0 +1,37 @@
+{
+  "ok": true,
+  "used_openai_api_key": true,
+  "route": "openai_images_api",
+  "endpoint": "https://api.openai.com/v1/images/edits",
+  "model_requested": "gpt-image-2.6-sunburst",
+  "quality_requested": "max",
+  "size_requested": "1024x1024",
+  "background_requested": "transparent",
+  "key_source": "dpapi_slot_1",
+  "key_slot": 1,
+  "key_label": "account-1",
+  "key_masked": "sk-proj-...crkA",
+  "references": [
+    "assets/maps/desert/pieces/1002-gold-brick.png",
+    "assets/maps/desert/pieces/1003-cinnabar-brick.png",
+    "assets/maps/desert/pieces/1006-cinnabar-drum.png",
+    "assets/maps/spring-native-tutorial-desert-completion-v1/destruction-master.png"
+  ],
+  "output_path": "assets/maps/spring-native-tutorial-desert-completion-v1/destruction-reflow.png",
+  "sha256": "0b1a2519fb72658a905c2c9d261364bf6025678b8808a1c4229d860a12a8e6da",
+  "bytes": 1273634,
+  "created_utc": "2026-12-06T10:49:22Z",
+  "usage": {
+    "input_tokens": 2037,
+    "input_tokens_details": {
+      "image_tokens": 1508,
+      "text_tokens": 529
+    },
+    "output_tokens": 7024,
+    "output_tokens_details": {
+      "image_tokens": 7024,
+      "text_tokens": 0
+    },
+    "total_tokens": 9061
+  }
+}
