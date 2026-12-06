@@ -1,0 +1,931 @@
+{
+  "schemaVersion": 1,
+  "verifiedOn": "2026-12-06",
+  "archiveSha256": "fd9d80320605bebbe6c5d42fa182dfbe74486405fa3718093513b10969fabec7",
+  "scope": "Static replay structure, byte boundaries, clocks and bound source maps",
+  "sourceProgramsExecuted": false,
+  "sourceFilesModified": false,
+  "sourceKind": "one zlib-compressed vaqq scene-event replay per tutorial",
+  "upstreamEvidence": [
+    {
+      "file": "https://github.com/kuuhaku1314/qqtang/blob/4b3a245fd985cabd4abd68ade6c282cc163d9edb/internal/game/qbv/format.go#L16-L55",
+      "role": "version, two player bootstrap blocks plus two match blocks, millisecond clock and opaque tail"
+    },
+    {
+      "file": "https://github.com/kuuhaku1314/qqtang/blob/4b3a245fd985cabd4abd68ade6c282cc163d9edb/internal/game/qbv/decode.go#L54-L126",
+      "role": "serialized headers and payload boundaries"
+    },
+    {
+      "file": "https://github.com/kuuhaku1314/qqtang/blob/4b3a245fd985cabd4abd68ade6c282cc163d9edb/internal/protocol/game/movement_event.go#L7-L69",
+      "role": "0x0FA2 movement payload lengths"
+    },
+    {
+      "file": "https://github.com/kuuhaku1314/qqtang/blob/4b3a245fd985cabd4abd68ade6c282cc163d9edb/internal/game/battlereplay/timeline.go#L74-L88",
+      "role": "movement interpreted at the original replay time in milliseconds"
+    }
+  ],
+  "remainingUnknown": [
+    "three opaque event trailer words and two opaque header DWORDs",
+    "semantics of all scene payloads beyond the confirmed movement framing",
+    "original native GUI playback visibility and precise resource loads"
+  ],
+  "rows": [
+    {
+      "nativePath": "Tutorial1.qbv",
+      "archiveMember": "QQTang-Local/runtime/client-patched/Tutorial1.qbv",
+      "sourceSha256": "d256b7a4770a5a5bd88e30275df76e2ecf9e54930e4a3145b25d31f4ffde10a4",
+      "compressedBytes": 37539,
+      "uncompressedSha256": "49c92e7b3958a1deb5686437bac0875816d7507a68c24527664d32546198dbed",
+      "uncompressedBytes": 108196,
+      "zlibAdler32": "d88eadc5",
+      "singleBoundedZlibStream": true,
+      "sourceMatchReadFromUserDirectory": true,
+      "mapBinding": {
+        "offset": 79,
+        "encoding": "ASCII hex MD5",
+        "md5": "d60e6143922a1da96e4240d18d732848",
+        "nativePath": "map/desert11_8.map",
+        "sourceSha256": "aad9dea7bb23046fd5248b007b2975eb618562f98f7d74e040ed52af6d8122a1",
+        "projectEvidence": "references/qqtang-map-data/maps/desert11_8.json",
+        "projectEvidenceSha256": "c6f37378eb144036dc72169c8b46f34848f075227ba3eab3ae702509e1c6aeae",
+        "catalogIds": [
+          311,
+          315
+        ],
+        "rule": 1
+      },
+      "signatureAscii": "vaqq",
+      "versionUint32LE": 1,
+      "headerBytes": 24,
+      "playerCount": 2,
+      "headerOpaqueWordOffsets": {
+        "8": 12697859,
+        "16": 6
+      },
+      "initializationRecordStructure": "uint32le payload length; uint32le type; declared payload",
+      "initializationRecords": [
+        {
+          "offset": 24,
+          "type": 4001,
+          "payloadBytes": 206,
+          "payloadSha256": "b2b4c7d659733442ac0229541e9118c42f3b1c9c7bad2fddb8a292fa05b89218"
+        },
+        {
+          "offset": 238,
+          "type": 4027,
+          "payloadBytes": 77,
+          "payloadSha256": "48494d42571a1b731d12d8da5a187d8946031a51ecc8bc3a136a238e5eee681d"
+        },
+        {
+          "offset": 323,
+          "type": 1066,
+          "payloadBytes": 3431,
+          "payloadSha256": "b5d1c124ee4f36092a83d998ac2fb2ef10842fd5319949b7f93ff14f63a629c9"
+        },
+        {
+          "offset": 3762,
+          "type": 1066,
+          "payloadBytes": 265,
+          "payloadSha256": "e672674c260a987f2421e889043b6557f17ae40740a82268da5868f032ff5ee5"
+        }
+      ],
+      "sceneCountFieldOffset": 4035,
+      "sceneRecordsOffset": 4039,
+      "sceneRecordStructure": "uint32le time in milliseconds; uint16le type; uint16le payload length; declared payload; 12-byte tail",
+      "sceneRecordCount": 2169,
+      "sceneRecordGroups": [
+        {
+          "type": 4002,
+          "payloadBytes": 29,
+          "count": 1887
+        },
+        {
+          "type": 4003,
+          "payloadBytes": 15,
+          "count": 116
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 22,
+          "count": 9
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 26,
+          "count": 3
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 30,
+          "count": 5
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 34,
+          "count": 3
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 38,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 39,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 40,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 47,
+          "count": 4
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 48,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 51,
+          "count": 2
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 52,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 54,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 55,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 56,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 59,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 67,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 74,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 78,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 82,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 86,
+          "count": 2
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 88,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 93,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 109,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 110,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 113,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 128,
+          "count": 1
+        },
+        {
+          "type": 4005,
+          "payloadBytes": 11,
+          "count": 8
+        },
+        {
+          "type": 4008,
+          "payloadBytes": 12,
+          "count": 1
+        },
+        {
+          "type": 4009,
+          "payloadBytes": 49,
+          "count": 1
+        },
+        {
+          "type": 4012,
+          "payloadBytes": 14,
+          "count": 38
+        },
+        {
+          "type": 4013,
+          "payloadBytes": 14,
+          "count": 38
+        },
+        {
+          "type": 4014,
+          "payloadBytes": 12,
+          "count": 1
+        },
+        {
+          "type": 4014,
+          "payloadBytes": 42,
+          "count": 1
+        },
+        {
+          "type": 4015,
+          "payloadBytes": 30,
+          "count": 6
+        },
+        {
+          "type": 4016,
+          "payloadBytes": 30,
+          "count": 6
+        },
+        {
+          "type": 4018,
+          "payloadBytes": 15,
+          "count": 6
+        },
+        {
+          "type": 4019,
+          "payloadBytes": 17,
+          "count": 6
+        },
+        {
+          "type": 4020,
+          "payloadBytes": 20,
+          "count": 3
+        },
+        {
+          "type": 4320,
+          "payloadBytes": 10,
+          "count": 1
+        },
+        {
+          "type": 4500,
+          "payloadBytes": 12,
+          "count": 1
+        },
+        {
+          "type": 5020,
+          "payloadBytes": 20,
+          "count": 2
+        }
+      ],
+      "finalWordZeroCount": 2169,
+      "movement0x0fa2Count": 1887,
+      "movementEntriesCheckedByWireLength": 1887,
+      "firstEventTimeMs": 3000,
+      "lastEventTimeMs": 92953,
+      "timeNondecreasing": true,
+      "mostCommonTimeDeltasMs": [
+        [
+          0,
+          373
+        ],
+        [
+          31,
+          341
+        ],
+        [
+          16,
+          254
+        ],
+        [
+          47,
+          219
+        ],
+        [
+          15,
+          186
+        ],
+        [
+          32,
+          119
+        ],
+        [
+          78,
+          115
+        ],
+        [
+          63,
+          110
+        ]
+      ],
+      "endOffset": 108196,
+      "wholePayloadConsumed": true
+    },
+    {
+      "nativePath": "Tutorial2.qbv",
+      "archiveMember": "QQTang-Local/runtime/client-patched/Tutorial2.qbv",
+      "sourceSha256": "e5eaafa5d8f29b72a03b9cb45972a0fe2c3cae51ff92c35a8341c05143159593",
+      "compressedBytes": 30925,
+      "uncompressedSha256": "3bdc09b39ccf31dee107d9fd6180d22ef7e16cab945e7e09f06ae9a49dc9a1f9",
+      "uncompressedBytes": 91224,
+      "zlibAdler32": "3632e5b2",
+      "singleBoundedZlibStream": true,
+      "sourceMatchReadFromUserDirectory": true,
+      "mapBinding": {
+        "offset": 79,
+        "encoding": "ASCII hex MD5",
+        "md5": "13493e7cea40084836b0c3dc717b3279",
+        "nativePath": "map/bun06_8.map",
+        "sourceSha256": "73572e6f07e4eae563b33bedf6beaa44b7edf2a6a2fe50df84af786594eb6c68",
+        "projectEvidence": "references/qqtang-map-data/maps/bun06_8.json",
+        "projectEvidenceSha256": "5ff883d96ff8ee82f48949b906f94b0533d10b53b18906fbd6dfacfbd23c41ee",
+        "catalogIds": [
+          806
+        ],
+        "rule": 3
+      },
+      "signatureAscii": "vaqq",
+      "versionUint32LE": 1,
+      "headerBytes": 24,
+      "playerCount": 2,
+      "headerOpaqueWordOffsets": {
+        "8": 12817343,
+        "16": 6
+      },
+      "initializationRecordStructure": "uint32le payload length; uint32le type; declared payload",
+      "initializationRecords": [
+        {
+          "offset": 24,
+          "type": 4001,
+          "payloadBytes": 164,
+          "payloadSha256": "c33d008bea8f6b884562fc258bafcc195ce6bcac5392442f25d425745b66d3bb"
+        },
+        {
+          "offset": 196,
+          "type": 4027,
+          "payloadBytes": 93,
+          "payloadSha256": "de66f5a2842b6fd566bd080b415ec464ec01248a93cebddde5677506fb4e2276"
+        },
+        {
+          "offset": 297,
+          "type": 1066,
+          "payloadBytes": 3431,
+          "payloadSha256": "7f8a22b06fb5c2f989f3ceed57f1cf302c4ee3da94c282fe4bd74fc6df8f7065"
+        },
+        {
+          "offset": 3736,
+          "type": 1066,
+          "payloadBytes": 265,
+          "payloadSha256": "e672674c260a987f2421e889043b6557f17ae40740a82268da5868f032ff5ee5"
+        }
+      ],
+      "sceneCountFieldOffset": 4009,
+      "sceneRecordsOffset": 4013,
+      "sceneRecordStructure": "uint32le time in milliseconds; uint16le type; uint16le payload length; declared payload; 12-byte tail",
+      "sceneRecordCount": 1819,
+      "sceneRecordGroups": [
+        {
+          "type": 4002,
+          "payloadBytes": 29,
+          "count": 1625
+        },
+        {
+          "type": 4003,
+          "payloadBytes": 15,
+          "count": 59
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 22,
+          "count": 3
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 26,
+          "count": 11
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 30,
+          "count": 10
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 34,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 35,
+          "count": 2
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 43,
+          "count": 8
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 47,
+          "count": 2
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 49,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 51,
+          "count": 4
+        },
+        {
+          "type": 4005,
+          "payloadBytes": 11,
+          "count": 2
+        },
+        {
+          "type": 4008,
+          "payloadBytes": 12,
+          "count": 2
+        },
+        {
+          "type": 4009,
+          "payloadBytes": 31,
+          "count": 1
+        },
+        {
+          "type": 4009,
+          "payloadBytes": 67,
+          "count": 1
+        },
+        {
+          "type": 4012,
+          "payloadBytes": 14,
+          "count": 37
+        },
+        {
+          "type": 4013,
+          "payloadBytes": 14,
+          "count": 37
+        },
+        {
+          "type": 4014,
+          "payloadBytes": 12,
+          "count": 1
+        },
+        {
+          "type": 4014,
+          "payloadBytes": 18,
+          "count": 1
+        },
+        {
+          "type": 4015,
+          "payloadBytes": 30,
+          "count": 1
+        },
+        {
+          "type": 4016,
+          "payloadBytes": 30,
+          "count": 1
+        },
+        {
+          "type": 4022,
+          "payloadBytes": 12,
+          "count": 2
+        },
+        {
+          "type": 4023,
+          "payloadBytes": 12,
+          "count": 2
+        },
+        {
+          "type": 4024,
+          "payloadBytes": 12,
+          "count": 1
+        },
+        {
+          "type": 4025,
+          "payloadBytes": 12,
+          "count": 1
+        },
+        {
+          "type": 4026,
+          "payloadBytes": 8,
+          "count": 1
+        },
+        {
+          "type": 4500,
+          "payloadBytes": 12,
+          "count": 2
+        }
+      ],
+      "finalWordZeroCount": 1819,
+      "movement0x0fa2Count": 1625,
+      "movementEntriesCheckedByWireLength": 1625,
+      "firstEventTimeMs": 2922,
+      "lastEventTimeMs": 94328,
+      "timeNondecreasing": true,
+      "mostCommonTimeDeltasMs": [
+        [
+          31,
+          252
+        ],
+        [
+          0,
+          248
+        ],
+        [
+          16,
+          195
+        ],
+        [
+          47,
+          175
+        ],
+        [
+          78,
+          137
+        ],
+        [
+          15,
+          125
+        ],
+        [
+          94,
+          107
+        ],
+        [
+          62,
+          96
+        ]
+      ],
+      "endOffset": 91224,
+      "wholePayloadConsumed": true
+    },
+    {
+      "nativePath": "Tutorial3.qbv",
+      "archiveMember": "QQTang-Local/runtime/client-patched/Tutorial3.qbv",
+      "sourceSha256": "16404ed6d9b210f49f90d0b32c9bc438bf49b3ebd15be3750d247f62f20c9ab7",
+      "compressedBytes": 56144,
+      "uncompressedSha256": "7fd93c86b4a63cf927bce6d7d1b5ae2e74003f55876431bee38242251c95b199",
+      "uncompressedBytes": 156229,
+      "zlibAdler32": "48882638",
+      "singleBoundedZlibStream": true,
+      "sourceMatchReadFromUserDirectory": true,
+      "mapBinding": {
+        "offset": 79,
+        "encoding": "ASCII hex MD5",
+        "md5": "bb9a5b29177c756c5ff5c1862ea2b59d",
+        "nativePath": "map/bomb04_8.map",
+        "sourceSha256": "37c408d7e3e5316d44ab29487d212a580c589549bb148a646093551af9a74f8c",
+        "projectEvidence": "references/qqtang-map-data/maps/bomb04_8.json",
+        "projectEvidenceSha256": "9c53f3407c58892319fd377088a962b7b351c0f2ab4c07d0087fac54a857cd2e",
+        "catalogIds": [
+          704
+        ],
+        "rule": 2
+      },
+      "signatureAscii": "vaqq",
+      "versionUint32LE": 1,
+      "headerBytes": 24,
+      "playerCount": 2,
+      "headerOpaqueWordOffsets": {
+        "8": 13082921,
+        "16": 6
+      },
+      "initializationRecordStructure": "uint32le payload length; uint32le type; declared payload",
+      "initializationRecords": [
+        {
+          "offset": 24,
+          "type": 4001,
+          "payloadBytes": 104,
+          "payloadSha256": "0eef85e70f9c4db1df66614f1ce3bc961f6be22bef6d108b2c9c931de4616494"
+        },
+        {
+          "offset": 136,
+          "type": 4027,
+          "payloadBytes": 77,
+          "payloadSha256": "87f0338ae4027722564acddfb013f7442f8f0aa3eb4172e61db9dae4df678c57"
+        },
+        {
+          "offset": 221,
+          "type": 1066,
+          "payloadBytes": 265,
+          "payloadSha256": "e88408c03a43c47e1e77d8bdc773542476b8cb72a81ff640238084fa0398d34f"
+        },
+        {
+          "offset": 494,
+          "type": 1066,
+          "payloadBytes": 3431,
+          "payloadSha256": "6d194cf5777e54e937a39aa927db6d6a160c1352010dda24a0e3ffdd45fba7a6"
+        }
+      ],
+      "sceneCountFieldOffset": 3933,
+      "sceneRecordsOffset": 3937,
+      "sceneRecordStructure": "uint32le time in milliseconds; uint16le type; uint16le payload length; declared payload; 12-byte tail",
+      "sceneRecordCount": 3018,
+      "sceneRecordGroups": [
+        {
+          "type": 4002,
+          "payloadBytes": 29,
+          "count": 2662
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 22,
+          "count": 3
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 87,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 93,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 119,
+          "count": 2
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 125,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 139,
+          "count": 3
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 145,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 165,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 171,
+          "count": 3
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 178,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 191,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 203,
+          "count": 2
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 217,
+          "count": 2
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 223,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 230,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 243,
+          "count": 2
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 255,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 265,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 275,
+          "count": 2
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 280,
+          "count": 1
+        },
+        {
+          "type": 4004,
+          "payloadBytes": 281,
+          "count": 1
+        },
+        {
+          "type": 4005,
+          "payloadBytes": 11,
+          "count": 3
+        },
+        {
+          "type": 4008,
+          "payloadBytes": 12,
+          "count": 1
+        },
+        {
+          "type": 4009,
+          "payloadBytes": 49,
+          "count": 1
+        },
+        {
+          "type": 4012,
+          "payloadBytes": 14,
+          "count": 23
+        },
+        {
+          "type": 4013,
+          "payloadBytes": 14,
+          "count": 23
+        },
+        {
+          "type": 4014,
+          "payloadBytes": 24,
+          "count": 1
+        },
+        {
+          "type": 4014,
+          "payloadBytes": 30,
+          "count": 1
+        },
+        {
+          "type": 4014,
+          "payloadBytes": 48,
+          "count": 1
+        },
+        {
+          "type": 4014,
+          "payloadBytes": 72,
+          "count": 1
+        },
+        {
+          "type": 4015,
+          "payloadBytes": 30,
+          "count": 7
+        },
+        {
+          "type": 4016,
+          "payloadBytes": 30,
+          "count": 7
+        },
+        {
+          "type": 4020,
+          "payloadBytes": 20,
+          "count": 125
+        },
+        {
+          "type": 4321,
+          "payloadBytes": 56,
+          "count": 2
+        },
+        {
+          "type": 4321,
+          "payloadBytes": 70,
+          "count": 3
+        },
+        {
+          "type": 4321,
+          "payloadBytes": 84,
+          "count": 4
+        },
+        {
+          "type": 4321,
+          "payloadBytes": 98,
+          "count": 4
+        },
+        {
+          "type": 4321,
+          "payloadBytes": 112,
+          "count": 4
+        },
+        {
+          "type": 4321,
+          "payloadBytes": 126,
+          "count": 4
+        },
+        {
+          "type": 4321,
+          "payloadBytes": 140,
+          "count": 4
+        },
+        {
+          "type": 4321,
+          "payloadBytes": 154,
+          "count": 4
+        },
+        {
+          "type": 4321,
+          "payloadBytes": 168,
+          "count": 1
+        },
+        {
+          "type": 4500,
+          "payloadBytes": 12,
+          "count": 9
+        },
+        {
+          "type": 5020,
+          "payloadBytes": 20,
+          "count": 91
+        }
+      ],
+      "finalWordZeroCount": 3018,
+      "movement0x0fa2Count": 2662,
+      "movementEntriesCheckedByWireLength": 2662,
+      "firstEventTimeMs": 3000,
+      "lastEventTimeMs": 131422,
+      "timeNondecreasing": true,
+      "mostCommonTimeDeltasMs": [
+        [
+          0,
+          528
+        ],
+        [
+          31,
+          483
+        ],
+        [
+          16,
+          395
+        ],
+        [
+          47,
+          285
+        ],
+        [
+          15,
+          208
+        ],
+        [
+          78,
+          178
+        ],
+        [
+          63,
+          149
+        ],
+        [
+          94,
+          142
+        ]
+      ],
+      "endOffset": 156229,
+      "wholePayloadConsumed": true
+    }
+  ]
+}
