@@ -1,0 +1,233 @@
+{
+  "schemaVersion": 1,
+  "source": {
+    "file": "assets/ui/spring-wave-banner-motion-v1/master-v1.png",
+    "sha256": "4d2d2df1be3afe1b38cc21eefd493bc607d6851a68e56cd31f44527a109f00ba",
+    "receipt": {
+      "file": "assets/ui/spring-wave-banner-motion-v1/master-v1.png.generation.json",
+      "sha256": "51a7d33381b93f49366fc433dd4c1658cd849dabac45c077eb32987b3bbbb1bb"
+    },
+    "prompt": {
+      "file": "assets/ui/spring-wave-banner-motion-v1/prompt-v1.txt",
+      "sha256": "b18f37dfa3a7c7ef6c4affcec7c71b3046a93985747301544aacf9351daae09a"
+    },
+    "references": [
+      {
+        "file": "assets/ui/spring-festival-v3/scoreboard/timer.png",
+        "sha256": "72365205e6bb5ba5ed1f67422f0801f61d5545df9c3d67663bd9dd165f0b1f76"
+      },
+      {
+        "file": "assets/ui/spring-festival-v5/dialog/panel.png",
+        "sha256": "1f9ec70cf27a68faedca506d18ccc5cfef94b3f7cd798613693402a55297687b"
+      },
+      {
+        "file": "assets/ui/spring-adventure-wave-badges-v1/wave-3.png",
+        "sha256": "2eab696a76d1348282811c51e58a80a9d3921eb726ee31e085e206e824c49ad0"
+      }
+    ]
+  },
+  "buildDependencies": [
+    {
+      "file": "assets/effects/spring-bubble-break-v1/prepare.py",
+      "sha256": "cc4a6cbb5a0ff13556e15075d8b54acd85812fa9073b410a1f2bd555a014059f"
+    },
+    {
+      "file": "assets/ui/spring-adventure-wave-badges-v1/wave-1.png",
+      "sha256": "0f9e4862ed71109eb3627c66e458cd72632ad64c99c6a2f738d6dbda1a1db86b"
+    },
+    {
+      "file": "assets/ui/spring-adventure-wave-badges-v1/wave-2.png",
+      "sha256": "30a4865dcc0ce59edaf878733a86a7baa1524d06f034579049c50937f76f688c"
+    },
+    {
+      "file": "assets/ui/spring-adventure-wave-badges-v1/wave-3.png",
+      "sha256": "2eab696a76d1348282811c51e58a80a9d3921eb726ee31e085e206e824c49ad0"
+    }
+  ],
+  "trigger": {
+    "event": "wave",
+    "fields": [
+      "wave",
+      "monsters"
+    ]
+  },
+  "anchorTopLeftPx": [
+    384,
+    88
+  ],
+  "badgeSlotXYWH": [
+    91,
+    57,
+    88,
+    88
+  ],
+  "textSafeLTRB": [
+    199,
+    82,
+    588,
+    121
+  ],
+  "frames": [
+    {
+      "file": "assets/ui/spring-wave-banner-motion-v1/01-folded.png",
+      "sha256": "806317371e70a0790a74f842b2a4b0e31b3bd07fc8c3797337d535cf843f39db",
+      "size": [
+        768,
+        176
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        0,
+        1024,
+        341
+      ],
+      "nativeInkBoundsInRegionLTRB": [
+        83,
+        149,
+        940,
+        283
+      ],
+      "outputInkBoundsLTRB": [
+        26,
+        32,
+        742,
+        144
+      ],
+      "safeAreaGrayMean": 41.2,
+      "durationMs": 75,
+      "atlasRectXYWH": [
+        0,
+        0,
+        768,
+        176
+      ]
+    },
+    {
+      "file": "assets/ui/spring-wave-banner-motion-v1/02-unfurl.png",
+      "sha256": "7876c7504691e34cd82ef4248700ddc50016485e642d6c88e474a4738ed4443e",
+      "size": [
+        768,
+        176
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        341,
+        1024,
+        682
+      ],
+      "nativeInkBoundsInRegionLTRB": [
+        63,
+        90,
+        961,
+        244
+      ],
+      "outputInkBoundsLTRB": [
+        26,
+        26,
+        742,
+        149
+      ],
+      "safeAreaGrayMean": 41.2,
+      "durationMs": 100,
+      "atlasRectXYWH": [
+        0,
+        176,
+        768,
+        176
+      ]
+    },
+    {
+      "file": "assets/ui/spring-wave-banner-motion-v1/03-settled.png",
+      "sha256": "740fa8e9ce7a0a344bd55b9408f01bbff7e5daaad9a997bae840545747bf498b",
+      "size": [
+        768,
+        176
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        682,
+        1024,
+        1024
+      ],
+      "nativeInkBoundsInRegionLTRB": [
+        54,
+        64,
+        969,
+        217
+      ],
+      "outputInkBoundsLTRB": [
+        26,
+        28,
+        742,
+        148
+      ],
+      "safeAreaGrayMean": 40.5,
+      "durationMs": 620,
+      "atlasRectXYWH": [
+        0,
+        352,
+        768,
+        176
+      ]
+    }
+  ],
+  "atlas": {
+    "file": "assets/ui/spring-wave-banner-motion-v1/wave-banner-atlas.png",
+    "sha256": "abab47511072e943e0cc0e7168728e85607fa17ce6da81202f70d420cdc8ea66",
+    "size": [
+      768,
+      528
+    ],
+    "mode": "RGBA"
+  },
+  "previews": [
+    {
+      "wave": 1,
+      "badge": {
+        "file": "assets/ui/spring-adventure-wave-badges-v1/wave-1.png",
+        "sha256": "0f9e4862ed71109eb3627c66e458cd72632ad64c99c6a2f738d6dbda1a1db86b"
+      },
+      "preview": {
+        "file": "assets/ui/spring-wave-banner-motion-v1/wave-1-preview.apng",
+        "sha256": "f85a76977d853f389e44b909559f8323e061ac0094480a0ae0e7992a58433dd7"
+      }
+    },
+    {
+      "wave": 2,
+      "badge": {
+        "file": "assets/ui/spring-adventure-wave-badges-v1/wave-2.png",
+        "sha256": "30a4865dcc0ce59edaf878733a86a7baa1524d06f034579049c50937f76f688c"
+      },
+      "preview": {
+        "file": "assets/ui/spring-wave-banner-motion-v1/wave-2-preview.apng",
+        "sha256": "71eea9d98fc787aa48c83f803623fa5cf231f4cd651ef568b3f8097be89a1b5e"
+      }
+    },
+    {
+      "wave": 3,
+      "badge": {
+        "file": "assets/ui/spring-adventure-wave-badges-v1/wave-3.png",
+        "sha256": "2eab696a76d1348282811c51e58a80a9d3921eb726ee31e085e206e824c49ad0"
+      },
+      "preview": {
+        "file": "assets/ui/spring-wave-banner-motion-v1/wave-3-preview.apng",
+        "sha256": "00335b4c1e96d403363a71a6810cd38d8722178fd1d76e6dec81e8d4ad147c25"
+      }
+    }
+  ],
+  "scalePreview": {
+    "file": "assets/ui/spring-wave-banner-motion-v1/scale-preview.png",
+    "sha256": "f8caa5b8efca30bc9077bf6f3888ed1a0d3f3adb06ab6111c2a641a4b3a5a3e9",
+    "size": [
+      390,
+      354
+    ],
+    "mode": "RGB"
+  },
+  "reducedMotionFrame": "03-settled.png",
+  "durationMs": 795,
+  "userVisualAccepted": false
+}
