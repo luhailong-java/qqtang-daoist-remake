@@ -478,3 +478,32 @@ html:has(meta[name="linghu-build"][content="independent"]) #toast{
   .seat-art>.painted-icon{width:44px;height:44px}
   .seat-top .tag .painted-icon{width:20px;height:20px;flex-basis:20px;margin-right:2px}
 }
+.spring-tutorial-guide {
+  margin: 12px 0;
+  border: 1px solid #b8995b;
+  border-radius: 12px;
+  background: #fbf2d9;
+  color: #234b3d;
+}
+.spring-tutorial-guide summary {
+  min-height: 44px;
+  padding: 11px 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.spring-tutorial-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(min(100%, 170px),1fr));
+  gap: 12px;
+  padding: 0 12px 12px;
+}
+.spring-tutorial-cards figure {margin: 0}
+.spring-tutorial-cards img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 7px;
+  background: #e4d4aa;
+}
+.spring-tutorial-cards figcaption {padding-top: 6px}
+.spring-tutorial-cards figcaption span {display: block}

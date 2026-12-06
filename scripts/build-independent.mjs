@@ -10,6 +10,7 @@ import {SPRING_BATTLE_EFFECT_MANIFESTS,battleEffectClips} from '../src/spring-ba
 import {INDEPENDENT_BATTLE_TIMELINE_MANIFEST,independentBattleTimelines} from '../src/character-motion.js';
 import {SPRING_MONSTER_MOTION_MANIFESTS,springMonsterMotionFrames} from '../src/render-battle-art.js';
 import {INDEPENDENT_BUBBLE_MOTION,independentBubbleMotionClip} from '../src/trapped-art.js';
+import {INDEPENDENT_GAMEPLAY_POSE_MANIFESTS,independentGameplayPoseClip} from '../src/character-actions.js';
 
 const root=await realpath(path.resolve(import.meta.dirname,'..'));
 const output=path.join(root,'dist-independent');
@@ -34,6 +35,7 @@ const runtimeJson=new Set(['assets/art.json','assets/audio/original-v1/manifest.
   'assets/effects/spring-festival-player-events-v1/manifest.json',
   'assets/characters/classics-independent-trapped-v1/manifest.json',springBossArrival,
   INDEPENDENT_BATTLE_TIMELINE_MANIFEST,SPRING_RESULT_CHARACTER_MANIFEST,
+  ...Object.values(INDEPENDENT_GAMEPLAY_POSE_MANIFESTS),
   ...Object.values(SPRING_BATTLE_EFFECT_MANIFESTS),...springMonsterMotion,...springBubbleMotion]);
 const forbidden=/qqtang|native-client|provenance|references?|candidates?|source-(?:decoded|preview)|\b(?:native|legacy|backup|history)\b/i;
 const isRuntimeFile=file=>typeof file==='string' && !forbidden.test(file)
@@ -291,6 +293,19 @@ const resultTransitionSources=Object.fromEntries(await Promise.all(
 ));
 const publishedResultCharacters=resultCharacterClips(await readJson(SPRING_RESULT_CHARACTER_MANIFEST),resultTransitionSources);
 for(const clip of publishedResultCharacters.clips)for(const frame of clip.frames)trackAsset(frame.file,frame.sha256);
+const publishedGameplayPoses=await Promise.all(Object.entries(INDEPENDENT_GAMEPLAY_POSE_MANIFESTS).map(async ([action,file])=>{
+  const clip=independentGameplayPoseClip(action,await readJson(file));
+  for(const frame of clip.frames)trackAsset(frame.file,frame.sha256);
+  return [file,clip];
+}));
+const tutorialArt='assets/native-client-ui/spring-tutorial-bubble-art-v1/';
+const tutorial=await readJson(tutorialArt+'manifest.json');
+const tutorialImages=new Map();
+for(const id of ['01-bubble-and-escape','02-team-rescue','03-needle-escape']){
+  const page=select(tutorial.pages,'id',id);
+  if(page.file!==tutorialArt+id+'.png')throw new Error('Unexpected tutorial art '+id);
+  tutorialImages.set(trackAsset('assets/ui/spring-tutorial/'+id+'.png',page.sha256),page.file);
+}
 const generated=new Map([
   ['index.html',index.replace('</head>','<meta name="linghu-build" content="independent"></head>')],
   ['package.json',{name:'linghu-independent-preview',private:true,type:'module',
@@ -319,6 +334,7 @@ const generated=new Map([
   ...publishedMonsters,
   ...publishedBubbleMotion,
   [SPRING_RESULT_CHARACTER_MANIFEST,publishedResultCharacters],
+  ...publishedGameplayPoses,
   ['assets/runtime/battle-props-20261112/manifest.json',await selectedImages('assets/runtime/battle-props-20261112/manifest.json',
     'pieces','slot',['needle','shield','bun'])],
 ]);
@@ -332,7 +348,7 @@ try{
       const content=generated.get(file);
       bytes=typeof content==='string'?content:JSON.stringify(content,null,2)+'\n';
     }else{
-      bytes=await readSource(file);
+      bytes=await readSource(tutorialImages.get(file)??file);
       validateBytes(file,bytes);
     }
     await mkdir(path.dirname(target),{recursive:true});

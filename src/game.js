@@ -143,7 +143,12 @@ function eliminate(g,p,killerId=null){
   emit(g,'eliminated',{playerId:p.id,by:killer?.id||null,respawnAt:p.respawnAt,
     x:p.x,y:p.y,dx:p.facing.dx,dy:p.facing.dy});
 }
-function rescue(g,p,rescuerId){p.trappedUntil=null;p._trappedBy=null;p.invulnerableUntil=g.time+1000;const rescuer=byId(g,rescuerId);if(rescuer&&rescuer!==p)rescuer.score+=30;emit(g,'rescued',{playerId:p.id,by:rescuerId,x:p.x,y:p.y});}
+function rescue(g,p,rescuerId){
+  p.trappedUntil=null;p._trappedBy=null;p.invulnerableUntil=g.time+1000;
+  const rescuer=byId(g,rescuerId);
+  if(rescuer&&rescuer!==p)rescuer.score+=30;
+  emit(g,'rescued',{playerId:p.id,by:rescuerId,x:p.x,y:p.y,dx:p.facing.dx,dy:p.facing.dy});
+}
 function contacts(g){
   const free=g.players.filter(p=>p.alive&&p.trappedUntil===null);
   for(const p of g.players.filter(p=>p.alive&&p.trappedUntil!==null)){
@@ -203,7 +208,7 @@ function destroyBox(g,x,y,ownerId,withDrop=true){
   if(withDrop){const roll=random(g),type=roll<0.04?'needle':roll<0.20?'capacity':roll<0.36?'range':roll<0.50?'speed':roll<0.55?'shield':null;if(type)g.pickups.push({x,y,type,availableAt:g.time+(g.mode==='push'?0:700)});}
   emit(g,'box-broken',{x,y,playerId:ownerId});
 }
-function kick(g,p){const{dx,dy}=p.facing,b=g.bombs.find(b=>(b.x===p.x+dx&&b.y===p.y+dy)||(b.x===p.x&&b.y===p.y));if(!b)return false;b.dx=dx;b.dy=dy;b.ownerId=p.id;b._nextRollAt=g.time+100;emit(g,'bubble-kicked',{playerId:p.id,bombId:b.id,dx,dy});return true;}
+function kick(g,p){const{dx,dy}=p.facing,b=g.bombs.find(b=>(b.x===p.x+dx&&b.y===p.y+dy)||(b.x===p.x&&b.y===p.y));if(!b)return false;b.dx=dx;b.dy=dy;b.ownerId=p.id;b._nextRollAt=g.time+100;emit(g,'bubble-kicked',{playerId:p.id,bombId:b.id,x:p.x,y:p.y,dx,dy});return true;}
 function shoot(g,p){
   const{dx,dy}=p.facing,x=p.x+dx,y=p.y+dy;if(g.grid[y]?.[x]!==2)return false;
   if(g.time-p._directionAt>400){destroyBox(g,x,y,p.id);return true;}

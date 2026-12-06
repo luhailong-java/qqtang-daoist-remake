@@ -8,6 +8,7 @@ import {
   loadIndependentRunPoses,drawIndependentRunPose,loadIndependentBattleTimelines,drawIndependentTimelinePose,
   independentActorTimelineEvents,independentEliminationDelay,
 } from './character-motion.js';
+import {createIndependentGameplayPoses,currentGameplayPoseEvents,selectGameplayPose} from './character-actions.js';
 import {GAME_NAME,GAME_TAGLINE} from './branding.js';
 import {loadSpringResultCharacters,resultCharacterMarkup,resultPresentation,SPRING_RESULT_MOTION} from './result-art.js';
 import {loadTrappedArt,drawTrappedArt,independentBubbleMotion} from './trapped-art.js';
@@ -371,7 +372,12 @@ function rules(){
   const available=independentBuild?MODES.filter(m=>allMaps().some(map=>map.playableModes?.includes(m.id))):MODES;
   const controls=independentBuild?'方向键或 WASD 移动，空格放糖泡。触屏可以使用画面下方的操作键。被困后，靠近的队友可以营救你。拾取针后按 1 自救。':'方向键移动，空格放糖泡。热血足球用空格踢糖泡，推箱子用方向配合空格推射。被困后队友相邻接触营救，敌方接触淘汰。拾取针后按 1 自救。';
   const note=independentBuild?'练习房支持本地联机，AI 席位会明确标记，商城提供外观试穿。':'源地图版本、碰撞与动作仍在核对，试稿只用于功能测试。商城提供本地试穿。';
-  showModal(`${GAME_NAME} · 游戏指南`,`<div class="rules-list">${available.map(m=>`<article><h3>${m.name}</h3><p>${m.description}</p></article>`).join('')}</div><div class="notice"><strong>基础操作</strong> ${controls}</div><p class="muted">${note}</p>`, '<button class="btn primary" data-action="close-modal">了解了</button>','rules');
+  const lessons=independentBuild?`<details class="spring-tutorial-guide"><summary>普通竞技图解</summary><div class="spring-tutorial-cards">
+    <figure><img src="./assets/ui/spring-tutorial/01-bubble-and-escape.png" alt="" width="640" height="480" loading="lazy"><figcaption><strong>放泡与走位</strong><span>放泡后拐弯避开横、竖爆炸线路。</span></figcaption></figure>
+    <figure><img src="./assets/ui/spring-tutorial/02-team-rescue.png" alt="" width="640" height="480" loading="lazy"><figcaption><strong>队友营救</strong><span>火焰散开后，走到困泡队友正相邻的一格。</span></figcaption></figure>
+    <figure><img src="./assets/ui/spring-tutorial/03-needle-escape.png" alt="" width="640" height="480" loading="lazy"><figcaption><strong>持针自救</strong><span>被困时按 1，或点触屏道具键，消耗一枚针解除困泡。</span></figcaption></figure>
+  </div></details>`:'';
+  showModal(`${GAME_NAME} · 游戏指南`,`<div class="rules-list">${available.map(m=>`<article><h3>${m.name}</h3><p>${m.description}</p></article>`).join('')}</div><div class="notice"><strong>基础操作</strong> ${controls}</div>${lessons}<p class="muted">${note}</p>`, '<button class="btn primary" data-action="close-modal">了解了</button>','rules');
 }
 function configForm(create){
   const defaultMap=mapDirectory.defaultMap??(independentBuild?SPRING_LANTERN_COURT.id:'source-201');
@@ -457,6 +463,7 @@ function updateAdventureBanner(game, canvas) {
     ? `首领波 · ${total} 只怪物` : `第 ${game.wave} 波 · ${total} 只怪物`;
 }
 const actorPaintState=new WeakMap();
+const independentGameplayPoses=createIndependentGameplayPoses();
 const RUN_PHASE_RESET_MS=520;
 const RUN_STEP_ART_MS=200;
 function eventFacing(event,fallback){
@@ -514,6 +521,7 @@ function paintBoard(canvas,g,preview=false){
   const bubblePlacements = new Map();
   const actorEvents = independentBuild&&!preview?currentSpringPlayerEvents(g.events,g.time):null;
   const actorTimelines=independentBuild&&!preview?independentActorTimelineEvents(g.events):null;
+  const gameplayPoseEvents=independentBuild&&!preview?currentGameplayPoseEvents(g.events):null;
   if (!preview) {
     for (const event of g.events) {
       if (event.type === 'rescued') rescueEvents.set(event.playerId, event);
@@ -581,17 +589,23 @@ function paintBoard(canvas,g,preview=false){
         &&(drawIndependentTimelinePose(ctx,p.character,eventFacing(battleEvent,p.facing),rootX,rootY,110,
           'hurt-recovery',hurtAge,{still:reducedBattleMotion.matches?0:undefined})
           ||actorCue?.type==='damage'&&drawSpringHurtPose(ctx,p.character,rootX,rootY,110));
+      const gameplayPose=gameplayPoseEvents&&selectGameplayPose(g.mode,p,gameplayPoseEvents.get(p.id),g.time);
+      let paintedAction=!paintedHurt&&gameplayPose?.action==='needle'
+        &&independentGameplayPoses.draw(ctx,gameplayPose,rootX,p.y*64+26,110,reducedBattleMotion.matches);
       const rescue=rescueEvents.get(p.id);
       const escapeAge=g.time-rescue?.time;
-      const paintedEscape=independentBuild&&!preview&&!p.trappedUntil&&!paintedHurt
+      const paintedEscape=independentBuild&&!preview&&!p.trappedUntil&&!paintedHurt&&!paintedAction
         &&rescue&&(rescue.x==null||rescue.x===p.x&&rescue.y===p.y)
         &&independentBubbleMotion.draw(ctx,p.character,'escape',escapeAge,rootX,rootY,110,reducedBattleMotion.matches);
+      if(!paintedAction&&!paintedEscape&&!paintedHurt&&gameplayPose&&gameplayPose.action!=='needle'){
+        paintedAction=independentGameplayPoses.draw(ctx,gameplayPose,rootX,rootY,110,reducedBattleMotion.matches);
+      }
       const placement=bubblePlacements.get(p.id);
       const placementFacing=eventFacing(placement,p.facing);
-      const paintedPlacement=!paintedTrapped&&!paintedHurt&&!paintedEscape&&!p.trappedUntil
+      const paintedPlacement=!paintedTrapped&&!paintedHurt&&!paintedEscape&&!paintedAction&&!p.trappedUntil
         &&placement&&placement.x===p.x&&placement.y===p.y
         &&drawIndependentTimelinePose(ctx,p.character,placementFacing,rootX,rootY,110,'bubble-place',g.time-placement.time);
-      if(!paintedTrapped&&!paintedHurt&&!paintedEscape&&!paintedPlacement){
+      if(!paintedTrapped&&!paintedHurt&&!paintedEscape&&!paintedPlacement&&!paintedAction){
         const stepAge=now-motion.stepAt;
         const animated=!preview&&!p.trappedUntil&&(independentBuild
           ?(stepAge<RUN_STEP_ART_MS&&!reducedBattleMotion.matches
@@ -623,7 +637,8 @@ function paintBoard(canvas,g,preview=false){
         if(paintedTrapped){ctx.strokeStyle='#f2ffff';ctx.lineWidth=3;ctx.strokeText(label,x,y);}
         ctx.fillText(label,x,y);
       }
-      if(p.carrying&&!drawBattleProp(ctx,'bun',p.x*64+31,p.y*64-16,35,35))drawSprite(ctx,5,p.x*64+31,p.y*64-16,35,35);
+      const integratedBun=paintedAction&&gameplayPose?.action==='carry';
+      if(p.carrying&&!integratedBun&&!drawBattleProp(ctx,'bun',p.x*64+31,p.y*64-16,35,35))drawSprite(ctx,5,p.x*64+31,p.y*64-16,35,35);
       if(p.id===state?.session?.id){ctx.fillStyle='#eece63';ctx.beginPath();ctx.moveTo(p.x*64+26,p.y*64-20);ctx.lineTo(p.x*64+38,p.y*64-20);ctx.lineTo(p.x*64+32,p.y*64-11);ctx.fill();}
     }});
   }
@@ -746,6 +761,7 @@ void gameAudio.loadManifest();
 const artLoads=[loadArt(),loadBattleArt({springFestival:independentBuild}),loadMapDirectory().catch(()=>null)];
 if(independentBuild){
   void loadIndependentBattleTimelines();
+  void independentGameplayPoses.load();
   void loadSpringResultCharacters();
   artLoads.push(loadSpringCourtArt(),loadCharacterIdle({independent:true}),loadIndependentRunPoses(),
     loadTrappedArt({independent:true}),loadSpringPlayerArt(),springBattleEffects.load(),independentBubbleMotion.load());
