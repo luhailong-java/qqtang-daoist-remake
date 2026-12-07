@@ -80,3 +80,5 @@
 杏灯果怪、苇穗草童和玄鳞蜷蛇完成三套站立、行走及退场，共 108 个非空帧位，覆盖 25 个放置。1603 的苇穗草童与赤陶罐妖装配已合并复验。181 份清单的联合静态读回覆盖 5,841 个图形资源和 13,258 个非空帧位，249 个探险放置的已知动作全部换装。 [逐图交付](../assets/creatures/spring-native-apricot-reed-serpent-role70-110-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-apricot-reed-serpent-role70-110-v1/installation-receipt.json)
 
 岚耳砂狐、踏霜岩羊和雪鬃小熊完成各自的待机与四向步态，覆盖七张关卡的 16 个放置。保留站立 100×100、行走 104×104 的原生画窗。182 份清单联合静态读回覆盖 5,847 个图形资源和 13,348 个非空帧位，265 个探险放置的已知动作全部换装。 [逐图交付](../assets/creatures/spring-native-adventure-trio-role138-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-adventure-trio-role138-v1/installation-receipt.json)
+
+珊角星童、潮囊海獭和石笠山貘在三张海湾关卡换用各自的待机与四向步态，覆盖 12 个放置，保留原生镜像与重复关系。183 份清单联合静态读回覆盖 5,853 个图形资源和 13,438 个非空帧位，277 个探险放置的已知动作全部换装。 [逐图交付](../assets/creatures/spring-native-adventure-trio-role139-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-adventure-trio-role139-v1/installation-receipt.json)
