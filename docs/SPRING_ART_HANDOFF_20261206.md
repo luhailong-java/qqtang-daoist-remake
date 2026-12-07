@@ -70,3 +70,5 @@
 抱籽莲童和云囊灯妖已在六张关卡接入各自的静立与四向走姿，共 60 个非空帧位。与苔玉石灵、砂尾灵狸共用的关卡保留两批的绑定。172 份清单联合静态读回覆盖 5,802 个图形资源和 12,646 个非空帧位，467 个探险放置中有 118 个的已知动作全部换装。 [逐图交付](../assets/creatures/spring-native-lotus-lantern-role126-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-lotus-lantern-role126-v1/installation-receipt.json)
 
 簧钟蛙侯、流砂葫芦妖、铃冠蘑灵、折叶符灵和青节竹偶新增 12 条站走资源及 216 个非空帧位。175 份清单联合静态读回覆盖 5,814 个图形资源和 12,862 个非空帧位，160 个探险放置的已知动作全部换装。 [簧钟蛙侯](../assets/creatures/spring-native-bell-crown-frog-role104-v1/README.md) · [流砂葫芦妖与铃冠蘑灵](../assets/creatures/spring-native-gourd-mushroom-role129-v1/DELIVERY.md) · [折叶符灵和青节竹偶](../assets/creatures/spring-native-paper-bamboo-role127-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-paper-bamboo-role127-v1/installation-receipt.json)
+
+木鸢机帅增加两条站走资源。碧羽绒蛾和墨苔蟾童各使用专属站走外观，保留原站立与南向走姿的帧位关系。177 份清单联合静态读回覆盖 5,820 个图形资源和 12,970 个非空帧位，176 个探险放置的已知动作全部换装。 [木鸢机帅](../assets/creatures/spring-native-jade-kite-commander-role108-v1/README.md) · [碧羽绒蛾与墨苔蟾童](../assets/creatures/spring-native-moth-and-toad-shared-role75-111-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-moth-and-toad-shared-role75-111-v1/installation-receipt.json)
