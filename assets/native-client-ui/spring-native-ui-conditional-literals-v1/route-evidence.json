@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 1,
+  "originalQualifiedLiteralCount": 8,
+  "sourceArchiveSha256": "fd9d80320605bebbe6c5d42fa182dfbe74486405fa3718093513b10969fabec7",
+  "scope": "Inert bytecode and fixed native code routes; no client execution.",
+  "nativeRuntimeVerified": false,
+  "literals": {
+    "object/ui/marriage/dlg_marriageconfirm.img": {
+      "classification": "hidden default with actual mode-specific artwork",
+      "substitutes": [
+        "object/ui/marriage/dlg_marriageConfirmWest.img",
+        "object/ui/marriage/dlg_marriageConfirmChina.img"
+      ],
+      "scopeEvidence": {
+        "scope": "?.SetWeddingRoom",
+        "startByte": 297,
+        "byteLength": 13,
+        "sha256": "42e23c88ee731613069f7e25e8bd09c44014c0eabaf295386000b0a090776a81"
+      },
+      "crossModeRuntimeOrderVerified": false
+    },
+    "object/ui/selroom/tip_guidemid.img": {
+      "classification": "initial 1x1 guide placeholder",
+      "widgetRectPx": [
+        430,
+        496,
+        1,
+        1
+      ],
+      "substitutesInFixedIndex": [
+        "object/ui/selRoom/tip_GuideMidRight.img",
+        "object/ui/selRoom/tip_GuideMidUnder.img",
+        "object/ui/selRoom/tip_GuideMidUpper.img"
+      ],
+      "timerEvidence": {
+        "scope": "?.UI_children_selRoom.children.tipGuide.OnTimer",
+        "startByte": 0,
+        "byteLength": 54,
+        "sha256": "04843fb0fb68a5acec274025a02705d6a59c3b3ea217ad7ca55c7af2be24e54f"
+      },
+      "lastMileVariantSelectionVerified": false
+    },
+    "res/uires/face/faces/00.img": {
+      "classification": "hidden popup template image overwritten before each dynamic face is exposed",
+      "effectivePatterns": [
+        "res/uiRes/face/faces/%03d.img",
+        "res/uiRes/face/faces/member/%03d.img"
+      ],
+      "initialPageCall": {
+        "scope": "?.UI_children_room.OnInit",
+        "startByte": 249,
+        "byteLength": 37,
+        "sha256": "6616ac30af3b05f8ce9d5b9689cf1de5c01a08d9f7186b40c9b08d67abe3ee35"
+      },
+      "pageSetter": {
+        "scope": "?.setRoomFacePage",
+        "startByte": 0,
+        "byteLength": 314,
+        "sha256": "54035540491f76de96041d47abf67996606d8b7743912a287358f70a9f9ce39d"
+      },
+      "livePopupWasOpened": false
+    },
+    "res/uires/help/arrow_up_left.img": {
+      "classification": "disabled help tooltip prototype; no direct class load in uiMain",
+      "scopeEvidence": {
+        "scope": "?.TTipDown.children.point",
+        "startByte": 0,
+        "byteLength": 32,
+        "sha256": "79ce5163307eea112d867bcd5e8e05565931fb435610cf8ccc7579ca707b3db6"
+      },
+      "nativeRuntimeRouteObserved": false
+    },
+    "res/uires/help/help_small.img": {
+      "classification": "disabled help tooltip prototype; no direct class load in uiMain",
+      "scopeEvidence": {
+        "scope": "?.TTipDown",
+        "startByte": 0,
+        "byteLength": 123,
+        "sha256": "83ec13bb534e9b469ca78982f676be4e7007c0e609505c3c7546d37f58c9f1c9"
+      },
+      "nativeRuntimeRouteObserved": false
+    },
+    "res/uires/help/help_tittle.img": {
+      "classification": "disabled help tooltip prototype; no direct class load in uiMain",
+      "scopeEvidence": {
+        "scope": "?.TTipDown.children.title",
+        "startByte": 0,
+        "byteLength": 32,
+        "sha256": "57b7188e6c3cb3d38a891f4d362c76da4b0852dfeab06608d6615fc782a09645"
+      },
+      "nativeRuntimeRouteObserved": false
+    },
+    "res/uires/selroom/fangjian_time.img": {
+      "classification": "room card time graphic has a hidden template and no direct assignment in updateRoom",
+      "scopeEvidence": {
+        "scope": "?.UI_children_selRoom.children.room1.children.time",
+        "startByte": 0,
+        "byteLength": 38,
+        "sha256": "73a89c783009327c408ac0586e576d585c28d7370370d52a5fe8018be0a10465"
+      },
+      "refreshEvidence": {
+        "scope": "?.updateRoom",
+        "startByte": 0,
+        "byteLength": 729,
+        "sha256": "d92e999e4893434cc9cc73ae15dabc479748815c53b39b350e3116deaa0ce108"
+      },
+      "nativeRuntimeRouteObserved": false
+    },
+    "res/verify.bmp": {
+      "classification": "runtime verification data written before ShowVerifyDlg, outside authored art",
+      "producerNativePath": "QQTModules.dll",
+      "producerDllSha256": "d55131aa1bcc60144002e257628df4bc29539eba41b0d6af9e0b110b0ec5feb5",
+      "binaryWriteMode": "wb",
+      "formatMarker": "BM",
+      "formatMarkerWrite": "0x10023203",
+      "producerCallSites": [
+        "0x1000bf40",
+        "0x1000c6a7"
+      ],
+      "notificationSites": [
+        "0x1000bf72",
+        "0x1000c6d9"
+      ],
+      "consumerEvidence": {
+        "scope": "?.ShowVerifyDlg",
+        "startByte": 0,
+        "byteLength": 91,
+        "sha256": "14b70348c7b17cacfc002c2b8d9537930fc1fbc760bdacd8e338d135c0cb3c19"
+      },
+      "verificationImageReadOrRetained": false
+    }
+  }
+}

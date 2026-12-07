@@ -125,6 +125,8 @@
 
 关羽、貂蝉、孙悟空、赵云和小乔新增 15 条灰阶胜利、退场和落败路径，共 58 帧。关羽和赵云的兵器已修正为连贯剪影。219 份图像清单合计读回 6,083 个图形资源及 16,305 个非空帧位。商城另补上 VNET 登录使用的普通与选中两态标签，使启动界面审计确认的原创图增至 4,211 张。原生灰阶触发及 VNET 登录显示待实机验收。 [灰阶动作与修正回执](../assets/native-client-characters/player-pilot-v1/classics-result-monochrome-continuation-v1/README.md) · [商城两态原图及装配](../assets/native-client-ui/spring-native-shop-vnet-tab-v1/README.md)
 
+心意五二零和桃心留迹新增四条已注册脚印路径及 96 个帧位。两款保留各自的原生透明度阶梯、足印窗和方向复用。220 份图像清单合计读回 6,087 个图形资源及 16,401 个非空帧位。商城标签补装后的八条界面条件路径已逐项取证，验证码临时位图单列为运行时生成内容。 [原生脚印动画与读回](../assets/native-client-world/spring-native-heart-pair-footprints-v1/README.md) · [界面条件路径和生成文件](../assets/native-client-ui/spring-native-ui-conditional-literals-v1/README.md)
+
 ## 仍待完成的原生美术
 
 20 位默认角色登记的 100 条普通衣层动作中，已有 56 条接入原创画稿并通过静态读回。35 套有世界站走登记的头饰中，25 套已读回。其他装扮类别仍有原生动作缺项。更新器窗口显示和控件可读性待实机核对。原生对局触发、叠放、画面和动画节拍仍需实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)

@@ -24,6 +24,8 @@ VNET_ART = {
     'file': 'assets/native-client-ui/spring-native-shop-vnet-tab-v1/manifest.json',
     'sha256': '9707c8eddca7de0a8351715bf78d4ff0add6ff659dab31c47644787617a5d9c3',
 }
+TRANSIENT_VERIFY_IMAGE = 'res/verify.bmp'
+CONDITIONAL_UI_AUDIT = HERE.parent / 'spring-native-ui-conditional-literals-v1/audit.py'
 
 
 def canonical(name):
@@ -177,6 +179,7 @@ def verify_client(root, images, receipt):
     idx, pkg = (inside(root, f'data/object.{suffix}') for suffix in ('idx', 'pkg'))
     idx_bytes, pkg_stat = idx.read_bytes(), file_identity(pkg)
     authored_additions = 0
+    transient_present = 0
     with pkg.open('rb') as handle, mmap(handle.fileno(), 0, access=ACCESS_READ) as package:
         entries = reader.parse_index(idx_bytes, len(package))['entries']
         indexed = {canonical(entry['path']): entry for entry in entries}
@@ -200,6 +203,11 @@ def verify_client(root, images, receipt):
             if name == VNET_TAB and name not in indexed and path.is_file():
                 verify_vnet_tab(codec, path)
                 authored_additions += 1
+            elif name == TRANSIENT_VERIFY_IMAGE and (name in indexed or path.exists() or path.is_symlink()):
+                ephemeral_bmp = runpy.run_path(str(CONDITIONAL_UI_AUDIT))['ephemeral_bmp']
+                if ephemeral_bmp(root, indexed.keys()) != 'present-transient-bmp-header-verified':
+                    raise ValueError('The generated login image could not be classified during the audit')
+                transient_present += 1
             elif name in indexed or path.exists():
                 raise ValueError(f'A formerly absent native UI path has appeared: {row["registeredPath"]}')
         for name, versions in receipt['passiveAssets'].items():
@@ -212,8 +220,10 @@ def verify_client(root, images, receipt):
             print(f'{name}: {match}')
     if idx.read_bytes() != idx_bytes or file_identity(pkg) != pkg_stat:
         raise ValueError('The client package or index changed during the audit')
+    absent_count = len(receipt['absentQualifiedPaths'])-authored_additions-transient_present
     print(f'Actual client: {len(images)} source-covered authored UI graphics, {authored_additions} added UI graphics, '
-          f'{len(receipt["passiveAssets"])} passive assets, {len(receipt["absentQualifiedPaths"])-authored_additions} absent qualified paths.')
+          f'{len(receipt["passiveAssets"])} passive assets, {transient_present} live-generated files, '
+          f'{absent_count} absent qualified paths.')
 
 
 def file_identity(path):
