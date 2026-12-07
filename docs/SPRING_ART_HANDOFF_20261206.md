@@ -105,10 +105,12 @@
 
 孙悟空和赵云各将三张已有原创胜利画稿接入原生胜利动作，共两条路径、八个非空帧位。孙悟空保留原生复帧次序，赵云保留第三帧 4 像素腾起高度。隔离副本通过试装、重装、解包读回和逐字节恢复。203 份清单的联合静态读回覆盖 5,972 个图形资源和 15,066 个非空帧位。 [逐帧原画与用途](../assets/native-client-characters/player-pilot-v1/classics-native-victories-v1/README.md) · [联合装配读回](../assets/native-client-characters/player-pilot-v1/classics-native-victories-v1/installation-receipt.json)
 
+孙悟空与赵云补齐四条原生退场和落败路径，共 16 帧位。青云微步、竹影熊猫印、金蹄踏云和风火灵轮补齐四个四向脚印银行，共 84 帧位。1606 两个死镰技能的普通四向移动已确认读取四条现用效果配方，引用的三套原创图形通过读回。 [退场与落败](../assets/native-client-characters/player-pilot-v1/classics-native-defeats-v1/README.md) · [三款脚印](../assets/native-client-world/spring-native-starter-footprints-v1/README.md) · [风火灵轮](../assets/native-client-world/spring-native-windfire-footprint-v1/README.md) · [1606 特效路由](../assets/native-client-effects/spring-native-scythe-move-route-v1/README.md)
+
+墨角蝠童、枫甲螳童和青瓦檐灵补齐 15 条动作路径及 207 个非空帧位，覆盖 1608、1610、1618、1619 的 14 处放置。208 份清单的联合静态读回覆盖 5,995 个图形资源和 15,373 个非空帧位。固定 49 张探险关卡的 467 个放置中，434 个已换完有源可核的动作路径。 [墨角蝠童](../assets/creatures/spring-native-adventure-trio-role77-116-v1/DELIVERY.md) · [枫甲螳童和青瓦檐灵](../assets/creatures/spring-native-adventure-trio-role27-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-adventure-trio-role27-v1/supplemental/installation-receipt.json)
+
 ## 仍待完成的原生美术
 
-探险还有 47 个放置未换完全部现有动作。枫甲螳童与青瓦檐灵占 10 处，墨角蝠童占 4 处，六个独占外观 120–125 占 11 处，白瓷瓶灵和夜翎骨鸮占 6 处，镇林木魁、砂鼎铜兽、玄潮蚌王和墨羽判使占 12 处，断岚鹫侯、雪角麒尊、昼轮鹤君和守岳石熊占 4 处。 [枫甲螳童和青瓦檐灵备稿](../assets/creatures/spring-native-adventure-trio-role27-v1/DELIVERY.md) · [墨角蝠童备稿](../assets/creatures/spring-native-adventure-trio-role77-116-v1/DELIVERY.md) · [逐关放置和动作登记](../assets/creatures/spring-native-adventure-npc-placement-audit-v1/evidence.json)
+探险仍有 33 处放置待换完已有动作。六个独占外观 120–125 占 11 处，白瓷瓶灵和夜翎骨鸮占 6 处，镇林木魁、砂鼎铜兽、玄潮蚌王和墨羽判使占 12 处，断岚鹫侯、雪角麒尊、昼轮鹤君和守岳石熊占 4 处。 [逐关放置和动作登记](../assets/creatures/spring-native-adventure-npc-placement-audit-v1/evidence.json)
 
-枫甲螳童、青瓦檐灵与墨角蝠童的 14 处放置已有独立补充装配入口。现有两份清单通过字节级重建，补充入口会在原画或回执缺失时先退出，待四张原画补齐后复验新增动作。 [枫甲螳童和青瓦檐灵](../assets/creatures/spring-native-adventure-trio-role27-v1/DELIVERY.md) · [墨角蝠童](../assets/creatures/spring-native-adventure-trio-role77-116-v1/DELIVERY.md)
-
-原生人物的世界动作与装扮层仍有缺项。20 位默认角色登记的 100 条普通衣层动作资源（惊觉、退场、胜利、失败和等待）中，23 条已接入原创画稿并通过静态读回。当前已绘的 20 套头饰都有世界站走读回，另 15 套待绘站走。更新器底图已有原画，实机显示待核。四个直接点名的同版特效配方待补来源，原生对局实际触发、画面和动画节拍待复验。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+20 位默认角色登记的 100 条普通衣层动作中，27 条已接入原创画稿并通过静态读回。35 套有世界站走登记的头饰中，20 套已读回，另 15 套待绘。其他装扮类别仍有原生动作缺项。更新器底图已有原画，实机显示待核。四个直接点名的同版特效配方待补来源。原生对局触发、叠放、画面和动画节拍仍需实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
