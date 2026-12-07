@@ -15,6 +15,7 @@ spec = importlib.util.spec_from_file_location('installer', ROOT/'scripts/install
 installer = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(installer)
 ROLE15 = ROOT/'assets/native-client-characters/player-pilot-v1/classics-lin-native-locomotion-v1'
+JAR = ROOT/'assets/creatures/spring-native-jar-map-binding-v1'
 
 
 def sha(data):
@@ -32,10 +33,11 @@ def verify(client, manifest_paths, verified_on=None):
     by_path = {e['path'].replace('\\','/').lower():e for e in entries}
     seen, batches, resources, patched = set(), [], [], set()
     role_manifest = ROLE15/'manifest.json'
-    role_requested = False
+    jar_manifest = JAR/'manifest.json'
+    explicitly_requested = set()
     for path in manifest_paths:
-        if path.resolve() == role_manifest:
-            role_requested = True
+        if path.resolve() in (role_manifest, jar_manifest):
+            explicitly_requested.add(path.resolve())
             continue
         manifest = json.loads(path.read_bytes())
         contract_path = ROOT/manifest['sourceContract']['file']
@@ -98,23 +100,32 @@ def verify(client, manifest_paths, verified_on=None):
     old_entries = installer.codec.reader.parse_index(source_index,len(source_package))['entries']
     added = set()
     appended = entries[len(old_entries):]
+    appended_paths = {entry['path'].replace('\\','/').lower() for entry in appended}
+    extra_batches = []
     role_config = installer.child(client, 'object/player/player15.cfg')
-    if role_requested or appended:
+    if role_manifest in explicitly_requested or any('11501_' in path for path in appended_paths):
         if not role_config.is_file():
             raise ValueError('Indexed Role15 banks require their exact loose config')
         verify_role = runpy.run_path(str(ROLE15/'install.py'))['verify_installed']
-        role_rows, added = verify_role(client, package, index, source_package, source_index)
+        extra_batches.append((role_manifest, verify_role))
+    if jar_manifest in explicitly_requested or any(path.startswith('object/cloth/cloth28601_') for path in appended_paths):
+        verify_jar = runpy.run_path(str(JAR/'install.py'))['installed_images']
+        extra_batches.append((jar_manifest, verify_jar))
+    for extension_manifest, verify_extension in extra_batches:
+        role_rows, extension_paths = verify_extension(client, package, index, source_package, source_index)
+        added.update(extension_paths)
         role_keys = {row['nativePath'] for row in role_rows}
         if role_keys & seen:
-            raise ValueError('Two active batches target the same native Role15 art')
+            raise ValueError('Two active batches target the same native role art')
+        seen.update(role_keys)
         resources.extend(role_rows)
         patched.update(role_keys)
-        batches.append({'manifest':record(role_manifest),'nativeResources':len(role_rows),
+        batches.append({'manifest':record(extension_manifest),'nativeResources':len(role_rows),
                         'sourcePositions':sum(row['sourcePositions'] for row in role_rows),
                         'originalDeclaredPositions':sum(row['originalDeclaredPositions'] for row in role_rows),
                         'nonemptyPositions':sum(row['nonemptyPositions'] for row in role_rows)})
     if (not package.startswith(source_package) or len(entries) != len(old_entries) + len(added)
-            or {entry['path'].replace('\\','/').lower() for entry in appended} != added):
+            or appended_paths != added):
         raise ValueError('Original package prefix or registered index tail changed')
     for before,after in zip(old_entries,entries[:len(old_entries)],strict=True):
         before_path = before['path'].replace('\\','/').lower()

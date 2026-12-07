@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "actualInstallation": false,
+  "transaction": {
+    "file": "assets/native-client-characters/player-pilot-v1/classics-lin-wardrobe-travel-anchors-v1/fit-manifest.json",
+    "sha256": "0704bcc49ce6d5213751278c99b67890370c8dd754df82a99233d7666caf6d78"
+  },
+  "selector": {
+    "file": "assets/native-client-characters/player-pilot-v1/classics-lin-wardrobe-travel-anchors-v1/snapshot-successor.json",
+    "sha256": "767fa5ced62f67743e8a702cb73bfeaf69a51762c7d45e8ea4d62c5ea9782a58"
+  },
+  "successor": {
+    "file": "assets/native-client-characters/player-pilot-v1/classics-lin-wardrobe-travel-anchors-v1/travel-backpack-anchor-fit-live-v2/manifest.json",
+    "sha256": "a5b27c4bc3be2591fdefe773a624362b60ea028566ab1219558dc6bae68b4177"
+  },
+  "standardReadback": {
+    "beforePaths": 12,
+    "afterPaths": 12,
+    "afterDecodedPositions": 288
+  },
+  "fixture": {
+    "preflight": true,
+    "secondApplyIdempotent": true,
+    "rollbackExact": true,
+    "unrelatedFilesUnchanged": true,
+    "selectorVerifiedBeforeAndAfter": true,
+    "changedLooseFiles": {
+      "object/npack/npack95_stand.img": {
+        "before": "b10c5dfffd08d6491cbfb49d2f3ba93d4d36ddfa7122d32ecfd5c05380f62003",
+        "after": "5860815811c6e49e7815058b84b83e8c9f6c7c4b263ba982a35499aab42d447b"
+      },
+      "object/npack/npack95_walk.img": {
+        "before": "b10c5dfffd08d6491cbfb49d2f3ba93d4d36ddfa7122d32ecfd5c05380f62003",
+        "after": "5860815811c6e49e7815058b84b83e8c9f6c7c4b263ba982a35499aab42d447b"
+      },
+      "object/npack/npack96_stand.img": {
+        "before": "88dd14b5b11d13cad99f6b3e29cc320c4f194b924f4863db7ebc4372b1cc9649",
+        "after": "c8e7906cdcc10468539d2919ba560e3b0dd0187db7f50afa8e642a5c91ddd250"
+      },
+      "object/npack/npack96_walk.img": {
+        "before": "88dd14b5b11d13cad99f6b3e29cc320c4f194b924f4863db7ebc4372b1cc9649",
+        "after": "c8e7906cdcc10468539d2919ba560e3b0dd0187db7f50afa8e642a5c91ddd250"
+      }
+    }
+  }
+}

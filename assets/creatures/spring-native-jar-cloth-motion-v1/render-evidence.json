@@ -1,0 +1,2051 @@
+{
+  "schemaVersion": 1,
+  "ownedInputs": {
+    "manifests": [
+      {
+        "file": "assets/creatures/spring-terracotta-jar-states-v1/manifest.json",
+        "sha256": "0b60082af44f20111dfdd0fe747023ccc4b40cafce45bd11b9a9a0f02b39abea"
+      },
+      {
+        "file": "assets/creatures/spring-exploration-monster-rear-states-v1/manifest.json",
+        "sha256": "60a2a91a3b3538a4c59d2f6dd00edc727c7e046c18984cce74051458d3ab20ea"
+      },
+      {
+        "file": "assets/creatures/spring-exploration-monster-profile-states-v1/manifest.json",
+        "sha256": "b712c1217eeeabc1bf06145ea9b9ab5e34305c20f5c7d8203470b7445a2ec06d"
+      }
+    ],
+    "art": {
+      "front": [
+        {
+          "state": "stand",
+          "file": "assets/creatures/spring-terracotta-jar-states-v1/idle.png",
+          "sha256": "e04b4b5f3ca175f1b78ddcfecd79494280b75c88af09c17af78190047241752f"
+        },
+        {
+          "state": "walk-a",
+          "file": "assets/creatures/spring-terracotta-jar-states-v1/walk-a.png",
+          "sha256": "6cf6dac75fc743b2fb98b60080aa83b20ccad45dc40d055736d42bbcd37089b1"
+        },
+        {
+          "state": "walk-b",
+          "file": "assets/creatures/spring-terracotta-jar-states-v1/walk-b.png",
+          "sha256": "586e0c7cd79e0f16de91402877fc9fd929d01f80a71a3dfbc0b0b06e9a44d54a"
+        },
+        {
+          "state": "hit",
+          "file": "assets/creatures/spring-terracotta-jar-states-v1/hurt.png",
+          "sha256": "cfcd9f83b6c76a8bb8e075e6c2d9a0ac7bcfad847669f45f9c9adea2db342bac"
+        },
+        {
+          "state": "defeated",
+          "file": "assets/creatures/spring-terracotta-jar-states-v1/defeat.png",
+          "sha256": "5910a213fcd01b98d4739d986973f7a767503d85f2a856e4abb717c7c2af4953"
+        }
+      ],
+      "back": {
+        "atlas": {
+          "file": "assets/creatures/spring-exploration-monster-rear-states-v1/jar-rear-atlas.png",
+          "sha256": "a49b4caec948d25961ad053c04a8e6a224497646299cd008a368c6d1f5615fdc"
+        },
+        "frames": [
+          {
+            "state": "stand",
+            "atlasRectXYWH": [
+              0,
+              0,
+              384,
+              384
+            ],
+            "sourceContactXY": [
+              177,
+              359
+            ]
+          },
+          {
+            "state": "walk-a",
+            "atlasRectXYWH": [
+              384,
+              0,
+              384,
+              384
+            ],
+            "sourceContactXY": [
+              216,
+              359
+            ]
+          },
+          {
+            "state": "walk-b",
+            "atlasRectXYWH": [
+              768,
+              0,
+              384,
+              384
+            ],
+            "sourceContactXY": [
+              188,
+              360
+            ]
+          }
+        ]
+      },
+      "left": {
+        "atlas": {
+          "file": "assets/creatures/spring-exploration-monster-profile-states-v1/jar-left-profile-atlas.png",
+          "sha256": "1573b687c44b8302c0adb55d207d3d9061dfd047a36e72f4660df84c44efe90e"
+        },
+        "frames": [
+          {
+            "state": "stand",
+            "atlasRectXYWH": [
+              0,
+              0,
+              384,
+              384
+            ],
+            "sourceContactXY": [
+              207,
+              359
+            ]
+          },
+          {
+            "state": "walk-a",
+            "atlasRectXYWH": [
+              384,
+              0,
+              384,
+              384
+            ],
+            "sourceContactXY": [
+              154,
+              359
+            ]
+          },
+          {
+            "state": "walk-b",
+            "atlasRectXYWH": [
+              768,
+              0,
+              384,
+              384
+            ],
+            "sourceContactXY": [
+              143,
+              359
+            ]
+          }
+        ]
+      },
+      "right": {
+        "atlas": {
+          "file": "assets/creatures/spring-exploration-monster-profile-states-v1/jar-right-profile-atlas.png",
+          "sha256": "5225e2d9ec13e2f23f3674fecf04ae1f25ffdfa2eab78ed48709b5c6cb94121a"
+        },
+        "frames": [
+          {
+            "state": "stand",
+            "atlasRectXYWH": [
+              0,
+              0,
+              384,
+              384
+            ],
+            "sourceContactXY": [
+              178,
+              359
+            ]
+          },
+          {
+            "state": "walk-a",
+            "atlasRectXYWH": [
+              384,
+              0,
+              384,
+              384
+            ],
+            "sourceContactXY": [
+              227,
+              359
+            ]
+          },
+          {
+            "state": "walk-b",
+            "atlasRectXYWH": [
+              768,
+              0,
+              384,
+              384
+            ],
+            "sourceContactXY": [
+              238,
+              359
+            ]
+          }
+        ]
+      }
+    },
+    "sourceGroundAnchor": [
+      192,
+      361
+    ]
+  },
+  "items": {
+    "stand": [
+      {
+        "index": 0,
+        "alias": "stand/00",
+        "frameOffset": [
+          28,
+          36
+        ],
+        "frameSize": [
+          45,
+          40
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              45,
+              40
+            ],
+            "pixels": 1307
+          },
+          {
+            "box": [
+              0,
+              0,
+              45,
+              40
+            ],
+            "pixels": 1259
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.08900144717800285,
+        "view": "front",
+        "state": "stand",
+        "brightness": 1,
+        "ownedCropLTRB": [
+          62,
+          89,
+          345,
+          361
+        ],
+        "transformedGroundAnchor": [
+          48.67,
+          76.0
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 1,
+        "alias": "stand/01",
+        "frameOffset": [
+          26,
+          36
+        ],
+        "frameSize": [
+          46,
+          40
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              46,
+              40
+            ],
+            "pixels": 1339
+          },
+          {
+            "box": [
+              0,
+              0,
+              46,
+              40
+            ],
+            "pixels": 1288
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.07070707070707072,
+        "view": "front",
+        "state": "stand",
+        "brightness": 1.045,
+        "ownedCropLTRB": [
+          62,
+          89,
+          345,
+          361
+        ],
+        "transformedGroundAnchor": [
+          47.13,
+          76.0
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 2,
+        "alias": "stand/02",
+        "frameOffset": [
+          26,
+          35
+        ],
+        "frameSize": [
+          48,
+          44
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              48,
+              44
+            ],
+            "pixels": 1568
+          },
+          {
+            "box": [
+              0,
+              0,
+              48,
+              44
+            ],
+            "pixels": 1521
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.10500352360817478,
+        "view": "front",
+        "state": "walk-a",
+        "brightness": 0.975,
+        "ownedCropLTRB": [
+          69,
+          78,
+          333,
+          361
+        ],
+        "transformedGroundAnchor": [
+          48.36,
+          79.0
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 3,
+        "alias": "stand/03",
+        "frameOffset": [
+          28,
+          36
+        ],
+        "frameSize": [
+          45,
+          40
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              45,
+              40
+            ],
+            "pixels": 1307
+          },
+          {
+            "box": [
+              0,
+              0,
+              45,
+              40
+            ],
+            "pixels": 1259
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.08900144717800285,
+        "view": "front",
+        "state": "stand",
+        "brightness": 0.965,
+        "ownedCropLTRB": [
+          62,
+          89,
+          345,
+          361
+        ],
+        "transformedGroundAnchor": [
+          48.67,
+          76.0
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 4,
+        "alias": "stand/01",
+        "frameOffset": [
+          26,
+          36
+        ],
+        "frameSize": [
+          46,
+          40
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              46,
+              40
+            ],
+            "pixels": 1339
+          },
+          {
+            "box": [
+              0,
+              0,
+              46,
+              40
+            ],
+            "pixels": 1288
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.07070707070707072,
+        "view": "front",
+        "state": "stand",
+        "brightness": 1.045,
+        "ownedCropLTRB": [
+          62,
+          89,
+          345,
+          361
+        ],
+        "transformedGroundAnchor": [
+          47.13,
+          76.0
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 5,
+        "alias": "stand/05",
+        "frameOffset": [
+          26,
+          35
+        ],
+        "frameSize": [
+          48,
+          44
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              48,
+              44
+            ],
+            "pixels": 1570
+          },
+          {
+            "box": [
+              0,
+              0,
+              48,
+              44
+            ],
+            "pixels": 1514
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.1064129668780831,
+        "view": "front",
+        "state": "walk-b",
+        "brightness": 1.025,
+        "ownedCropLTRB": [
+          71,
+          77,
+          330,
+          362
+        ],
+        "transformedGroundAnchor": [
+          48.42,
+          78.85
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      }
+    ],
+    "walk": [
+      {
+        "index": 0,
+        "alias": "walk/00",
+        "frameOffset": [
+          27,
+          36
+        ],
+        "frameSize": [
+          45,
+          40
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              45,
+              40
+            ],
+            "pixels": 1297
+          },
+          {
+            "box": [
+              0,
+              0,
+              45,
+              40
+            ],
+            "pixels": 1253
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.09334298118668594,
+        "view": "right",
+        "state": "stand",
+        "brightness": 1,
+        "ownedCropLTRB": [
+          63,
+          86,
+          282,
+          362
+        ],
+        "transformedGroundAnchor": [
+          53.51,
+          75.86
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 1,
+        "alias": "walk/01",
+        "frameOffset": [
+          28,
+          36
+        ],
+        "frameSize": [
+          46,
+          40
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              46,
+              40
+            ],
+            "pixels": 1323
+          },
+          {
+            "box": [
+              0,
+              0,
+              46,
+              40
+            ],
+            "pixels": 1278
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.07792207792207795,
+        "view": "right",
+        "state": "stand",
+        "brightness": 1.045,
+        "ownedCropLTRB": [
+          63,
+          86,
+          282,
+          362
+        ],
+        "transformedGroundAnchor": [
+          55.1,
+          75.86
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 2,
+        "alias": "walk/02",
+        "frameOffset": [
+          26,
+          35
+        ],
+        "frameSize": [
+          48,
+          44
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              48,
+              44
+            ],
+            "pixels": 1574
+          },
+          {
+            "box": [
+              0,
+              0,
+              48,
+              44
+            ],
+            "pixels": 1518
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.10923185341789998,
+        "view": "right",
+        "state": "walk-a",
+        "brightness": 0.975,
+        "ownedCropLTRB": [
+          81,
+          89,
+          302,
+          363
+        ],
+        "transformedGroundAnchor": [
+          50.11,
+          78.68
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 3,
+        "alias": "walk/03",
+        "frameOffset": [
+          27,
+          36
+        ],
+        "frameSize": [
+          45,
+          40
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              45,
+              40
+            ],
+            "pixels": 1297
+          },
+          {
+            "box": [
+              0,
+              0,
+              45,
+              40
+            ],
+            "pixels": 1253
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.09334298118668594,
+        "view": "right",
+        "state": "stand",
+        "brightness": 0.965,
+        "ownedCropLTRB": [
+          63,
+          86,
+          282,
+          362
+        ],
+        "transformedGroundAnchor": [
+          53.51,
+          75.86
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 4,
+        "alias": "walk/01",
+        "frameOffset": [
+          28,
+          36
+        ],
+        "frameSize": [
+          46,
+          40
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              46,
+              40
+            ],
+            "pixels": 1323
+          },
+          {
+            "box": [
+              0,
+              0,
+              46,
+              40
+            ],
+            "pixels": 1278
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.07792207792207795,
+        "view": "right",
+        "state": "stand",
+        "brightness": 1.045,
+        "ownedCropLTRB": [
+          63,
+          86,
+          282,
+          362
+        ],
+        "transformedGroundAnchor": [
+          55.1,
+          75.86
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 5,
+        "alias": "walk/05",
+        "frameOffset": [
+          26,
+          35
+        ],
+        "frameSize": [
+          48,
+          44
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              48,
+              44
+            ],
+            "pixels": 1566
+          },
+          {
+            "box": [
+              0,
+              0,
+              48,
+              44
+            ],
+            "pixels": 1559
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.10359408033826645,
+        "view": "right",
+        "state": "walk-b",
+        "brightness": 1.025,
+        "ownedCropLTRB": [
+          84,
+          87,
+          300,
+          362
+        ],
+        "transformedGroundAnchor": [
+          50.0,
+          78.84
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 24
+      },
+      {
+        "index": 6,
+        "alias": "walk/06",
+        "frameOffset": [
+          28,
+          36
+        ],
+        "frameSize": [
+          45,
+          40
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              45,
+              40
+            ],
+            "pixels": 1420
+          },
+          {
+            "box": [
+              0,
+              0,
+              45,
+              40
+            ],
+            "pixels": 1374
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.02749638205499272,
+        "view": "back",
+        "state": "stand",
+        "brightness": 1,
+        "ownedCropLTRB": [
+          94,
+          90,
+          319,
+          362
+        ],
+        "transformedGroundAnchor": [
+          47.6,
+          75.85
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 7,
+        "alias": "walk/07",
+        "frameOffset": [
+          26,
+          36
+        ],
+        "frameSize": [
+          46,
+          40
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              46,
+              40
+            ],
+            "pixels": 1448
+          },
+          {
+            "box": [
+              0,
+              0,
+              46,
+              40
+            ],
+            "pixels": 1406
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.044733044733044736,
+        "view": "back",
+        "state": "stand",
+        "brightness": 1.045,
+        "ownedCropLTRB": [
+          94,
+          90,
+          319,
+          362
+        ],
+        "transformedGroundAnchor": [
+          46.04,
+          75.85
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 8,
+        "alias": "walk/08",
+        "frameOffset": [
+          26,
+          35
+        ],
+        "frameSize": [
+          48,
+          44
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              48,
+              44
+            ],
+            "pixels": 1585
+          },
+          {
+            "box": [
+              0,
+              0,
+              48,
+              44
+            ],
+            "pixels": 1585
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.11698379140239612,
+        "view": "back",
+        "state": "walk-a",
+        "brightness": 0.975,
+        "ownedCropLTRB": [
+          94,
+          90,
+          312,
+          362
+        ],
+        "transformedGroundAnchor": [
+          47.58,
+          78.84
+        ],
+        "rimAdjustmentQuarterPixels": -1,
+        "matteFloor": 32
+      },
+      {
+        "index": 9,
+        "alias": "walk/09",
+        "frameOffset": [
+          28,
+          36
+        ],
+        "frameSize": [
+          45,
+          40
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              45,
+              40
+            ],
+            "pixels": 1420
+          },
+          {
+            "box": [
+              0,
+              0,
+              45,
+              40
+            ],
+            "pixels": 1374
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.02749638205499272,
+        "view": "back",
+        "state": "stand",
+        "brightness": 0.965,
+        "ownedCropLTRB": [
+          94,
+          90,
+          319,
+          362
+        ],
+        "transformedGroundAnchor": [
+          47.6,
+          75.85
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 10,
+        "alias": "walk/07",
+        "frameOffset": [
+          26,
+          36
+        ],
+        "frameSize": [
+          46,
+          40
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              46,
+              40
+            ],
+            "pixels": 1448
+          },
+          {
+            "box": [
+              0,
+              0,
+              46,
+              40
+            ],
+            "pixels": 1406
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.044733044733044736,
+        "view": "back",
+        "state": "stand",
+        "brightness": 1.045,
+        "ownedCropLTRB": [
+          94,
+          90,
+          319,
+          362
+        ],
+        "transformedGroundAnchor": [
+          46.04,
+          75.85
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 11,
+        "alias": "walk/11",
+        "frameOffset": [
+          26,
+          35
+        ],
+        "frameSize": [
+          48,
+          44
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              48,
+              44
+            ],
+            "pixels": 1548
+          },
+          {
+            "box": [
+              0,
+              0,
+              48,
+              44
+            ],
+            "pixels": 1542
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.09090909090909083,
+        "view": "back",
+        "state": "walk-b",
+        "brightness": 1.025,
+        "ownedCropLTRB": [
+          88,
+          86,
+          311,
+          361
+        ],
+        "transformedGroundAnchor": [
+          48.39,
+          79.0
+        ],
+        "rimAdjustmentQuarterPixels": -1,
+        "matteFloor": 24
+      },
+      {
+        "index": 12,
+        "alias": "walk/12",
+        "frameOffset": [
+          28,
+          36
+        ],
+        "frameSize": [
+          45,
+          40
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              45,
+              40
+            ],
+            "pixels": 1403
+          },
+          {
+            "box": [
+              0,
+              0,
+              45,
+              40
+            ],
+            "pixels": 1357
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.01808972503617945,
+        "view": "left",
+        "state": "stand",
+        "brightness": 1,
+        "ownedCropLTRB": [
+          99,
+          96,
+          316,
+          362
+        ],
+        "transformedGroundAnchor": [
+          47.29,
+          75.85
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 13,
+        "alias": "walk/13",
+        "frameOffset": [
+          26,
+          36
+        ],
+        "frameSize": [
+          46,
+          40
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              46,
+              40
+            ],
+            "pixels": 1432
+          },
+          {
+            "box": [
+              0,
+              0,
+              46,
+              40
+            ],
+            "pixels": 1384
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.03318903318903321,
+        "view": "left",
+        "state": "stand",
+        "brightness": 1.045,
+        "ownedCropLTRB": [
+          99,
+          96,
+          316,
+          362
+        ],
+        "transformedGroundAnchor": [
+          45.71,
+          75.85
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 14,
+        "alias": "walk/14",
+        "frameOffset": [
+          26,
+          35
+        ],
+        "frameSize": [
+          48,
+          44
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              48,
+              44
+            ],
+            "pixels": 1560
+          },
+          {
+            "box": [
+              0,
+              0,
+              48,
+              44
+            ],
+            "pixels": 1515
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.09936575052854124,
+        "view": "left",
+        "state": "walk-a",
+        "brightness": 0.975,
+        "ownedCropLTRB": [
+          86,
+          93,
+          305,
+          362
+        ],
+        "transformedGroundAnchor": [
+          49.23,
+          78.84
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 15,
+        "alias": "walk/15",
+        "frameOffset": [
+          28,
+          36
+        ],
+        "frameSize": [
+          45,
+          40
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              45,
+              40
+            ],
+            "pixels": 1403
+          },
+          {
+            "box": [
+              0,
+              0,
+              45,
+              40
+            ],
+            "pixels": 1357
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.01808972503617945,
+        "view": "left",
+        "state": "stand",
+        "brightness": 0.965,
+        "ownedCropLTRB": [
+          99,
+          96,
+          316,
+          362
+        ],
+        "transformedGroundAnchor": [
+          47.29,
+          75.85
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 16,
+        "alias": "walk/13",
+        "frameOffset": [
+          26,
+          36
+        ],
+        "frameSize": [
+          46,
+          40
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              46,
+              40
+            ],
+            "pixels": 1432
+          },
+          {
+            "box": [
+              0,
+              0,
+              46,
+              40
+            ],
+            "pixels": 1384
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.03318903318903321,
+        "view": "left",
+        "state": "stand",
+        "brightness": 1.045,
+        "ownedCropLTRB": [
+          99,
+          96,
+          316,
+          362
+        ],
+        "transformedGroundAnchor": [
+          45.71,
+          75.85
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 17,
+        "alias": "walk/17",
+        "frameOffset": [
+          26,
+          35
+        ],
+        "frameSize": [
+          48,
+          44
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              48,
+              44
+            ],
+            "pixels": 1574
+          },
+          {
+            "box": [
+              0,
+              0,
+              48,
+              44
+            ],
+            "pixels": 1526
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.10923185341789998,
+        "view": "left",
+        "state": "walk-b",
+        "brightness": 1.025,
+        "ownedCropLTRB": [
+          83,
+          92,
+          303,
+          362
+        ],
+        "transformedGroundAnchor": [
+          49.78,
+          78.84
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 18,
+        "alias": "stand/00",
+        "frameOffset": [
+          28,
+          36
+        ],
+        "frameSize": [
+          45,
+          40
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              45,
+              40
+            ],
+            "pixels": 1307
+          },
+          {
+            "box": [
+              0,
+              0,
+              45,
+              40
+            ],
+            "pixels": 1259
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.08900144717800285,
+        "view": "front",
+        "state": "stand",
+        "brightness": 1,
+        "ownedCropLTRB": [
+          62,
+          89,
+          345,
+          361
+        ],
+        "transformedGroundAnchor": [
+          48.67,
+          76.0
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 19,
+        "alias": "stand/01",
+        "frameOffset": [
+          26,
+          36
+        ],
+        "frameSize": [
+          46,
+          40
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              46,
+              40
+            ],
+            "pixels": 1339
+          },
+          {
+            "box": [
+              0,
+              0,
+              46,
+              40
+            ],
+            "pixels": 1288
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.07070707070707072,
+        "view": "front",
+        "state": "stand",
+        "brightness": 1.045,
+        "ownedCropLTRB": [
+          62,
+          89,
+          345,
+          361
+        ],
+        "transformedGroundAnchor": [
+          47.13,
+          76.0
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 20,
+        "alias": "stand/02",
+        "frameOffset": [
+          26,
+          35
+        ],
+        "frameSize": [
+          48,
+          44
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              48,
+              44
+            ],
+            "pixels": 1568
+          },
+          {
+            "box": [
+              0,
+              0,
+              48,
+              44
+            ],
+            "pixels": 1521
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.10500352360817478,
+        "view": "front",
+        "state": "walk-a",
+        "brightness": 0.975,
+        "ownedCropLTRB": [
+          69,
+          78,
+          333,
+          361
+        ],
+        "transformedGroundAnchor": [
+          48.36,
+          79.0
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 21,
+        "alias": "stand/03",
+        "frameOffset": [
+          28,
+          36
+        ],
+        "frameSize": [
+          45,
+          40
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              45,
+              40
+            ],
+            "pixels": 1307
+          },
+          {
+            "box": [
+              0,
+              0,
+              45,
+              40
+            ],
+            "pixels": 1259
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.08900144717800285,
+        "view": "front",
+        "state": "stand",
+        "brightness": 0.965,
+        "ownedCropLTRB": [
+          62,
+          89,
+          345,
+          361
+        ],
+        "transformedGroundAnchor": [
+          48.67,
+          76.0
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 22,
+        "alias": "stand/01",
+        "frameOffset": [
+          26,
+          36
+        ],
+        "frameSize": [
+          46,
+          40
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              46,
+              40
+            ],
+            "pixels": 1339
+          },
+          {
+            "box": [
+              0,
+              0,
+              46,
+              40
+            ],
+            "pixels": 1288
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.07070707070707072,
+        "view": "front",
+        "state": "stand",
+        "brightness": 1.045,
+        "ownedCropLTRB": [
+          62,
+          89,
+          345,
+          361
+        ],
+        "transformedGroundAnchor": [
+          47.13,
+          76.0
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 23,
+        "alias": "stand/05",
+        "frameOffset": [
+          26,
+          35
+        ],
+        "frameSize": [
+          48,
+          44
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              48,
+              44
+            ],
+            "pixels": 1570
+          },
+          {
+            "box": [
+              0,
+              0,
+              48,
+              44
+            ],
+            "pixels": 1514
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.1064129668780831,
+        "view": "front",
+        "state": "walk-b",
+        "brightness": 1.025,
+        "ownedCropLTRB": [
+          71,
+          77,
+          330,
+          362
+        ],
+        "transformedGroundAnchor": [
+          48.42,
+          78.85
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      }
+    ],
+    "die": [
+      {
+        "index": 0,
+        "alias": "stand/00",
+        "frameOffset": [
+          28,
+          36
+        ],
+        "frameSize": [
+          45,
+          40
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              45,
+              40
+            ],
+            "pixels": 1307
+          },
+          {
+            "box": [
+              0,
+              0,
+              45,
+              40
+            ],
+            "pixels": 1259
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.08900144717800285,
+        "view": "front",
+        "state": "stand",
+        "brightness": 1,
+        "ownedCropLTRB": [
+          62,
+          89,
+          345,
+          361
+        ],
+        "transformedGroundAnchor": [
+          48.67,
+          76.0
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 1,
+        "alias": "die/01",
+        "frameOffset": [
+          27,
+          36
+        ],
+        "frameSize": [
+          47,
+          41
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              47,
+              41
+            ],
+            "pixels": 1453
+          },
+          {
+            "box": [
+              0,
+              0,
+              47,
+              41
+            ],
+            "pixels": 1392
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.06072874493927127,
+        "view": "front",
+        "state": "hit",
+        "brightness": 1.035,
+        "ownedCropLTRB": [
+          83,
+          79,
+          347,
+          361
+        ],
+        "transformedGroundAnchor": [
+          46.41,
+          77.0
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 2,
+        "alias": "die/02",
+        "frameOffset": [
+          27,
+          36
+        ],
+        "frameSize": [
+          47,
+          41
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              47,
+              41
+            ],
+            "pixels": 1543
+          },
+          {
+            "box": [
+              0,
+              0,
+              47,
+              41
+            ],
+            "pixels": 1498
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.03835800807537004,
+        "view": "front",
+        "state": "defeated",
+        "brightness": 0.975,
+        "ownedCropLTRB": [
+          85,
+          94,
+          346,
+          362
+        ],
+        "transformedGroundAnchor": [
+          46.27,
+          76.85
+        ],
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 0
+      },
+      {
+        "index": 3,
+        "alias": "die/03",
+        "frameOffset": [
+          24,
+          31
+        ],
+        "frameSize": [
+          60,
+          53
+        ],
+        "alpha": [
+          {
+            "box": [
+              1,
+              1,
+              59,
+              52
+            ],
+            "pixels": 1462
+          },
+          {
+            "box": [
+              1,
+              1,
+              59,
+              52
+            ],
+            "pixels": 1453
+          }
+        ],
+        "maximumAlphaBoundError": 1,
+        "maximumAlphaCoverageDifference": 0.06715328467153281,
+        "view": "front",
+        "state": "ceramic-dissolve",
+        "dissolvePhase": 3,
+        "transformedGroundAnchor": null,
+        "rimAdjustmentQuarterPixels": -3,
+        "matteFloor": 24
+      },
+      {
+        "index": 4,
+        "alias": "die/04",
+        "frameOffset": [
+          20,
+          44
+        ],
+        "frameSize": [
+          58,
+          35
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              58,
+              35
+            ],
+            "pixels": 753
+          },
+          {
+            "box": [
+              0,
+              0,
+              58,
+              35
+            ],
+            "pixels": 747
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.028688524590164022,
+        "view": "front",
+        "state": "ceramic-dissolve",
+        "dissolvePhase": 4,
+        "transformedGroundAnchor": null,
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 24
+      },
+      {
+        "index": 5,
+        "alias": "die/05",
+        "frameOffset": [
+          17,
+          55
+        ],
+        "frameSize": [
+          60,
+          24
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              60,
+              24
+            ],
+            "pixels": 352
+          },
+          {
+            "box": [
+              0,
+              0,
+              60,
+              24
+            ],
+            "pixels": 346
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.11746031746031749,
+        "view": "front",
+        "state": "ceramic-dissolve",
+        "dissolvePhase": 5,
+        "transformedGroundAnchor": null,
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 24
+      },
+      {
+        "index": 6,
+        "alias": "die/06",
+        "frameOffset": [
+          18,
+          65
+        ],
+        "frameSize": [
+          63,
+          20
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              63,
+              20
+            ],
+            "pixels": 161
+          },
+          {
+            "box": [
+              0,
+              0,
+              63,
+              20
+            ],
+            "pixels": 158
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.09523809523809534,
+        "view": "front",
+        "state": "ceramic-dissolve",
+        "dissolvePhase": 6,
+        "transformedGroundAnchor": null,
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 24
+      },
+      {
+        "index": 7,
+        "alias": "die/07",
+        "frameOffset": [
+          19,
+          69
+        ],
+        "frameSize": [
+          64,
+          15
+        ],
+        "alpha": [
+          {
+            "box": [
+              0,
+              0,
+              64,
+              15
+            ],
+            "pixels": 60
+          },
+          {
+            "box": [
+              0,
+              0,
+              64,
+              15
+            ],
+            "pixels": 60
+          }
+        ],
+        "maximumAlphaBoundError": 0,
+        "maximumAlphaCoverageDifference": 0.04761904761904767,
+        "view": "front",
+        "state": "ceramic-dissolve",
+        "dissolvePhase": 7,
+        "transformedGroundAnchor": null,
+        "rimAdjustmentQuarterPixels": 0,
+        "matteFloor": 24
+      }
+    ]
+  },
+  "nativeCanvasContact": {
+    "file": "assets/creatures/spring-native-jar-cloth-motion-v1/native-contact.png",
+    "sha256": "58f09cd76ed82c3f5b7016db28734f6ec5cdebe4b848af78331782929e0c95b9"
+  },
+  "sampleCadence": {
+    "walk": {
+      "sampleDurationMs": [
+        140,
+        140,
+        140,
+        140,
+        140,
+        140
+      ],
+      "file": "assets/creatures/spring-native-jar-cloth-motion-v1/walk-preview.apng",
+      "sha256": "242d36eb1c8ec7439c337cc0a3655bb6606a8b0a5cdf0525b8e771c2e6c0b459"
+    },
+    "die": {
+      "sampleDurationMs": [
+        80,
+        125,
+        100,
+        85,
+        105,
+        110,
+        130,
+        250
+      ],
+      "file": "assets/creatures/spring-native-jar-cloth-motion-v1/die-preview.apng",
+      "sha256": "f4fdf99a4eddb464f5a0c0561ba6aaa813bbf0a6aa2582f4e27c8351b9e0a938"
+    }
+  },
+  "nativeActorStateTimingVerified": false
+}

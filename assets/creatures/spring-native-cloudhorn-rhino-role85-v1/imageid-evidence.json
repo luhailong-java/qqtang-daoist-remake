@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "sourceRelease": "QQTang-Local v1.3.4",
+  "sourceArchiveSha256": "fd9d80320605bebbe6c5d42fa182dfbe74486405fa3718093513b10969fabec7",
+  "parserReferences": [
+    "https://github.com/Fireblossom/qqtang/blob/a407bd3660f2eebc383abc9ff9de7fd9705a1d3f/client/native/tools/decrypt_pve.py#L47-L74",
+    "https://github.com/Fireblossom/qqtang/blob/a407bd3660f2eebc383abc9ff9de7fd9705a1d3f/internal/game/mapdata/adventure_data.go#L19-L51"
+  ],
+  "positiveControl": {
+    "mapId": 1601,
+    "npcId": 30033,
+    "imageId": 28,
+    "source": "https://github.com/Fireblossom/qqtang/blob/a407bd3660f2eebc383abc9ff9de7fd9705a1d3f/internal/game/mapdata/adventure_battlefield_test.go#L49-L59"
+  },
+  "battlefieldDatFiles": 49,
+  "npcRows": 467,
+  "distinctNpcIds": 97,
+  "targetSources": [
+    {
+      "mapId": 1603,
+      "npcId": 30005,
+      "imageId": 69,
+      "matchingRows": 6,
+      "sourceDatSha256": "b8a3cc5f8cf879e95c32f2ba79f6ff27a90e0f3cf887dfffcd090cccd98d705e",
+      "sourceDatLength": 1033,
+      "declaredInflateSize": 14433,
+      "actualInflateSize": 14433,
+      "normalizedXmlLength": 14270,
+      "normalizedXmlSha256": "3f37177cba6a3f9f32de208af6ec7484d3f33922b9fb6f0991d0fc2e640848fe"
+    },
+    {
+      "mapId": 1606,
+      "npcId": 30014,
+      "imageId": 85,
+      "matchingRows": 1,
+      "sourceDatSha256": "dfcb16d0c193b7203a96c12ac22878b03d638788e71d384ec06122425b8e5834",
+      "sourceDatLength": 627,
+      "declaredInflateSize": 5614,
+      "actualInflateSize": 5614,
+      "normalizedXmlLength": 5555,
+      "normalizedXmlSha256": "9ec3ea7c7b091bf8c7c71642ecef285fd7d84163b382fdf6c4111a48f14215c9"
+    }
+  ],
+  "allRowsSharingEitherRole": [
+    { "mapId": 1602, "npcId": 30000, "imageId": 69, "count": 2 },
+    { "mapId": 1602, "npcId": 30001, "imageId": 69, "count": 6 },
+    { "mapId": 1603, "npcId": 30005, "imageId": 69, "count": 6 },
+    { "mapId": 1606, "npcId": 30014, "imageId": 85, "count": 1 }
+  ],
+  "stockClothConsumers": {
+    "16901": [69, 112],
+    "18501": [85]
+  }
+}
