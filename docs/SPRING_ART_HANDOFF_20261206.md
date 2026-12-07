@@ -74,3 +74,5 @@
 木鸢机帅增加两条站走资源。碧羽绒蛾和墨苔蟾童各使用专属站走外观，保留原站立与南向走姿的帧位关系。177 份清单联合静态读回覆盖 5,820 个图形资源和 12,970 个非空帧位，176 个探险放置的已知动作全部换装。 [木鸢机帅](../assets/creatures/spring-native-jade-kite-commander-role108-v1/README.md) · [碧羽绒蛾与墨苔蟾童](../assets/creatures/spring-native-moth-and-toad-shared-role75-111-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-moth-and-toad-shared-role75-111-v1/installation-receipt.json)
 
 潮钳小将和逐浪鳍灵在三张海湾关卡接入各自的待机与四向步态。潮钳小将保留专门修绘的背向换脚帧。178 份清单联合静态读回覆盖 5,824 个图形资源和 13,030 个非空帧位，192 个探险放置的已知动作全部换装。 [逐图交付](../assets/creatures/spring-native-crab-fish-role144-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-crab-fish-role144-v1/installation-receipt.json)
+
+昼羽雪雀、岚羽巡雀、螺壳藤精与云篆卷灵完成各自的站立和四向行走。八条新增动作包含 120 个非空帧位，保留云篆卷灵在 1630 的首领位。180 份清单的联合静态读回覆盖 5,832 个图形资源和 13,150 个非空帧位，224 个探险放置的已知动作全部换装。 [昼羽雪雀和岚羽巡雀](../assets/creatures/spring-native-adventure-pair-role142-v1/DELIVERY.md) · [螺壳藤精和云篆卷灵](../assets/creatures/spring-native-vine-snail-scroll-role130-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-vine-snail-scroll-role130-v1/installation-receipt.json)
