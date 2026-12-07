@@ -51,6 +51,7 @@ def verify(client, manifest_paths, verified_on=None):
     role_manifest = ROLE15/'manifest.json'
     jar_manifest = JAR/'manifest.json'
     explicitly_requested = set()
+    mapped_appearances = []
     for path in manifest_paths:
         if path.resolve() == portrait_transaction:
             if portrait is None:
@@ -60,6 +61,9 @@ def verify(client, manifest_paths, verified_on=None):
             explicitly_requested.add(path.resolve())
             continue
         manifest = json.loads(path.read_bytes())
+        if manifest.get('nativeAdventureAppearanceVersion') == 1:
+            mapped_appearances.append((path, manifest['appearances']))
+            continue
         contract_path = ROOT/manifest['sourceContract']['file']
         if record(contract_path) != manifest['sourceContract']:
             raise ValueError('Source contract differs')
@@ -135,6 +139,13 @@ def verify(client, manifest_paths, verified_on=None):
     if jar_manifest in explicitly_requested or any(path.startswith('object/cloth/cloth28601_') for path in appended_paths):
         verify_jar = runpy.run_path(str(JAR/'install.py'))['installed_images']
         extra_batches.append((jar_manifest, verify_jar))
+    if mapped_appearances:
+        verify_mapped = runpy.run_path(str(ROOT/'scripts/native-adventure-appearance.py'))['verify_installed']
+        from functools import partial
+        for path, _ in mapped_appearances:
+            def mapped_verifier(manifest_path, client, package, index, _source_package, _source_index):
+                return verify_mapped(client, manifest_path, package, index)
+            extra_batches.append((path, partial(mapped_verifier, path)))
     for extension_manifest, verify_extension in extra_batches:
         role_rows, extension_paths = verify_extension(client, package, index, source_package, source_index)
         added.update(extension_paths)
@@ -175,7 +186,10 @@ def verify(client, manifest_paths, verified_on=None):
             'installedPackageSha256':sha(package),'installedIndexSha256':sha(index),
             'clientExeSha256':sha(executable),'clientExeUnchanged':True,
             'nativeRuntimeVerified':False,'userVisualAccepted':False,'resources':resources,
-            'activeRefinements':refinements}
+            'activeRefinements':refinements,
+            'mappedAdventureAppearances':[
+                {key: row[key] for key in ('npcId', 'sourceImageId', 'privateImageId', 'maps')}
+                for _, entries in mapped_appearances for row in entries]}
 
 
 def main():
