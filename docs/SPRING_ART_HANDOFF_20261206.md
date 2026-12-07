@@ -66,3 +66,5 @@
 灵芝盘翁与轮心机君完成站走。苔玉石灵与砂尾灵狸原先共用外观，现按怪物编号和原外观号替换 10 张探险配置的 26 个字段。两组装配后，170 份清单联合静态读回覆盖 5,792 个图形资源、12,510 个非空帧位。探险有 40 条原动作路径以及 11 条关卡专属路径完成换装，467 个放置中有 78 个的现存动作均已换装。 [灵芝盘翁](../assets/creatures/spring-native-lingzhi-elder-role68-v1/DELIVERY.md) · [轮心机君](../assets/creatures/spring-native-wheel-heart-automaton-role106-v1/README.md) · [苔玉石灵和砂尾灵狸](../assets/creatures/spring-native-moss-civet-role128-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-moss-civet-role128-v1/installation-receipt.json)
 
 1604 的青瓷盏灵与 1605 的青铜铃精换用了各自的站立、行走和退场。六条关卡专属动作共 76 个非空帧位，保留两个原有退场空位。171 份清单联合静态读回覆盖 5,798 个图形资源和 12,586 个非空帧位，97 个探险放置的现存动作全部换装。 [逐图交付](../assets/creatures/spring-native-teacup-bronze-bell-role71-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-teacup-bronze-bell-role71-v1/installation-receipt.json)
+
+抱籽莲童和云囊灯妖已在六张关卡接入各自的静立与四向走姿，共 60 个非空帧位。与苔玉石灵、砂尾灵狸共用的关卡保留两批的绑定。172 份清单联合静态读回覆盖 5,802 个图形资源和 12,646 个非空帧位，467 个探险放置中有 118 个的已知动作全部换装。 [逐图交付](../assets/creatures/spring-native-lotus-lantern-role126-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-lotus-lantern-role126-v1/installation-receipt.json)

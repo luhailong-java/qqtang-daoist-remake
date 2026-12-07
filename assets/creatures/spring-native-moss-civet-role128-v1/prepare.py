@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 import runpy
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageOps
 
 
 HERE = Path(__file__).resolve().parent
@@ -77,7 +77,7 @@ def drawing(cels, direction, phase, extra_tilt):
     return im, {'source': tag, 'cell': i, 'cropLTRB': bounds, 'extraTiltDegrees': angle}
 
 
-def make_bank(path, resource, key, source, art, check):
+def make_bank(path, resource, key, source, art, check, cel_for_slot=drawing, keep_proportions=False):
     info, _ = NATIVE['inspect_native'](source, metadata_only=True)
     slots = info['frames']
     require(info['declaredCanvas'] == [100, 100] and len(slots) == info['directions'] * 6 and
@@ -98,12 +98,18 @@ def make_bank(path, resource, key, source, art, check):
         direction = i // 6 if info['directions'] == 4 else 3
         phase = i % 6
         extra_tilt = action == 'walk' and donor == 18708 and phase in (2, 5)
-        if action == 'stand' and donor != 18703:
+        if action == 'stand' and donor in (18708, 18709):
             phase = 0
         if action == 'walk' and donor == 18708:
             phase = (0, 1, 1, 0, 2, 2)[phase]
-        im, cell = drawing(art, direction, phase, extra_tilt)
-        output[i] = TOOLS['place_art'](im, old)
+        im, cell = cel_for_slot(art, direction, phase, extra_tilt)
+        if keep_proportions:
+            left, top, right, bottom = IO['alpha'](old, 8)['bounds']
+            positioned = ImageOps.contain(im.convert('RGBa'),(right-left,bottom-top),Image.Resampling.LANCZOS).convert('RGBA')
+            output[i] = Image.new('RGBA', old.size)
+            output[i].paste(positioned,(left+(right-left-positioned.width)//2,bottom-positioned.height))
+        else:
+            output[i] = TOOLS['place_art'](im, old)
         evidence.append({'index': i, **cell})
     packed, _, readback = NATIVE['replace_frames'](source, output)
     frames, seen = [], {}
@@ -112,8 +118,14 @@ def make_bank(path, resource, key, source, art, check):
         old = NATIVE['decode_native_frame'](source, slot)
         old_bounds = IO['alpha'](old, 8)['bounds']
         new_bounds = IO['alpha'](actual, 32)['bounds']
-        require(max(abs(a - b) for a, b in zip(old_bounds, new_bounds, strict=True)) <= 2,
-                'Painted silhouette leaves the fixed native support')
+        if keep_proportions:
+            left, top, right, bottom = old_bounds
+            nl, nt, nr, nb = new_bounds
+            require(left <= nl < nr <= right and top <= nt < nb <= bottom and bottom-nb <= 2,
+                    'Proportional sprite moved outside the native drawing area or step baseline')
+        else:
+            require(max(abs(a - b) for a, b in zip(old_bounds, new_bounds, strict=True)) <= 2,
+                    'Painted silhouette leaves the fixed native support')
         evidence[i].update(sourceBounds=old_bounds, paintedBounds=new_bounds)
         dx, dy = slot['frameOffset']
         alias = seen.setdefault((dx, dy, actual.size, IO['digest'](actual.tobytes())), i)
