@@ -26,6 +26,7 @@ metadata, index_entries = (SUPPORT[key] for key in ('metadata', 'index_entries')
 IO, EXE_SHA = SUPPORT['IO'], SUPPORT['EXE_SHA']
 STOCK_ARCHIVE, PREFIX = BINDING['ARCHIVE'], BINDING['PREFIX']
 CATALOG = CREATURES / 'spring-native-adventure-npc-placement-audit-v1/evidence.json'
+JAR_MANIFEST = (DONOR / 'manifest.json').relative_to(ROOT).as_posix()
 BACKUPS = ROOT / '.artifacts/native-client-ui-backup/adventure-appearances'
 ROLE_PATTERN = re.compile(r'cloth(\d+)')
 MAP_TAG = re.compile(rb'<NPCInfo\s+[^<>]+>')
@@ -95,6 +96,27 @@ def compose_maps(original, edits):
     sizes = {map_path(row['mapId']): row['declaredBytes'] for row in pins}
     return {name: change_map(payload, sizes[name], edits[name]) if edits.get(name) else payload
             for name, payload in original.items()}
+
+
+def with_jar_binding(original, jar_active):
+    path = BINDING['MAP']
+    if not jar_active or path not in original:
+        return original
+    replacement, _ = BINDING['map_patch'](original[path])
+    jar = json.loads((DONOR / 'binding.json').read_bytes())
+    require(digest(replacement) == jar['authoredBindingSha256'], 'Existing Terracotta Jar binding differs')
+    return {**original, path: replacement}
+
+
+def jar_map_hash(complete_appearances):
+    path = BINDING['MAP']
+    edits = map_edits(complete_appearances)
+    if path not in edits:
+        return None
+    with ZipFile(STOCK_ARCHIVE) as archive:
+        original = {path: archive.read(PREFIX + path)}
+    base = with_jar_binding(original, True)
+    return digest(compose_maps(base, edits)[path])
 
 
 def donor_configuration(source, source_cloth, private_cloth):
@@ -218,10 +240,10 @@ def append_banks(package, index, banks):
     return bytes(data), bytes(table)
 
 
-def verify_installed(client, appearance_manifest, package, index, complete_appearances=None):
+def verify_installed(client, appearance_manifest, package, index, complete_appearances=None, jar_active=False):
     banks, roles, originals, maps, rows = load(appearance_manifest)
     if complete_appearances is not None:
-        maps = compose_maps(originals, map_edits(complete_appearances))
+        maps = compose_maps(with_jar_binding(originals, jar_active), map_edits(complete_appearances))
     _, packed = index_entries(index, package)
     require(not (roles.keys() | maps.keys() | {name.replace('.ini', '.cfg') for name in roles}) & packed.keys(),
             'A packed entry shadows a private NPC role or battlefield')
@@ -241,6 +263,7 @@ def operate(client, appearance_manifest, action, baseline=None, backups=BACKUPS)
     banks, roles, base_maps, _, _ = load(appearance_manifest)
     supplied_appearances = json.loads(appearance_manifest.read_bytes())['appearances']
     prior_appearances = baseline.get('mappedAdventureAppearances', []) if baseline else None
+    jar_active = any(row['manifest']['file'] == JAR_MANIFEST for row in baseline.get('batches', [])) if baseline else None
     require(digest(IO['child'](client, 'Client.exe').read_bytes()) == EXE_SHA, 'Native client is not the pinned release')
     targets = (PKG, IDX, *roles, *base_maps)
     paths = {name: IO['child'](client, name) for name in targets}
@@ -256,12 +279,17 @@ def operate(client, appearance_manifest, action, baseline=None, backups=BACKUPS)
             recorded = receipt.get('priorAppearances', [])
             require(prior_appearances is None or prior_appearances == recorded, 'A different set of prior NPC appearances was supplied')
             prior_appearances = recorded
+            recorded_jar = receipt.get('jarActive', False)
+            if BINDING['MAP'] in base_maps:
+                require(jar_active is None or jar_active == recorded_jar, 'Existing Terracotta Jar binding flags differ')
+            jar_active = recorded_jar
         complete_appearances = [*(prior_appearances or []), *supplied_appearances]
+        base_maps = with_jar_binding(base_maps, jar_active)
         expected_before = compose_maps(base_maps, map_edits(prior_appearances or []))
         maps = compose_maps(base_maps, map_edits(complete_appearances))
         if action == 'verify' or (action == 'apply' and journal.exists()):
             if action == 'verify' or current_sha == receipt['after']:
-                rows, _ = verify_installed(client, appearance_manifest, current[PKG], current[IDX], complete_appearances)
+                rows, _ = verify_installed(client, appearance_manifest, current[PKG], current[IDX], complete_appearances, jar_active)
                 return result(rows, False)
         if action == 'restore' or journal.exists():
             original = {name: None if name in roles else (backup / name).read_bytes() for name in targets}
@@ -286,13 +314,14 @@ def operate(client, appearance_manifest, action, baseline=None, backups=BACKUPS)
             for name in targets:
                 if original[name] is not None:
                     atomic(bounded(backup / name, backup), original[name])
-            atomic(journal, (json.dumps({'before': before, 'after': after, 'priorAppearances': prior_appearances or []},
+            atomic(journal, (json.dumps({'before': before, 'after': after, 'priorAppearances': prior_appearances or [],
+                                        'jarActive': bool(jar_active)},
                                         indent=2) + '\n').encode())
         else:
             require(receipt['after'] == after, 'NPC appearance plan differs from the restore journal')
         try:
             require(write_exact(paths, current_sha, desired, targets) == after, 'NPC appearance installation readback differs')
-            rows, _ = verify_installed(client, appearance_manifest, packed, indexed, complete_appearances)
+            rows, _ = verify_installed(client, appearance_manifest, packed, indexed, complete_appearances, jar_active)
         except (OSError, ValueError):
             partial = snapshot(paths)
             if all(partial[name] in (before[name], after[name]) for name in targets):

@@ -81,12 +81,14 @@ def make_bank(path, resource, key, source, art, check, cel_for_slot=drawing, kee
     info, _ = NATIVE['inspect_native'](source, metadata_only=True)
     slots = info['frames']
     width, height = info['declaredCanvas']
-    require(0 < width <= 256 and 0 < height <= 256 and len(slots) == info['directions'] * 6 and
+    directions = info['directions']
+    action, donor = key
+    expected_slots = len(slots) if action == 'die' and directions == 1 else directions * 6
+    require(0 < width <= 256 and 0 < height <= 256 and 1 <= expected_slots <= 24 and len(slots) == expected_slots and
             all(not slot['empty'] and slot['pixelMode'] == 3 for slot in slots),
             f'Unexpected native source shape: {resource}')
-    action, donor = key
     output, evidence, originals = {}, [], {}
-    contact = Image.new('RGBA', (6 * width, info['directions'] * height), '#263f35')
+    contact = Image.new('RGBA', (6 * width, ((len(slots)+5)//6) * height), '#263f35')
     labels = ImageDraw.Draw(contact)
     for i, slot in enumerate(slots):
         old = NATIVE['decode_native_frame'](source, slot)
@@ -96,8 +98,8 @@ def make_bank(path, resource, key, source, art, check, cel_for_slot=drawing, kee
             output[i] = output[alias]
             evidence.append({'index': i, 'samePoseAs': alias})
             continue
-        direction = i // 6 if info['directions'] == 4 else 3
-        phase = i % 6
+        direction = i // 6 if directions == 4 else 3
+        phase = i if action == 'die' else i % 6
         extra_tilt = action == 'walk' and donor == 18708 and phase in (2, 5)
         if action == 'stand' and donor in (18708, 18709):
             phase = 0

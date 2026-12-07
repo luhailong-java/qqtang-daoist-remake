@@ -1,6 +1,7 @@
 """Read back installed native art batches without starting any client program."""
 import argparse
 from datetime import date
+from functools import partial
 import hashlib
 import importlib.util
 import json
@@ -136,15 +137,18 @@ def verify(client, manifest_paths, verified_on=None):
             raise ValueError('Indexed Role15 banks require their exact loose config')
         verify_role = runpy.run_path(str(ROLE15/'install.py'))['verify_installed']
         extra_batches.append((role_manifest, verify_role))
-    if jar_manifest in explicitly_requested or any(path.startswith('object/cloth/cloth28601_') for path in appended_paths):
+    jar_active = jar_manifest in explicitly_requested or any(path.startswith('object/cloth/cloth28601_') for path in appended_paths)
+    all_appearances = [row for _, group in mapped_appearances for row in group]
+    appearance_module = runpy.run_path(str(ROOT/'scripts/native-adventure-appearance.py')) if mapped_appearances else None
+    if jar_active:
         verify_jar = runpy.run_path(str(JAR/'install.py'))['installed_images']
+        if appearance_module:
+            verify_jar = partial(verify_jar, expected_map_sha=appearance_module['jar_map_hash'](all_appearances))
         extra_batches.append((jar_manifest, verify_jar))
-    if mapped_appearances:
-        verify_mapped = runpy.run_path(str(ROOT/'scripts/native-adventure-appearance.py'))['verify_installed']
-        from functools import partial
-        all_appearances = [row for _, group in mapped_appearances for row in group]
+    if appearance_module:
+        verify_mapped = appearance_module['verify_installed']
         def mapped_verifier(manifest_path, client, package, index, _source_package, _source_index):
-            return verify_mapped(client, manifest_path, package, index, all_appearances)
+            return verify_mapped(client, manifest_path, package, index, all_appearances, jar_active)
         for path, _ in mapped_appearances:
             extra_batches.append((path, partial(mapped_verifier, path)))
     for extension_manifest, verify_extension in extra_batches:

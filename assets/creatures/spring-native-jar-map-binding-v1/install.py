@@ -75,12 +75,12 @@ def append_assets(package, index, references, loaded):
     return bytes(packed), bytes(indexed)
 
 
-def installed_images(client, package, index, sources_pkg, sources_idx):
+def installed_images(client, package, index, sources_pkg, sources_idx, expected_map_sha=None):
     """Read registered art independently of package revisions made after the install."""
     plan = json.loads(REGISTRATION.read_bytes())
     references, loaded = sources(plan)
     require(digest(IO['child'](client, ROLE).read_bytes()) == plan['authoredRoleSha256']
-            and digest(IO['child'](client, MAP).read_bytes()) == plan['authoredBindingSha256'],
+            and digest(IO['child'](client, MAP).read_bytes()) == (expected_map_sha or plan['authoredBindingSha256']),
             'Role86 or its map-local binding differs')
     _, rows_live = index_entries(index, package)
     _, stock = index_entries(sources_idx, sources_pkg)

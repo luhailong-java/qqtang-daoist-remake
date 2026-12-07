@@ -76,3 +76,5 @@
 潮钳小将和逐浪鳍灵在三张海湾关卡接入各自的待机与四向步态。潮钳小将保留专门修绘的背向换脚帧。178 份清单联合静态读回覆盖 5,824 个图形资源和 13,030 个非空帧位，192 个探险放置的已知动作全部换装。 [逐图交付](../assets/creatures/spring-native-crab-fish-role144-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-crab-fish-role144-v1/installation-receipt.json)
 
 昼羽雪雀、岚羽巡雀、螺壳藤精与云篆卷灵完成各自的站立和四向行走。八条新增动作包含 120 个非空帧位，保留云篆卷灵在 1630 的首领位。180 份清单的联合静态读回覆盖 5,832 个图形资源和 13,150 个非空帧位，224 个探险放置的已知动作全部换装。 [昼羽雪雀和岚羽巡雀](../assets/creatures/spring-native-adventure-pair-role142-v1/DELIVERY.md) · [螺壳藤精和云篆卷灵](../assets/creatures/spring-native-vine-snail-scroll-role130-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-vine-snail-scroll-role130-v1/installation-receipt.json)
+
+杏灯果怪、苇穗草童和玄鳞蜷蛇完成三套站立、行走及退场，共 108 个非空帧位，覆盖 25 个放置。1603 的苇穗草童与赤陶罐妖装配已合并复验。181 份清单的联合静态读回覆盖 5,841 个图形资源和 13,258 个非空帧位，249 个探险放置的已知动作全部换装。 [逐图交付](../assets/creatures/spring-native-apricot-reed-serpent-role70-110-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-apricot-reed-serpent-role70-110-v1/installation-receipt.json)
