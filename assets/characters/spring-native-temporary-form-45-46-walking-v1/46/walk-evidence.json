@@ -1,0 +1,1816 @@
+{
+  "schemaVersion": 1,
+  "renderPlan": {
+    "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/registration.json",
+    "sha256": "2729a8d6d7821adf02b231ae40a91a91067e7956fa4fb754dbe5d3f80a0394d1"
+  },
+  "binding": {
+    "playerIni": "object/player/Player46.ini",
+    "sha256": "a000cf2b84a0faf54611c711ce6c4f031a1efa85605d3618fd80277d6e4fb5b9",
+    "soleIniSelector": true,
+    "sections": {
+      "stand": {
+        "body": "14601",
+        "leg": "1"
+      },
+      "walk": {
+        "body": "14601",
+        "leg": "1"
+      }
+    },
+    "declaredDirectionOrder": [
+      "right",
+      "back",
+      "left",
+      "front"
+    ],
+    "directionEvidence": "Visual inspection of the packed stand rasters in their declared 100px body canvas."
+  },
+  "nativePath": "object/body/body14601_walk.img",
+  "commonScaleXY": [
+    0.25,
+    0.168
+  ],
+  "centerAxisX": 50,
+  "standGroundY": 77,
+  "artSources": {
+    "walk-atlas.png": {
+      "source": {
+        "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/walk-atlas.png",
+        "sha256": "3e82f093511c352d04a0e6f50245570837357ae780208124283be2dcdbab94ee"
+      },
+      "generation": {
+        "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/walk-atlas.png.generation.json",
+        "sha256": "3f73714d6531a9f7861cba2a0c3b41ef15560f24d16e09c23dfe74dc7e5bae09"
+      },
+      "prompt": {
+        "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/walk-atlas.prompt.txt",
+        "sha256": "ccbe9f12921c7af32241e2e24f64d2740bab2aaf3c9124b97bd15bdf714379d4"
+      },
+      "references": [
+        {
+          "file": "assets/characters/motion-generated/transformations/avatar-46-golden-gourd-sage/idle-four-directions-v1.png",
+          "sha256": "a77a009b5b124aefa75acc2e3524e32f9204d9232f264a01d2eeb74191383425",
+          "submittedAbsolutePath": "E:/work/qqtang-daoist-remake/assets/characters/motion-generated/transformations/avatar-46-golden-gourd-sage/idle-four-directions-v1.png",
+          "use": "Working four-direction stand art and exact costume in each angle."
+        },
+        {
+          "file": "assets/characters/motion-generated/transformations/avatar-46-golden-gourd-sage/master.png",
+          "sha256": "8f73a2e6e2aba8e0da6864df3fa6c6da0500782aab546191864efa9da245d1da",
+          "submittedAbsolutePath": "E:/work/qqtang-daoist-remake/assets/characters/motion-generated/transformations/avatar-46-golden-gourd-sage/master.png",
+          "use": "Project character identity, body garment and palette."
+        }
+      ]
+    },
+    "opposite-steps.png": {
+      "source": {
+        "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/opposite-steps.png",
+        "sha256": "b7575f983207bfe92bf0d2304fad2272ee9df4ced1215528ab6971634cc9829d"
+      },
+      "generation": {
+        "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/opposite-steps.png.generation.json",
+        "sha256": "dd6fc4d6d92718b3b25f3711c711ce2e7f52f4e9e797092bf101395f313cdca2"
+      },
+      "prompt": {
+        "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/opposite-steps.prompt.txt",
+        "sha256": "73c5e20e69251587b163e1601bdaac0888a7a9ea77d6511094ec30801572ce3c"
+      },
+      "references": [
+        {
+          "file": "assets/characters/motion-generated/transformations/avatar-46-golden-gourd-sage/idle-four-directions-v1.png",
+          "sha256": "a77a009b5b124aefa75acc2e3524e32f9204d9232f264a01d2eeb74191383425",
+          "submittedAbsolutePath": "E:/work/qqtang-daoist-remake/assets/characters/motion-generated/transformations/avatar-46-golden-gourd-sage/idle-four-directions-v1.png",
+          "use": "Working four-direction stand art and exact costume in each angle."
+        },
+        {
+          "file": "assets/characters/motion-generated/transformations/avatar-46-golden-gourd-sage/master.png",
+          "sha256": "8f73a2e6e2aba8e0da6864df3fa6c6da0500782aab546191864efa9da245d1da",
+          "submittedAbsolutePath": "E:/work/qqtang-daoist-remake/assets/characters/motion-generated/transformations/avatar-46-golden-gourd-sage/master.png",
+          "use": "Project character identity, body garment and palette."
+        },
+        {
+          "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/walk-atlas.png",
+          "sha256": "3e82f093511c352d04a0e6f50245570837357ae780208124283be2dcdbab94ee",
+          "submittedAbsolutePath": "C:/Users/luyua/.codex/generated_images/01a24bff-1eb1-7850-9865-bf6738c55aa5/exec-01a692bd-e84e-4bf5-a519-197843489050.png",
+          "use": "First walking generation to correct opposite boot support, leading shoe and side markers."
+        }
+      ]
+    }
+  },
+  "frames": [
+    {
+      "direction": "right",
+      "phase": "first passing",
+      "atlas": "walk-atlas.png",
+      "cell": [
+        0,
+        0,
+        313,
+        313
+      ],
+      "sourceGround": [
+        192,
+        292
+      ],
+      "cellLTRB": [
+        0,
+        0,
+        313,
+        313
+      ],
+      "connectedPixels": 25937,
+      "discardedIsolatedPixels": 38,
+      "poseBoxInCell": [
+        102,
+        27,
+        258,
+        293
+      ],
+      "sourceFeetXY": [
+        192,
+        292
+      ],
+      "targetOriginInFrame": [
+        24,
+        48
+      ],
+      "estimatedPaintLTRB": [
+        1.5,
+        3.479999999999997,
+        40.5,
+        48.168
+      ],
+      "registeredGroundPoint": [
+        50,
+        77
+      ],
+      "actualScaleXY": [
+        0.25,
+        0.168
+      ],
+      "index": 0,
+      "nativeOffset": [
+        26,
+        29
+      ],
+      "size": [
+        45,
+        48
+      ],
+      "fixedVisibility": {
+        "8": {
+          "bounds": [
+            0,
+            0,
+            45,
+            48
+          ],
+          "visiblePixels": 1489
+        },
+        "32": {
+          "bounds": [
+            0,
+            0,
+            45,
+            48
+          ],
+          "visiblePixels": 1489
+        }
+      },
+      "readbackVisibility": {
+        "8": {
+          "bounds": [
+            1,
+            1,
+            41,
+            48
+          ],
+          "visiblePixels": 1184
+        },
+        "32": {
+          "bounds": [
+            1,
+            3,
+            41,
+            48
+          ],
+          "visiblePixels": 1130
+        }
+      },
+      "png": {
+        "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/frames/00-right.png",
+        "sha256": "ec57bd618d9f9b7a98fb0c32b239a5171a0fd91b6c10c1595b4e835cb9aad2dc"
+      }
+    },
+    {
+      "direction": "right",
+      "phase": "first contact",
+      "atlas": "walk-atlas.png",
+      "cell": [
+        313,
+        0,
+        627,
+        313
+      ],
+      "sourceGround": [
+        498,
+        294
+      ],
+      "cellLTRB": [
+        313,
+        0,
+        627,
+        313
+      ],
+      "connectedPixels": 25711,
+      "discardedIsolatedPixels": 49,
+      "poseBoxInCell": [
+        101,
+        27,
+        255,
+        294
+      ],
+      "sourceFeetXY": [
+        498,
+        294
+      ],
+      "targetOriginInFrame": [
+        27,
+        46
+      ],
+      "estimatedPaintLTRB": [
+        6.0,
+        1.1439999999999984,
+        44.5,
+        46.0
+      ],
+      "registeredGroundPoint": [
+        50,
+        77
+      ],
+      "actualScaleXY": [
+        0.25,
+        0.168
+      ],
+      "index": 1,
+      "nativeOffset": [
+        23,
+        31
+      ],
+      "size": [
+        50,
+        48
+      ],
+      "fixedVisibility": {
+        "8": {
+          "bounds": [
+            0,
+            0,
+            50,
+            48
+          ],
+          "visiblePixels": 1587
+        },
+        "32": {
+          "bounds": [
+            0,
+            0,
+            50,
+            48
+          ],
+          "visiblePixels": 1587
+        }
+      },
+      "readbackVisibility": {
+        "8": {
+          "bounds": [
+            6,
+            0,
+            46,
+            48
+          ],
+          "visiblePixels": 1189
+        },
+        "32": {
+          "bounds": [
+            6,
+            1,
+            45,
+            46
+          ],
+          "visiblePixels": 1127
+        }
+      },
+      "png": {
+        "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/frames/01-right.png",
+        "sha256": "c8cb504505b2f045e85496daa14b02e7bb6c53c17f0347e59772cecff2016fa5"
+      }
+    },
+    {
+      "direction": "right",
+      "phase": "opposite passing",
+      "atlas": "opposite-steps.png",
+      "cell": [
+        0,
+        0,
+        512,
+        384
+      ],
+      "sourceGround": [
+        303,
+        379
+      ],
+      "cellLTRB": [
+        0,
+        0,
+        512,
+        384
+      ],
+      "connectedPixels": 53709,
+      "discardedIsolatedPixels": 5,
+      "poseBoxInCell": [
+        173,
+        13,
+        411,
+        380
+      ],
+      "sourceFeetXY": [
+        303,
+        379
+      ],
+      "targetOriginInFrame": [
+        24,
+        49
+      ],
+      "estimatedPaintLTRB": [
+        0.24249999999999972,
+        4.052272000000002,
+        43.736999999999995,
+        49.122808
+      ],
+      "registeredGroundPoint": [
+        50,
+        77
+      ],
+      "actualScaleXY": [
+        0.18275,
+        0.122808
+      ],
+      "index": 2,
+      "nativeOffset": [
+        26,
+        28
+      ],
+      "size": [
+        45,
+        49
+      ],
+      "fixedVisibility": {
+        "8": {
+          "bounds": [
+            0,
+            0,
+            45,
+            49
+          ],
+          "visiblePixels": 1554
+        },
+        "32": {
+          "bounds": [
+            0,
+            0,
+            45,
+            49
+          ],
+          "visiblePixels": 1554
+        }
+      },
+      "readbackVisibility": {
+        "8": {
+          "bounds": [
+            0,
+            2,
+            44,
+            49
+          ],
+          "visiblePixels": 1310
+        },
+        "32": {
+          "bounds": [
+            0,
+            4,
+            44,
+            49
+          ],
+          "visiblePixels": 1262
+        }
+      },
+      "png": {
+        "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/frames/02-right.png",
+        "sha256": "01737b2ee8cba3f97bd24fc3a0b2e07f9bcdc983879c0c22b1d412c5b222a872"
+      }
+    },
+    {
+      "direction": "right",
+      "phase": "opposite contact",
+      "atlas": "opposite-steps.png",
+      "cell": [
+        512,
+        0,
+        1024,
+        384
+      ],
+      "sourceGround": [
+        731,
+        377
+      ],
+      "cellLTRB": [
+        512,
+        0,
+        1024,
+        384
+      ],
+      "connectedPixels": 52747,
+      "discardedIsolatedPixels": 5,
+      "poseBoxInCell": [
+        98,
+        15,
+        328,
+        378
+      ],
+      "sourceFeetXY": [
+        731,
+        377
+      ],
+      "targetOriginInFrame": [
+        27,
+        47
+      ],
+      "estimatedPaintLTRB": [
+        4.887250000000002,
+        2.5435039999999987,
+        46.91975,
+        47.122808
+      ],
+      "registeredGroundPoint": [
+        50,
+        77
+      ],
+      "actualScaleXY": [
+        0.18275,
+        0.122808
+      ],
+      "index": 3,
+      "nativeOffset": [
+        23,
+        30
+      ],
+      "size": [
+        49,
+        48
+      ],
+      "fixedVisibility": {
+        "8": {
+          "bounds": [
+            0,
+            0,
+            49,
+            48
+          ],
+          "visiblePixels": 1534
+        },
+        "32": {
+          "bounds": [
+            0,
+            0,
+            49,
+            48
+          ],
+          "visiblePixels": 1534
+        }
+      },
+      "readbackVisibility": {
+        "8": {
+          "bounds": [
+            4,
+            0,
+            47,
+            48
+          ],
+          "visiblePixels": 1300
+        },
+        "32": {
+          "bounds": [
+            5,
+            2,
+            47,
+            47
+          ],
+          "visiblePixels": 1238
+        }
+      },
+      "png": {
+        "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/frames/03-right.png",
+        "sha256": "fc4e019ce7fc72f078ac6d7bf3d095398c0b5d8bdf6c62b3f4b53056924855e0"
+      }
+    },
+    {
+      "direction": "back",
+      "phase": "first passing",
+      "atlas": "walk-atlas.png",
+      "cell": [
+        0,
+        313,
+        313,
+        627
+      ],
+      "sourceGround": [
+        183,
+        600
+      ],
+      "cellLTRB": [
+        0,
+        313,
+        313,
+        627
+      ],
+      "connectedPixels": 27511,
+      "discardedIsolatedPixels": 37,
+      "poseBoxInCell": [
+        98,
+        17,
+        262,
+        287
+      ],
+      "sourceFeetXY": [
+        183,
+        600
+      ],
+      "targetOriginInFrame": [
+        30,
+        48
+      ],
+      "estimatedPaintLTRB": [
+        8.75,
+        2.6400000000000006,
+        49.75,
+        48.0
+      ],
+      "registeredGroundPoint": [
+        50,
+        77
+      ],
+      "actualScaleXY": [
+        0.25,
+        0.168
+      ],
+      "index": 4,
+      "nativeOffset": [
+        20,
+        29
+      ],
+      "size": [
+        60,
+        48
+      ],
+      "fixedVisibility": {
+        "8": {
+          "bounds": [
+            0,
+            0,
+            60,
+            48
+          ],
+          "visiblePixels": 1675
+        },
+        "32": {
+          "bounds": [
+            0,
+            0,
+            60,
+            48
+          ],
+          "visiblePixels": 1675
+        }
+      },
+      "readbackVisibility": {
+        "8": {
+          "bounds": [
+            8,
+            1,
+            52,
+            48
+          ],
+          "visiblePixels": 1251
+        },
+        "32": {
+          "bounds": [
+            9,
+            2,
+            50,
+            48
+          ],
+          "visiblePixels": 1203
+        }
+      },
+      "png": {
+        "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/frames/04-back.png",
+        "sha256": "c0c8f9f035ad365e97e3786e211856dd5067fb59043e0201e2dabce8201868f4"
+      }
+    },
+    {
+      "direction": "back",
+      "phase": "first contact",
+      "atlas": "walk-atlas.png",
+      "cell": [
+        313,
+        313,
+        627,
+        627
+      ],
+      "sourceGround": [
+        490,
+        601
+      ],
+      "cellLTRB": [
+        313,
+        313,
+        627,
+        627
+      ],
+      "connectedPixels": 26900,
+      "discardedIsolatedPixels": 49,
+      "poseBoxInCell": [
+        94,
+        19,
+        250,
+        288
+      ],
+      "sourceFeetXY": [
+        490,
+        601
+      ],
+      "targetOriginInFrame": [
+        27,
+        46
+      ],
+      "estimatedPaintLTRB": [
+        6.25,
+        0.8079999999999998,
+        45.25,
+        46.0
+      ],
+      "registeredGroundPoint": [
+        50,
+        77
+      ],
+      "actualScaleXY": [
+        0.25,
+        0.168
+      ],
+      "index": 5,
+      "nativeOffset": [
+        23,
+        31
+      ],
+      "size": [
+        54,
+        48
+      ],
+      "fixedVisibility": {
+        "8": {
+          "bounds": [
+            0,
+            0,
+            54,
+            48
+          ],
+          "visiblePixels": 1746
+        },
+        "32": {
+          "bounds": [
+            0,
+            0,
+            54,
+            48
+          ],
+          "visiblePixels": 1746
+        }
+      },
+      "readbackVisibility": {
+        "8": {
+          "bounds": [
+            4,
+            0,
+            46,
+            48
+          ],
+          "visiblePixels": 1231
+        },
+        "32": {
+          "bounds": [
+            6,
+            0,
+            45,
+            46
+          ],
+          "visiblePixels": 1178
+        }
+      },
+      "png": {
+        "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/frames/05-back.png",
+        "sha256": "75422aa4c77d4fa7f9b72b426f72a16d8739b9c87f6acdc9bc4ef57a0c4a6384"
+      }
+    },
+    {
+      "direction": "back",
+      "phase": "opposite passing",
+      "atlas": "opposite-steps.png",
+      "cell": [
+        0,
+        384,
+        512,
+        763
+      ],
+      "sourceGround": [
+        309,
+        755
+      ],
+      "cellLTRB": [
+        0,
+        384,
+        512,
+        763
+      ],
+      "connectedPixels": 52406,
+      "discardedIsolatedPixels": 0,
+      "poseBoxInCell": [
+        194,
+        11,
+        416,
+        371
+      ],
+      "sourceFeetXY": [
+        309,
+        755
+      ],
+      "targetOriginInFrame": [
+        30,
+        49
+      ],
+      "estimatedPaintLTRB": [
+        8.98375,
+        4.789119999999997,
+        49.554249999999996,
+        49.0
+      ],
+      "registeredGroundPoint": [
+        50,
+        77
+      ],
+      "actualScaleXY": [
+        0.18275,
+        0.122808
+      ],
+      "index": 6,
+      "nativeOffset": [
+        20,
+        28
+      ],
+      "size": [
+        60,
+        49
+      ],
+      "fixedVisibility": {
+        "8": {
+          "bounds": [
+            0,
+            0,
+            60,
+            49
+          ],
+          "visiblePixels": 1734
+        },
+        "32": {
+          "bounds": [
+            0,
+            0,
+            60,
+            49
+          ],
+          "visiblePixels": 1734
+        }
+      },
+      "readbackVisibility": {
+        "8": {
+          "bounds": [
+            9,
+            3,
+            52,
+            49
+          ],
+          "visiblePixels": 1277
+        },
+        "32": {
+          "bounds": [
+            9,
+            5,
+            50,
+            49
+          ],
+          "visiblePixels": 1223
+        }
+      },
+      "png": {
+        "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/frames/06-back.png",
+        "sha256": "682a9e90b8c0b6a138b4ec4346ff14b7ecb8c7c0dd03fe896d18ede1a8d93c1f"
+      }
+    },
+    {
+      "direction": "back",
+      "phase": "opposite contact",
+      "atlas": "opposite-steps.png",
+      "cell": [
+        512,
+        384,
+        1024,
+        763
+      ],
+      "sourceGround": [
+        732,
+        757
+      ],
+      "cellLTRB": [
+        512,
+        384,
+        1024,
+        763
+      ],
+      "connectedPixels": 50225,
+      "discardedIsolatedPixels": 1,
+      "poseBoxInCell": [
+        110,
+        12,
+        321,
+        373
+      ],
+      "sourceFeetXY": [
+        732,
+        757
+      ],
+      "targetOriginInFrame": [
+        27,
+        47
+      ],
+      "estimatedPaintLTRB": [
+        6.897500000000001,
+        2.666311999999998,
+        45.457750000000004,
+        47.0
+      ],
+      "registeredGroundPoint": [
+        50,
+        77
+      ],
+      "actualScaleXY": [
+        0.18275,
+        0.122808
+      ],
+      "index": 7,
+      "nativeOffset": [
+        23,
+        30
+      ],
+      "size": [
+        54,
+        48
+      ],
+      "fixedVisibility": {
+        "8": {
+          "bounds": [
+            0,
+            0,
+            54,
+            48
+          ],
+          "visiblePixels": 1722
+        },
+        "32": {
+          "bounds": [
+            0,
+            0,
+            54,
+            48
+          ],
+          "visiblePixels": 1722
+        }
+      },
+      "readbackVisibility": {
+        "8": {
+          "bounds": [
+            7,
+            2,
+            48,
+            48
+          ],
+          "visiblePixels": 1231
+        },
+        "32": {
+          "bounds": [
+            7,
+            2,
+            46,
+            47
+          ],
+          "visiblePixels": 1175
+        }
+      },
+      "png": {
+        "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/frames/07-back.png",
+        "sha256": "c5838b9b77503f73148c8e9e4d24bbae84c819e524b69c980ebfd26830dcac0c"
+      }
+    },
+    {
+      "direction": "left",
+      "phase": "first passing",
+      "atlas": "walk-atlas.png",
+      "cell": [
+        0,
+        627,
+        313,
+        940
+      ],
+      "sourceGround": [
+        165,
+        905
+      ],
+      "cellLTRB": [
+        0,
+        627,
+        313,
+        940
+      ],
+      "connectedPixels": 24378,
+      "discardedIsolatedPixels": 19,
+      "poseBoxInCell": [
+        101,
+        18,
+        250,
+        279
+      ],
+      "sourceFeetXY": [
+        165,
+        905
+      ],
+      "targetOriginInFrame": [
+        21,
+        48
+      ],
+      "estimatedPaintLTRB": [
+        5.0,
+        4.32,
+        42.25,
+        48.168
+      ],
+      "registeredGroundPoint": [
+        50,
+        77
+      ],
+      "actualScaleXY": [
+        0.25,
+        0.168
+      ],
+      "index": 8,
+      "nativeOffset": [
+        29,
+        29
+      ],
+      "size": [
+        45,
+        48
+      ],
+      "fixedVisibility": {
+        "8": {
+          "bounds": [
+            0,
+            0,
+            45,
+            48
+          ],
+          "visiblePixels": 1489
+        },
+        "32": {
+          "bounds": [
+            0,
+            0,
+            45,
+            48
+          ],
+          "visiblePixels": 1489
+        }
+      },
+      "readbackVisibility": {
+        "8": {
+          "bounds": [
+            5,
+            2,
+            43,
+            48
+          ],
+          "visiblePixels": 1115
+        },
+        "32": {
+          "bounds": [
+            5,
+            4,
+            42,
+            48
+          ],
+          "visiblePixels": 1059
+        }
+      },
+      "png": {
+        "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/frames/08-left.png",
+        "sha256": "5b5dea15e4667a095c5539eecc039679b893b708fffac5e113e21ec05f2407d7"
+      }
+    },
+    {
+      "direction": "left",
+      "phase": "first contact",
+      "atlas": "walk-atlas.png",
+      "cell": [
+        313,
+        627,
+        627,
+        940
+      ],
+      "sourceGround": [
+        471,
+        906
+      ],
+      "cellLTRB": [
+        313,
+        627,
+        627,
+        940
+      ],
+      "connectedPixels": 24616,
+      "discardedIsolatedPixels": 23,
+      "poseBoxInCell": [
+        94,
+        20,
+        239,
+        280
+      ],
+      "sourceFeetXY": [
+        471,
+        906
+      ],
+      "targetOriginInFrame": [
+        23,
+        46
+      ],
+      "estimatedPaintLTRB": [
+        7.0,
+        2.4879999999999995,
+        43.25,
+        46.168
+      ],
+      "registeredGroundPoint": [
+        50,
+        77
+      ],
+      "actualScaleXY": [
+        0.25,
+        0.168
+      ],
+      "index": 9,
+      "nativeOffset": [
+        27,
+        31
+      ],
+      "size": [
+        50,
+        48
+      ],
+      "fixedVisibility": {
+        "8": {
+          "bounds": [
+            0,
+            0,
+            50,
+            48
+          ],
+          "visiblePixels": 1587
+        },
+        "32": {
+          "bounds": [
+            0,
+            0,
+            50,
+            48
+          ],
+          "visiblePixels": 1587
+        }
+      },
+      "readbackVisibility": {
+        "8": {
+          "bounds": [
+            7,
+            1,
+            44,
+            48
+          ],
+          "visiblePixels": 1126
+        },
+        "32": {
+          "bounds": [
+            7,
+            2,
+            43,
+            46
+          ],
+          "visiblePixels": 1076
+        }
+      },
+      "png": {
+        "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/frames/09-left.png",
+        "sha256": "0978947e4f2b4f6addb28cf9ce3cbc3bbeca7336eb32da572ce6de27b0a19c5d"
+      }
+    },
+    {
+      "direction": "left",
+      "phase": "opposite passing",
+      "atlas": "opposite-steps.png",
+      "cell": [
+        0,
+        763,
+        512,
+        1141
+      ],
+      "sourceGround": [
+        289,
+        1128
+      ],
+      "cellLTRB": [
+        0,
+        763,
+        512,
+        1141
+      ],
+      "connectedPixels": 50807,
+      "discardedIsolatedPixels": 8,
+      "poseBoxInCell": [
+        193,
+        9,
+        412,
+        366
+      ],
+      "sourceFeetXY": [
+        289,
+        1128
+      ],
+      "targetOriginInFrame": [
+        21,
+        49
+      ],
+      "estimatedPaintLTRB": [
+        3.4559999999999995,
+        5.280352000000001,
+        43.47825,
+        49.122808
+      ],
+      "registeredGroundPoint": [
+        50,
+        77
+      ],
+      "actualScaleXY": [
+        0.18275,
+        0.122808
+      ],
+      "index": 10,
+      "nativeOffset": [
+        29,
+        28
+      ],
+      "size": [
+        45,
+        49
+      ],
+      "fixedVisibility": {
+        "8": {
+          "bounds": [
+            0,
+            0,
+            45,
+            49
+          ],
+          "visiblePixels": 1554
+        },
+        "32": {
+          "bounds": [
+            0,
+            0,
+            45,
+            49
+          ],
+          "visiblePixels": 1554
+        }
+      },
+      "readbackVisibility": {
+        "8": {
+          "bounds": [
+            3,
+            3,
+            44,
+            49
+          ],
+          "visiblePixels": 1228
+        },
+        "32": {
+          "bounds": [
+            3,
+            5,
+            43,
+            49
+          ],
+          "visiblePixels": 1176
+        }
+      },
+      "png": {
+        "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/frames/10-left.png",
+        "sha256": "97bfc22a315e75787f594e90865a019d934d9abbbbd9fbcabc10262cc08be96e"
+      }
+    },
+    {
+      "direction": "left",
+      "phase": "opposite contact",
+      "atlas": "opposite-steps.png",
+      "cell": [
+        512,
+        763,
+        1024,
+        1141
+      ],
+      "sourceGround": [
+        714,
+        1125
+      ],
+      "cellLTRB": [
+        512,
+        763,
+        1024,
+        1141
+      ],
+      "connectedPixels": 52283,
+      "discardedIsolatedPixels": 5,
+      "poseBoxInCell": [
+        90,
+        8,
+        327,
+        363
+      ],
+      "sourceFeetXY": [
+        714,
+        1125
+      ],
+      "targetOriginInFrame": [
+        22,
+        47
+      ],
+      "estimatedPaintLTRB": [
+        1.532,
+        3.525967999999999,
+        44.84375,
+        47.122808
+      ],
+      "registeredGroundPoint": [
+        50,
+        77
+      ],
+      "actualScaleXY": [
+        0.18275,
+        0.122808
+      ],
+      "index": 11,
+      "nativeOffset": [
+        28,
+        30
+      ],
+      "size": [
+        49,
+        48
+      ],
+      "fixedVisibility": {
+        "8": {
+          "bounds": [
+            0,
+            0,
+            49,
+            48
+          ],
+          "visiblePixels": 1534
+        },
+        "32": {
+          "bounds": [
+            0,
+            0,
+            49,
+            48
+          ],
+          "visiblePixels": 1534
+        }
+      },
+      "readbackVisibility": {
+        "8": {
+          "bounds": [
+            1,
+            3,
+            45,
+            48
+          ],
+          "visiblePixels": 1279
+        },
+        "32": {
+          "bounds": [
+            1,
+            3,
+            45,
+            47
+          ],
+          "visiblePixels": 1223
+        }
+      },
+      "png": {
+        "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/frames/11-left.png",
+        "sha256": "55ae060565c7df2caf6c61ce5088c6e12015f1612bb687e16811829550566f93"
+      }
+    },
+    {
+      "direction": "front",
+      "phase": "first passing",
+      "atlas": "walk-atlas.png",
+      "cell": [
+        0,
+        940,
+        313,
+        1254
+      ],
+      "sourceGround": [
+        164,
+        1222
+      ],
+      "cellLTRB": [
+        0,
+        940,
+        313,
+        1254
+      ],
+      "connectedPixels": 25855,
+      "discardedIsolatedPixels": 19,
+      "poseBoxInCell": [
+        96,
+        17,
+        245,
+        282
+      ],
+      "sourceFeetXY": [
+        164,
+        1222
+      ],
+      "targetOriginInFrame": [
+        30,
+        48
+      ],
+      "estimatedPaintLTRB": [
+        13.0,
+        3.479999999999997,
+        50.25,
+        48.0
+      ],
+      "registeredGroundPoint": [
+        50,
+        77
+      ],
+      "actualScaleXY": [
+        0.25,
+        0.168
+      ],
+      "index": 12,
+      "nativeOffset": [
+        20,
+        29
+      ],
+      "size": [
+        60,
+        48
+      ],
+      "fixedVisibility": {
+        "8": {
+          "bounds": [
+            0,
+            0,
+            60,
+            48
+          ],
+          "visiblePixels": 1673
+        },
+        "32": {
+          "bounds": [
+            0,
+            0,
+            60,
+            48
+          ],
+          "visiblePixels": 1673
+        }
+      },
+      "readbackVisibility": {
+        "8": {
+          "bounds": [
+            12,
+            2,
+            51,
+            48
+          ],
+          "visiblePixels": 1172
+        },
+        "32": {
+          "bounds": [
+            13,
+            3,
+            50,
+            48
+          ],
+          "visiblePixels": 1124
+        }
+      },
+      "png": {
+        "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/frames/12-front.png",
+        "sha256": "dd668a9b313068d2127b482df8f63dda13a3c82bf287abb87e456bcfae295f51"
+      }
+    },
+    {
+      "direction": "front",
+      "phase": "first contact",
+      "atlas": "walk-atlas.png",
+      "cell": [
+        313,
+        940,
+        627,
+        1254
+      ],
+      "sourceGround": [
+        471,
+        1223
+      ],
+      "cellLTRB": [
+        313,
+        940,
+        627,
+        1254
+      ],
+      "connectedPixels": 26167,
+      "discardedIsolatedPixels": 35,
+      "poseBoxInCell": [
+        92,
+        17,
+        242,
+        283
+      ],
+      "sourceFeetXY": [
+        471,
+        1223
+      ],
+      "targetOriginInFrame": [
+        27,
+        46
+      ],
+      "estimatedPaintLTRB": [
+        10.5,
+        1.3119999999999976,
+        48.0,
+        46.0
+      ],
+      "registeredGroundPoint": [
+        50,
+        77
+      ],
+      "actualScaleXY": [
+        0.25,
+        0.168
+      ],
+      "index": 13,
+      "nativeOffset": [
+        23,
+        31
+      ],
+      "size": [
+        54,
+        48
+      ],
+      "fixedVisibility": {
+        "8": {
+          "bounds": [
+            0,
+            0,
+            54,
+            48
+          ],
+          "visiblePixels": 1759
+        },
+        "32": {
+          "bounds": [
+            0,
+            0,
+            54,
+            48
+          ],
+          "visiblePixels": 1759
+        }
+      },
+      "readbackVisibility": {
+        "8": {
+          "bounds": [
+            8,
+            0,
+            48,
+            48
+          ],
+          "visiblePixels": 1190
+        },
+        "32": {
+          "bounds": [
+            10,
+            1,
+            48,
+            46
+          ],
+          "visiblePixels": 1146
+        }
+      },
+      "png": {
+        "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/frames/13-front.png",
+        "sha256": "0a404d197fa9c53a96d28e24973a0afe45cd21f03ed1c6d48dbcbff301e39981"
+      }
+    },
+    {
+      "direction": "front",
+      "phase": "opposite passing",
+      "atlas": "opposite-steps.png",
+      "cell": [
+        0,
+        1141,
+        512,
+        1536
+      ],
+      "sourceGround": [
+        297,
+        1520
+      ],
+      "cellLTRB": [
+        0,
+        1141,
+        512,
+        1536
+      ],
+      "connectedPixels": 57635,
+      "discardedIsolatedPixels": 1,
+      "poseBoxInCell": [
+        184,
+        4,
+        416,
+        379
+      ],
+      "sourceFeetXY": [
+        297,
+        1520
+      ],
+      "targetOriginInFrame": [
+        30,
+        49
+      ],
+      "estimatedPaintLTRB": [
+        9.349250000000001,
+        2.9470000000000027,
+        51.74725,
+        49.0
+      ],
+      "registeredGroundPoint": [
+        50,
+        77
+      ],
+      "actualScaleXY": [
+        0.18275,
+        0.122808
+      ],
+      "index": 14,
+      "nativeOffset": [
+        20,
+        28
+      ],
+      "size": [
+        60,
+        49
+      ],
+      "fixedVisibility": {
+        "8": {
+          "bounds": [
+            0,
+            0,
+            60,
+            49
+          ],
+          "visiblePixels": 1730
+        },
+        "32": {
+          "bounds": [
+            0,
+            0,
+            60,
+            49
+          ],
+          "visiblePixels": 1730
+        }
+      },
+      "readbackVisibility": {
+        "8": {
+          "bounds": [
+            7,
+            1,
+            54,
+            49
+          ],
+          "visiblePixels": 1395
+        },
+        "32": {
+          "bounds": [
+            9,
+            3,
+            52,
+            49
+          ],
+          "visiblePixels": 1342
+        }
+      },
+      "png": {
+        "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/frames/14-front.png",
+        "sha256": "b3ca883230e95f34254f7957e6c4ba30b734721720b91d8d8e3a1f6a90d200d6"
+      }
+    },
+    {
+      "direction": "front",
+      "phase": "opposite contact",
+      "atlas": "opposite-steps.png",
+      "cell": [
+        512,
+        1141,
+        1024,
+        1536
+      ],
+      "sourceGround": [
+        708,
+        1524
+      ],
+      "cellLTRB": [
+        512,
+        1141,
+        1024,
+        1536
+      ],
+      "connectedPixels": 57123,
+      "discardedIsolatedPixels": 7,
+      "poseBoxInCell": [
+        87,
+        5,
+        320,
+        383
+      ],
+      "sourceFeetXY": [
+        708,
+        1524
+      ],
+      "targetOriginInFrame": [
+        27,
+        47
+      ],
+      "estimatedPaintLTRB": [
+        7.0802499999999995,
+        0.5785759999999982,
+        49.661,
+        47.0
+      ],
+      "registeredGroundPoint": [
+        50,
+        77
+      ],
+      "actualScaleXY": [
+        0.18275,
+        0.122808
+      ],
+      "index": 15,
+      "nativeOffset": [
+        23,
+        30
+      ],
+      "size": [
+        54,
+        48
+      ],
+      "fixedVisibility": {
+        "8": {
+          "bounds": [
+            0,
+            0,
+            54,
+            48
+          ],
+          "visiblePixels": 1709
+        },
+        "32": {
+          "bounds": [
+            0,
+            0,
+            54,
+            48
+          ],
+          "visiblePixels": 1709
+        }
+      },
+      "readbackVisibility": {
+        "8": {
+          "bounds": [
+            5,
+            0,
+            52,
+            48
+          ],
+          "visiblePixels": 1383
+        },
+        "32": {
+          "bounds": [
+            7,
+            0,
+            50,
+            47
+          ],
+          "visiblePixels": 1333
+        }
+      },
+      "png": {
+        "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/frames/15-front.png",
+        "sha256": "f6d8925e96a1df0753ec40aae01b8fe2b51c4a350c6811f23117349ead178684"
+      }
+    }
+  ],
+  "motion": [
+    {
+      "direction": "right",
+      "sequentialLegRegionChanges": [
+        405,
+        421,
+        418,
+        493
+      ]
+    },
+    {
+      "direction": "back",
+      "sequentialLegRegionChanges": [
+        263,
+        252,
+        296,
+        326
+      ]
+    },
+    {
+      "direction": "left",
+      "sequentialLegRegionChanges": [
+        254,
+        393,
+        252,
+        479
+      ]
+    },
+    {
+      "direction": "front",
+      "sequentialLegRegionChanges": [
+        236,
+        365,
+        373,
+        384
+      ]
+    }
+  ],
+  "review": {
+    "contact": {
+      "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/native-contact.png",
+      "sha256": "21b8e41a67bd4b4ac49ff7ae4938f17f9476a1f0c2e6bf3140f8ca1241510eeb"
+    },
+    "loop": {
+      "file": "assets/characters/spring-native-temporary-form-45-46-walking-v1/46/walk-preview.apng",
+      "sha256": "b969a2429f4c4f133b40d405c5b40687d4e645a40198d8a5878120851e6a5070"
+    },
+    "loopPreviewDurationMs": 120,
+    "role": 46
+  }
+}
