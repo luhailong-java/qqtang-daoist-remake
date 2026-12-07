@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "tool": "image_gen__imagegen",
+  "backend": "codex built-in",
+  "requestedConfiguration": {
+    "schema_version": 1,
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.6",
+    "selection": "latest_officially_verified_target",
+    "preferred_route": "builtin",
+    "verified_on": "2026-12-06",
+    "sources": {
+      "release": "https://openai.com/index/introducing-images-2-6/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst",
+      "quality": "https://developers.openai.com/api/docs/guides/image-generation#size-and-quality-options"
+    },
+    "evidenceBoundary": "The current official Image generation guide explicitly supports max for 2.6 Sunburst. The Create image reference still lists only 2.5 in its model-specific note. Built-in image_gen exposes no model or quality selectors; record the actual model and quality only when the tool discloses them. This update used public documentation and did not call an image API."
+  },
+  "configurationSha256": "26182e475f61cfb1441ef7ca5d994b28545166392d27e2f5433ccce416953e74",
+  "actualModel": null,
+  "actualQuality": null,
+  "transparentBackground": true,
+  "referencedImages": [
+    {
+      "file": "assets/native-client-characters/player-pilot-v1/classics-zhao-yun-native-default-stand-v1/armor-layers-master.png",
+      "sha256": "9ce0d850291ad969dfb6a4fa823adbf995f3b9ef11ca3e9c6377fb0d3cdb9c17"
+    },
+    {
+      "file": "assets/characters/classics-independent-battle-v1/zhao-yun/turnaround-v1.png",
+      "sha256": "fd4aac67460082559523fc6ed312474b9c691d6dbe35170b42c49beb302896aa"
+    }
+  ],
+  "outputFile": "assets/native-client-characters/player-pilot-v1/classics-zhao-yun-native-default-walk-v1/walking-boots-master.png",
+  "sha256": "a8941fa279d0604ca9ecc5c863e005eb640eafb0c8e07129e5bc93fc49fba928",
+  "originalOutput": "C:\\Users\\luyua\\.codex\\generated_images\\01a24bff-1eb1-7850-9865-bf6738c55aa5\\exec-d0317573-c6bc-40f4-8ac8-95061be4efb1.png",
+  "prompt": "Create real original sprite art for our owned Linghu game project by closely studying these attached, actually used Zhao Yun production images. First attachment is the original four-direction silver/gold/cloud torso and boot piece reference that this exact animation must continue, second attachment establishes Zhao Yun identity, angles, material and painterly final style. Square transparent PNG atlas, exact 4 columns x 4 equal rows, 16 independent non-touching cells, center of object placed on each cell's center, ample clear gutters. 4 columns strictly: RIGHT clear profile (toes/rightward face), BACK facing away (true rear), LEFT clear profile (toes/leftward face), FRONT facing viewer. Same four views every row. 4 rows strictly: 1 first heel-contact with foot A forward, 2 first gently lifted passing stride with foot A bearing weight and foot B lifting, 3 second heel contact with foot B now forward, 4 second lifted passing stride with foot B bearing weight and foot A lifting. Think actual moderate rhythmic short symmetrical walk, no attacks or jumping, no extreme deformations. Left/right material keeps matching in all rows. No text, words, numerals, labels, ground, shadows, turn lines, badges, borders, grid drawing, extra symbols, VFX. No copied external art. Match color harmony, silhouette, remaining attachment's warm gold thin fillets, ivory etched metal, deep teal cloth, brick-red belt, chest cloudy accents, dark short leather, character proportions, crisp polished happy chibi Chinese RPG. Only paint requested equipment parts.\n\nIn each cell render ONLY the two short lower-leg cuffs and brown-gold boots of the attached reference lower row, cropped just above the cream cuffs. No torso or knees above the cuffs, no skin, no extra limbs. Keep the soles short, never too thin. 2 boots in each of all 16 cells, overlap naturally one above the other in rear/front and partially in sideways views, but silhouette must show genuine stride changes. Row 1 right/left profile visibly wide opposing foot spread, front leading boot A low, back trailing boot B mildly tipped. Row 2 A still planted, B is the recoverable lifted trailing foot with clear raised sole and curled toe. Row 3 opposite wide opposing foot spread, boot B now planted and boot A mildly tipped. Row 4 B supporting weight and boot A raised with clear lifted sole. For front and back switches, one sole sits lower by an obvious small amount then alternate by opposite side by rows 3 and 4; keep the two boots in one cell but leave blank space between each pair if perspective calls for it. View consistency crucial: front shows toe caps, back shows heels, right and left boot pair views show the opposing horizontal toe profiles, never boots facing each other. Keep the same crown line height from panel to panel; no ground lines, no drop shadows. Draw a game cleanup output with 16 fully independent non-touching cells, ample transparent gutters."
+}

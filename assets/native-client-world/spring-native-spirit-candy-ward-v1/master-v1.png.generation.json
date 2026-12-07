@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 1,
+  "file": "assets/native-client-world/spring-native-spirit-candy-ward-v1/master-v1.png",
+  "sha256": "a3cc087202f8bd3b931cfd440b6872fcd9bbd78ae0cd1eae4ade728a898b5b05",
+  "generatedAt": "2026-12-07T04:53:01.428886+00:00",
+  "timeEvidence": "Host output file modification time",
+  "width": 1536,
+  "height": 1024,
+  "format": "PNG",
+  "mode": "RGBA",
+  "alphaExtrema": [
+    2,
+    254
+  ],
+  "tool": "image_gen.imagegen",
+  "route": "builtin",
+  "configSnapshot": {
+    "schema_version": 1,
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.6",
+    "selection": "latest_officially_verified_target",
+    "preferred_route": "builtin",
+    "verified_on": "2026-12-06",
+    "sources": {
+      "release": "https://openai.com/index/introducing-images-2-6/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst",
+      "quality": "https://developers.openai.com/api/docs/guides/image-generation#size-and-quality-options"
+    },
+    "evidenceBoundary": "The current official Image generation guide explicitly supports max for 2.6 Sunburst. The Create image reference still lists only 2.5 in its model-specific note. Built-in image_gen exposes no model or quality selectors; record the actual model and quality only when the tool discloses them. This update used public documentation and did not call an image API."
+  },
+  "submittedParameters": {
+    "model": null,
+    "quality": null,
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "宿主管理，内置工具未披露型号与画质",
+  "prompt": {
+    "file": "assets/native-client-world/spring-native-spirit-candy-ward-v1/prompt-v1.txt",
+    "sha256": "436b1bcf2abd515d815c9649f78789378d3dd6a49cece4048956221924fd7340"
+  },
+  "submission": {
+    "file": "assets/native-client-world/spring-native-spirit-candy-ward-v1/submission-v1.json",
+    "sha256": "863eb450a284ab2fa17a9a0f686f11ec88dcfaf05a7c790a13c4214cda02c53f"
+  },
+  "returnedMetadata": {
+    "file": "assets/native-client-world/spring-native-spirit-candy-ward-v1/result-v1.json",
+    "sha256": "f22172d1464702478625436dd4d9bf49498851f677b449f08dff5a0ecbdb7d60"
+  },
+  "references": [
+    {
+      "file": "assets/items/surroundings/icons/300-spirit-candy-shield.png",
+      "sha256": "ce0061e953067ad87d568a220bc5677cb0ef7cb0237924a4558a2329f0bd6d99",
+      "actualInputAbsolutePath": "E:/work/qqtang-daoist-remake/assets/items/surroundings/icons/300-spirit-candy-shield.png",
+      "use": "同款现有库存识别，青玉糖膜、奶金云纹，剔除示意人物"
+    },
+    {
+      "file": "assets/effects/states/protection-bubble/00.png",
+      "sha256": "f6fbc4f126ea9e4886dc6ab8145b587bd637aa1af01a0fcd76868908c57c3aea",
+      "actualInputAbsolutePath": "E:/work/qqtang-daoist-remake/assets/effects/states/protection-bubble/00.png",
+      "use": "同项目世界气泡的椭圆边、手绘透明青玉和明度关系"
+    },
+    {
+      "file": "assets/effects/spring-festival-v1/held-shield.png",
+      "sha256": "0e810bac8529c3abbd1ad77df0c2b72f14bd4d5cd4042c4ed03862df5bef97a0",
+      "actualInputAbsolutePath": "E:/work/qqtang-daoist-remake/assets/effects/spring-festival-v1/held-shield.png",
+      "use": "同项目细金如意纹与小比例下的边缘清晰度"
+    }
+  ]
+}
