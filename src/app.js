@@ -52,13 +52,15 @@ function springMotionMark(mark,motion){
   const active=motion&&elapsed>=0&&elapsed<springMarkDurations[motion.name];
   return `<span class="ui-icon painted-icon spring-motion-mark mark-${mark}" aria-hidden="true"${active?` data-motion="${motion.name}" style="--motion-delay:-${elapsed}ms"`:''}></span>`;
 }
-function connectionLabel(online) {
-  const label=online?'本地服务已连接':'连接恢复中 · 点此重连';
-  if(!independentBuild)return label;
-  const motion=online&&connectionRecoveredAt!==null?{name:'recovered',at:connectionRecoveredAt}:null;
-  return `${springMotionMark(online?'online':'reconnecting',motion)}<span class="connection-label">${label}</span>`;
+function connectionLabel() {
+  if(!independentBuild)return connected?'本地服务已连接':'连接恢复中 · 点此重连';
+  const label={online:'本地服务已连接',reconnecting:'连接恢复中 · 点此重连',lost:'连接已断开 · 点此重连'}[connectionState];
+  const motion=connected&&connectionRecoveredAt!==null?{name:'recovered',at:connectionRecoveredAt}:null;
+  const mark=connectionState==='lost'?ico('networkLost'):springMotionMark(connectionState,motion);
+  return `${mark}<span class="connection-label">${label}</span>`;
 }
 function soundButtonArt(){return ico(independentBuild?(prefs.sound?'soundOn':'soundMuted'):'sound');}
+function soundSettingLabel(){return `${independentBuild?soundButtonArt():''}${prefs.sound?'已开启':'已关闭'}`;}
 function updateSoundButton(){
   const button=$('.top-status [data-action="sound"]');
   if(!button)return;
@@ -120,6 +122,7 @@ prefs.records=mergeRecords(prefs.records);
 prefs.volume=Math.max(0,Math.min(1,Number(prefs.volume)||0));
 let state=null,view='login',channel='free',modeFilter='all',connected=false,modal='',modalGameId=null,lastFocus=null,lastFingerprint='',draftCharacter=prefs.character,busy=false,pressed=new Set(),held=null,lastInput=0,lastRoomId=null,lastChat='';
 let connectionRecoveredAt=null;
+let connectionState='lost';
 let toastTimers=[];
 const roomFeedback=new Map();
 const finishSeen=new Set();
@@ -164,7 +167,7 @@ function toast(text){
 function syncAudio(){if(!room()?.game)gameAudio.resetEvents();gameAudio.setPreferences(prefs);gameAudio.setScene(view==='battle'?'battle':'lobby',{paused:Boolean(room()?.paused||room()?.game?.status==='finished'),hidden:document.hidden});}
 function sound(){void gameAudio.unlock().then(ready=>{if(ready)void gameAudio.play('ui-click');});}
 function attributes(c){return `<div class="attribute-bars">${[['糖泡',c.capacity,c.maxCapacity],['威力',c.range,c.maxRange],['速度',c.speed,c.maxSpeed]].map(([name,n,max])=>`<div class="attribute"><span>${name}</span><span class="bar"><i style="width:${n/max*100}%"></i></span><b>${n}<small> / ${max}</small></b></div>`).join('')}</div>`;}
-function frame(content){return `<div class="game-shell${independentBuild?' festival-shell':''}${view==='battle'?' playing':''}"><header class="titlebar"><div class="game-brand"><span><h1>${GAME_NAME}</h1><small>${GAME_TAGLINE}</small></span></div><span class="edition-tag">春节预览</span><div class="top-status"><button class="connection ${connected?'online':'offline'}" data-action="reconnect" title="重新连接本地服务">${connectionLabel(connected)}</button><span class="top-user"><span class="avatar">${profilePortrait(char(state.session.character))}</span><strong class="nickname">${esc(state.session.name)}</strong></span><button class="icon-btn" data-action="sound" aria-label="${prefs.sound?'关闭':'开启'}声音">${soundButtonArt()}</button><button class="icon-btn" data-action="settings" aria-label="系统设置">${ico('settings')}</button></div></header><nav class="main-nav" aria-label="游戏导航">${[['lobby','rooms',independentBuild?'百灯会':'频道大厅'],['characters','person','角色资料'],['shop','shop','商城试穿'],['records','trophy','对战记录']].map(([id,i,n])=>`<button class="nav-tab ${view===id||id==='lobby'&&['room','battle','channels'].includes(view)?'active':''}" data-action="nav" data-view="${id}" ${view===id?'aria-current="page"':''}>${ico(i)}${n}</button>`).join('')}<button class="nav-tab nav-help" data-action="rules">${ico('help')}游戏指南</button></nav><main class="content">${content}</main><footer class="app-footer"><span>${GAME_NAME} · ${GAME_TAGLINE}</span><span>${independentBuild?'独立春节预览':'自建本地服务 · 不连接腾讯服务器'}</span></footer></div>`;}
+function frame(content){return `<div class="game-shell${independentBuild?' festival-shell':''}${view==='battle'?' playing':''}"><header class="titlebar"><div class="game-brand"><span><h1>${GAME_NAME}</h1><small>${GAME_TAGLINE}</small></span></div><span class="edition-tag">春节预览</span><div class="top-status"><button class="connection ${connected?'online':'offline'}" data-action="reconnect" title="重新连接本地服务">${connectionLabel()}</button><span class="top-user"><span class="avatar">${profilePortrait(char(state.session.character))}</span><strong class="nickname">${esc(state.session.name)}</strong></span><button class="icon-btn" data-action="sound" aria-label="${prefs.sound?'关闭':'开启'}声音">${soundButtonArt()}</button><button class="icon-btn" data-action="settings" aria-label="系统设置">${ico('settings')}</button></div></header><nav class="main-nav" aria-label="游戏导航">${[['lobby','rooms',independentBuild?'百灯会':'频道大厅'],['characters','person','角色资料'],['shop','shop','商城试穿'],['records','trophy','对战记录']].map(([id,i,n])=>`<button class="nav-tab ${view===id||id==='lobby'&&['room','battle','channels'].includes(view)?'active':''}" data-action="nav" data-view="${id}" ${view===id?'aria-current="page"':''}>${ico(i)}${n}</button>`).join('')}<button class="nav-tab nav-help" data-action="rules">${ico('help')}游戏指南</button></nav><main class="content">${content}</main><footer class="app-footer"><span>${GAME_NAME} · ${GAME_TAGLINE}</span><span>${independentBuild?'独立春节预览':'自建本地服务 · 不连接腾讯服务器'}</span></footer></div>`;}
 function loginPage(){return `<main class="login-screen"><div class="login-art"><span class="login-world-title">新春云灯驿</span><div class="login-quote"><h2>云灯迎春</h2><p>和伙伴一起来道场过招。</p></div></div><section class="login-panel panel"><h1 class="login-game-title"><img src="./assets/branding/linghu-wordmark-login-1024.png" alt="" aria-hidden="true"><span class="sr-only">${GAME_NAME}</span></h1><p class="subtitle">${GAME_TAGLINE}</p>${independentBuild?'':'<div class="notice">非腾讯官方客户端；本地身份无需 QQ 密码。</div>'}<form id="login-form"><div class="field"><label for="nickname">你的昵称</label><input id="nickname" maxlength="12" value="灵葫旅人" autocomplete="off" required></div><label class="field-label">选择初始角色</label><div class="login-characters">${CHARACTERS.map(c=>`<button type="button" class="portrait-choice ${draftCharacter===c.id?'selected':''}" data-action="draft-character" data-character="${c.id}" aria-pressed="${draftCharacter===c.id}">${profilePortrait(c)}<strong>${c.name}</strong></button>`).join('')}</div><button class="btn primary large" type="submit" ${busy?'disabled':''}>${busy?'正在连接…':independentBuild?'进入百灯会':'进入仙境'} ${ico('next')}</button><p id="login-error" class="error-message" role="alert" hidden></p></form><p class="login-note">启动本地服务后可在多个浏览器标签页加入同一房间，人数依地图而定。陪练会明确标为 AI。</p></section></main>`;}
 function channelsPage(){const rooms=state.rooms;return `<div class="page-heading"><div><p class="eyebrow">REGION & CHANNEL</p><h2>选择频道</h2><p>区域、频道、小区，回到熟悉的出发顺序。</p></div><span class="tag">本机开发大区</span></div><div class="channel-layout"><section class="announcement panel"><div class="panel-title"><h3>公告栏</h3><span>新春</span></div><div class="announcement-art"></div><div class="announcement-copy"><h3>春灯道场</h3><p>房间人数依地图确定，红蓝组队、角色差异与同伴营救由本地服务运行。</p>${independentBuild?'<p>进入道场邀请好友，或者和 AI 一起练习。</p>':'<p>普通竞技、比武、抢包山、热血足球、推箱子、合作探险拥有各自的规则。</p><div class="notice">历史原版存在多个版本。本轮数值和地图中未确认的部分在游戏指南中单独说明。</div>'}</div></section><section class="channel-picker panel"><div class="panel-title"><h3>小区选择</h3><span class="connection online">本地服务</span></div><div class="region-strip">当前区域 <strong>本机开发大区</strong><small>本机练习频道</small></div><div class="channel-tabs">${[['free','自由频道'],['practice','练习频道']].map(([id,name])=>`<button class="filter ${channel===id?'active':''}" data-action="channel" data-channel="${id}" aria-pressed="${channel===id}">${name}</button>`).join('')}</div><div class="district-grid">${[1,2,3].map(n=>{const id=n===1?channel:channel+'-'+n;return `<button class="district-card" data-action="district" data-channel="${id}"><span class="signal">▂▄▆</span><span><h3>${channel.startsWith('practice')?'练习':'自由'}小区 ${String(n).padStart(2,'0')}</h3><p>${rooms.filter(r=>r.channel===id).length} 个实际房间</p></span>${ico('next')}</button>`;}).join('')}</div><div class="channel-footer"><button class="btn secondary" data-action="logout">切换本地身份</button><button class="btn primary" data-action="district" data-channel="${channel}">进入大厅 ${ico('next')}</button></div></section></div>`;}
 function roomCard(r){const waiting=r.status==='waiting',info=mapInfo(r.map,r.mapInfo),limit=maxSeats(r);return `<article class="room-card"><span class="room-number">${esc(String(r.id).slice(-3).toUpperCase())}</span><span class="room-mode">${esc(mode(r.mode).name)}</span><div class="room-copy"><h3>${esc(r.name)}</h3><p>${esc(mapName(r.map,r.mapInfo))} · ${r.count}/${limit} 席 · ${r.botCount} 位 AI</p><small>${mapDimensions(info)}${!independentBuild&&info?.kind==='draft-map'?' · 自定义技术试稿':''}</small></div><div class="seat-dots" aria-label="${r.count}个已用席位，地图最多${limit}席">${Array.from({length:limit},(_,i)=>`<i class="${i<r.count?i%2?'blue':'red':'empty'}"></i>`).join('')}</div><div class="room-actions"><span class="tag">${waiting?'等待加入':r.status==='finished'?'刚刚结束':'对局中'}</span><button class="btn secondary" data-action="join" data-room="${esc(r.id)}" ${waiting?'':'disabled'}>进入房间 ${ico('next')}</button></div></article>`;}
@@ -227,11 +230,11 @@ function festivalRoomCard(r){
   const joinable=waiting&&!full;
   const phase=r.status==='finished'?'finished':waiting?(full?'full':'waiting'):'playing';
   const label={finished:'刚结束',waiting:'可加入',full:'暂无空席',playing:'对局中'}[phase];
-  const signal={full:'atCapacity',playing:'arenaRunning'}[phase];
+  const signal={finished:'roomFinished',waiting:'roomJoinable',full:'atCapacity',playing:'arenaRunning'}[phase];
   return `<article class="festival-invite">
     <div class="festival-invite-art"></div>
     <div class="festival-invite-info">
-      <div class="festival-invite-meta"><span class="festival-mode-label">${ico(mode(r.mode).id)}${esc(mode(r.mode).name)}</span><span class="festival-signal" data-phase="${phase}">${signal?ico(signal):''}${label}</span></div>
+      <div class="festival-invite-meta"><span class="festival-mode-label">${ico(mode(r.mode).id)}${esc(mode(r.mode).name)}</span><span class="festival-signal" data-phase="${phase}">${ico(signal)}${label}</span></div>
       <h3>${esc(r.name)}</h3>
       <p>${esc(mapName(r.map,r.mapInfo))} · ${r.count}/${maxSeats(r)} 人${r.botCount?` · ${r.botCount} 位 AI`:''}</p>
       <button class="btn secondary" data-action="join" data-room="${esc(r.id)}" ${joinable?'':'disabled'}>入席 ${ico('next')}</button>
@@ -357,7 +360,7 @@ function accept(snapshot){
   if(!snapshot?.session)return;
   const previousGame=room()?.game;
   if(independentBuild)captureRoomFeedback(room(),snapshot.currentRoom);
-  setConnection(true);
+  setConnection('online');
   state=snapshot;const r=room(),had=lastRoomId;lastRoomId=r?.id||null;gameAudio.consumeGame(r?.game);
   if(['result','paused'].includes(modal)&&(!r?.game||r.game.id!==modalGameId||(modal==='result'&&r.game.status!=='finished')||(modal==='paused'&&!r.paused)))closeModal();
   if(r){if(r.game)view='battle';else if(!['characters','shop','records'].includes(view)||had!==r.id)view='room';}else if(['room','battle','login'].includes(view))view='lobby';
@@ -371,13 +374,16 @@ function accept(snapshot){
   }
   if(r?.game&&r.paused&&modal!=='paused'&&!modal)showPaused();
 }
-function setConnection(value){
-  if(!value)connectionRecoveredAt=null;
+function setConnection(status){
+  const online=status==='online';
+  const changed=connectionState!==status;
+  if(!online)connectionRecoveredAt=null;
   else if(!connected&&state&&view!=='login')connectionRecoveredAt=performance.now();
-  connected=value;
-  if(!value)gameAudio.resetEvents();
+  connectionState=status;
+  connected=online;
+  if(!online)gameAudio.resetEvents();
   const el=$('.top-status .connection');
-  if(el&&el.classList.contains('online')!==value){el.className='connection '+(value?'online':'offline');el.innerHTML=connectionLabel(value);}
+  if(el&&changed){el.className='connection '+(online?'online':'offline');el.innerHTML=connectionLabel();}
 }
 function showModal(title,body,actions='',kind='generic'){lastFocus=document.activeElement;modal=kind;modalGameId=['result','paused'].includes(kind)?room()?.game?.id||null:null;modalRoot.innerHTML=`<div class="modal-backdrop"><section class="modal${independentBuild?' festival-dialog':''}" role="dialog" aria-modal="true" aria-labelledby="modal-title" tabindex="-1"><div class="modal-head"><h2 id="modal-title">${title}</h2>${kind==='paused'?'':`<button class="icon-btn" data-action="close-modal" aria-label="关闭弹窗">${ico('close')}</button>`}</div><div class="modal-body">${body}</div>${actions?`<div class="modal-actions">${actions}</div>`:''}</section></div>`;app.inert=true;document.body.classList.add('modal-open');pressed.clear();held=null;requestAnimationFrame(()=>($('#modal-root input')||$('#modal-root button')||$('#modal-root [role=dialog]'))?.focus());}
 function closeModal(){modal='';modalGameId=null;modalRoot.innerHTML='';app.inert=false;document.body.classList.remove('modal-open');if(lastFocus?.isConnected)lastFocus.focus();pressed.clear();held=null;}
@@ -416,7 +422,7 @@ function syncConfigMap(){
   form.querySelector('button[type="submit"]').disabled=!canPreviewMap(info)||humans>info.maxSeats;
 }
 function choose(){showModal('选择角色',`<div class="login-characters">${CHARACTERS.map(c=>`<button class="portrait-choice ${state.session.character===c.id?'selected':''}" data-action="choose-character" data-character="${c.id}">${profilePortrait(c)}<strong>${c.name}</strong></button>`).join('')}</div><p class="muted">糖泡、威力和速度因角色而异。</p>`,'','choose');}
-function settings(){showModal('系统设置',`<div class="setting-row"><span>游戏声音</span><button class="btn secondary" data-action="modal-sound">${prefs.sound?'已开启':'已关闭'}</button></div><div class="field"><label for="volume">音量 <b id="volume-label">${Math.round(prefs.volume*100)}%</b></label><input type="range" id="volume" min="0" max="100" value="${prefs.volume*100}"></div><p class="notice">游戏状态由本地服务判定，切换标签页不会暂停其他玩家。房主可主动暂停整局；失焦仅释放自己的移动按键。</p>`,`${independentBuild&&!room()?'<button class="btn secondary" data-action="logout">切换本地身份</button>':''}<button class="btn primary" data-action="close-modal">完成设置</button>`,'settings');}
+function settings(){showModal('系统设置',`<div class="setting-row"><span>游戏声音</span><button class="btn secondary" data-action="modal-sound" aria-label="游戏声音" aria-pressed="${prefs.sound}">${soundSettingLabel()}</button></div><div class="field"><label for="volume">音量 <b id="volume-label">${Math.round(prefs.volume*100)}%</b></label><input type="range" id="volume" min="0" max="100" value="${prefs.volume*100}"></div><p class="notice">游戏状态由本地服务判定，切换标签页不会暂停其他玩家。房主可主动暂停整局；失焦仅释放自己的移动按键。</p>`,`${independentBuild&&!room()?'<button class="btn secondary" data-action="logout">切换本地身份</button>':''}<button class="btn primary" data-action="close-modal">完成设置</button>`,'settings');}
 function resultCrest(result){
   const still=`<img class="result-crest" src="./${result.file}" alt="" width="512" height="512">`;
   if(!independentBuild)return still;
@@ -754,9 +760,15 @@ async function act(action,el){switch(action){
   case'map-info':mapDetails(el.dataset.map);break;case'retry-preview':await drawPreview();break;
   case'rules':rules();break;case'settings':settings();break;
   case'sound':prefs.sound=!prefs.sound;save();syncAudio();updateSoundButton();toast(prefs.sound?'声音已开启':'声音已关闭');break;
-  case'modal-sound':prefs.sound=!prefs.sound;el.textContent=prefs.sound?'已开启':'已关闭';save();syncAudio();updateSoundButton();break;
+  case'modal-sound':prefs.sound=!prefs.sound;el.innerHTML=soundSettingLabel();el.setAttribute('aria-pressed',String(prefs.sound));save();syncAudio();updateSoundButton();break;
   case'close-modal':closeModal();break;
-  case'reconnect':if(await network.restore(accept,setConnection)){toast('已重新连接本地服务。');}else{await network.logout();state=null;view='login';lastRoomId=null;closeModal();render();toast('请重新建立本地身份。');}break;
+  case'reconnect':{
+    if(independentBuild&&!connected)setConnection('reconnecting');
+    if(await network.restore(accept,setConnection)){toast('已重新连接本地服务。');}
+    else if(independentBuild&&network.hasSession){setConnection('lost');toast('本地服务暂不可用，可稍后重连。');}
+    else{setConnection('lost');await network.logout();state=null;view='login';lastRoomId=null;closeModal();render();toast('请重新建立本地身份。');}
+    break;
+  }
   case'logout':await network.logout();state=null;view='login';lastRoomId=null;closeModal();render();break;
 }}
 document.addEventListener('click',event=>{const el=event.target.closest('[data-action]');if(!el||el.disabled)return;event.preventDefault();sound();act(el.dataset.action,el).catch(error=>toast(error.message));});

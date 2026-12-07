@@ -4,6 +4,8 @@
 
 `linghu-spring-preview-20261206.zip` 包含 698 个运行文件，SHA-256 为 `eb22db80b8b4b06edc13e379c33d646788eddd743c22889912f41c1c21617748`。成包已逐文件核对，583 张 PNG 或 APNG 和 21 份音频均从实际 HTTP 入口逐字节读回，113 项自动测试全部通过。 [发行清单](../release-file-list.json)
 
+12 月 7 日候选 `linghu-spring-preview-20261207.zip` 包含 701 个运行文件，SHA-256 为 `63c74a7d2c16bca34579a7a2a0d6e82b17c35097596c20e88afd21712dfdc48f`。586 张 PNG 或 APNG 和 21 份音频通过成包 HTTP 字节校验。大厅邀约按当前房间权限绘制「可加入」和「刚结束」，顶栏接入原创断线、恢复中和在线图。断网时首次重连未连通会保留当前本地身份。系统设置的声音开关与顶栏共用画稿，并响应键盘和焦点。桌面及触屏验证了邀请、真实战斗结束、失败后再重连和减弱动态效果。完整动画复验还覆盖了东向两拍腾空、受击、恢复和爆裂火云。 [邀约画稿](../assets/ui/spring-room-invitation-flags-v1/README.md) · [网络状态画稿](../assets/ui/spring-network-states-v1/README.md) · [真实浏览器路线核验](../qa/festival-route-check.mjs)
+
 - 关羽、林冲、孙悟空和赵云各有朱绢暖金与靛绢银边两张原创试穿图，连同原有服饰覆盖 12 种可选组合，浏览器刷新后保留选择。 [逐图路径和界面用途](../assets/ui/spring-wardrobe-portraits-v1/README.md)
 - 普通竞技、比武、推箱、抢包山、足球和合作探险均走查实际对局。桌面和触屏覆盖登录、建房、准备、对局及胜负结算。合作探险进入第三波并绘制首领三帧登场。林冲推射根据服务器确认的方向绘制现有四向推箱画稿，箱子被挡和实际位移均已实测。 [角色对局画稿](../assets/characters/classics-battle-motion-timelines-v1/README.md) · [推箱画稿](../assets/characters/classics-lin-chong-box-push-v1/README.md)
 - 桌面与触屏用独立版引擎生成的通关快照驱动浏览器，复验四张盘龙铜灯兽退场帧都先于胜利结算窗绘出。快速结束的实战测试已进入第三波，通关画面复验使用固定快照。 [盘龙铜灯兽退场](../assets/creatures/spring-festival-boss-defeat-v1/README.md)
@@ -100,3 +102,9 @@
 玉苔蛙童在 1609 的四处放置接入站立、行走、惊觉和三条共用退场路径，共 84 个非空帧位。瓢甲圆丁和松果小傀在 1608、1611 接入各自的待机、四向步态和九拍退场，共 78 个非空帧位。200 份清单联合静态读回覆盖 5,967 个图形资源、15,053 个非空帧位，420 个探险放置的已知动作全部换装。枫甲螳童、青瓦檐灵和墨角蝠童的现有画稿及待补动作已逐图记录。 [玉苔蛙童及待补动作](../assets/creatures/spring-native-adventure-trio-role27-v1/DELIVERY.md) · [瓢甲、松果和墨角蝠童](../assets/creatures/spring-native-adventure-trio-role77-116-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-adventure-trio-role77-116-v1/installation-receipt.json)
 
 镇石生命值 1、2 时读取的两张散装状态图，已接入与原图逐字节对应的原创碎裂和开裂画稿。关羽胜利的三张原创姿势完成原生装配，保留原画窗、偏移及 7 像素腾起高度。202 份清单的联合静态读回覆盖 5,970 个图形资源和 15,058 个非空帧位。 [镇石两阶段证据](../assets/native-client-effects/spring-native-stone-life-states-v1/README.md) · [关羽胜利动作](../assets/native-client-characters/player-pilot-v1/classics-guan-yu-native-victory-v1/README.md) · [联合装配读回](../assets/native-client-characters/player-pilot-v1/classics-guan-yu-native-victory-v1/installation-receipt.json)
+
+## 仍待完成的原生美术
+
+探险还有 47 个放置未换完全部现有动作。枫甲螳童与青瓦檐灵占 10 处，墨角蝠童占 4 处，六个独占外观 120–125 占 11 处，白瓷瓶灵和夜翎骨鸮占 6 处，镇林木魁、砂鼎铜兽、玄潮蚌王和墨羽判使占 12 处，断岚鹫侯、雪角麒尊、昼轮鹤君和守岳石熊占 4 处。已绘和缺失动作分别保留在对应交付记录。 [玉苔蛙童及同组备稿](../assets/creatures/spring-native-adventure-trio-role27-v1/DELIVERY.md) · [墨角蝠童备稿](../assets/creatures/spring-native-adventure-trio-role77-116-v1/DELIVERY.md) · [外观 120–125 备稿](../assets/creatures/spring-native-adventure-solo-roles120-125-v1/DELIVERY.md)
+
+原生人物的世界动作与装扮层仍有缺项。当前已绘的 20 套头饰都有世界站走读回，另 15 套待绘站走。更新器底图已有原画，实机显示待核。四个直接点名的同版特效配方待补来源，原生对局实际触发、画面和动画节拍待复验。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)

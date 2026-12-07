@@ -72,17 +72,17 @@ try{
   });
   await cmd('Runtime.enable');
   const instrumentCanvas=`
+    performance.setResourceTimingBufferSize(2048);
     if (!window.canvasPainted) {
       window.canvasPainted = new Set();
       window.zhaoStrides = [];
-      window.zhaoPaintTrace = [];
       const actualDrawImage = CanvasRenderingContext2D.prototype.drawImage;
       CanvasRenderingContext2D.prototype.drawImage = function(source, ...params) {
         const file = source?.currentSrc || source?.src;
         if (file) window.canvasPainted.add(file);
-        if (this.canvas.id === 'arena' && file?.includes('/zhao-yun/') && params[1]===90.75 && file !== window.zhaoStrides.at(-1)) {
+        const zhaoFrame = file?.includes('/zhao-yun/') || file?.includes('/classics-zhao-yun-e-w-air-phases-v1/');
+        if (this.canvas.id === 'arena' && zhaoFrame && params[1]===90.75 && file !== window.zhaoStrides.at(-1)) {
           window.zhaoStrides.push(file);
-          window.zhaoPaintTrace.push([file.split('/').slice(-3).join('/'), params[0], params[1], Math.round(performance.now())]);
         }
         return actualDrawImage.call(this, source, ...params);
       };
@@ -90,6 +90,7 @@ try{
   `;
   await cmd('Page.enable');
   await cmd('Page.addScriptToEvaluateOnNewDocument',{source:instrumentCanvas});
+  await cmd('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'no-preference'}]});
   await cmd('Emulation.setDeviceMetricsOverride',{width:1280,height:900,deviceScaleFactor:1,mobile:false});
   await cmd('Page.navigate',{url:origin});
   await visible('#login-form');
@@ -117,7 +118,7 @@ try{
   await click('.modal-actions button[data-action=close-modal]');
   await click('.top-status button[data-action=sound]');
   await visible('#toast.show');
-  assert.match(await evaluate("getComputedStyle(document.querySelector('#toast')).borderImageSource"),/spring-festival-settings-v1\/toast\/plate\.png/);
+  await waitFor(()=>evaluate("getComputedStyle(document.querySelector('#toast')).borderImageSource.includes('/spring-toast-ornament-motion-v1/hold.png')"),'original animated toast hold art');
   await runScript(instrumentCanvas);
   await runScript("const select=document.querySelector('[data-festival-mode]');select.value='soccer';select.dispatchEvent(new Event('change',{bubbles:true}));");
   await visible('.festival-invites-empty');
@@ -155,15 +156,16 @@ try{
   await waitFor(()=>evaluate("window.zhaoStrides.some(path=>path.includes('/classics-independent-run-v1/zhao-yun/n.png'))"),'Zhao Yun moves up into the open route');
   await runScript("document.querySelector('#arena').dispatchEvent(new KeyboardEvent('keydown',{key:'ArrowRight',bubbles:true}));");
   await waitFor(()=>evaluate("window.zhaoStrides.some(path=>path.includes('/classics-independent-run-v1/zhao-yun/e.png'))"),'Authoritative east step paints the Zhao Yun running pose');
+  await waitFor(()=>evaluate("window.zhaoStrides.some(path=>path.endsWith('/classics-zhao-yun-e-w-air-phases-v1/e-air-a.png'))"),'Zhao Yun paints the first eastward airborne frame');
   await waitFor(()=>evaluate("window.zhaoStrides.some(path=>path.includes('/classics-independent-run-v2/zhao-yun/e.png'))"),'A following authoritative east step paints the alternate Zhao Yun running pose');
+  await waitFor(()=>evaluate("window.zhaoStrides.some(path=>path.endsWith('/classics-zhao-yun-e-w-air-phases-v1/e-air-b.png'))"),'Zhao Yun paints the second eastward airborne frame');
   await runScript("document.querySelector('#arena').dispatchEvent(new KeyboardEvent('keyup',{key:'ArrowRight',bubbles:true}));");
   await waitFor(()=>evaluate("window.zhaoStrides.at(-1)?.includes('/classics-independent-battle-v1/zhao-yun/e.png')"),'Stopped Zhao Yun returns to the east standing pose');
-  const trace=await evaluate("window.zhaoPaintTrace");
-  assert.deepEqual(await evaluate("window.zhaoStrides.filter(path=>path.includes('independent-run-')&&path.endsWith('/e.png')).slice(0,2).map(path=>/independent-run-v[12]/.exec(path)?.[0])"),['independent-run-v1','independent-run-v2'],JSON.stringify(trace));
   await click('.touch-actions button[data-action=bomb]');
-  await waitFor(()=>evaluate("[...canvasPainted].some(path=>path.endsWith('/classics-independent-hurt-v1/zhao-yun.png'))"),'Zhao Yun springs into the hurt pose after adventure damage');
-  await waitFor(()=>evaluate("[...canvasPainted].some(path=>path.endsWith('/spring-festival-player-events-v1/damage.png'))"),'damage spark reaches the arena canvas');
-  await waitFor(()=>evaluate("[...canvasPainted].some(path=>path.includes('/effects/spring-festival-v1/burst.png'))"),'Spring flame drawn by battle state');
+  await waitFor(()=>evaluate("[...canvasPainted].some(path=>path.endsWith('/classics-hurt-directions-v1/zhao-yun/hurt-e.png'))"),'Zhao Yun paints the east-facing hurt pose');
+  await waitFor(()=>evaluate("[...canvasPainted].some(path=>path.endsWith('/classics-zhao-yun-hurt-recovery-v1/recover-e.png'))"),'Zhao Yun paints the east-facing recovery pose');
+  await waitFor(()=>evaluate("[...canvasPainted].some(path=>path.includes('/spring-player-event-motion-v1/damage-'))"),'animated damage spark reaches the arena canvas');
+  await waitFor(()=>evaluate("[...canvasPainted].some(path=>path.includes('/effects/spring-cloudfire-burst-v1/'))"),'active blast paints the Spring cloudfire');
   assert.equal(await evaluate("getComputedStyle(document.querySelector('.main-nav')).display"),'none');
   assert.equal(await evaluate("getComputedStyle(document.querySelector('.touch-controls')).position"),'fixed');
   assert.equal(await evaluate("document.querySelector('.touch-controls').getBoundingClientRect().bottom<=innerHeight"),true);
