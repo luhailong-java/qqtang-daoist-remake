@@ -2,10 +2,11 @@
 
 ## 独立版
 
-`linghu-spring-preview-20261206.zip` 包含 626 个运行文件，SHA-256 为 `f584e9f2d62f883df4a16874f87952ba86535491005ed98ff91689af17d32e81`。成包逐文件核对，523 张 PNG 与 APNG 从实际 HTTP 入口读回并校验字节和类型。113 项自动测试全部通过。 [发行清单](../release-file-list.json)
+`linghu-spring-preview-20261206.zip` 的结算修复版包含 626 个运行文件，SHA-256 为 `1abf5540b4d98cd98182c6a9e34caf2636b16dbd4af0b6d8c054cc7d111aa6ca`。成包已逐文件核对，113 项自动测试全部通过。 [发行清单](../release-file-list.json)
 
 - 关羽、林冲、孙悟空和赵云各有朱绢暖金与靛绢银边两张原创试穿图，连同原有服饰覆盖 12 种可选组合，浏览器刷新后保留选择。 [逐图路径和界面用途](../assets/ui/spring-wardrobe-portraits-v1/README.md)
 - 普通竞技、比武、推箱、抢包山、足球和合作探险均走查实际对局。桌面和触屏覆盖登录、建房、准备、对局及胜负结算。合作探险进入第三波并绘制首领三帧登场。林冲推射根据服务器确认的方向绘制现有四向推箱画稿，箱子被挡和实际位移均已实测。 [角色对局画稿](../assets/characters/classics-battle-motion-timelines-v1/README.md) · [推箱画稿](../assets/characters/classics-lin-chong-box-push-v1/README.md)
+- 桌面与触屏用独立版引擎生成的通关快照驱动浏览器，复验四张盘龙铜灯兽退场帧都先于胜利结算窗绘出。快速结束的实战测试已进入第三波，通关画面复验使用固定快照。 [盘龙铜灯兽退场](../assets/creatures/spring-festival-boss-defeat-v1/README.md)
 
 ## 原生客户端
 
@@ -13,10 +14,14 @@
 
 五组锻造翼饰装配后，联合静态读回包含 129 份清单、5,649 个图形资源和 10,225 个非空帧位。固定客户端直接点名且随归档提供的 27 份效果配方中，共有 29 个实名图形路径，全部与指定客户端实际装配的原创资源一致。另有四个被点名的配方缺少对应的同版文件，仍待核实。帽饰、衣饰、翼饰和泡泡共 180 份实际登记锻造配方的 35 个图形文件也全部读回。 [联合安装读回](../assets/native-client-effects/spring-native-forge-gold-feather-wing-aura-v1/installation-receipt.json) · [直接引用逐轨核对](native-direct-effect-delivery-20261206.json) · [锻造逐配方核对](native-forge-effect-delivery-20261206.json)
 
+八种变身站走装配后，联合静态读回覆盖 146 份清单、5,715 个图形资源及 11,204 个非空帧位。原生站姿 29 个帧位，原生走姿 130 个帧位。其中玉甲蟹沿用单向两步，各立三足；其余七种各沿用四向的原生索引。 [联合数目及最新装配读回](../assets/native-client-characters/player-pilot-v1/native-transformation-panda-walk-v1/installation-receipt.json)
+
 | 本次交付 | 逐图路径、用途与验收 |
 | --- | --- |
 | 张飞待机与机关触发，31 帧位 | [张飞动作](../assets/native-client-characters/player-pilot-v1/classics-zhang-fei-idle-trigger-v1/README.md) |
 | 张飞原生灰阶分支，待机、触发及胜负 47 帧 | [张飞灰阶动作](../assets/native-client-characters/player-pilot-v1/classics-zhang-fei-monochrome-v1/README.md) |
+| 张飞四向彩色站走分层 140 帧及六份灰阶站走 84 帧 | [衣甲和腿层](../assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/README.md) · [绒帽、黑髯和头脸](../assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-head-layers-v1/README.md) · [站走灰阶](../assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-basic-monochrome-v1/README.md) |
+| 林冲八个四向彩色站走分层 224 帧、六份灰阶站走 84 帧 | [彩色层与选角绑定](../assets/native-client-characters/player-pilot-v1/classics-lin-native-locomotion-v1/README.md) · [站走灰阶](../assets/native-client-characters/player-pilot-v1/classics-lin-private-gray-locomotion-v1/README.md) |
 | 关羽、猪八戒、鲁智深和林冲的灰阶衣装 231 帧 | [逐帧路径与角色覆盖](../assets/native-client-characters/player-pilot-v1/classics-monochrome-variants-v1/README.md) |
 | 关羽四向站立和行走，冠巾与脸谱 56 帧位，衣袍与腿层 56 帧位 | [关羽冠脸](../assets/native-client-characters/player-pilot-v1/classics-guan-yu-native-head-motion-v1/README.md) · [衣袍与腿层](../assets/native-client-characters/player-pilot-v1/classics-guan-yu-native-robe-motion-v1/README.md) |
 | 攻击、毒息、火、冰与雷五个预警，12 种战斗道具提示，15 种探险消耗品提示 | [战斗预警](../assets/native-client-effects/spring-native-combat-warnings-v1/README.md) · [对局道具](../assets/native-client-effects/spring-native-consumable-cues-v1/DELIVERY.md) · [探险消耗品](../assets/native-client-effects/spring-native-adventure-consumable-cues-v1/DELIVERY.md) |
@@ -34,5 +39,8 @@
 | 水玉符、探险叠叶和两件石龛共 21 帧机关触发，覆盖 637 个放置点 | [四条水系与遮蔽物序列](../assets/maps/spring-native-active-trigger-finish-v1/README.md) |
 | 八件场景遮蔽物和两件探险遮蔽物的 45 帧触发。三张教程回放地图的 29 个站立资源和 7 个爆毁资源均按放置逐项读回 | [八件场景遮蔽物](../assets/maps/spring-native-hide-props-v1/README.md) · [两件探险遮蔽物](../assets/maps/spring-native-exploration-hide-continuation-v1/README.md) · [教程地图取证](../assets/maps/spring-native-exploration-hide-continuation-v1/tutorial-standing-readback.json) |
 | 50 个探险关卡共用的 12 张原创章节图，6 张矿洞图、随机地图卡、水面 01 和最后三张注册选图 | [探险选图](../assets/native-client-ui/spring-native-pve-map-previews-v1/README.md) · [矿洞选图](../assets/native-client-ui/spring-native-mine-room-previews-v1/README.md) · [随机入口](../assets/native-client-ui/spring-native-random-room-preview-v1/README.md) · [水面 01](../assets/native-client-ui/spring-native-water01-room-preview-v1/README.md) · [黄金甲内外城和水面 17](../assets/native-client-ui/spring-native-last-room-previews-v1/README.md) |
+| 八种变身的 29 个原生站姿 | [青羽云鸭、玉甲蟹和青岩钺童](../assets/native-client-characters/player-pilot-v1/native-transformation-standing-v1/README.md) · [墨角灵狸、如意芝灵和玉掌竹熊](../assets/native-client-characters/player-pilot-v1/native-transformation-standing-second-v1/README.md) · [轻云灯灵和金葫胖仙](../assets/characters/spring-native-temporary-form-45-46-standing-v1/README.md) |
+| 八种变身的 130 个原生走姿帧位 | [青羽云鸭](../assets/characters/spring-native-cloud-duck-walk-v1/README.md) · [墨角灵狸](../assets/native-client-characters/player-pilot-v1/native-transformation-walking-42-43-v1/42/DELIVERY.md) · [如意芝灵](../assets/native-client-characters/player-pilot-v1/native-transformation-walking-42-43-v1/43/DELIVERY.md) · [玉掌竹熊](../assets/native-client-characters/player-pilot-v1/native-transformation-panda-walk-v1/README.md) · [轻云灯灵](../assets/characters/spring-native-temporary-form-45-46-walking-v1/45/DELIVERY.md) · [金葫胖仙](../assets/characters/spring-native-temporary-form-45-46-walking-v1/46/DELIVERY.md) · [玉甲蟹](../assets/native-client-characters/player-pilot-v1/native-transformation-crab-walk-v1/README.md) · [青岩钺童](../assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/README.md) |
+| 六款随行背饰与 15 个已能确认用途的原生私用字位 | [随行背饰及逐帧回执](../assets/native-client-world/spring-native-travel-backpack-motion-v1/README.md) · [字位与安装回执](../assets/native-client-ui/spring-gbk12-legacy-extensions-v1/README.md) |
 
-赤陶罐妖和云角玉犀各有七张原创姿势，原生绑定仍需要同版本的 `battlefield_map1603.xml` 与 `battlefield_map1606.xml` 授权导出，以确定各自的 `ImageID`。原生角色装备组合、独立机关触发、战斗特效和实机的遮挡、可读性及播放速度仍有验收工作。 [怪物绑定证据](../assets/creatures/spring-native-npc-world-route-audit-v1/README.md)
+赤陶罐妖和云角玉犀各有七张原创姿势及补绘背面。绑定仍需要同版本的 `battlefield_map1603.xml` 与 `battlefield_map1606.xml` 授权导出，以确定各自的 `ImageID`。原生角色换装叠层、装扮挂点、实机遮挡及播放速度仍待验收。 [怪物背面画稿](../assets/creatures/spring-exploration-monster-rear-states-v1/README.md) · [怪物绑定证据](../assets/creatures/spring-native-npc-world-route-audit-v1/README.md)
