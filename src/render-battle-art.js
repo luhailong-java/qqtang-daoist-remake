@@ -301,6 +301,23 @@ export function createBattleArtRuntime({fetchImpl = globalThis.fetch,
     }
     return null;
   }
+  function monsterEliminationDelay(game) {
+    if (!springEncounter(game)) return 0;
+    const departed = new Map(game.monsters.filter(monster => !monster.alive && isSpringMonster(game, monster))
+      .map(monster => [monster.id, monster]));
+    let delay = 0;
+    for (const event of game.events) {
+      const monster = departed.get(event.monsterId);
+      const age = game.time - event.time;
+      if (event.type !== 'monster-defeated' || !monster || !Number.isFinite(age) || age < 0) continue;
+      const frames = springMonsterMotions.get(monster.boss ? 'boss/defeat' : 'normal/defeat');
+      if (frames?.every(frame => requestImage(frame).ready)) {
+        const duration = frames.reduce((total, frame) => total + frame.durationMs, 0);
+        delay = Math.max(delay, duration - age);
+      }
+    }
+    return delay;
+  }
   function draw(ctx, descriptor, x, y, width, height) {
     if (!descriptor) { void load(); return false; }
     if (![x, y, width, height].every(Number.isFinite) || width <= 0 || height <= 0) return false;
@@ -340,7 +357,7 @@ export function createBattleArtRuntime({fetchImpl = globalThis.fetch,
       creatureEntityIds: [...creatures.keys()],
       loadedImages: [...images].filter(([, entry]) => entry.ready).map(([file]) => file), errors: [...errors]};
   }
-  return Object.freeze({load, preloadDefaults, status, pickupDescriptor, monsterDescriptor,
+  return Object.freeze({load, preloadDefaults, status, pickupDescriptor, monsterDescriptor, monsterEliminationDelay,
     propDescriptor: slot => props.get(slot) || null,
     bubbleDescriptor: () => bubble, blastDescriptor: () => blast,
     heldShieldDescriptor: () => heldShield,
@@ -369,6 +386,7 @@ export function loadBattleArt({springFestival = false} = {}) {
 export const drawBattlePickup = (...args) => runtime.drawPickup(...args);
 export const drawBattleProp = (...args) => runtime.drawProp(...args);
 export const drawBattleMonster = (...args) => runtime.drawMonster(...args);
+export const springMonsterEliminationDelay = game => runtime.monsterEliminationDelay(game);
 export const drawBattleBubble = (...args) => runtime.drawBubble(...args);
 export const drawBattleBlast = (...args) => runtime.drawBlast(...args);
 export const drawHeldShield = (...args) => runtime.drawHeldShield(...args);

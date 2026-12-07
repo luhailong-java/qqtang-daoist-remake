@@ -165,6 +165,13 @@ test('Spring preview selects its paintings without remapping established creatur
   assert.ok(drawMotion(1550));
   assert.match(drawn.at(-1), /normal-defeat-v1\/defeat-03\.png$/);
   assert.equal(drawMotion(1875), false);
+
+  game.time = 1300;
+  actor.boss = true;
+  assert.equal(runtime.monsterEliminationDelay(game), 605);
+  assert.equal(runtime.monsterEliminationDelay({...game, time: 1905}), 0);
+  assert.equal(runtime.monsterEliminationDelay({...game, map: 'courtyard'}), 0);
+  assert.equal(runtime.monsterEliminationDelay({...game, monsters: [{...actor, alive: true}]}), 0);
 });
 
 test('currently used paintings have exact PNG hashes, dimensions and a present generation/provenance chain', async () => {

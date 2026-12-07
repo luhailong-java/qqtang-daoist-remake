@@ -12,7 +12,7 @@ import {createIndependentGameplayPoses,currentGameplayPoseEvents,selectGameplayP
 import {GAME_NAME,GAME_TAGLINE} from './branding.js';
 import {loadSpringResultCharacters,resultCharacterMarkup,resultPresentation,SPRING_RESULT_MOTION} from './result-art.js';
 import {loadTrappedArt,drawTrappedArt,independentBubbleMotion} from './trapped-art.js';
-import {loadBattleArt,drawBattlePickup,drawBattleProp,drawBattleMonster,drawBattleBubble,drawBattleBlast,drawHeldShield,drawRescueCue,observeSpringMonsterMotion} from './render-battle-art.js';
+import {loadBattleArt,drawBattlePickup,drawBattleProp,drawBattleMonster,drawBattleBubble,drawBattleBlast,drawHeldShield,drawRescueCue,observeSpringMonsterMotion,springMonsterEliminationDelay} from './render-battle-art.js';
 import {createSpringBattleEffects} from './spring-battle-effects.js';
 import {PICKUP_FALLBACK_SLOTS} from './battle-art-fallback-data.js';
 import {CLASSIC_PROFILE_PORTRAITS} from './classic-character-identity.js';
@@ -366,7 +366,7 @@ function accept(snapshot){
   syncAudio();if(view==='room')updateChat();
   if(r?.game?.status==='finished'&&!finishSeen.has(r.game.id)){
     const revealDelay=independentBuild&&!reducedBattleMotion.matches&&previousGame?.id===r.game.id
-      &&previousGame.status==='playing'?independentEliminationDelay(r.game):0;
+      &&previousGame.status==='playing'?Math.max(independentEliminationDelay(r.game),springMonsterEliminationDelay(r.game)):0;
     if(showResult(r.game,revealDelay))finishSeen.add(r.game.id);
   }
   if(r?.game&&r.paused&&modal!=='paused'&&!modal)showPaused();
