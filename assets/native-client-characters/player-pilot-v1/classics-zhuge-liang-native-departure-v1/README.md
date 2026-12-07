@@ -15,7 +15,7 @@
 
 ```powershell
 python -B assets/native-client-characters/player-pilot-v1/classics-zhuge-liang-native-departure-v1/prepare.py --check --fixture
-$snapshot = '.artifacts/online-art-20261206/original-result-adventure-isolation-7a57eec8'
+$snapshot = '.artifacts/online-art-20261206/original-result-adventure-isolation-d0d482d8'
 python -B assets/native-client-characters/player-pilot-v1/classics-zhuge-liang-native-departure-v1/prepare.py --check --fixture --base-data "$snapshot/client/data" --base-receipt "$snapshot/combined.json"
 ```
 
