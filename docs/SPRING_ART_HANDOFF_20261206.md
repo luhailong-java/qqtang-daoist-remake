@@ -127,6 +127,8 @@
 
 心意五二零和桃心留迹新增四条已注册脚印路径及 96 个帧位。两款保留各自的原生透明度阶梯、足印窗和方向复用。220 份图像清单合计读回 6,087 个图形资源及 16,401 个非空帧位。商城标签补装后的八条界面条件路径已逐项取证，验证码临时位图单列为运行时生成内容。 [原生脚印动画与读回](../assets/native-client-world/spring-native-heart-pair-footprints-v1/README.md) · [界面条件路径和生成文件](../assets/native-client-ui/spring-native-ui-conditional-literals-v1/README.md)
 
+孙悟空和赵云补齐等待及机关反应的彩色和灰阶衣层，共 8 条路径和 142 个非空帧位。唐僧、武松、孙尚香、刘备、孙二娘和诸葛亮另补齐 17 条已查明的灰阶结算路径和 82 个非空帧位。222 份清单累计于指定客户端静态读回 6,112 个图形资源和 16,625 个非空帧位。 [等待和机关反应](../assets/native-client-characters/player-pilot-v1/classics-sun-zhao-native-wait-v1/README.md) · [六位角色的灰阶结算](../assets/native-client-characters/player-pilot-v1/classics-result-monochrome-second-wave-v1/README.md)
+
 ## 仍待完成的原生美术
 
-20 位默认角色登记的 100 条普通衣层动作中，已有 56 条接入原创画稿并通过静态读回。35 套有世界站走登记的头饰中，25 套已读回。其他装扮类别仍有原生动作缺项。更新器窗口显示和控件可读性待实机核对。原生对局触发、叠放、画面和动画节拍仍需实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+20 位默认角色登记的 100 条普通衣层动作中，已有 60 条接入原创画稿并通过静态读回。35 套有世界站走登记的头饰中，25 套已读回。其他装扮类别仍有原生动作缺项。更新器窗口显示和控件可读性待实机核对。原生对局触发、叠放、画面和动画节拍仍需实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
