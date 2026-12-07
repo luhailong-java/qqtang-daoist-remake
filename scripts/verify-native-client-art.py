@@ -16,6 +16,8 @@ installer = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(installer)
 ROLE15 = ROOT/'assets/native-client-characters/player-pilot-v1/classics-lin-native-locomotion-v1'
 JAR = ROOT/'assets/creatures/spring-native-jar-map-binding-v1'
+RHINO_PORTRAIT = ROOT/'assets/native-client-ui/spring-cloudhorn-rhino-boss-portrait-v1'
+RHINO_PORTRAIT_PATH = 'object/ui/room/char/icon_85.img'
 
 
 def sha(data):
@@ -26,16 +28,34 @@ def record(path):
     return {'file':path.relative_to(ROOT).as_posix(),'sha256':sha(path.read_bytes())}
 
 
+def active_portrait_refinement(package, by_path):
+    manifest_path = RHINO_PORTRAIT/'manifest.json'
+    if not manifest_path.is_file() or RHINO_PORTRAIT_PATH not in by_path:
+        return None
+    manifest = json.loads(manifest_path.read_bytes())
+    entry, = manifest['items']
+    if (manifest['mapId'], manifest['npcId'], manifest['imageId'], entry['nativePath']) != (1606,30014,85,RHINO_PORTRAIT_PATH):
+        raise ValueError('Unexpected native boss portrait refinement')
+    installed,_ = installer.codec.reader.unpack_resource(package,by_path[RHINO_PORTRAIT_PATH])
+    return entry if sha(installed) == entry['sha256'] else None
+
+
 def verify(client, manifest_paths, verified_on=None):
     package = installer.child(client,'data/object.pkg').read_bytes()
     index = installer.child(client,'data/object.idx').read_bytes()
     entries = installer.codec.reader.parse_index(index,len(package))['entries']
     by_path = {e['path'].replace('\\','/').lower():e for e in entries}
+    portrait = active_portrait_refinement(package, by_path)
+    portrait_transaction = RHINO_PORTRAIT/'rhino-portrait-live-overlay-v1/manifest.json'
     seen, batches, resources, patched = set(), [], [], set()
     role_manifest = ROLE15/'manifest.json'
     jar_manifest = JAR/'manifest.json'
     explicitly_requested = set()
     for path in manifest_paths:
+        if path.resolve() == portrait_transaction:
+            if portrait is None:
+                raise ValueError('Expected original boss portrait is absent')
+            continue
         if path.resolve() in (role_manifest, jar_manifest):
             explicitly_requested.add(path.resolve())
             continue
@@ -48,6 +68,10 @@ def verify(client, manifest_paths, verified_on=None):
         count, declared_count, nonempty_count = 0, 0, 0
         for item in manifest['items']:
             key = item['nativePath'].lower()
+            if portrait is not None and key == RHINO_PORTRAIT_PATH:
+                if item['sha256'] != portrait['activeBeforeSha256'] or item['sourceSha256'] != portrait['sourceSha256']:
+                    raise ValueError('The prior installed boss portrait contract differs')
+                item = {**item, **{name:portrait[name] for name in ('file','sha256','frames')}}
             if key in seen:
                 raise ValueError('Two active batches target the same native art')
             seen.add(key)
@@ -136,6 +160,9 @@ def verify(client, manifest_paths, verified_on=None):
     executable = installer.child(client,'Client.exe').read_bytes()
     if executable != original_exe:
         raise ValueError('Client.exe differs from the supplied baseline')
+    if portrait is not None and RHINO_PORTRAIT_PATH not in seen:
+        raise ValueError('Boss portrait refinement lacks its verified ancestor')
+    refinements = [record(RHINO_PORTRAIT/'manifest.json')] if portrait is not None else []
     return {'schemaVersion':1,'verifiedOn':verified_on or date.today().isoformat(),'clientRootAlias':'QQTang-Local/runtime/client-patched',
             'verification':'Static file readback, native image decode and source index comparison; no client executed',
             'batches':batches,'nativeResources':len(resources),
@@ -147,7 +174,8 @@ def verify(client, manifest_paths, verified_on=None):
             'unchangedPackedResources':len(entries)-len(patched),'originalPackagePrefixPreserved':True,
             'installedPackageSha256':sha(package),'installedIndexSha256':sha(index),
             'clientExeSha256':sha(executable),'clientExeUnchanged':True,
-            'nativeRuntimeVerified':False,'userVisualAccepted':False,'resources':resources}
+            'nativeRuntimeVerified':False,'userVisualAccepted':False,'resources':resources,
+            'activeRefinements':refinements}
 
 
 def main():

@@ -159,12 +159,18 @@ def verify_client(root, images, receipt):
         indexed = {canonical(entry['path']): entry for entry in entries}
         if len(entries) != len(indexed):
             raise ValueError('Active object index contains ambiguous canonical paths')
-        for name, (relative, storage, _, _, expected) in images.items():
+        for name, (relative, storage, _, original, expected) in images.items():
             path = inside(root, relative)
             if (name in indexed) != (storage == 'packed') or (path.exists() if storage == 'packed' else not path.is_file()):
                 raise ValueError(f'Active UI storage changed or a loose file shadows the pack: {relative}')
             data = reader.unpack_resource(package, indexed[name])[0] if storage == 'packed' else path.read_bytes()
-            if digest(data) != expected:
+            actual = digest(data)
+            if actual != expected and name == 'object/ui/room/char/icon_85.img':
+                read_refinement = runpy.run_path(str(ROOT / 'scripts/verify-native-client-art.py'))['active_portrait_refinement']
+                refinement = read_refinement(package, indexed)
+                if refinement and (refinement['activeBeforeSha256'], refinement['sourceSha256']) == (expected, original):
+                    expected = refinement['sha256']
+            if actual != expected:
                 raise ValueError(f'Active UI graphic differs from its authored hash: {relative}')
         for name, row in receipt['absentQualifiedPaths'].items():
             if name in indexed or inside(root, row['registeredPath']).exists():

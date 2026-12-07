@@ -1,0 +1,119 @@
+{
+  "sourcePackageSha256": "3f5a8dfe0f629bd8bbd02ea81226f69be968e1e4c5d737ac78439a7221c1188a",
+  "sourceIndexSha256": "7f26487ceef121ab4352fab8d26051ddb88c8db8fc591c4ac4f267ac5c6e355e",
+  "resources": {
+    "object/ui/room/char/icon_85.img": {
+      "sourceSha256": "eeff77d617877ff4a181bb89254559c9034a12fe46447ffa227af169ffb06226",
+      "sourceCompressedSha256": "0b1c2dc3f6582c242542b20acc518fe8ec69fc10686ea04b3ccca9092657331e",
+      "byteLength": 9143,
+      "directionCount": 1,
+      "frameCount": 1,
+      "framing": [
+        {
+          "offset": 0,
+          "hex": "5151461a44494d47000001001800000001000000010000000000000000000000370000003700000000000000000000000000000003000000370000003700000070000000"
+        },
+        {
+          "offset": 9143,
+          "hex": ""
+        }
+      ],
+      "frames": [
+        {
+          "index": 0,
+          "size": [
+            55,
+            55
+          ],
+          "offset": [
+            0,
+            0
+          ],
+          "pixelMode": 3,
+          "payloadSha256": "4d69c73842934c07644bef84a44f641841cc834435e17ebccd80213d43ff214e",
+          "alpha": {
+            "8": {
+              "bounds": [
+                0,
+                0,
+                55,
+                55
+              ],
+              "visiblePixels": 3005
+            },
+            "32": {
+              "bounds": [
+                0,
+                0,
+                55,
+                55
+              ],
+              "visiblePixels": 3001
+            }
+          }
+        }
+      ]
+    }
+  },
+  "sourceArchiveSha256": "fd9d80320605bebbe6c5d42fa182dfbe74486405fa3718093513b10969fabec7",
+  "originalPackageOffset": 32781020,
+  "route": {
+    "staticModuleCount": 16,
+    "numericConsumer": {
+      "module": "QQTang-Local/runtime/client-patched/res/uiRes/uiGame.pyc",
+      "scope": "?.ui_InitPVEBoss",
+      "formatter": "object/ui/room/char/icon_%d.img",
+      "bytecodeSha256": "907da26c0e53a823c2501400e0f3d9af4b4c5a013adc9336a5351003463e8f87"
+    },
+    "sourceModuleSha256": "29519f46bb94ebbf722f48bc8f83f118936251425204e811022cc43f990437d9",
+    "constantAndAttributeOffsets": {
+      "Win_SetImg": 187,
+      ".BossPortrait": 193,
+      "object/ui/room/char/icon_%d.img": 197,
+      "m_iImageID": 207
+    },
+    "formatAndCallOffset": 210,
+    "otherExactLiteralConsumers": [],
+    "otherRoomSelectors": [
+      {
+        "module": "QQTang-Local/runtime/client-patched/res/uiRes/uiGame.pyc",
+        "scope": "?.ui_InitPVEPlayer",
+        "formatter": "object/ui/room/char/icon_%s.img",
+        "bytecodeSha256": "5fe4241f9294916ad1700fc67d9d7b56c1066f84dd6483e60adaa361a73f4f96"
+      },
+      {
+        "module": "QQTang-Local/runtime/client-patched/res/uiRes/uiRoom.pyc",
+        "scope": "?.ui_UpdateRole",
+        "formatter": "object/ui/room/char/icon_%s.img",
+        "bytecodeSha256": "3046d60000b4262ded852fc0cccdd61e6d36d31b45015feb8fb86090dc74b648"
+      }
+    ],
+    "rosterAliasIncludes85": false,
+    "stockPortraitPayloadAliases": 1,
+    "scannedNativeBinaries": 40,
+    "nativeExactLiteralMatches": []
+  },
+  "priorRouteAudit": {
+    "file": "assets/native-client-ui/room-extra-reference/extra-icon-source-semantics.json",
+    "sha256": "476aded837773e3db538c9f29b1d8cd4489f092eaa71dfe7ef5202b97b8b3687"
+  },
+  "imageIdEvidence": {
+    "file": "assets/creatures/spring-native-cloudhorn-rhino-role85-v1/imageid-evidence.json",
+    "sha256": "0626c054aab6eb142ae345a92b88b81a148f6f3e21995a8842a48dfae9e3d69d"
+  },
+  "resolvedBossRow": {
+    "mapId": 1606,
+    "npcId": 30014,
+    "imageId": 85,
+    "isBoss": true,
+    "matchingRows": 1
+  },
+  "stockImageSource": {
+    "nativePath": "object/ui/room/char/icon_85.img",
+    "sha256": "eeff77d617877ff4a181bb89254559c9034a12fe46447ffa227af169ffb06226"
+  },
+  "approvedActiveBefore": {
+    "file": "assets/native-client-ui/login-v1/patch/object/ui/room/char/icon_85.img",
+    "sha256": "76882d6a3112fbf3a83e3d28e9284944f9bc3f8bf8b84fd82ca19d5db2b862eb"
+  }
+}
