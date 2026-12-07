@@ -30,9 +30,15 @@ MIRROR = Image.Transpose.FLIP_LEFT_RIGHT
 ROW_CUTS = {(30057,'ends'):(0,260,510,724), (30066,'ends'):(0,450,840,1247)}
 
 
-def check_relation(action, frames):
+def check_relation(action, frames, duplicate_from):
     keys = [(image.size,image.tobytes()) for image in frames]
-    require(len(set(keys))==len(keys),f'{action}: two previously independent poses now repeat')
+    first_position = {}
+    repeats = {}
+    for index, key in enumerate(keys):
+        first = first_position.setdefault(key,index)
+        if index != first:
+            repeats[index] = first
+    require(repeats==duplicate_from,f'{action}: exact pose repetition differs from the donor')
     reflected = [(image.size,image.transpose(MIRROR).tobytes()) for image in frames]
     mirrored = {(i,j) for i,key in enumerate(reflected) for j in range(i+1,len(frames)) if key==keys[j]}
     expected = {(i,i+12) for i in range(6)} if action=='walk' else set()
@@ -42,16 +48,19 @@ def check_relation(action, frames):
 def pick_cel(action, i):
     if action=='stand':
         return 'idle',i
-    if action=='die':
-        return 'ends',i
     direction,tick = divmod(i,6)
     return 'walk',(2 if direction==3 else direction)*6+tick
 
 
-def place_cycle(action, originals, sheets):
+def place_cycle(action, originals, sheets, duplicate_from):
     frames,provenance = {}, {}
+    retreat_poses = iter(range(len(originals)))
     for i,original in enumerate(originals):
-        if action=='walk' and 12<=i<18:
+        if i in duplicate_from:
+            source = duplicate_from[i]
+            frames[i] = frames[source]
+            provenance[i] = {'reusedFrom':source}
+        elif action=='walk' and 12<=i<18:
             frames[i] = frames[i-12].transpose(MIRROR)
             provenance[i] = {'mirroredFrom':i-12}
         else:
@@ -59,6 +68,8 @@ def place_cycle(action, originals, sheets):
                 atlas,cell = 'front-repair',i-18
             elif action=='walk' and 3<=i<6 and 'east-repair' in sheets:
                 atlas,cell = 'east-repair',i-3
+            elif action=='die':
+                atlas,cell = 'ends',next(retreat_poses)
             else:
                 atlas,cell = pick_cel(action,i)
             art,bounds = sheets[atlas][cell]
@@ -67,7 +78,8 @@ def place_cycle(action, originals, sheets):
     return frames,provenance
 
 
-def compile_bank(folder, target, action, donor, sheets, check, *, donor_hash=None, donor_shape=None):
+def compile_bank(folder, target, action, donor, sheets, check, *, donor_hash=None, donor_shape=None,
+                 duplicate_from=None):
     info,_ = NATIVE['inspect_native'](donor,metadata_only=True)
     width,height = info['declaredCanvas']
     slots = info['frames']
@@ -77,10 +89,11 @@ def compile_bank(folder, target, action, donor, sheets, check, *, donor_hash=Non
             and all(not slot['empty'] and slot['pixelMode']==3 for slot in slots),
             f'{action}: fixed bank geometry changed')
     originals = [NATIVE['decode_native_frame'](donor,slot) for slot in slots]
-    check_relation(action,originals)
-    placed,provenance = place_cycle(action,originals,sheets)
+    duplicates = duplicate_from or {}
+    check_relation(action,originals,duplicates)
+    placed,provenance = place_cycle(action,originals,sheets,duplicates)
     packed,_,frames = NATIVE['replace_frames'](donor,placed)
-    check_relation(action,[image for _,image in frames])
+    check_relation(action,[image for _,image in frames],duplicates)
     columns = 3 if action=='die' else 6
     rows = (len(slots)+columns-1)//columns
     contact = Image.new('RGBA',(width*columns,height*rows),'#263f35')

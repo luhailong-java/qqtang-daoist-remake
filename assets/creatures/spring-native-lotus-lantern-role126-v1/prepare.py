@@ -18,17 +18,28 @@ ROOT = HERE.parents[2]
 DESIGNS = ((30078, 155, 35501), (30079, 156, 35601))
 
 
-def sheet(entity, name, check, *, folder=HERE, grid=None, reference=None, row_cuts=None, col_cuts=None, minimum_alpha=18):
-    stem = f'{entity}-{name}'
-    source = folder / (stem+'.png')
-    prompt = folder / (stem+'-prompt.txt')
-    output = folder / (stem+'-tool-output.txt')
+def record_generation(source, size, references, check):
+    stem = source.stem
+    prompt = source.with_name(stem+'-prompt.txt')
+    output = source.with_name(stem+'-tool-output.txt')
     provider_filename = output.read_text(encoding='ascii').strip()
     require(re.fullmatch(r'exec-[a-f0-9-]{36}\.png', provider_filename), f'Missing original image receipt for {stem}')
+    IO['json_write'](source.with_suffix('.png.generation.json'),{**IO['record'](source),
+        'provider':'built-in image_gen','reportedModel':None,'reportedQuality':None,
+        'toolOutput':provider_filename,'transparentBackgroundRequested':True,'size':list(size),
+        'prompt':IO['record'](prompt),'references':[IO['record'](path) for path in references]},check)
+
+
+def sheet(entity, name, check, *, folder=HERE, grid=None, reference=None, references=None,
+          row_cuts=None, col_cuts=None, minimum_alpha=18):
+    stem = f'{entity}-{name}'
+    source = folder / (stem+'.png')
     identity = ROOT / f'assets/maps/exploration/creatures/{entity}-master-v1.png'
-    if reference is None:
-        reference = {'half1': MOSS/'30082-move.png', 'half2': MOSS/'30082-repair.png',
-                     'idle': HERE/f'{entity}-half1.png'}[name]
+    if references is None:
+        if reference is None:
+            reference = {'half1': MOSS/'30082-move.png', 'half2': MOSS/'30082-repair.png',
+                         'idle': HERE/f'{entity}-half1.png'}[name]
+        references = (identity, reference)
     with Image.open(source) as image:
         require(image.mode == 'RGBA' and image.getchannel('A').getextrema()[0] == 0,
                 f'No true alpha in returned sheet {stem}')
@@ -51,11 +62,8 @@ def sheet(entity, name, check, *, folder=HERE, grid=None, reference=None, row_cu
                 cel = tile.crop(box)
                 cel.putalpha(alpha.crop(box).point(lambda a:a if a>=minimum_alpha else 0))
                 cells.append((cel,[left+box[0],top+box[1],left+box[2],top+box[3]]))
-        size = list(image.size)
-    IO['json_write'](source.with_suffix('.png.generation.json'),{**IO['record'](source),
-        'provider':'built-in image_gen','reportedModel':None,'reportedQuality':None,
-        'toolOutput':provider_filename,'transparentBackgroundRequested':True,'size':size,
-        'prompt':IO['record'](prompt),'references':[IO['record'](identity),IO['record'](reference)]},check)
+        size = image.size
+    record_generation(source, size, references, check)
     return cells
 
 
