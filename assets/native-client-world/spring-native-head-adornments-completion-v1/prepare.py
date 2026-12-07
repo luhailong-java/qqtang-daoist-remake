@@ -17,6 +17,7 @@ ROOT = HERE.parents[2]
 HALO = runpy.run_path(str(HERE.parent/'spring-native-clear-sky-halo-v1/prepare.py'))
 SHARED, IO, CODEC, READER = (HALO[key] for key in ('SHARED','IO','CODEC','READER'))
 ITEM_IDS = {2001:66,2045:67,2358:70,2708:95,2886:94,3636:87,3776:88,4134:74,4556:97}
+RELEASE_ITEMS = tuple(item for item in ITEM_IDS if item != 4134)
 FLIPPED_EAST = {2358, 2886}
 ALPHA_LUT = [(((value*32+127)//255)*255+16)//32 for value in range(256)]
 
@@ -182,7 +183,7 @@ def preview(frames, pictures, actors):
     return board
 
 
-def build(ids, check):
+def build(ids, check, directory_name):
     existing=IO['read'](HALO['SOURCE'])
     registry=IO['read'](SHARED['CATALOG'])
     actors=SHARED['load_actors'](existing['previewRoleLayers'])
@@ -239,7 +240,7 @@ def build(ids, check):
                 items.append({**common,**IO['write'](directory/Path(path).name,payload,check),'frames':frames})
                 contracts.append({**common,'metadata':meta})
                 originals[path]=raw
-    root=HERE/('loose-overlay' if len(ids)==len(ITEM_IDS) else 'selected-'+ '-'.join(map(str,ids)))
+    root=HERE/directory_name
     contract=IO['json_write'](root/'source-contract.json',{'schemaVersion':1,'sourceArchiveSha256':registry['sourceArchiveSha256'],'items':contracts},check)
     report=IO['json_write'](root/'render-evidence.json',{'schemaVersion':1,'layerDepthConfig':existing['layerDepthConfig'],'items':reports},check)
     manifest=root/'manifest.json'
@@ -276,12 +277,19 @@ if __name__=='__main__':
     cli=argparse.ArgumentParser(description=__doc__)
     cli.add_argument('--check',action='store_true')
     cli.add_argument('--fixture',action='store_true')
-    cli.add_argument('--item',type=int,action='append',choices=ITEM_IDS)
+    selection=cli.add_mutually_exclusive_group()
+    selection.add_argument('--item',type=int,action='append',choices=ITEM_IDS)
+    selection.add_argument('--release',action='store_true',help='Keep the lotus umbrella already verified in the shared base')
     args=cli.parse_args()
-    args.item=args.item or list(ITEM_IDS)
-    if len(set(args.item))!=len(args.item):
+    item_ids=args.item or (RELEASE_ITEMS if args.release else list(ITEM_IDS))
+    if len(set(item_ids))!=len(item_ids):
         cli.error('An item may only be selected once')
-    output,proof,originals,items=build(args.item,args.check)
+    name='loose-overlay'
+    if args.release:
+        name='release-overlay'
+    if args.item:
+        name='selected-'+ '-'.join(map(str,item_ids))
+    output,proof,originals,items=build(item_ids,args.check,name)
     if args.fixture:
         exercise(output,proof,originals,items,args.check)
     print(f'{len(items)} wearable graphics and {sum(len(item["frames"]) for item in items)} native positions verified.')
