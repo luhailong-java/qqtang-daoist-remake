@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "tool": "image_gen__imagegen",
+  "backend": "codex built-in",
+  "requestedConfiguration": {
+    "schema_version": 1,
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.6",
+    "selection": "latest_officially_verified_target",
+    "preferred_route": "builtin",
+    "verified_on": "2026-12-06",
+    "sources": {
+      "release": "https://openai.com/index/introducing-images-2-6/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst",
+      "quality": "https://developers.openai.com/api/docs/guides/image-generation#size-and-quality-options"
+    },
+    "evidenceBoundary": "The current official Image generation guide explicitly supports max for 2.6 Sunburst. The Create image reference still lists only 2.5 in its model-specific note. Built-in image_gen exposes no model or quality selectors; record the actual model and quality only when the tool discloses them. This update used public documentation and did not call an image API."
+  },
+  "configurationSha256": "26182e475f61cfb1441ef7ca5d994b28545166392d27e2f5433ccce416953e74",
+  "actualModel": null,
+  "actualQuality": null,
+  "transparentBackground": true,
+  "referencedImages": [
+    {
+      "file": "assets/characters/classics-independent-battle-v1/zhao-yun/turnaround-v1.png",
+      "sha256": "fd4aac67460082559523fc6ed312474b9c691d6dbe35170b42c49beb302896aa"
+    },
+    {
+      "file": "assets/characters/classics-masters-v1/zhao-yun/master-rgba.png",
+      "sha256": "0d44828c226510dc0377d861f39cfd4e43d382e049c29a3c4ffbc48197c3ef26"
+    }
+  ],
+  "outputFile": "assets/native-client-characters/player-pilot-v1/classics-zhao-yun-native-default-stand-v1/head-layers-master.png",
+  "sha256": "fd8d3171e0b166d50ff4065dfd7defdc1ab6ad2324515dfb754dd978c676b266",
+  "originalOutput": "C:\\Users\\luyua\\.codex\\generated_images\\01a24bff-1eb1-7850-9865-bf6738c55aa5\\exec-4630aa9a-0a8d-4318-aa08-34ec0dff1534.png",
+  "prompt": "Create an original production 2D separated game sprite-layer sheet of project-owned Zhao Yun from both attached owned references. Preserve the exact youthful clean-shaven identity, silver and pale gold cloud ornament, deep cyan teal cloth, white fabric, dark hair and compact Q-style rendering. Do not show weapons, backgrounds, text, grids or extraneous props. TRUE transparent RGBA, generous empty gutters, isolated assets with no cells touching. Each horizontal row has exactly four evenly spaced distinct images in fixed left-to-right order: screen RIGHT profile, true BACK (no front facial features), screen LEFT profile, directly facing FRONT. In a profile the front is one nose oriented in the correct direction; view angles must match the source. Paint crisp, restrained details that remain legible when reduced to the native windows. Use a generic dark canvas ONLY as tool display of transparent negative space, every requested material cutout should have genuine transparent background including internal openings. This art is for compositable character layers, every part separately isolated. Exactly FOUR columns × THREE rows, landscape canvas with 12 transparent individual cutouts. Row ONE: 4 hollow standalone short silver Zhao Yun helmets with a very compact broad swept ivory-white horsehair plume tucked CLOSE to the crown, muted gold embossed cloud rim, deep teal jade band, front gold jade clasp, and 2 shallow ear guards. BRIM MUST ARCH OVER a LARGE entirely transparent face opening below it, faceless AND no black interior fill. Front top half helmet and side cheek guards enter around a face, leaving central lower half transparent and open at bottom; side helmet has visible single ear guard toward back not covering the nose, correct mirrored facing; back helmet is full silver shell from behind, encloses skull and hides face; plume should be about 12–16% of helmet height, sweeping horizontally so the overall packed silhouette is wide, not vertically tall. Row TWO: 4 standalone dark brown-black sculpted hair groups matching under this helmet, no cap or face. Front should have a thin slightly raised parted black fringe at the top plus two black temple locks down the sides, leaving the entire eye/face area transparent. Sides have one near-side dark temple strand around hairline and rear head hair, face side stays open clear. Back is solid short neat dark hair seen from behind down to nape. Row THREE: 4 clean-shaven standalone face/base plates, exactly round broad juvenile eye area with ear/nape on face silhouette. Very pale warm ivory skin, large deep brown eyes and strong brows, tiny calm mouth, no beard/moustache. Right profile faces right, left profile faces left, FRONT face clearly cheerful brown eyes. BACK row cell of this face row only contains a plain blank warm ivory rounded back/ear skin plate, zero facial features. Do not include hair on any face row, neck long tip, shoulders, whole body or anything outside each layer. The front and side crown piece and hair fringe must have open inner edges so the eyes and face plate can remain visible during overlay."
+}

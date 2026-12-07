@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "tool": "image_gen__imagegen",
+  "backend": "codex built-in",
+  "requestedConfiguration": {
+    "schema_version": 1,
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "max",
+    "builtin_product": "ChatGPT Images 2.6",
+    "selection": "latest_officially_verified_target",
+    "preferred_route": "builtin",
+    "verified_on": "2026-12-06",
+    "sources": {
+      "release": "https://openai.com/index/introducing-images-2-6/",
+      "model": "https://developers.openai.com/api/docs/models/gpt-image-2.6-sunburst",
+      "quality": "https://developers.openai.com/api/docs/guides/image-generation#size-and-quality-options"
+    },
+    "evidenceBoundary": "The current official Image generation guide explicitly supports max for 2.6 Sunburst. The Create image reference still lists only 2.5 in its model-specific note. Built-in image_gen exposes no model or quality selectors; record the actual model and quality only when the tool discloses them. This update used public documentation and did not call an image API."
+  },
+  "configurationSha256": "26182e475f61cfb1441ef7ca5d994b28545166392d27e2f5433ccce416953e74",
+  "actualModel": null,
+  "actualQuality": null,
+  "transparentBackground": true,
+  "referencedImages": [
+    {
+      "file": "assets/characters/classics-independent-battle-v1/zhao-yun/turnaround-v1.png",
+      "sha256": "fd4aac67460082559523fc6ed312474b9c691d6dbe35170b42c49beb302896aa"
+    },
+    {
+      "file": "assets/characters/classics-masters-v1/zhao-yun/master-rgba.png",
+      "sha256": "0d44828c226510dc0377d861f39cfd4e43d382e049c29a3c4ffbc48197c3ef26"
+    }
+  ],
+  "outputFile": "assets/native-client-characters/player-pilot-v1/classics-zhao-yun-native-default-stand-v1/armor-layers-master.png",
+  "sha256": "9ce0d850291ad969dfb6a4fa823adbf995f3b9ef11ca3e9c6377fb0d3cdb9c17",
+  "originalOutput": "C:\\Users\\luyua\\.codex\\generated_images\\01a24bff-1eb1-7850-9865-bf6738c55aa5\\exec-374a1854-c5aa-4c9e-9a49-82956d72c92b.png",
+  "prompt": "Create an original production 2D separated game sprite-layer sheet of project-owned Zhao Yun from both attached owned references. Preserve the exact youthful clean-shaven identity, silver and pale gold cloud ornament, deep cyan teal cloth, white fabric, dark hair and compact Q-style rendering. Do not show weapons, backgrounds, text, grids or extraneous props. TRUE transparent RGBA, generous empty gutters, isolated assets with no cells touching. Each horizontal row has exactly four evenly spaced distinct images in fixed left-to-right order: screen RIGHT profile, true BACK (no front facial features), screen LEFT profile, directly facing FRONT. In a profile the front is one nose oriented in the correct direction; view angles must match the source. Paint crisp, restrained details that remain legible when reduced to the native windows. Use a generic dark canvas ONLY as tool display of transparent negative space, every requested material cutout should have genuine transparent background including internal openings. This art is for compositable character layers, every part separately isolated. Exactly FOUR columns × TWO rows, wide landscape atlas with 8 isolated parts. Top row four standalone Zhao Yun compact silver armor torso overlays, from collar to waistband only, cropped naturally with full clean shape, NO head, neck skin, hands, exposed arms, spears, long cape trailing far outside the shoulders, shoes or legs. Reference Zhao Yun's compact split armor corslet, gold cloud collar clasp, gold trim and single vermilion sash with small central knot, teal inner collar. The short cloud plate and neckline may show over the little native body base. In the two side-view poses make the corslet side silhouette diagonal to match collar side and keep the garment bust 4:3. Back view replace chest plates centrally with a tidy deep cyan layered cape plate and one single pale gold cloud line. Front view show both shoulders and silver breastplate plus the central red sash clearly on a compact silhouette. Lower row is only the four short lower pant-cuff overboot armor overlays for native legs, like two matching ivory cloth slivers and muted golden guarded cuffs. No entire boots or pants. Their aspect ratio is about 2.2:1 wide and short, front/back shows two subtle side-by-side guards with a shallow notch, profile views show overlapping pair with visible opening between them. Ground contact under the guards is entirely transparent. A strong clean look legible in an 11×6 pixel side or a 16×5 pixel front game aperture. Keep own design consistent with the armor above, no novelty."
+}
