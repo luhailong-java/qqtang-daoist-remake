@@ -109,8 +109,10 @@
 
 墨角蝠童、枫甲螳童和青瓦檐灵补齐 15 条动作路径及 207 个非空帧位，覆盖 1608、1610、1618、1619 的 14 处放置。209 份清单的联合静态读回覆盖 5,997 个图形资源和 15,381 个非空帧位。固定 49 张探险关卡的 467 个放置中，434 个已换完有源可核的动作路径。 [墨角蝠童](../assets/creatures/spring-native-adventure-trio-role77-116-v1/DELIVERY.md) · [枫甲螳童和青瓦檐灵](../assets/creatures/spring-native-adventure-trio-role27-v1/DELIVERY.md) · [联合装配读回](../assets/native-client-characters/player-pilot-v1/classics-guan-yu-native-defeats-v1/installation-receipt.json)
 
+貂蝉和小乔新增胜利、退场和结算落败的原创原生动作，共 6 条路径、23 个非空帧位。210 份清单的联合静态读回覆盖 6,003 个图形资源及 15,404 个非空帧位。 [逐帧交付](../assets/native-client-characters/player-pilot-v1/classics-diao-xiao-native-results-v1/README.md) · [装配读回](../assets/native-client-characters/player-pilot-v1/classics-diao-xiao-native-results-v1/installation-receipt.json)
+
 ## 仍待完成的原生美术
 
 探险仍有 33 处放置待换完已有动作。六个独占外观 120–125 占 11 处，白瓷瓶灵和夜翎骨鸮占 6 处，镇林木魁、砂鼎铜兽、玄潮蚌王和墨羽判使占 12 处，断岚鹫侯、雪角麒尊、昼轮鹤君和守岳石熊占 4 处。 [逐关放置和动作登记](../assets/creatures/spring-native-adventure-npc-placement-audit-v1/evidence.json)
 
-20 位默认角色登记的 100 条普通衣层动作中，29 条已接入原创画稿并通过静态读回。35 套有世界站走登记的头饰中，20 套已读回，另 15 套待绘。其他装扮类别仍有原生动作缺项。更新器底图已有原画，实机显示待核。四个直接点名的同版特效配方待补来源。原生对局触发、叠放、画面和动画节拍仍需实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+20 位默认角色登记的 100 条普通衣层动作中，35 条已接入原创画稿并通过静态读回。35 套有世界站走登记的头饰中，20 套已读回，另 15 套待绘。其他装扮类别仍有原生动作缺项。更新器底图已有原画，实机显示待核。四个直接点名的同版特效配方待补来源。原生对局触发、叠放、画面和动画节拍仍需实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
