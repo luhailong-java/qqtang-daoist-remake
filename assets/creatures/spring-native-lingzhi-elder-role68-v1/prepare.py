@@ -208,7 +208,7 @@ def build(geometry, fixed, check):
     return items, sources
 
 
-def overlay(base, folder, items, sources, check):
+def overlay(base, folder, items, sources, check, *, purpose='Original Lingzhi Cap Elder NPC30006'):
     data, index, rows = FIT['package'](base)
     entries = SILK['entries_by_path'](rows)
     for source in sources:
@@ -222,7 +222,7 @@ def overlay(base, folder, items, sources, check):
                 'items': sources}
     proof = IO['json_write'](folder / 'source-contract.json', contract, check)
     manifest = folder / 'manifest.json'
-    IO['json_write'](manifest, {'schemaVersion': 1, 'purpose': 'Original Lingzhi Cap Elder NPC30006',
+    IO['json_write'](manifest, {'schemaVersion': 1, 'purpose': purpose,
                                'sourceContract': proof, 'items': items}, check)
     return manifest, contract
 
