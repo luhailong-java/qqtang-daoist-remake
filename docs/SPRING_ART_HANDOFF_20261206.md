@@ -11,11 +11,12 @@
 
 在指定客户端 `QQTang-Local/runtime/client-patched` 对 102 份清单做联合静态读回，确认 5,526 个图形资源、8,750 个非空帧位，其中 1,657 个包内资源和 3,869 个松散资源。377 张留存地图中 609 个有放置记录且能解码的站立资源已全部替换，覆盖 163,296 个放置位。85 个有放置记录且具有正生命期的爆毁资源全部替换。376 条选图目录记录使用的 325 个唯一预览路径均已换用原创画面并读回。统计对应最后一批地图破坏安装的快照，原生实机画面待验收。 [地图覆盖读回](../assets/maps/spring-native-final-carts-break-v1/map-coverage-receipt.json)
 
-降雷、气拳、死镰与引路云灯装配后的联合读回包含 108 份清单、5,561 个图形资源和 9,308 个非空帧位。 [引路云灯安装读回](../assets/native-client-effects/spring-native-four-way-guide-v1/installation-receipt.json)
+加入降雷、气拳、死镰、引路云灯、张飞灰阶动作和新机关触发后，联合静态读回包含 111 份清单、5,574 个图形资源和 9,407 个非空帧位。 [机关触发后的安装读回](../assets/maps/spring-native-active-trigger-finish-v1/installation-receipt.json)
 
 | 本次交付 | 逐图路径、用途与验收 |
 | --- | --- |
 | 张飞待机与机关触发，31 帧位 | [张飞动作](../assets/native-client-characters/player-pilot-v1/classics-zhang-fei-idle-trigger-v1/README.md) |
+| 张飞原生灰阶分支，待机、触发及胜负 47 帧 | [张飞灰阶动作](../assets/native-client-characters/player-pilot-v1/classics-zhang-fei-monochrome-v1/README.md) |
 | 关羽四向站立和行走，冠巾与脸谱 56 帧位，衣袍与腿层 56 帧位 | [关羽冠脸](../assets/native-client-characters/player-pilot-v1/classics-guan-yu-native-head-motion-v1/README.md) · [衣袍与腿层](../assets/native-client-characters/player-pilot-v1/classics-guan-yu-native-robe-motion-v1/README.md) |
 | 攻击、毒息、火、冰与雷五个预警，12 种战斗道具提示，15 种探险消耗品提示 | [战斗预警](../assets/native-client-effects/spring-native-combat-warnings-v1/README.md) · [对局道具](../assets/native-client-effects/spring-native-consumable-cues-v1/DELIVERY.md) · [探险消耗品](../assets/native-client-effects/spring-native-adventure-consumable-cues-v1/DELIVERY.md) |
 | 降雷与散弧 14 帧、气拳和死镰 88 帧、四向引路云灯 16 帧 | [降雷和散弧](../assets/native-client-effects/spring-native-ground-lightning-v1/DELIVERY.md) · [气拳与死镰](../assets/native-client-effects/spring-native-qi-and-scythe-v1/README.md) · [四向引路云灯](../assets/native-client-effects/spring-native-four-way-guide-v1/README.md) |
@@ -26,6 +27,7 @@
 | 坦克物件、城镇和探险石台共 18 张可见破坏帧，并保留 3 个原生空位 | [逐帧用途及原生格式](../assets/maps/spring-native-tank-and-ornament-breaks-v1/DELIVERY.md) · [安装读回](../assets/maps/spring-native-tank-and-ornament-breaks-v1/installation-receipt.json) |
 | 水域与练习图共 22 帧破坏，覆盖 29 张图 | [水域和练习破坏](../assets/maps/spring-native-water-break-continuation-v1/README.md) · [安装读回](../assets/maps/spring-native-water-break-continuation-v1/installation-receipt.json) |
 | 收齐其余 23 个爆毁资源及推箱红封机关触发 | [轨道浮雕与石台](../assets/maps/spring-native-rail-relief-stone-breaks-v1/DELIVERY.md) · [坦克](../assets/maps/spring-native-final-tank-breaks-v1/README.md) · [练习物件](../assets/maps/spring-native-practice-ornament-breaks-v1/README.md) · [轨车与节候道具](../assets/maps/spring-native-rail-and-season-breaks-v1/README.md) · [朱焰箱](../assets/maps/spring-native-final-box-breaks-v1/README.md) · [霜晶箱](../assets/maps/spring-native-ice-box-break-v1/README.md) · [末三件推箱与红封机关](../assets/maps/spring-native-final-carts-break-v1/README.md) |
+| 水玉符、探险叠叶和两件石龛共 21 帧机关触发，覆盖 637 个放置点 | [四条水系与遮蔽物序列](../assets/maps/spring-native-active-trigger-finish-v1/README.md) |
 | 50 个探险关卡共用的 12 张原创章节图，6 张矿洞图、随机地图卡、水面 01 和最后三张注册选图 | [探险选图](../assets/native-client-ui/spring-native-pve-map-previews-v1/README.md) · [矿洞选图](../assets/native-client-ui/spring-native-mine-room-previews-v1/README.md) · [随机入口](../assets/native-client-ui/spring-native-random-room-preview-v1/README.md) · [水面 01](../assets/native-client-ui/spring-native-water01-room-preview-v1/README.md) · [黄金甲内外城和水面 17](../assets/native-client-ui/spring-native-last-room-previews-v1/README.md) |
 
 赤陶罐妖和云角玉犀各有七张原创姿势，原生绑定仍需要同版本的 `battlefield_map1603.xml` 与 `battlefield_map1606.xml` 授权导出，以确定各自的 `ImageID`。原生角色装备组合、独立机关触发、战斗特效和实机的遮挡、可读性及播放速度仍有验收工作。 [怪物绑定证据](../assets/creatures/spring-native-npc-world-route-audit-v1/README.md)
