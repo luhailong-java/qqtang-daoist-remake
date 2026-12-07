@@ -11,11 +11,14 @@
 
 在指定客户端 `QQTang-Local/runtime/client-patched` 对 102 份清单做联合静态读回，确认 5,526 个图形资源、8,750 个非空帧位，其中 1,657 个包内资源和 3,869 个松散资源。377 张留存地图中 609 个有放置记录且能解码的站立资源已全部替换，覆盖 163,296 个放置位。85 个有放置记录且具有正生命期的爆毁资源全部替换。376 条选图目录记录使用的 325 个唯一预览路径均已换用原创画面并读回。统计对应最后一批地图破坏安装的快照，原生实机画面待验收。 [地图覆盖读回](../assets/maps/spring-native-final-carts-break-v1/map-coverage-receipt.json)
 
+降雷、气拳、死镰与引路云灯装配后的联合读回包含 108 份清单、5,561 个图形资源和 9,308 个非空帧位。 [引路云灯安装读回](../assets/native-client-effects/spring-native-four-way-guide-v1/installation-receipt.json)
+
 | 本次交付 | 逐图路径、用途与验收 |
 | --- | --- |
 | 张飞待机与机关触发，31 帧位 | [张飞动作](../assets/native-client-characters/player-pilot-v1/classics-zhang-fei-idle-trigger-v1/README.md) |
 | 关羽四向站立和行走，冠巾与脸谱 56 帧位，衣袍与腿层 56 帧位 | [关羽冠脸](../assets/native-client-characters/player-pilot-v1/classics-guan-yu-native-head-motion-v1/README.md) · [衣袍与腿层](../assets/native-client-characters/player-pilot-v1/classics-guan-yu-native-robe-motion-v1/README.md) |
 | 攻击、毒息、火、冰与雷五个预警，12 种战斗道具提示，15 种探险消耗品提示 | [战斗预警](../assets/native-client-effects/spring-native-combat-warnings-v1/README.md) · [对局道具](../assets/native-client-effects/spring-native-consumable-cues-v1/DELIVERY.md) · [探险消耗品](../assets/native-client-effects/spring-native-adventure-consumable-cues-v1/DELIVERY.md) |
+| 降雷与散弧 14 帧、气拳和死镰 88 帧、四向引路云灯 16 帧 | [降雷和散弧](../assets/native-client-effects/spring-native-ground-lightning-v1/DELIVERY.md) · [气拳与死镰](../assets/native-client-effects/spring-native-qi-and-scythe-v1/README.md) · [四向引路云灯](../assets/native-client-effects/spring-native-four-way-guide-v1/README.md) |
 | 17 件高频场景物件，矿洞驿牌与地毯边，城镇朱门神龛 | [高频地图物件](../assets/maps/spring-native-frequent-props-v1/README.md) · [矿洞物件](../assets/maps/spring-native-mine-objects-v1/README.md) · [朱门神龛](../assets/maps/spring-native-preview-dependency-props-v1/README.md) |
 | 田野破坏与触发，机械破坏，赛场石座、矿石和冰棘牌破坏 | [田野](../assets/maps/spring-native-field-breaks-v1/README.md) · [机械](../assets/maps/spring-native-machine-breaks-v1/README.md) · [高频破坏](../assets/maps/spring-native-popular-breaks-v1/README.md) |
 | 水墙、寻宝石台和左右玉雕共 18 帧破坏，抢包山云碑与三件雕塑共 13 帧破坏 | [水墙与玉雕](../assets/maps/spring-native-wave-and-jade-breaks-v1/README.md) · [云碑和雕塑](../assets/maps/spring-native-cloud-sculpture-breaks-v1/README.md) |
