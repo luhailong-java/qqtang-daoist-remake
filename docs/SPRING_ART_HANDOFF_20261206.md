@@ -111,8 +111,10 @@
 
 貂蝉和小乔新增胜利、退场和结算落败的原创原生动作，共 6 条路径、23 个非空帧位。210 份清单的联合静态读回覆盖 6,003 个图形资源及 15,404 个非空帧位。 [逐帧交付](../assets/native-client-characters/player-pilot-v1/classics-diao-xiao-native-results-v1/README.md) · [装配读回](../assets/native-client-characters/player-pilot-v1/classics-diao-xiao-native-results-v1/installation-receipt.json)
 
+原生更新器的升级窗口已装入 486 × 305 原创底图。已确认窗口绘制确切读取位图 130，只替换现有位图的像素区。隔离副本恢复至固定原版哈希，指定客户端也通过重装和读回。 [原生路由、安装和恢复](../assets/native-client-ui/spring-updater-native-attachment-v1/README.md)
+
 ## 仍待完成的原生美术
 
 探险仍有 33 处放置待换完已有动作。六个独占外观 120–125 占 11 处，白瓷瓶灵和夜翎骨鸮占 6 处，镇林木魁、砂鼎铜兽、玄潮蚌王和墨羽判使占 12 处，断岚鹫侯、雪角麒尊、昼轮鹤君和守岳石熊占 4 处。 [逐关放置和动作登记](../assets/creatures/spring-native-adventure-npc-placement-audit-v1/evidence.json)
 
-20 位默认角色登记的 100 条普通衣层动作中，35 条已接入原创画稿并通过静态读回。35 套有世界站走登记的头饰中，20 套已读回，另 15 套待绘。其他装扮类别仍有原生动作缺项。更新器底图已有原画，实机显示待核。四个直接点名的同版特效配方待补来源。原生对局触发、叠放、画面和动画节拍仍需实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+20 位默认角色登记的 100 条普通衣层动作中，35 条已接入原创画稿并通过静态读回。35 套有世界站走登记的头饰中，20 套已读回，另 15 套待绘。其他装扮类别仍有原生动作缺项。更新器窗口显示和控件可读性待实机核对。四个直接点名的同版特效配方待补来源。原生对局触发、叠放、画面和动画节拍仍需实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
