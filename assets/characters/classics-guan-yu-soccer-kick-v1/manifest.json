@@ -1,0 +1,398 @@
+{
+  "schemaVersion": 1,
+  "identity": "guan-yu",
+  "gameEvent": "bubble-kicked",
+  "eventMode": "soccer",
+  "directionField": [
+    "dx",
+    "dy"
+  ],
+  "source": {
+    "file": "assets/characters/classics-guan-yu-soccer-kick-v1/master-v1.png",
+    "sha256": "344cbbe80ae7b515ee1b410c9d0dd82bbff11efee25d6e524924ad8c992a7123",
+    "receipt": {
+      "file": "assets/characters/classics-guan-yu-soccer-kick-v1/master-v1.png.generation.json",
+      "sha256": "d98b4a5e0d737c98a7ac75353ec22dc328927f0dea5ad872703dc12870cf9487"
+    },
+    "prompt": {
+      "file": "assets/characters/classics-guan-yu-soccer-kick-v1/prompt-v1.txt",
+      "sha256": "aaf6aeb04ac7a211a3d69fa08777d46a59271a7ddeceaf3dc4ac8306eeae6b71"
+    },
+    "references": [
+      {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/e.png",
+        "sha256": "3957fab4a167119d50ec70168a63f59664da2982bf2f384f15dd1fb3795abbe9"
+      },
+      {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/n.png",
+        "sha256": "37fc32ef65be7b021b9821c294d3bdb419275e05cb282589f4151a918042cb65"
+      },
+      {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/w.png",
+        "sha256": "b8d3a90ddc207090d467b98389f9efd183055f95ce2a00cbd6c712f279f6d677"
+      },
+      {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/s.png",
+        "sha256": "9032780868559c0efe0500b4e4d3bac299f311b3b536f665a14c642b9c72b012"
+      },
+      {
+        "file": "assets/characters/classics-sun-wukong-soccer-kick-v1/kick-poses-atlas.png",
+        "sha256": "441c4013b82774bcaf80a497a6d69169e492a3552178bb6cc150e73c4d8e31a7"
+      }
+    ],
+    "registration": {
+      "file": "assets/characters/classics-guan-yu-soccer-kick-v1/registration.json",
+      "sha256": "abda05a306a93b9103760039f69d3e6d7184cd72dd39f249c560a808cd8cb876"
+    }
+  },
+  "buildDependencies": [
+    {
+      "file": "assets/characters/classics-sun-wukong-soccer-kick-v1/prepare.py",
+      "sha256": "16617df57cdf9726533833e8a2ab844bc8ea27fd04a59e2f9f01250431a4723c"
+    },
+    {
+      "file": "assets/effects/spring-bubble-break-v1/prepare.py",
+      "sha256": "cc4a6cbb5a0ff13556e15075d8b54acd85812fa9073b410a1f2bd555a014059f"
+    },
+    {
+      "file": "assets/ui/spring-festival-v1/arena/master-v1.png",
+      "sha256": "4d2fd88bc38da11275d1152e5c2aa39134d80b2e25131571c6e55c1be4b5690d"
+    }
+  ],
+  "anchorTopLeftPx": [
+    128,
+    224
+  ],
+  "anchorBottomLeftNormalized": [
+    0.5,
+    0.125
+  ],
+  "frames": [
+    {
+      "file": "assets/characters/classics-guan-yu-soccer-kick-v1/kick-e.png",
+      "sha256": "8dbab2438645ad41fbb22f10f6ca99ee8be3dd3d3fca6eda224f2abdcf21467b",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "sourceBoundsLTRB": [
+        127,
+        63,
+        538,
+        563
+      ],
+      "sourceObserved": {
+        "supportBoot": [
+          303,
+          541
+        ],
+        "kickBoot": [
+          504,
+          403
+        ],
+        "staffGrip": [
+          188,
+          350
+        ]
+      },
+      "frameInkBoundsLTRB": [
+        67,
+        50,
+        211,
+        225
+      ],
+      "frameObservedTopLeftPx": {
+        "supportBoot": [
+          129,
+          217
+        ],
+        "kickBoot": [
+          199,
+          169
+        ],
+        "staffGrip": [
+          89,
+          150
+        ]
+      },
+      "scale": 0.35,
+      "direction": "E",
+      "atlasRectXYWH": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "movementVectorXY": [
+        1,
+        0
+      ],
+      "standing": {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/e.png",
+        "sha256": "3957fab4a167119d50ec70168a63f59664da2982bf2f384f15dd1fb3795abbe9"
+      },
+      "preview": {
+        "file": "assets/characters/classics-guan-yu-soccer-kick-v1/e-kick-preview.apng",
+        "sha256": "dbd148376fdca22fad3b72ff8bb15f0578b8c2906a46c662555d9194e93741fe"
+      }
+    },
+    {
+      "file": "assets/characters/classics-guan-yu-soccer-kick-v1/kick-n.png",
+      "sha256": "a0492aa9b9605be34579b0a4c77a7539e2ebe9f7e958de8f8b04b3d7b9d6017e",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "sourceBoundsLTRB": [
+        178,
+        69,
+        510,
+        563
+      ],
+      "sourceObserved": {
+        "supportBoot": [
+          285,
+          538
+        ],
+        "kickBoot": [
+          412,
+          431
+        ],
+        "staffGrip": [
+          452,
+          321
+        ]
+      },
+      "frameInkBoundsLTRB": [
+        90,
+        52,
+        206,
+        225
+      ],
+      "frameObservedTopLeftPx": {
+        "supportBoot": [
+          128,
+          216
+        ],
+        "kickBoot": [
+          172,
+          179
+        ],
+        "staffGrip": [
+          186,
+          140
+        ]
+      },
+      "scale": 0.35,
+      "direction": "N",
+      "atlasRectXYWH": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "movementVectorXY": [
+        0,
+        -1
+      ],
+      "standing": {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/n.png",
+        "sha256": "37fc32ef65be7b021b9821c294d3bdb419275e05cb282589f4151a918042cb65"
+      },
+      "preview": {
+        "file": "assets/characters/classics-guan-yu-soccer-kick-v1/n-kick-preview.apng",
+        "sha256": "e3b95d24a46e39252da88cb1880eebc59904bd7a87f6817bfbcd9a8f525481da"
+      }
+    },
+    {
+      "file": "assets/characters/classics-guan-yu-soccer-kick-v1/kick-w.png",
+      "sha256": "e425a4c1505dfbd304255c617cea84691a87b8602110c10d635ff4e272f55a12",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "sourceBoundsLTRB": [
+        110,
+        47,
+        530,
+        560
+      ],
+      "sourceObserved": {
+        "supportBoot": [
+          341,
+          538
+        ],
+        "kickBoot": [
+          141,
+          402
+        ],
+        "staffGrip": [
+          452,
+          321
+        ]
+      },
+      "frameInkBoundsLTRB": [
+        48,
+        45,
+        195,
+        225
+      ],
+      "frameObservedTopLeftPx": {
+        "supportBoot": [
+          129,
+          217
+        ],
+        "kickBoot": [
+          59,
+          170
+        ],
+        "staffGrip": [
+          168,
+          141
+        ]
+      },
+      "scale": 0.35,
+      "direction": "W",
+      "atlasRectXYWH": [
+        0,
+        256,
+        256,
+        256
+      ],
+      "movementVectorXY": [
+        -1,
+        0
+      ],
+      "standing": {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/w.png",
+        "sha256": "b8d3a90ddc207090d467b98389f9efd183055f95ce2a00cbd6c712f279f6d677"
+      },
+      "preview": {
+        "file": "assets/characters/classics-guan-yu-soccer-kick-v1/w-kick-preview.apng",
+        "sha256": "111a07ca9174434c88a0b7d008a2185bc2c33c5c97ffdbfe952d8b9356e4bd15"
+      }
+    },
+    {
+      "file": "assets/characters/classics-guan-yu-soccer-kick-v1/kick-s.png",
+      "sha256": "b195ffc6c0fc6d7c65a4448eda27d5cb85fb9fd2782496fe38e41d7620a9766d",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "sourceBoundsLTRB": [
+        112,
+        41,
+        456,
+        560
+      ],
+      "sourceObserved": {
+        "supportBoot": [
+          330,
+          538
+        ],
+        "kickBoot": [
+          220,
+          425
+        ],
+        "staffGrip": [
+          175,
+          321
+        ]
+      },
+      "frameInkBoundsLTRB": [
+        52,
+        43,
+        172,
+        225
+      ],
+      "frameObservedTopLeftPx": {
+        "supportBoot": [
+          128,
+          217
+        ],
+        "kickBoot": [
+          90,
+          178
+        ],
+        "staffGrip": [
+          74,
+          141
+        ]
+      },
+      "scale": 0.35,
+      "direction": "S",
+      "atlasRectXYWH": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "movementVectorXY": [
+        0,
+        1
+      ],
+      "standing": {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/s.png",
+        "sha256": "9032780868559c0efe0500b4e4d3bac299f311b3b536f665a14c642b9c72b012"
+      },
+      "preview": {
+        "file": "assets/characters/classics-guan-yu-soccer-kick-v1/s-kick-preview.apng",
+        "sha256": "8da78d1d7fe552aeac5dd3e91398538d10ed59e64769d531a38c684305d0f36a"
+      }
+    }
+  ],
+  "atlas": {
+    "file": "assets/characters/classics-guan-yu-soccer-kick-v1/kick-poses-atlas.png",
+    "sha256": "207cd8f7c75eacd5ec8215765f924eaf539f1902866f43e5650d41a1ebe263e0",
+    "size": [
+      512,
+      512
+    ],
+    "mode": "RGBA"
+  },
+  "contactPreview": {
+    "file": "assets/characters/classics-guan-yu-soccer-kick-v1/kick-contact-preview.png",
+    "sha256": "0c28399b2e2dcc1cfffcd470380eba0a1d33eb3417c147eb57b51238e7af3a2c",
+    "size": [
+      828,
+      478
+    ],
+    "mode": "RGB"
+  },
+  "previewTimesMs": [
+    90,
+    130,
+    160
+  ],
+  "observedPoints": "Visible planted sole, raised kicking boot and hand grip observed in the source pixels",
+  "userVisualAccepted": false,
+  "runtimeVerified": false
+}

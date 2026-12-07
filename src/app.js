@@ -8,7 +8,7 @@ import {
   loadIndependentRunPoses,drawIndependentRunPose,loadIndependentBattleTimelines,drawIndependentTimelinePose,
   independentActorTimelineEvents,independentEliminationDelay,
 } from './character-motion.js';
-import {createIndependentGameplayPoses,currentGameplayPoseEvents,selectGameplayPose} from './character-actions.js';
+import {createIndependentGameplayPoses,currentGameplayPoseEvents,selectGameplayPose,gameplayPoseKind} from './character-actions.js';
 import {GAME_NAME,GAME_TAGLINE} from './branding.js';
 import {loadSpringResultCharacters,resultCharacterMarkup,resultPresentation,SPRING_RESULT_MOTION} from './result-art.js';
 import {loadTrappedArt,drawTrappedArt,independentBubbleMotion} from './trapped-art.js';
@@ -610,14 +610,15 @@ function paintBoard(canvas,g,preview=false){
           'hurt-recovery',hurtAge,{still:reducedBattleMotion.matches?0:undefined})
           ||actorCue?.type==='damage'&&drawSpringHurtPose(ctx,p.character,rootX,rootY,110));
       const gameplayPose=gameplayPoseEvents&&selectGameplayPose(g.mode,p,gameplayPoseEvents.get(p.id),g.time);
-      let paintedAction=!paintedHurt&&gameplayPose?.action==='needle'
+      const actionKind=gameplayPoseKind(gameplayPose);
+      let paintedAction=!paintedHurt&&actionKind==='needle'
         &&independentGameplayPoses.draw(ctx,gameplayPose,rootX,p.y*64+26,110,reducedBattleMotion.matches);
       const rescue=rescueEvents.get(p.id);
       const escapeAge=g.time-rescue?.time;
       const paintedEscape=independentBuild&&!preview&&!p.trappedUntil&&!paintedHurt&&!paintedAction
         &&rescue&&(rescue.x==null||rescue.x===p.x&&rescue.y===p.y)
         &&independentBubbleMotion.draw(ctx,p.character,'escape',escapeAge,rootX,rootY,110,reducedBattleMotion.matches);
-      if(!paintedAction&&!paintedEscape&&!paintedHurt&&gameplayPose&&gameplayPose.action!=='needle'){
+      if(!paintedAction&&!paintedEscape&&!paintedHurt&&gameplayPose&&actionKind!=='needle'){
         paintedAction=independentGameplayPoses.draw(ctx,gameplayPose,rootX,rootY,110,reducedBattleMotion.matches);
       }
       const placement=bubblePlacements.get(p.id);
@@ -657,7 +658,7 @@ function paintBoard(canvas,g,preview=false){
         if(paintedTrapped){ctx.strokeStyle='#f2ffff';ctx.lineWidth=3;ctx.strokeText(label,x,y);}
         ctx.fillText(label,x,y);
       }
-      const integratedBun=paintedAction&&gameplayPose?.action==='carry';
+      const integratedBun=paintedAction&&actionKind==='carry';
       if(p.carrying&&!integratedBun&&!drawBattleProp(ctx,'bun',p.x*64+31,p.y*64-16,35,35))drawSprite(ctx,5,p.x*64+31,p.y*64-16,35,35);
       if(p.id===state?.session?.id){ctx.fillStyle='#eece63';ctx.beginPath();ctx.moveTo(p.x*64+26,p.y*64-20);ctx.lineTo(p.x*64+38,p.y*64-20);ctx.lineTo(p.x*64+32,p.y*64-11);ctx.fill();}
     }});

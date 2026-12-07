@@ -1,16 +1,24 @@
 import {motionDirection} from './character-motion.js';
+import {CLASSIC_CHARACTER_APPEARANCES} from './classic-character-identity.js';
 
-const specs = {
-  carry:{character:'maomao',identity:'guan-yu',folder:'guan-yu-carry-bun',phases:['carry'],anchor:[128,224]},
-  push:{character:'asha',identity:'lin-chong',folder:'lin-chong-box-push',phases:['push'],anchor:[128,224]},
-  kick:{character:'wukong',identity:'sun-wukong',folder:'sun-wukong-soccer-kick',phases:['kick'],anchor:[128,224]},
-  needle:{character:'titan',identity:'zhao-yun',folder:'zhao-yun-needle-escape',phases:['ready','pin'],anchor:[128,119]},
+const actions = {
+  carry:{defaultRole:'maomao',folder:'carry-bun',phases:['carry'],anchor:[128,224]},
+  push:{defaultRole:'asha',folder:'box-push',phases:['push'],anchor:[128,224]},
+  kick:{defaultRole:'wukong',folder:'soccer-kick',phases:['kick'],anchor:[128,224]},
+  needle:{defaultRole:'titan',folder:'needle-escape',phases:['ready','pin'],anchor:[128,119]},
 };
+const poseKey = (action, role) => actions[action].defaultRole === role ? action : action+'-'+role;
+const specs = Object.fromEntries(Object.entries(actions).flatMap(([action, traits]) =>
+  Object.entries(CLASSIC_CHARACTER_APPEARANCES).map(([role, {slug}]) => [
+    poseKey(action, role), {...traits, action, identity: slug, folder: slug+'-'+traits.folder},
+  ])
+));
 const directions = ['E','N','W','S'];
 const folderFor = key => `assets/characters/classics-${specs[key].folder}-v1/`;
 export const INDEPENDENT_GAMEPLAY_POSE_MANIFESTS = Object.freeze(Object.fromEntries(
   Object.keys(specs).map(key=>[key,folderFor(key)+'manifest.json']),
 ));
+export const gameplayPoseKind = pose => specs[pose?.action]?.action;
 
 function matchesPair(values,x,y) {
   return Array.isArray(values)&&values.length===2&&values[0]===x&&values[1]===y;
@@ -22,9 +30,9 @@ export function independentGameplayPoseClip(key,source) {
     throw new Error('Invalid independent gameplay pose family: '+key);
   }
   const projected=Object.hasOwn(source,'durationsMs');
-  const anchor=projected?source.anchor:key==='needle'?source.artPlacementCenterTopLeftPx:source.anchorTopLeftPx;
+  const anchor=projected?source.anchor:spec.action==='needle'?source.artPlacementCenterTopLeftPx:source.anchorTopLeftPx;
   if(!matchesPair(anchor,...spec.anchor)
-    ||(!projected&&key==='needle'&&!matchesPair(source.groundAnchorTopLeftPx,128,224))){
+    ||(!projected&&spec.action==='needle'&&!matchesPair(source.groundAnchorTopLeftPx,128,224))){
     throw new Error('Unexpected independent gameplay pose anchor: '+key);
   }
   const authoredDurations={
@@ -33,13 +41,13 @@ export function independentGameplayPoseClip(key,source) {
     kick:[source.previewTimesMs?.[1]],
     needle:source.previewFrameTimesMs,
   };
-  const durationsMs=projected?source.durationsMs:authoredDurations[key];
-  if(!Array.isArray(durationsMs)||durationsMs.length!==(key==='carry'?0:spec.phases.length)
+  const durationsMs=projected?source.durationsMs:authoredDurations[spec.action];
+  if(!Array.isArray(durationsMs)||durationsMs.length!==(spec.action==='carry'?0:spec.phases.length)
     ||durationsMs.some(ms=>!Number.isInteger(ms)||ms<1||ms>500)){
     throw new Error('Invalid independent gameplay pose timing: '+key);
   }
   const frames=spec.phases.flatMap(phase=>directions.map(direction=>{
-    const matches=source.frames.filter(frame=>frame.direction===direction&&(frame.phase??key)===phase);
+    const matches=source.frames.filter(frame=>frame.direction===direction&&(frame.phase??spec.action)===phase);
     const [frame]=matches;
     const file=folderFor(key)+phase+'-'+direction.toLowerCase()+'.png';
     if(matches.length!==1||frame.file!==file||!/^[a-f0-9]{64}$/.test(frame.sha256)
@@ -74,13 +82,14 @@ function cardinalDelta({dx,dy}) {
 }
 
 export function selectGameplayPose(mode,player,event,gameTime) {
-  if(!player.alive||player.trappedUntil!=null)return null;
-  if(mode==='bun'&&player.character===specs.carry.character&&player.carrying){
-    return {action:'carry',direction:motionDirection(player.facing)||'S',age:0};
+  const role=player.character;
+  if(!player.alive||player.trappedUntil!=null||!Object.hasOwn(CLASSIC_CHARACTER_APPEARANCES,role))return null;
+  if(mode==='bun'&&player.carrying){
+    return {action:poseKey('carry',role),direction:motionDirection(player.facing)||'S',age:0};
   }
   if(!event||event.playerId!==player.id||!Number.isFinite(gameTime-event.time)||gameTime<event.time)return null;
   const age=gameTime-event.time;
-  if(mode==='push'&&player.character===specs.push.character){
+  if(mode==='push'&&(event.type==='box-pushed'||event.type==='box-shot')){
     const {from,to,type}=event;
     let direction=null;
     if(type==='box-pushed'&&from?.x===player.x&&from?.y===player.y&&to){
@@ -88,15 +97,15 @@ export function selectGameplayPose(mode,player,event,gameTime) {
     }else if(type==='box-shot'&&eventAtPlayer(event,player)){
       direction=cardinalDelta(event);
     }
-    return direction?{action:'push',direction,age}:null;
+    return direction?{action:poseKey('push',role),direction,age}:null;
   }
-  if(mode==='soccer'&&player.character===specs.kick.character&&event.type==='bubble-kicked'&&eventAtPlayer(event,player)){
+  if(mode==='soccer'&&event.type==='bubble-kicked'&&eventAtPlayer(event,player)){
     const direction=cardinalDelta(event);
-    return direction?{action:'kick',direction,age}:null;
+    return direction?{action:poseKey('kick',role),direction,age}:null;
   }
-  if(player.character===specs.needle.character&&event.type==='rescued'&&event.playerId===event.by&&eventAtPlayer(event,player)){
+  if(event.type==='rescued'&&event.playerId===event.by&&eventAtPlayer(event,player)){
     const direction=cardinalDelta(event)||motionDirection(player.facing);
-    return direction?{action:'needle',direction,age}:null;
+    return direction?{action:poseKey('needle',role),direction,age}:null;
   }
   return null;
 }
@@ -132,8 +141,9 @@ export function createIndependentGameplayPoses({fetchImpl=globalThis.fetch,creat
     });
     if(index===-1&&clip.durationsMs.length)return false;
     if(index===-1)index=0;
-    if(reducedMotion&&pose.action==='needle')index=specs.needle.phases.length-1;
-    const phase=specs[pose.action].phases[index];
+    const spec=specs[pose.action];
+    if(reducedMotion&&spec.action==='needle')index=spec.phases.length-1;
+    const phase=spec.phases[index];
     const frame=clip.frames.find(frame=>frame.phase===phase&&frame.direction===pose.direction);
     const image=images.get(frame?.file);
     if(!image)return false;

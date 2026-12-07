@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "identity": "guan-yu",
+  "gameEvent": "box-pushed",
+  "additionalGameEvents": [
+    "box-shot"
+  ],
+  "source": {
+    "file": "assets/characters/classics-guan-yu-box-push-v1/master-v1.png",
+    "sha256": "a2234792efef71a8e4b671f0fc5dc1ff71e281dd76adc791fbaa249a4c746504",
+    "receipt": {
+      "file": "assets/characters/classics-guan-yu-box-push-v1/master-v1.png.generation.json",
+      "sha256": "f602bb3c64848d049ccb19ad2797704edec4de148711505cabecce4bd4949dc6"
+    },
+    "prompt": {
+      "file": "assets/characters/classics-guan-yu-box-push-v1/prompt-v1.txt",
+      "sha256": "ccc7c874230e6dcd6f5406120bfbc3d46881193c3124a524cd503b7c1b4b7535"
+    },
+    "references": [
+      {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/e.png",
+        "sha256": "3957fab4a167119d50ec70168a63f59664da2982bf2f384f15dd1fb3795abbe9"
+      },
+      {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/n.png",
+        "sha256": "37fc32ef65be7b021b9821c294d3bdb419275e05cb282589f4151a918042cb65"
+      },
+      {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/w.png",
+        "sha256": "b8d3a90ddc207090d467b98389f9efd183055f95ce2a00cbd6c712f279f6d677"
+      },
+      {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/s.png",
+        "sha256": "9032780868559c0efe0500b4e4d3bac299f311b3b536f665a14c642b9c72b012"
+      },
+      {
+        "file": "assets/characters/classics-lin-chong-box-push-v1/push-atlas.png",
+        "sha256": "dbd05fdf83c4f7915b7e9c300a031a27dee42a9848398aa4fa7316368b686c74"
+      }
+    ],
+    "registration": {
+      "file": "assets/characters/classics-guan-yu-box-push-v1/registration.json",
+      "sha256": "09a973c1f9e2ba2d8310c5638901d82d724cd643a9a016b34c48ffdb22b5ff42"
+    }
+  },
+  "buildDependencies": [
+    {
+      "file": "assets/effects/spring-bubble-break-v1/prepare.py",
+      "sha256": "cc4a6cbb5a0ff13556e15075d8b54acd85812fa9073b410a1f2bd555a014059f"
+    },
+    {
+      "file": "assets/characters/classics-lin-chong-box-push-v1/prepare.py",
+      "sha256": "cb3a2924647735a078ea55ebb4a043b682eef25d038314e13520d0fa0b61f61c"
+    }
+  ],
+  "anchorTopLeftPx": [
+    128,
+    224
+  ],
+  "anchorBottomLeftNormalized": [
+    0.5,
+    0.125
+  ],
+  "frames": [
+    {
+      "file": "assets/characters/classics-guan-yu-box-push-v1/push-e.png",
+      "sha256": "74d426cac43cdf7e8765cb97a5010ead39b7b2815b006b840a34d0ea39298f8d",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "sourceInkBoundsInRegionLTRB": [
+        132,
+        88,
+        542,
+        568
+      ],
+      "sourceObserved": {
+        "ground": [
+          306,
+          564
+        ],
+        "palm": [
+          520,
+          332
+        ],
+        "boots": [
+          [
+            167,
+            548
+          ],
+          [
+            452,
+            546
+          ]
+        ],
+        "spearGrip": [
+          210,
+          352
+        ]
+      },
+      "framePalmTopLeftPx": [
+        210,
+        136
+      ],
+      "frameSpearGripTopLeftPx": [
+        91,
+        143
+      ],
+      "frameInkBoundsLTRB": [
+        61,
+        43,
+        219,
+        226
+      ],
+      "direction": "E",
+      "atlasRectXYWH": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "crateReferencePointTopLeftPx": [
+        18,
+        144
+      ],
+      "standing": {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/e.png",
+        "sha256": "3957fab4a167119d50ec70168a63f59664da2982bf2f384f15dd1fb3795abbe9"
+      },
+      "preview": {
+        "file": "assets/characters/classics-guan-yu-box-push-v1/e-push-preview.apng",
+        "sha256": "8de753606a33b57d9bcb9bbfadc6e614888e23cae0b25edb4ba564a39ed671e8"
+      }
+    },
+    {
+      "file": "assets/characters/classics-guan-yu-box-push-v1/push-n.png",
+      "sha256": "553f048258f76fd69b799f07b363125e9ed1ca6fc87a2e42e120185341b378ee",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "sourceInkBoundsInRegionLTRB": [
+        135,
+        108,
+        506,
+        568
+      ],
+      "sourceObserved": {
+        "ground": [
+          311,
+          567
+        ],
+        "palm": [
+          166,
+          322
+        ],
+        "boots": [
+          [
+            180,
+            547
+          ],
+          [
+            444,
+            548
+          ]
+        ],
+        "spearGrip": [
+          459,
+          363
+        ]
+      },
+      "framePalmTopLeftPx": [
+        72,
+        130
+      ],
+      "frameSpearGripTopLeftPx": [
+        184,
+        146
+      ],
+      "frameInkBoundsLTRB": [
+        61,
+        48,
+        203,
+        224
+      ],
+      "direction": "N",
+      "atlasRectXYWH": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "crateReferencePointTopLeftPx": [
+        128,
+        217
+      ],
+      "standing": {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/n.png",
+        "sha256": "37fc32ef65be7b021b9821c294d3bdb419275e05cb282589f4151a918042cb65"
+      },
+      "preview": {
+        "file": "assets/characters/classics-guan-yu-box-push-v1/n-push-preview.apng",
+        "sha256": "2517fd1d93388f4851e509595221aafbb646773e553ba0e608d33e745e625202"
+      }
+    },
+    {
+      "file": "assets/characters/classics-guan-yu-box-push-v1/push-w.png",
+      "sha256": "22cccf12dd8ab391d9eaabeebcf4a33040ece367ad1f91242e1bdbb86f35d36f",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "sourceInkBoundsInRegionLTRB": [
+        94,
+        64,
+        535,
+        554
+      ],
+      "sourceObserved": {
+        "ground": [
+          332,
+          551
+        ],
+        "palm": [
+          112,
+          310
+        ],
+        "boots": [
+          [
+            178,
+            534
+          ],
+          [
+            493,
+            535
+          ]
+        ],
+        "spearGrip": [
+          426,
+          340
+        ]
+      },
+      "framePalmTopLeftPx": [
+        44,
+        132
+      ],
+      "frameSpearGripTopLeftPx": [
+        164,
+        144
+      ],
+      "frameInkBoundsLTRB": [
+        37,
+        38,
+        206,
+        226
+      ],
+      "direction": "W",
+      "atlasRectXYWH": [
+        0,
+        256,
+        256,
+        256
+      ],
+      "crateReferencePointTopLeftPx": [
+        235,
+        144
+      ],
+      "standing": {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/w.png",
+        "sha256": "b8d3a90ddc207090d467b98389f9efd183055f95ce2a00cbd6c712f279f6d677"
+      },
+      "preview": {
+        "file": "assets/characters/classics-guan-yu-box-push-v1/w-push-preview.apng",
+        "sha256": "8af1ad13f6e11fab856d5e675bf0457e46cf942e8e72434995fe61ae5137a436"
+      }
+    },
+    {
+      "file": "assets/characters/classics-guan-yu-box-push-v1/push-s.png",
+      "sha256": "f051fd25dfeab248d5af7150a8e185bff94a7cb5f61d16d6a9250ef78e58a2a2",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "sourceInkBoundsInRegionLTRB": [
+        88,
+        73,
+        508,
+        552
+      ],
+      "sourceObserved": {
+        "ground": [
+          322,
+          553
+        ],
+        "palm": [
+          447,
+          327
+        ],
+        "boots": [
+          [
+            189,
+            541
+          ],
+          [
+            467,
+            533
+          ]
+        ],
+        "spearGrip": [
+          155,
+          347
+        ]
+      },
+      "framePalmTopLeftPx": [
+        176,
+        138
+      ],
+      "frameSpearGripTopLeftPx": [
+        64,
+        146
+      ],
+      "frameInkBoundsLTRB": [
+        38,
+        41,
+        200,
+        225
+      ],
+      "direction": "S",
+      "atlasRectXYWH": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "crateReferencePointTopLeftPx": [
+        128,
+        65
+      ],
+      "standing": {
+        "file": "assets/characters/classics-independent-battle-v1/guan-yu/s.png",
+        "sha256": "9032780868559c0efe0500b4e4d3bac299f311b3b536f665a14c642b9c72b012"
+      },
+      "preview": {
+        "file": "assets/characters/classics-guan-yu-box-push-v1/s-push-preview.apng",
+        "sha256": "170a586fe99b67a4edbc5f5d790df6e1beae6f8d6098a8ac1c19747f8fed2f29"
+      }
+    }
+  ],
+  "atlas": {
+    "file": "assets/characters/classics-guan-yu-box-push-v1/push-atlas.png",
+    "sha256": "a969092e2e46caee5d1c06a7b8fb70652590ddca0f3ba778076c689abf27550c",
+    "size": [
+      512,
+      512
+    ],
+    "mode": "RGBA"
+  },
+  "contactPreview": {
+    "file": "assets/characters/classics-guan-yu-box-push-v1/push-contact-preview.png",
+    "sha256": "de8152db33418e40e9e41c0b8882ede9a4a3e696dc28fc8325ffe789600c35bf",
+    "size": [
+      828,
+      460
+    ],
+    "mode": "RGB"
+  },
+  "previewTimesMs": [
+    90,
+    170,
+    130
+  ],
+  "observedPoints": "palm, equipment grip, boots, and crate points for offline composition only",
+  "userVisualAccepted": false
+}

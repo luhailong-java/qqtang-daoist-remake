@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "identity": "zhao-yun",
+  "gameEvent": "box-pushed",
+  "additionalGameEvents": [
+    "box-shot"
+  ],
+  "source": {
+    "file": "assets/characters/classics-zhao-yun-box-push-v1/master-v1.png",
+    "sha256": "ac8df47eeec1787da079a89717aa99b3174a374f133467e49c050eb804e2a2bd",
+    "receipt": {
+      "file": "assets/characters/classics-zhao-yun-box-push-v1/master-v1.png.generation.json",
+      "sha256": "ce929ff7ea7baac707ce76e5dc0ffbdc9b1643ed9df4383fa742ec9b1a4aee5a"
+    },
+    "prompt": {
+      "file": "assets/characters/classics-zhao-yun-box-push-v1/prompt-v1.txt",
+      "sha256": "5e172f813dfde4d480df536e2fd600e39d1620899ce973f5d282a21ccf1df85e"
+    },
+    "references": [
+      {
+        "file": "assets/characters/classics-independent-battle-v1/zhao-yun/e.png",
+        "sha256": "f92038b2492ccf2c06464f15e229da3b47d6b60928610a75f0ad88d6c17cbaaf"
+      },
+      {
+        "file": "assets/characters/classics-independent-battle-v1/zhao-yun/n.png",
+        "sha256": "626095377aeb62582ead71d5a13e0f4ad8d6520c2a2a411f073460413ca6a4d1"
+      },
+      {
+        "file": "assets/characters/classics-independent-battle-v1/zhao-yun/w.png",
+        "sha256": "8405a41ba187f08ab3bdea7574eae4fb8caec8884d764b2918c61700619522e8"
+      },
+      {
+        "file": "assets/characters/classics-independent-battle-v1/zhao-yun/s.png",
+        "sha256": "0cb0c0354b4e90f530b241369d49868909656c1d512de9a4e43a77c5179cdbde"
+      },
+      {
+        "file": "assets/characters/classics-lin-chong-box-push-v1/push-atlas.png",
+        "sha256": "dbd05fdf83c4f7915b7e9c300a031a27dee42a9848398aa4fa7316368b686c74"
+      }
+    ],
+    "registration": {
+      "file": "assets/characters/classics-zhao-yun-box-push-v1/registration.json",
+      "sha256": "c840381080fc82c129d121047fe0811985709b291f223680a99695661135d6f5"
+    }
+  },
+  "buildDependencies": [
+    {
+      "file": "assets/effects/spring-bubble-break-v1/prepare.py",
+      "sha256": "cc4a6cbb5a0ff13556e15075d8b54acd85812fa9073b410a1f2bd555a014059f"
+    },
+    {
+      "file": "assets/characters/classics-lin-chong-box-push-v1/prepare.py",
+      "sha256": "cb3a2924647735a078ea55ebb4a043b682eef25d038314e13520d0fa0b61f61c"
+    }
+  ],
+  "anchorTopLeftPx": [
+    128,
+    224
+  ],
+  "anchorBottomLeftNormalized": [
+    0.5,
+    0.125
+  ],
+  "frames": [
+    {
+      "file": "assets/characters/classics-zhao-yun-box-push-v1/push-e.png",
+      "sha256": "19878b77e01f3caeadd258988aa43418417595015c536c2983ea884f2e24ea32",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "sourceInkBoundsInRegionLTRB": [
+        123,
+        79,
+        515,
+        567
+      ],
+      "sourceObserved": {
+        "ground": [
+          292,
+          562
+        ],
+        "palm": [
+          494,
+          337
+        ],
+        "boots": [
+          [
+            161,
+            547
+          ],
+          [
+            433,
+            535
+          ]
+        ],
+        "spearGrip": [
+          198,
+          357
+        ]
+      },
+      "framePalmTopLeftPx": [
+        205,
+        138
+      ],
+      "frameSpearGripTopLeftPx": [
+        92,
+        146
+      ],
+      "frameInkBoundsLTRB": [
+        64,
+        40,
+        213,
+        226
+      ],
+      "direction": "E",
+      "atlasRectXYWH": [
+        0,
+        0,
+        256,
+        256
+      ],
+      "crateReferencePointTopLeftPx": [
+        18,
+        144
+      ],
+      "standing": {
+        "file": "assets/characters/classics-independent-battle-v1/zhao-yun/e.png",
+        "sha256": "f92038b2492ccf2c06464f15e229da3b47d6b60928610a75f0ad88d6c17cbaaf"
+      },
+      "preview": {
+        "file": "assets/characters/classics-zhao-yun-box-push-v1/e-push-preview.apng",
+        "sha256": "0d41144a60efdc8e6355e15a76ac5dad2cb608dfa186d4cfef0c2509455f9f15"
+      }
+    },
+    {
+      "file": "assets/characters/classics-zhao-yun-box-push-v1/push-n.png",
+      "sha256": "1257cf385c0159fe6c16ddd4ccc216228ba2252e993fa4898936ebe5639a3fd1",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        627,
+        0,
+        1254,
+        627
+      ],
+      "sourceInkBoundsInRegionLTRB": [
+        127,
+        79,
+        500,
+        564
+      ],
+      "sourceObserved": {
+        "ground": [
+          310,
+          563
+        ],
+        "palm": [
+          168,
+          320
+        ],
+        "boots": [
+          [
+            174,
+            544
+          ],
+          [
+            434,
+            544
+          ]
+        ],
+        "spearGrip": [
+          446,
+          359
+        ]
+      },
+      "framePalmTopLeftPx": [
+        74,
+        132
+      ],
+      "frameSpearGripTopLeftPx": [
+        179,
+        146
+      ],
+      "frameInkBoundsLTRB": [
+        58,
+        40,
+        200,
+        224
+      ],
+      "direction": "N",
+      "atlasRectXYWH": [
+        256,
+        0,
+        256,
+        256
+      ],
+      "crateReferencePointTopLeftPx": [
+        128,
+        217
+      ],
+      "standing": {
+        "file": "assets/characters/classics-independent-battle-v1/zhao-yun/n.png",
+        "sha256": "626095377aeb62582ead71d5a13e0f4ad8d6520c2a2a411f073460413ca6a4d1"
+      },
+      "preview": {
+        "file": "assets/characters/classics-zhao-yun-box-push-v1/n-push-preview.apng",
+        "sha256": "49001c5f38f9fd9c566825cb4b635b49f24adc25c1690814c58e23c3ed87a6e0"
+      }
+    },
+    {
+      "file": "assets/characters/classics-zhao-yun-box-push-v1/push-w.png",
+      "sha256": "10c7892652703c1a2a53c60fec61647c46e03cbdf1014b8dd180db2b33d9fa22",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        0,
+        627,
+        627,
+        1254
+      ],
+      "sourceInkBoundsInRegionLTRB": [
+        110,
+        42,
+        522,
+        539
+      ],
+      "sourceObserved": {
+        "ground": [
+          333,
+          535
+        ],
+        "palm": [
+          126,
+          307
+        ],
+        "boots": [
+          [
+            183,
+            514
+          ],
+          [
+            483,
+            513
+          ]
+        ],
+        "spearGrip": [
+          431,
+          327
+        ]
+      },
+      "framePalmTopLeftPx": [
+        49,
+        138
+      ],
+      "frameSpearGripTopLeftPx": [
+        165,
+        145
+      ],
+      "frameInkBoundsLTRB": [
+        43,
+        37,
+        199,
+        226
+      ],
+      "direction": "W",
+      "atlasRectXYWH": [
+        0,
+        256,
+        256,
+        256
+      ],
+      "crateReferencePointTopLeftPx": [
+        235,
+        144
+      ],
+      "standing": {
+        "file": "assets/characters/classics-independent-battle-v1/zhao-yun/w.png",
+        "sha256": "8405a41ba187f08ab3bdea7574eae4fb8caec8884d764b2918c61700619522e8"
+      },
+      "preview": {
+        "file": "assets/characters/classics-zhao-yun-box-push-v1/w-push-preview.apng",
+        "sha256": "349460c096fa1600f188c06a4c3218383215827c764a1eba3c2990084948bcdf"
+      }
+    },
+    {
+      "file": "assets/characters/classics-zhao-yun-box-push-v1/push-s.png",
+      "sha256": "33ddd3b2852c63ca245df5d3fb0e5451d36e7ee04a97630bac970b928e2e2c3f",
+      "size": [
+        256,
+        256
+      ],
+      "mode": "RGBA",
+      "sourceRegionLTRB": [
+        627,
+        627,
+        1254,
+        1254
+      ],
+      "sourceInkBoundsInRegionLTRB": [
+        100,
+        48,
+        494,
+        532
+      ],
+      "sourceObserved": {
+        "ground": [
+          315,
+          532
+        ],
+        "palm": [
+          431,
+          287
+        ],
+        "boots": [
+          [
+            181,
+            513
+          ],
+          [
+            438,
+            513
+          ]
+        ],
+        "spearGrip": [
+          152,
+          334
+        ]
+      },
+      "framePalmTopLeftPx": [
+        172,
+        131
+      ],
+      "frameSpearGripTopLeftPx": [
+        66,
+        149
+      ],
+      "frameInkBoundsLTRB": [
+        46,
+        40,
+        196,
+        224
+      ],
+      "direction": "S",
+      "atlasRectXYWH": [
+        256,
+        256,
+        256,
+        256
+      ],
+      "crateReferencePointTopLeftPx": [
+        128,
+        65
+      ],
+      "standing": {
+        "file": "assets/characters/classics-independent-battle-v1/zhao-yun/s.png",
+        "sha256": "0cb0c0354b4e90f530b241369d49868909656c1d512de9a4e43a77c5179cdbde"
+      },
+      "preview": {
+        "file": "assets/characters/classics-zhao-yun-box-push-v1/s-push-preview.apng",
+        "sha256": "79cfd053dde2912612ff1410c872dd32c890035b4ef9fccdaac625f56f7a62fe"
+      }
+    }
+  ],
+  "atlas": {
+    "file": "assets/characters/classics-zhao-yun-box-push-v1/push-atlas.png",
+    "sha256": "11b02718fe18abef2d3ad1f41d7fe64c02ec772076ad68b0a66ab25b3759c440",
+    "size": [
+      512,
+      512
+    ],
+    "mode": "RGBA"
+  },
+  "contactPreview": {
+    "file": "assets/characters/classics-zhao-yun-box-push-v1/push-contact-preview.png",
+    "sha256": "74bb29cc7abb0572506e3c5e695cb2ac11d595aff01e2be9434b36feb8491681",
+    "size": [
+      828,
+      460
+    ],
+    "mode": "RGB"
+  },
+  "previewTimesMs": [
+    90,
+    170,
+    130
+  ],
+  "observedPoints": "palm, equipment grip, boots, and crate points for offline composition only",
+  "userVisualAccepted": false
+}
