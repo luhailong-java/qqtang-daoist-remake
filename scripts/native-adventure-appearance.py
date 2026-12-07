@@ -81,6 +81,22 @@ def change_map(payload, size, edits):
     return packed
 
 
+def map_edits(appearances):
+    edits = defaultdict(list)
+    for row in appearances:
+        for map_id, count in row['maps'].items():
+            edits[map_path(int(map_id))].append({key: row[key] for key in ('npcId', 'sourceImageId', 'privateImageId')}
+                                                | {'count': count})
+    return edits
+
+
+def compose_maps(original, edits):
+    pins = json.loads(CATALOG.read_bytes())['maps']
+    sizes = {map_path(row['mapId']): row['declaredBytes'] for row in pins}
+    return {name: change_map(payload, sizes[name], edits[name]) if edits.get(name) else payload
+            for name, payload in original.items()}
+
+
 def donor_configuration(source, source_cloth, private_cloth):
     original = AUDIT['read_ini'](source)
     recipes = list(AUDIT['role_recipes'](original))
@@ -202,8 +218,10 @@ def append_banks(package, index, banks):
     return bytes(data), bytes(table)
 
 
-def verify_installed(client, appearance_manifest, package, index):
-    banks, roles, _, maps, rows = load(appearance_manifest)
+def verify_installed(client, appearance_manifest, package, index, complete_appearances=None):
+    banks, roles, originals, maps, rows = load(appearance_manifest)
+    if complete_appearances is not None:
+        maps = compose_maps(originals, map_edits(complete_appearances))
     _, packed = index_entries(index, package)
     require(not (roles.keys() | maps.keys() | {name.replace('.ini', '.cfg') for name in roles}) & packed.keys(),
             'A packed entry shadows a private NPC role or battlefield')
@@ -220,9 +238,11 @@ def verify_installed(client, appearance_manifest, package, index):
 
 def operate(client, appearance_manifest, action, baseline=None, backups=BACKUPS):
     client = bounded(client, client.absolute().anchor)
-    banks, roles, base_maps, maps, _ = load(appearance_manifest)
+    banks, roles, base_maps, _, _ = load(appearance_manifest)
+    supplied_appearances = json.loads(appearance_manifest.read_bytes())['appearances']
+    prior_appearances = baseline.get('mappedAdventureAppearances', []) if baseline else None
     require(digest(IO['child'](client, 'Client.exe').read_bytes()) == EXE_SHA, 'Native client is not the pinned release')
-    targets = (PKG, IDX, *roles, *maps)
+    targets = (PKG, IDX, *roles, *base_maps)
     paths = {name: IO['child'](client, name) for name in targets}
     plan_id = digest(appearance_manifest.read_bytes())[:16]
     backup = bounded(backups / digest(str(client).casefold().encode())[:16] / plan_id, backups.absolute().anchor)
@@ -231,12 +251,19 @@ def operate(client, appearance_manifest, action, baseline=None, backups=BACKUPS)
     with lock:
         current = {name: read(path) for name, path in paths.items()}
         current_sha = hashes(current)
+        receipt = json.loads(journal.read_bytes()) if journal.exists() else None
+        if receipt is not None:
+            recorded = receipt.get('priorAppearances', [])
+            require(prior_appearances is None or prior_appearances == recorded, 'A different set of prior NPC appearances was supplied')
+            prior_appearances = recorded
+        complete_appearances = [*(prior_appearances or []), *supplied_appearances]
+        expected_before = compose_maps(base_maps, map_edits(prior_appearances or []))
+        maps = compose_maps(base_maps, map_edits(complete_appearances))
         if action == 'verify' or (action == 'apply' and journal.exists()):
-            if action == 'verify' or current_sha == json.loads(journal.read_bytes())['after']:
-                rows, _ = verify_installed(client, appearance_manifest, current[PKG], current[IDX])
+            if action == 'verify' or current_sha == receipt['after']:
+                rows, _ = verify_installed(client, appearance_manifest, current[PKG], current[IDX], complete_appearances)
                 return result(rows, False)
         if action == 'restore' or journal.exists():
-            receipt = json.loads(journal.read_bytes())
             original = {name: None if name in roles else (backup / name).read_bytes() for name in targets}
             require(hashes(original) == receipt['before'], 'NPC appearance restore inputs differ')
             if action == 'restore':
@@ -249,7 +276,7 @@ def operate(client, appearance_manifest, action, baseline=None, backups=BACKUPS)
             require(baseline and baseline['clientExeSha256'] == EXE_SHA and
                     current_sha[PKG] == baseline['installedPackageSha256'] and current_sha[IDX] == baseline['installedIndexSha256'],
                     'The first install needs a verified baseline for the native package and index')
-        require(all(original[name] == payload for name, payload in base_maps.items()) and
+        require(all(original[name] == payload for name, payload in expected_before.items()) and
                 all(original[name] is None and not IO['child'](client, name.replace('.ini', '.cfg')).exists() for name in roles) and
                 not any(IO['child'](client, name).exists() for name in banks), 'An unexpected file shadows the authored NPC scope')
         packed, indexed = append_banks(original[PKG], original[IDX], banks)
@@ -259,12 +286,13 @@ def operate(client, appearance_manifest, action, baseline=None, backups=BACKUPS)
             for name in targets:
                 if original[name] is not None:
                     atomic(bounded(backup / name, backup), original[name])
-            atomic(journal, (json.dumps({'before': before, 'after': after}, indent=2) + '\n').encode())
+            atomic(journal, (json.dumps({'before': before, 'after': after, 'priorAppearances': prior_appearances or []},
+                                        indent=2) + '\n').encode())
         else:
             require(receipt['after'] == after, 'NPC appearance plan differs from the restore journal')
         try:
             require(write_exact(paths, current_sha, desired, targets) == after, 'NPC appearance installation readback differs')
-            rows, _ = verify_installed(client, appearance_manifest, packed, indexed)
+            rows, _ = verify_installed(client, appearance_manifest, packed, indexed, complete_appearances)
         except (OSError, ValueError):
             partial = snapshot(paths)
             if all(partial[name] in (before[name], after[name]) for name in targets):

@@ -142,9 +142,10 @@ def verify(client, manifest_paths, verified_on=None):
     if mapped_appearances:
         verify_mapped = runpy.run_path(str(ROOT/'scripts/native-adventure-appearance.py'))['verify_installed']
         from functools import partial
+        all_appearances = [row for _, group in mapped_appearances for row in group]
+        def mapped_verifier(manifest_path, client, package, index, _source_package, _source_index):
+            return verify_mapped(client, manifest_path, package, index, all_appearances)
         for path, _ in mapped_appearances:
-            def mapped_verifier(manifest_path, client, package, index, _source_package, _source_index):
-                return verify_mapped(client, manifest_path, package, index)
             extra_batches.append((path, partial(mapped_verifier, path)))
     for extension_manifest, verify_extension in extra_batches:
         role_rows, extension_paths = verify_extension(client, package, index, source_package, source_index)
