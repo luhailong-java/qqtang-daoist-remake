@@ -9,7 +9,7 @@
 
 ## 原生客户端
 
-在指定客户端 `QQTang-Local/runtime/client-patched` 对 93 份清单做联合静态读回，确认 5,498 个图形资源、8,619 个非空帧位，其中 1,629 个包内资源和 3,869 个松散资源。377 张留存地图中 609 个有放置记录且能解码的站立资源已全部替换，覆盖 163,296 个放置位。具有正生命期爆毁结构的 85 个资源中已替换 62 个。376 条选图目录记录使用的 325 个唯一预览路径均已换用原创画面并读回。统计对应本次安装快照，原生实机画面待验收。
+在指定客户端 `QQTang-Local/runtime/client-patched` 对 102 份清单做联合静态读回，确认 5,526 个图形资源、8,750 个非空帧位，其中 1,657 个包内资源和 3,869 个松散资源。377 张留存地图中 609 个有放置记录且能解码的站立资源已全部替换，覆盖 163,296 个放置位。85 个有放置记录且具有正生命期的爆毁资源全部替换。376 条选图目录记录使用的 325 个唯一预览路径均已换用原创画面并读回。统计对应最后一批地图破坏安装的快照，原生实机画面待验收。 [地图覆盖读回](../assets/maps/spring-native-final-carts-break-v1/map-coverage-receipt.json)
 
 | 本次交付 | 逐图路径、用途与验收 |
 | --- | --- |
@@ -22,6 +22,7 @@
 | 矿洞 11 件连续墙体，公共浮雕与探险摆设 17 帧破坏 | [墙体与逐接缝验收](../assets/maps/spring-native-mine-joined-walls-v1/README.md) · [浮雕与探险破坏](../assets/maps/spring-native-relief-exploration-breaks-v1/DELIVERY.md) |
 | 坦克物件、城镇和探险石台共 18 张可见破坏帧，并保留 3 个原生空位 | [逐帧用途及原生格式](../assets/maps/spring-native-tank-and-ornament-breaks-v1/DELIVERY.md) · [安装读回](../assets/maps/spring-native-tank-and-ornament-breaks-v1/installation-receipt.json) |
 | 水域与练习图共 22 帧破坏，覆盖 29 张图 | [水域和练习破坏](../assets/maps/spring-native-water-break-continuation-v1/README.md) · [安装读回](../assets/maps/spring-native-water-break-continuation-v1/installation-receipt.json) |
+| 收齐其余 23 个爆毁资源及推箱红封机关触发 | [轨道浮雕与石台](../assets/maps/spring-native-rail-relief-stone-breaks-v1/DELIVERY.md) · [坦克](../assets/maps/spring-native-final-tank-breaks-v1/README.md) · [练习物件](../assets/maps/spring-native-practice-ornament-breaks-v1/README.md) · [轨车与节候道具](../assets/maps/spring-native-rail-and-season-breaks-v1/README.md) · [朱焰箱](../assets/maps/spring-native-final-box-breaks-v1/README.md) · [霜晶箱](../assets/maps/spring-native-ice-box-break-v1/README.md) · [末三件推箱与红封机关](../assets/maps/spring-native-final-carts-break-v1/README.md) |
 | 50 个探险关卡共用的 12 张原创章节图，6 张矿洞图、随机地图卡、水面 01 和最后三张注册选图 | [探险选图](../assets/native-client-ui/spring-native-pve-map-previews-v1/README.md) · [矿洞选图](../assets/native-client-ui/spring-native-mine-room-previews-v1/README.md) · [随机入口](../assets/native-client-ui/spring-native-random-room-preview-v1/README.md) · [水面 01](../assets/native-client-ui/spring-native-water01-room-preview-v1/README.md) · [黄金甲内外城和水面 17](../assets/native-client-ui/spring-native-last-room-previews-v1/README.md) |
 
-赤陶罐妖和云角玉犀各有七张原创姿势，原生绑定仍需要同版本的 `battlefield_map1603.xml` 与 `battlefield_map1606.xml` 授权导出，以确定各自的 `ImageID`。其余原生角色装备组合、地图爆毁，以及实机的遮挡、可读性和播放速度仍有验收工作。 [怪物绑定证据](../assets/creatures/spring-native-npc-world-route-audit-v1/README.md)
+赤陶罐妖和云角玉犀各有七张原创姿势，原生绑定仍需要同版本的 `battlefield_map1603.xml` 与 `battlefield_map1606.xml` 授权导出，以确定各自的 `ImageID`。原生角色装备组合、独立机关触发、战斗特效和实机的遮挡、可读性及播放速度仍有验收工作。 [怪物绑定证据](../assets/creatures/spring-native-npc-world-route-audit-v1/README.md)

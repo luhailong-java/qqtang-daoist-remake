@@ -37,7 +37,7 @@ def visible_alpha(img):
     return img.getchannel('A').point(lambda opacity: 255 if opacity >= 8 else 0)
 
 
-def authored_window(source, native, *, additional_radii=()):
+def authored_window(source, native, *, additional_radii=(), soft_top_rows=0, alpha_gamma=1):
     picture, region = source
     with Image.open(picture) as sheet:
         crop = sheet.crop(region)
@@ -64,6 +64,12 @@ def authored_window(source, native, *, additional_radii=()):
                 continue
             out = Image.new('RGBA', native.size)
             out.paste(clipped.resize((width, height), Image.Resampling.LANCZOS).convert('RGBA'), (x, y))
+            if soft_top_rows or alpha_gamma != 1:
+                alpha = out.getchannel('A').point(lambda a: round(255 * (a / 255) ** alpha_gamma))
+                if soft_top_rows:
+                    fringe = alpha.crop((0, 0, limit_x, soft_top_rows)).point(lambda a: min(a, 26))
+                    alpha.paste(fringe, (0, 0))
+                out.putalpha(alpha)
             encoded_alpha = out.getchannel('A').point(COMMON['ALPHA_LUT'])
             matte = coverage(encoded_alpha)
             if not all(value['box'] for value in matte):
@@ -72,9 +78,14 @@ def authored_window(source, native, *, additional_radii=()):
                          for a, b in zip(want['box'], got['box'], strict=True))
             error = max(abs(got['pixels'] / want['pixels'] - 1) for want, got in zip(original, matte, strict=True))
             if border <= 1 and error <= 0.12:
-                return out, {'source': record(picture), 'sourceRegion': region,
-                             'cropInRegion': native_box, 'matteFilterRadius': kernel,
-                             'targetXYWH': [x, y, width, height]}
+                registration = {'source': record(picture), 'sourceRegion': region,
+                                'cropInRegion': native_box, 'matteFilterRadius': kernel,
+                                'targetXYWH': [x, y, width, height]}
+                if soft_top_rows:
+                    registration['softTopRows'] = soft_top_rows
+                if alpha_gamma != 1:
+                    registration['alphaGamma'] = alpha_gamma
+                return out, registration
             if best is None or (border, error) < best:
                 best = border, error
     raise ValueError(f'Artwork fails native alpha/box for {picture.name} cell {region}: {best}')
