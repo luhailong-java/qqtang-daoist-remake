@@ -100,10 +100,10 @@ def make_bank(path, resource, key, source, art, check, cel_for_slot=drawing, kee
             continue
         direction = i // 6 if directions == 4 else 3
         phase = i if action == 'die' else i % 6
-        extra_tilt = action == 'walk' and donor == 18708 and phase in (2, 5)
+        extra_tilt = cel_for_slot is drawing and action == 'walk' and donor == 18708 and phase in (2, 5)
         if action == 'stand' and donor in (18708, 18709):
             phase = 0
-        if action == 'walk' and donor == 18708:
+        if cel_for_slot is drawing and action == 'walk' and donor == 18708:
             phase = (0, 1, 1, 0, 2, 2)[phase]
         im, cell = cel_for_slot(art, direction, phase, extra_tilt)
         if keep_proportions:
@@ -132,7 +132,8 @@ def make_bank(path, resource, key, source, art, check, cel_for_slot=drawing, kee
         evidence[i].update(sourceBounds=old_bounds, paintedBounds=new_bounds)
         dx, dy = slot['frameOffset']
         alias = seen.setdefault((dx, dy, actual.size, IO['digest'](actual.tobytes())), i)
-        require(alias == evidence[i].get('samePoseAs', i), 'Native duplicate slot relationship changed')
+        expected_alias = evidence[i].get('samePoseAs', i)
+        require(alias == expected_alias, f'Native duplicate slot in {resource}/{i}: {alias}, expected {expected_alias}')
         frame_path = path / action / f'{i:02}.png'
         frames.append({'index': i, **IO['png_write'](frame_path, actual, check)})
         x, y = i % 6 * width, i // 6 * height

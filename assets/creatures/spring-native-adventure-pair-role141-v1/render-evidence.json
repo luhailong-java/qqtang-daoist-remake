@@ -1,0 +1,1388 @@
+{
+  "schemaVersion": 1,
+  "originalRelationships": {
+    "standMatchesSouthBankSlots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "eastMirrorsWestSlots": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "render": [
+    {
+      "npcId": 30101,
+      "maps": {
+        "1642": 3,
+        "1644": 1,
+        "1645": 1,
+        "1649": 2
+      },
+      "positions": {
+        "stand": {
+          "donorSha256": "6e67296b13eb5a0d5f45e77dcb849782fc4a3fca74599f2261874403a42c12ac",
+          "grid": {
+            "file": "assets/creatures/spring-native-adventure-pair-role141-v1/178/stand-contact.png",
+            "sha256": "7f74d882bcdaadea2aad3d93f60161f62630b33ab3b90f4c5cf9b15326205630"
+          },
+          "art": [
+            {
+              "index": 0,
+              "atlas": "idle",
+              "cell": 0,
+              "cropLTRB": [
+                49,
+                15,
+                462,
+                488
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                71
+              ],
+              "paintedBounds": [
+                0,
+                6,
+                57,
+                71
+              ]
+            },
+            {
+              "index": 1,
+              "atlas": "idle",
+              "cell": 1,
+              "cropLTRB": [
+                565,
+                9,
+                962,
+                488
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                73
+              ],
+              "paintedBounds": [
+                0,
+                4,
+                57,
+                73
+              ]
+            },
+            {
+              "index": 2,
+              "atlas": "idle",
+              "cell": 2,
+              "cropLTRB": [
+                1078,
+                16,
+                1486,
+                488
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                74
+              ],
+              "paintedBounds": [
+                0,
+                8,
+                57,
+                74
+              ]
+            },
+            {
+              "index": 3,
+              "samePoseAs": 0,
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                71
+              ],
+              "paintedBounds": [
+                0,
+                6,
+                57,
+                71
+              ]
+            },
+            {
+              "index": 4,
+              "atlas": "idle",
+              "cell": 4,
+              "cropLTRB": [
+                555,
+                534,
+                940,
+                999
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                73
+              ],
+              "paintedBounds": [
+                0,
+                4,
+                57,
+                73
+              ]
+            },
+            {
+              "index": 5,
+              "atlas": "idle",
+              "cell": 5,
+              "cropLTRB": [
+                1072,
+                529,
+                1486,
+                1000
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                74
+              ],
+              "paintedBounds": [
+                0,
+                9,
+                57,
+                74
+              ]
+            }
+          ]
+        },
+        "walk": {
+          "donorSha256": "ef6bfa97fb9640955d92b3ad3f454b229dc89145f1baec45e32a6b1927476ff3",
+          "grid": {
+            "file": "assets/creatures/spring-native-adventure-pair-role141-v1/178/walk-contact.png",
+            "sha256": "c9338f2295dc9e64d7976fe7af4fbe109f614831c11acbb604026464dd55a356"
+          },
+          "art": [
+            {
+              "index": 0,
+              "atlas": "half1",
+              "cell": 0,
+              "cropLTRB": [
+                74,
+                20,
+                305,
+                356
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                102,
+                73
+              ],
+              "paintedBounds": [
+                26,
+                0,
+                76,
+                73
+              ]
+            },
+            {
+              "index": 1,
+              "atlas": "half1",
+              "cell": 4,
+              "cropLTRB": [
+                75,
+                375,
+                307,
+                706
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                102,
+                73
+              ],
+              "paintedBounds": [
+                25,
+                0,
+                76,
+                73
+              ]
+            },
+            {
+              "index": 2,
+              "atlas": "half1",
+              "cell": 8,
+              "cropLTRB": [
+                75,
+                732,
+                306,
+                1053
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                103,
+                72
+              ],
+              "paintedBounds": [
+                25,
+                0,
+                77,
+                72
+              ]
+            },
+            {
+              "index": 3,
+              "samePoseAs": 0,
+              "sourceBounds": [
+                0,
+                0,
+                102,
+                73
+              ],
+              "paintedBounds": [
+                26,
+                0,
+                76,
+                73
+              ]
+            },
+            {
+              "index": 4,
+              "atlas": "half2",
+              "cell": 4,
+              "cropLTRB": [
+                50,
+                371,
+                305,
+                711
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                102,
+                73
+              ],
+              "paintedBounds": [
+                23,
+                0,
+                78,
+                73
+              ]
+            },
+            {
+              "index": 5,
+              "atlas": "half2",
+              "cell": 8,
+              "cropLTRB": [
+                51,
+                727,
+                309,
+                1070
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                102,
+                72
+              ],
+              "paintedBounds": [
+                24,
+                0,
+                78,
+                72
+              ]
+            },
+            {
+              "index": 6,
+              "atlas": "half1",
+              "cell": 1,
+              "cropLTRB": [
+                420,
+                19,
+                672,
+                353
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                62,
+                71
+              ],
+              "paintedBounds": [
+                4,
+                0,
+                58,
+                71
+              ]
+            },
+            {
+              "index": 7,
+              "atlas": "half1",
+              "cell": 5,
+              "cropLTRB": [
+                416,
+                374,
+                676,
+                703
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                63,
+                73
+              ],
+              "paintedBounds": [
+                2,
+                0,
+                60,
+                73
+              ]
+            },
+            {
+              "index": 8,
+              "atlas": "half1",
+              "cell": 9,
+              "cropLTRB": [
+                417,
+                733,
+                677,
+                1053
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                60,
+                75
+              ],
+              "paintedBounds": [
+                0,
+                1,
+                60,
+                75
+              ]
+            },
+            {
+              "index": 9,
+              "samePoseAs": 6,
+              "sourceBounds": [
+                0,
+                0,
+                62,
+                71
+              ],
+              "paintedBounds": [
+                4,
+                0,
+                58,
+                71
+              ]
+            },
+            {
+              "index": 10,
+              "atlas": "half2",
+              "cell": 5,
+              "cropLTRB": [
+                411,
+                373,
+                682,
+                708
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                63,
+                73
+              ],
+              "paintedBounds": [
+                2,
+                0,
+                61,
+                73
+              ]
+            },
+            {
+              "index": 11,
+              "atlas": "half2",
+              "cell": 9,
+              "cropLTRB": [
+                418,
+                727,
+                687,
+                1068
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                58,
+                74
+              ],
+              "paintedBounds": [
+                0,
+                0,
+                58,
+                74
+              ]
+            },
+            {
+              "index": 12,
+              "atlas": "half1",
+              "cell": 2,
+              "cropLTRB": [
+                780,
+                21,
+                1014,
+                355
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                102,
+                73
+              ],
+              "paintedBounds": [
+                25,
+                0,
+                76,
+                73
+              ]
+            },
+            {
+              "index": 13,
+              "atlas": "half1",
+              "cell": 6,
+              "cropLTRB": [
+                779,
+                375,
+                1015,
+                706
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                102,
+                73
+              ],
+              "paintedBounds": [
+                25,
+                0,
+                77,
+                73
+              ]
+            },
+            {
+              "index": 14,
+              "atlas": "half1",
+              "cell": 10,
+              "cropLTRB": [
+                777,
+                733,
+                1016,
+                1053
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                103,
+                72
+              ],
+              "paintedBounds": [
+                24,
+                0,
+                78,
+                72
+              ]
+            },
+            {
+              "index": 15,
+              "samePoseAs": 12,
+              "sourceBounds": [
+                0,
+                0,
+                102,
+                73
+              ],
+              "paintedBounds": [
+                25,
+                0,
+                76,
+                73
+              ]
+            },
+            {
+              "index": 16,
+              "atlas": "half2",
+              "cell": 6,
+              "cropLTRB": [
+                790,
+                371,
+                1040,
+                711
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                102,
+                73
+              ],
+              "paintedBounds": [
+                24,
+                0,
+                78,
+                73
+              ]
+            },
+            {
+              "index": 17,
+              "atlas": "half2",
+              "cell": 10,
+              "cropLTRB": [
+                793,
+                726,
+                1041,
+                1070
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                102,
+                72
+              ],
+              "paintedBounds": [
+                25,
+                0,
+                77,
+                72
+              ]
+            },
+            {
+              "index": 18,
+              "atlas": "idle",
+              "cell": 0,
+              "cropLTRB": [
+                49,
+                15,
+                462,
+                488
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                71
+              ],
+              "paintedBounds": [
+                0,
+                6,
+                57,
+                71
+              ]
+            },
+            {
+              "index": 19,
+              "atlas": "half1",
+              "cell": 7,
+              "cropLTRB": [
+                1107,
+                374,
+                1399,
+                707
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                73
+              ],
+              "paintedBounds": [
+                0,
+                8,
+                57,
+                73
+              ]
+            },
+            {
+              "index": 20,
+              "atlas": "half1",
+              "cell": 11,
+              "cropLTRB": [
+                1106,
+                732,
+                1399,
+                1053
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                74
+              ],
+              "paintedBounds": [
+                0,
+                12,
+                57,
+                74
+              ]
+            },
+            {
+              "index": 21,
+              "samePoseAs": 18,
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                71
+              ],
+              "paintedBounds": [
+                0,
+                6,
+                57,
+                71
+              ]
+            },
+            {
+              "index": 22,
+              "atlas": "half2",
+              "cell": 7,
+              "cropLTRB": [
+                1114,
+                368,
+                1416,
+                710
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                73
+              ],
+              "paintedBounds": [
+                0,
+                8,
+                57,
+                73
+              ]
+            },
+            {
+              "index": 23,
+              "atlas": "half2",
+              "cell": 11,
+              "cropLTRB": [
+                1114,
+                723,
+                1417,
+                1069
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                74
+              ],
+              "paintedBounds": [
+                0,
+                9,
+                57,
+                74
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "npcId": 30102,
+      "maps": {
+        "1639": 1
+      },
+      "positions": {
+        "stand": {
+          "donorSha256": "6e67296b13eb5a0d5f45e77dcb849782fc4a3fca74599f2261874403a42c12ac",
+          "grid": {
+            "file": "assets/creatures/spring-native-adventure-pair-role141-v1/179/stand-contact.png",
+            "sha256": "ec70d794c6af0a5b76f0554780791f9557e55161b03d72e82ceb610561002a67"
+          },
+          "art": [
+            {
+              "index": 0,
+              "atlas": "idle",
+              "cell": 0,
+              "cropLTRB": [
+                68,
+                16,
+                466,
+                458
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                71
+              ],
+              "paintedBounds": [
+                0,
+                8,
+                57,
+                71
+              ]
+            },
+            {
+              "index": 1,
+              "atlas": "idle",
+              "cell": 1,
+              "cropLTRB": [
+                580,
+                16,
+                977,
+                458
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                73
+              ],
+              "paintedBounds": [
+                0,
+                10,
+                57,
+                73
+              ]
+            },
+            {
+              "index": 2,
+              "atlas": "idle",
+              "cell": 2,
+              "cropLTRB": [
+                1093,
+                16,
+                1490,
+                458
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                74
+              ],
+              "paintedBounds": [
+                0,
+                11,
+                57,
+                74
+              ]
+            },
+            {
+              "index": 3,
+              "samePoseAs": 0,
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                71
+              ],
+              "paintedBounds": [
+                0,
+                8,
+                57,
+                71
+              ]
+            },
+            {
+              "index": 4,
+              "atlas": "idle",
+              "cell": 4,
+              "cropLTRB": [
+                571,
+                530,
+                970,
+                970
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                73
+              ],
+              "paintedBounds": [
+                0,
+                10,
+                57,
+                73
+              ]
+            },
+            {
+              "index": 5,
+              "atlas": "idle",
+              "cell": 5,
+              "cropLTRB": [
+                1093,
+                529,
+                1490,
+                970
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                74
+              ],
+              "paintedBounds": [
+                0,
+                11,
+                57,
+                74
+              ]
+            }
+          ]
+        },
+        "walk": {
+          "donorSha256": "ef6bfa97fb9640955d92b3ad3f454b229dc89145f1baec45e32a6b1927476ff3",
+          "grid": {
+            "file": "assets/creatures/spring-native-adventure-pair-role141-v1/179/walk-contact.png",
+            "sha256": "e4d699a797a62b8be3708b21434ff83a577a0c3f8f0ba09778312cbb5ae667dd"
+          },
+          "art": [
+            {
+              "index": 0,
+              "atlas": "half1",
+              "cell": 0,
+              "cropLTRB": [
+                72,
+                21,
+                292,
+                336
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                102,
+                73
+              ],
+              "paintedBounds": [
+                25,
+                0,
+                76,
+                73
+              ]
+            },
+            {
+              "index": 1,
+              "atlas": "half1",
+              "cell": 4,
+              "cropLTRB": [
+                72,
+                374,
+                290,
+                684
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                102,
+                73
+              ],
+              "paintedBounds": [
+                25,
+                0,
+                76,
+                73
+              ]
+            },
+            {
+              "index": 2,
+              "atlas": "half1",
+              "cell": 8,
+              "cropLTRB": [
+                75,
+                732,
+                293,
+                1040
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                103,
+                72
+              ],
+              "paintedBounds": [
+                26,
+                0,
+                77,
+                72
+              ]
+            },
+            {
+              "index": 3,
+              "samePoseAs": 0,
+              "sourceBounds": [
+                0,
+                0,
+                102,
+                73
+              ],
+              "paintedBounds": [
+                25,
+                0,
+                76,
+                73
+              ]
+            },
+            {
+              "index": 4,
+              "atlas": "half2",
+              "cell": 4,
+              "cropLTRB": [
+                94,
+                376,
+                312,
+                686
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                102,
+                73
+              ],
+              "paintedBounds": [
+                25,
+                0,
+                76,
+                73
+              ]
+            },
+            {
+              "index": 5,
+              "atlas": "half2",
+              "cell": 8,
+              "cropLTRB": [
+                95,
+                727,
+                311,
+                1033
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                102,
+                72
+              ],
+              "paintedBounds": [
+                25,
+                0,
+                76,
+                72
+              ]
+            },
+            {
+              "index": 6,
+              "atlas": "half1",
+              "cell": 1,
+              "cropLTRB": [
+                394,
+                19,
+                671,
+                335
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                62,
+                71
+              ],
+              "paintedBounds": [
+                0,
+                0,
+                62,
+                71
+              ]
+            },
+            {
+              "index": 7,
+              "atlas": "half1",
+              "cell": 5,
+              "cropLTRB": [
+                396,
+                374,
+                670,
+                684
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                63,
+                73
+              ],
+              "paintedBounds": [
+                0,
+                2,
+                63,
+                73
+              ]
+            },
+            {
+              "index": 8,
+              "atlas": "half1",
+              "cell": 9,
+              "cropLTRB": [
+                396,
+                731,
+                668,
+                1040
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                60,
+                75
+              ],
+              "paintedBounds": [
+                0,
+                7,
+                60,
+                75
+              ]
+            },
+            {
+              "index": 9,
+              "samePoseAs": 6,
+              "sourceBounds": [
+                0,
+                0,
+                62,
+                71
+              ],
+              "paintedBounds": [
+                0,
+                0,
+                62,
+                71
+              ]
+            },
+            {
+              "index": 10,
+              "atlas": "exchange",
+              "cell": 0,
+              "cropLTRB": [
+                218,
+                30,
+                597,
+                487
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                63,
+                73
+              ],
+              "paintedBounds": [
+                1,
+                0,
+                62,
+                73
+              ]
+            },
+            {
+              "index": 11,
+              "atlas": "exchange",
+              "cell": 2,
+              "cropLTRB": [
+                218,
+                574,
+                597,
+                1029
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                58,
+                74
+              ],
+              "paintedBounds": [
+                0,
+                4,
+                58,
+                74
+              ]
+            },
+            {
+              "index": 12,
+              "atlas": "half1",
+              "cell": 2,
+              "cropLTRB": [
+                788,
+                21,
+                1011,
+                336
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                102,
+                73
+              ],
+              "paintedBounds": [
+                25,
+                0,
+                77,
+                73
+              ]
+            },
+            {
+              "index": 13,
+              "atlas": "half1",
+              "cell": 6,
+              "cropLTRB": [
+                791,
+                376,
+                1013,
+                685
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                102,
+                73
+              ],
+              "paintedBounds": [
+                25,
+                0,
+                77,
+                73
+              ]
+            },
+            {
+              "index": 14,
+              "atlas": "half1",
+              "cell": 10,
+              "cropLTRB": [
+                789,
+                732,
+                1011,
+                1041
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                103,
+                72
+              ],
+              "paintedBounds": [
+                25,
+                0,
+                77,
+                72
+              ]
+            },
+            {
+              "index": 15,
+              "samePoseAs": 12,
+              "sourceBounds": [
+                0,
+                0,
+                102,
+                73
+              ],
+              "paintedBounds": [
+                25,
+                0,
+                77,
+                73
+              ]
+            },
+            {
+              "index": 16,
+              "atlas": "half2",
+              "cell": 6,
+              "cropLTRB": [
+                773,
+                376,
+                986,
+                686
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                102,
+                73
+              ],
+              "paintedBounds": [
+                26,
+                0,
+                76,
+                73
+              ]
+            },
+            {
+              "index": 17,
+              "atlas": "half2",
+              "cell": 10,
+              "cropLTRB": [
+                773,
+                727,
+                987,
+                1033
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                102,
+                72
+              ],
+              "paintedBounds": [
+                26,
+                0,
+                76,
+                72
+              ]
+            },
+            {
+              "index": 18,
+              "atlas": "idle",
+              "cell": 0,
+              "cropLTRB": [
+                68,
+                16,
+                466,
+                458
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                71
+              ],
+              "paintedBounds": [
+                0,
+                8,
+                57,
+                71
+              ]
+            },
+            {
+              "index": 19,
+              "atlas": "half1",
+              "cell": 7,
+              "cropLTRB": [
+                1115,
+                376,
+                1392,
+                685
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                73
+              ],
+              "paintedBounds": [
+                0,
+                9,
+                57,
+                73
+              ]
+            },
+            {
+              "index": 20,
+              "atlas": "half1",
+              "cell": 11,
+              "cropLTRB": [
+                1115,
+                732,
+                1392,
+                1043
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                74
+              ],
+              "paintedBounds": [
+                0,
+                10,
+                57,
+                74
+              ]
+            },
+            {
+              "index": 21,
+              "samePoseAs": 18,
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                71
+              ],
+              "paintedBounds": [
+                0,
+                8,
+                57,
+                71
+              ]
+            },
+            {
+              "index": 22,
+              "atlas": "exchange",
+              "cell": 1,
+              "cropLTRB": [
+                842,
+                30,
+                1231,
+                487
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                73
+              ],
+              "paintedBounds": [
+                0,
+                6,
+                57,
+                73
+              ]
+            },
+            {
+              "index": 23,
+              "atlas": "exchange",
+              "cell": 3,
+              "cropLTRB": [
+                843,
+                573,
+                1231,
+                1029
+              ],
+              "sourceBounds": [
+                0,
+                0,
+                57,
+                74
+              ],
+              "paintedBounds": [
+                0,
+                7,
+                57,
+                74
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

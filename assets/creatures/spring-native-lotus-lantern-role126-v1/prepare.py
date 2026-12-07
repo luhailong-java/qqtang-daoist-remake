@@ -18,7 +18,7 @@ ROOT = HERE.parents[2]
 DESIGNS = ((30078, 155, 35501), (30079, 156, 35601))
 
 
-def sheet(entity, name, check, *, folder=HERE, grid=None, reference=None, row_cuts=None, minimum_alpha=18):
+def sheet(entity, name, check, *, folder=HERE, grid=None, reference=None, row_cuts=None, col_cuts=None, minimum_alpha=18):
     stem = f'{entity}-{name}'
     source = folder / (stem+'.png')
     prompt = folder / (stem+'-prompt.txt')
@@ -34,13 +34,16 @@ def sheet(entity, name, check, *, folder=HERE, grid=None, reference=None, row_cu
                 f'No true alpha in returned sheet {stem}')
         cols, rows = grid or ((3,2) if name == 'idle' else (4,3))
         edges = row_cuts or [image.height*row//rows for row in range(rows+1)]
+        horizontal = col_cuts or [image.width*col//cols for col in range(cols+1)]
         require(len(edges) == rows+1 and edges[0] == 0 and edges[-1] == image.height and
                 all(start < end for start, end in zip(edges, edges[1:])), f'Invalid row boundaries for {stem}')
+        require(len(horizontal) == cols+1 and horizontal[0] == 0 and horizontal[-1] == image.width and
+                all(start < end for start, end in zip(horizontal, horizontal[1:])), f'Invalid column boundaries for {stem}')
         cells = []
         for row in range(rows):
             for col in range(cols):
-                left, top = image.width*col//cols, edges[row]
-                tile = image.crop((left,top,image.width*(col+1)//cols,edges[row+1]))
+                left, top = horizontal[col], edges[row]
+                tile = image.crop((left,top,horizontal[col+1],edges[row+1]))
                 alpha = tile.getchannel('A')
                 box = alpha.point(lambda value:255 if value>=max(72,minimum_alpha) else 0).getbbox()
                 require(box and min(*box[:2],tile.width-box[2],tile.height-box[3])>=1,
