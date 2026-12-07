@@ -23,6 +23,7 @@ FIXTURE = VICTORY['FIXTURE']
 CANVAS = VICTORY['CANVAS']
 ROLES = {3: ('sun-wukong', 73, (80, 80, 80, 80)),
          4: ('zhao-yun', 76, (81, 82, 81, 82))}
+GUAN_ONLY = {1: ('guan-yu', 71, (81, 81, 81, 81))}
 ACTIONS = {'die': (3, 6), 'lose': (5, 8)}
 REPEAT = (0, 1, 0, 1)
 
@@ -32,7 +33,7 @@ def indexed(root):
     return package, index, {item['path'].replace('\\', '/').lower(): item for item in entries}
 
 
-def confirmed_routes(archive, entries):
+def confirmed_routes(archive, entries, target_roles):
     verified = IO['read'](HERE.parent / 'classics-native-victories-v1/routing-evidence.json')
     routes = IO['read'](VICTORY['ROUTING'])
     exe_sha = IO['digest'](archive.read(PREFIX + 'Client.exe'))
@@ -70,8 +71,11 @@ def confirmed_routes(archive, entries):
         raise ValueError('The audited numbered role inventory changed')
     identity_cloths = {row['roleId']: (row['identity'], row['baseClothIdFromStand'], row['iniSha256'])
                        for row in verified['actions']}
+    if 1 in target_roles:
+        guan = IO['read'](HERE.parent / 'classics-guan-yu-native-victory-v1/routing-evidence.json')
+        identity_cloths[1] = ('guan-yu', guan['baseClothIdFromStand'], guan['roleIni']['sha256'])
     confirmed = []
-    for role, (identity, _, _) in ROLES.items():
+    for role, (identity, _, _) in target_roles.items():
         cloth, *gates = bindings[role]
         ini_path, ini_data = numbered_ini[role]
         ini_sha = IO['digest'](ini_data)
@@ -115,11 +119,11 @@ def registered_picture(art, frame, floor, side):
                                  'originalVisibleBoundsOnActorCanvas': visible, 'nominalFloorY': floor}
 
 
-def prepare(base, output, check, live):
+def prepare(base, output, check, live, target_roles=ROLES, art_folder=HERE):
     stock_package, stock_index, stock_entries = indexed(SOURCE)
     base_package, base_index, base_entries = indexed(base)
     with ZipFile(SOURCE / 'QQTang-Local-v1.3.4.zip') as archive:
-        routes = confirmed_routes(archive, stock_entries)
+        routes = confirmed_routes(archive, stock_entries, target_roles)
     if (IO['digest'](stock_index), IO['digest'](stock_package)) != (routes['sourcePackageIndexSha256'], routes['sourcePackageSha256']):
         raise ValueError('The extracted stock package and pinned archive differ')
     if live and IO['digest']((live / 'Client.exe').read_bytes()) != routes['sourceClientSha256']:
@@ -134,7 +138,7 @@ def prepare(base, output, check, live):
             if (IO['digest'](live_ini.read_bytes()) != route['iniSha256'] or live_ini.with_suffix('.cfg').exists()
                     or (live / path).exists()):
                 raise ValueError(f'The target role config or loose override diverged for {path}')
-        _, side, floors = ROLES[role]
+        _, side, floors = target_roles[role]
         original, original_compressed = READER.unpack_resource(stock_package, stock_entries[path])
         if READER.unpack_resource(base_package, base_entries[path]) != (original, original_compressed):
             raise ValueError(f'The candidate baseline unexpectedly changed {path}')
@@ -172,10 +176,10 @@ def prepare(base, output, check, live):
             decoded_bounds = alpha['8']['bounds']
             if decoded_bounds is None or decoded_bounds[3] - decoded_bounds[1] < 48:
                 raise ValueError(f'Decoded artwork lost its silhouette at {path} frame {i}')
-            frame_rows.append({**IO['png_write'](HERE / identity / f'frame-{i:02}.png', image, check),
+            frame_rows.append({**IO['png_write'](art_folder / identity / f'frame-{i:02}.png', image, check),
                                'index': i, **prepared[i][1], 'nativeFrameOffset': row['frameOffset'],
                                'canvasWH': list(image.size), 'decodedAlpha': alpha})
-        manifests.append({**IO['write'](HERE / Path(path).name, payload, check), 'nativePath': path,
+        manifests.append({**IO['write'](art_folder / Path(path).name, payload, check), 'nativePath': path,
                           'sourceSha256': IO['digest'](original), 'sourcePacked': True,
                           'sourceLoose': False, 'frames': frame_rows})
         contracts.append({'nativePath': path, 'sourceSha256': IO['digest'](original),
@@ -186,11 +190,12 @@ def prepare(base, output, check, live):
                 'sourcePackage': {'sha256': IO['digest'](base_package)}, 'sourceIndex': {'sha256': IO['digest'](base_index)},
                 'items': contracts}
     manifest = output / 'manifest.json'
-    IO['json_write'](manifest, {'schemaVersion': 1, 'purpose': __doc__,
+    purpose = 'Install the original Guan Yu defeat art in the native action bank.' if 1 in target_roles else __doc__
+    IO['json_write'](manifest, {'schemaVersion': 1, 'purpose': purpose,
                                 'sourceContract': IO['json_write'](output / 'source-contract.json', contract, check),
-                                'routing': IO['json_write'](HERE / 'routing-evidence.json', routes, check),
-                                'preview': IO['png_write'](HERE / 'preview.png',
-                                                           VICTORY['preview'](previews).crop((0, 0, 808, 488)), check),
+                                'routing': IO['json_write'](art_folder / 'routing-evidence.json', routes, check),
+                                'preview': IO['png_write'](art_folder / 'preview.png',
+                                                           VICTORY['preview'](previews).crop((0, 0, 808, 244 * len(previews))), check),
                                 'originalArtworkManifest': IO['record'](VICTORY['RESULTS']),
                                 'nativeRuntimeVerified': False, 'userVisualAccepted': False, 'items': manifests}, check)
     return manifest, contract
@@ -202,13 +207,17 @@ def main():
     parser.add_argument('--fixture', action='store_true')
     parser.add_argument('--base-data', type=Path, default=SOURCE)
     parser.add_argument('--verify-client', type=Path)
+    parser.add_argument('--guan-yu', action='store_true', help='prepare the separate Guan Yu art batch')
     args = parser.parse_args()
     base = args.base_data.resolve(strict=True)
-    output = HERE / ('sun-zhao-defeat-stock-v1' if base == SOURCE else 'sun-zhao-defeat-overlay-v1')
-    manifest, contract = prepare(base, output, args.check, args.verify_client)
+    tag = 'guan-yu-defeat' if args.guan_yu else 'sun-zhao-defeat'
+    art_folder = HERE.parent / 'classics-guan-yu-native-defeats-v1' if args.guan_yu else HERE
+    output = art_folder / (f'{tag}-stock-v1' if base == SOURCE else f'{tag}-overlay-v1')
+    roles = GUAN_ONLY if args.guan_yu else ROLES
+    manifest, contract = prepare(base, output, args.check, args.verify_client, roles, art_folder)
     if args.fixture:
         FIXTURE['fixture'](base, manifest, contract, args.check)
-    print('Sun Wukong and Zhao Yun defeat art: 4 native resources and 16 native frame positions.')
+    print(f'Defeat art: {2 * len(roles)} native resources and {8 * len(roles)} native frame positions.')
 
 
 if __name__ == '__main__':
