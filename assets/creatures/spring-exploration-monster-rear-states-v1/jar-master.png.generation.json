@@ -1,0 +1,38 @@
+{
+  "provider": "OpenAI",
+  "route": "builtin_image_gen",
+  "targetAtGeneration": {
+    "product": "ChatGPT Images 2.6",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "high"
+  },
+  "submittedParameters": {
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "Host-managed generation. The tool exposed no model or quality selectors, and the return and PNG did not disclose them.",
+  "evidence": {
+    "outputBasename": "exec-67efa0e2-2b47-4d54-8c47-5f5426f6860b.png",
+    "nativeSize": [
+      1774,
+      887
+    ],
+    "mode": "RGBA"
+  },
+  "output": {
+    "file": "assets/creatures/spring-exploration-monster-rear-states-v1/jar-master.png",
+    "sha256": "f8d0419b3a47c7db4c118fded4054aa1138302450f61323a7a52ee581b27790f"
+  },
+  "prompt": {
+    "file": "assets/creatures/spring-exploration-monster-rear-states-v1/jar-prompt.txt",
+    "sha256": "9d07b4733a27726120b28c884f5ee5358a96b9b69651811e797ec71cb8e757e2"
+  },
+  "references": [
+    {
+      "file": "assets/creatures/spring-terracotta-jar-states-v1/states-atlas.png",
+      "sha256": "72d9315848b30cdf8a430e00812684d8dd8e60d68fef2156686b119e111f501d",
+      "use": "Existing original character identity, materials, and motion phases"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "provider": "OpenAI",
+  "route": "builtin_image_gen",
+  "targetAtGeneration": {
+    "product": "ChatGPT Images 2.6",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "high"
+  },
+  "submittedParameters": {
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "Host-managed generation. The tool exposed no model or quality selectors, and the return and PNG did not disclose them.",
+  "evidence": {
+    "outputBasename": "exec-e9074eb6-b663-4ed7-814d-c223902da157.png",
+    "nativeSize": [
+      1774,
+      887
+    ],
+    "mode": "RGBA"
+  },
+  "output": {
+    "file": "assets/creatures/spring-exploration-monster-rear-states-v1/rhino-master.png",
+    "sha256": "de0c5cd7f70273900e435d996a92067581dd35c5d3a2d3e19ddd6594028f5d7e"
+  },
+  "prompt": {
+    "file": "assets/creatures/spring-exploration-monster-rear-states-v1/rhino-prompt.txt",
+    "sha256": "0f6f205db272f41e05657d09c297e5dcf731d0ea32397c38bc4227b27eff6c28"
+  },
+  "references": [
+    {
+      "file": "assets/creatures/spring-cloudhorn-rhino-states-v1/state-atlas.png",
+      "sha256": "c8d417ad83f715a40bc12d130c3ebd497fb4408fde1c403a82a411eeb5ec558a",
+      "use": "Existing original character identity, materials, and motion phases"
+    }
+  ]
+}

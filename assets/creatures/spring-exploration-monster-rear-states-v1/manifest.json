@@ -1,0 +1,706 @@
+{
+  "schemaVersion": 1,
+  "assetScope": "original artwork, offline animation preview",
+  "frameSize": [
+    384,
+    384
+  ],
+  "groundAnchorTopLeftPx": [
+    192,
+    361
+  ],
+  "sourceAlphaFloor": 12,
+  "creatures": [
+    {
+      "projectArtworkId": 30005,
+      "name": "赤陶罐妖",
+      "view": "rear three-quarter, facing screen left",
+      "source": {
+        "file": "assets/creatures/spring-exploration-monster-rear-states-v1/jar-master.png",
+        "sha256": "f8d0419b3a47c7db4c118fded4054aa1138302450f61323a7a52ee581b27790f",
+        "size": [
+          1774,
+          887
+        ],
+        "receipt": {
+          "file": "assets/creatures/spring-exploration-monster-rear-states-v1/jar-master.png.generation.json",
+          "sha256": "5d727cf57b09616e475d33961b12ddd4946041e2be29ddaa3684ab8ff9514dba"
+        },
+        "prompt": {
+          "file": "assets/creatures/spring-exploration-monster-rear-states-v1/jar-prompt.txt",
+          "sha256": "9d07b4733a27726120b28c884f5ee5358a96b9b69651811e797ec71cb8e757e2"
+        },
+        "references": [
+          {
+            "file": "assets/creatures/spring-terracotta-jar-states-v1/states-atlas.png",
+            "sha256": "72d9315848b30cdf8a430e00812684d8dd8e60d68fef2156686b119e111f501d",
+            "use": "Existing original character identity, materials, and motion phases"
+          }
+        ]
+      },
+      "scale": 0.88,
+      "frames": [
+        {
+          "state": "stand",
+          "regionLTRB": [
+            0,
+            0,
+            443,
+            443
+          ],
+          "sourceOriginXY": [
+            217,
+            403
+          ],
+          "sourceContactXY": [
+            200,
+            401
+          ],
+          "visibleBoundsLTRB": [
+            94,
+            90,
+            319,
+            362
+          ],
+          "visibleContactXY": [
+            177,
+            359
+          ],
+          "opaquePixelsAt64Px": 1221,
+          "atlasRectXYWH": [
+            0,
+            0,
+            384,
+            384
+          ]
+        },
+        {
+          "state": "walk-a",
+          "regionLTRB": [
+            443,
+            0,
+            887,
+            443
+          ],
+          "sourceOriginXY": [
+            661,
+            401
+          ],
+          "sourceContactXY": [
+            688,
+            399
+          ],
+          "visibleBoundsLTRB": [
+            94,
+            90,
+            312,
+            362
+          ],
+          "visibleContactXY": [
+            216,
+            359
+          ],
+          "opaquePixelsAt64Px": 1219,
+          "atlasRectXYWH": [
+            384,
+            0,
+            384,
+            384
+          ]
+        },
+        {
+          "state": "walk-b",
+          "regionLTRB": [
+            887,
+            0,
+            1330,
+            443
+          ],
+          "sourceOriginXY": [
+            1109,
+            406
+          ],
+          "sourceContactXY": [
+            1105,
+            405
+          ],
+          "visibleBoundsLTRB": [
+            88,
+            86,
+            311,
+            361
+          ],
+          "visibleContactXY": [
+            188,
+            360
+          ],
+          "opaquePixelsAt64Px": 1225,
+          "atlasRectXYWH": [
+            768,
+            0,
+            384,
+            384
+          ]
+        },
+        {
+          "state": "anticipate",
+          "regionLTRB": [
+            1330,
+            0,
+            1774,
+            443
+          ],
+          "sourceOriginXY": [
+            1547,
+            405
+          ],
+          "sourceContactXY": [
+            1482,
+            403
+          ],
+          "visibleBoundsLTRB": [
+            68,
+            93,
+            322,
+            362
+          ],
+          "visibleContactXY": [
+            135,
+            359
+          ],
+          "opaquePixelsAt64Px": 1315,
+          "atlasRectXYWH": [
+            1152,
+            0,
+            384,
+            384
+          ]
+        },
+        {
+          "state": "contact",
+          "regionLTRB": [
+            0,
+            443,
+            443,
+            887
+          ],
+          "sourceOriginXY": [
+            247,
+            840
+          ],
+          "sourceContactXY": [
+            174,
+            838
+          ],
+          "visibleBoundsLTRB": [
+            10,
+            91,
+            321,
+            362
+          ],
+          "visibleContactXY": [
+            128,
+            359
+          ],
+          "opaquePixelsAt64Px": 1255,
+          "atlasRectXYWH": [
+            0,
+            384,
+            384,
+            384
+          ]
+        },
+        {
+          "state": "hit",
+          "regionLTRB": [
+            443,
+            443,
+            887,
+            887
+          ],
+          "sourceOriginXY": [
+            657,
+            840
+          ],
+          "sourceContactXY": [
+            662,
+            838
+          ],
+          "visibleBoundsLTRB": [
+            94,
+            93,
+            354,
+            361
+          ],
+          "visibleContactXY": [
+            196,
+            359
+          ],
+          "opaquePixelsAt64Px": 1212,
+          "atlasRectXYWH": [
+            384,
+            384,
+            384,
+            384
+          ]
+        },
+        {
+          "state": "defeated",
+          "regionLTRB": [
+            887,
+            443,
+            1330,
+            887
+          ],
+          "sourceOriginXY": [
+            1104,
+            846
+          ],
+          "sourceContactXY": [
+            1109,
+            844
+          ],
+          "visibleBoundsLTRB": [
+            73,
+            117,
+            333,
+            362
+          ],
+          "visibleContactXY": [
+            196,
+            359
+          ],
+          "opaquePixelsAt64Px": 1217,
+          "atlasRectXYWH": [
+            768,
+            384,
+            384,
+            384
+          ]
+        }
+      ],
+      "atlas": {
+        "file": "assets/creatures/spring-exploration-monster-rear-states-v1/jar-rear-atlas.png",
+        "sha256": "a49b4caec948d25961ad053c04a8e6a224497646299cd008a368c6d1f5615fdc",
+        "size": [
+          1536,
+          768
+        ],
+        "mode": "RGBA"
+      },
+      "preview": {
+        "file": "assets/creatures/spring-exploration-monster-rear-states-v1/jar-preview.apng",
+        "sha256": "c93da00dd8a2a22bf49d9053d654194c1c80d66b33668c78d9f913d6aaf18107",
+        "encodedFrames": 10,
+        "clips": [
+          {
+            "clip": "walk",
+            "frames": [
+              "walk-a",
+              "walk-b"
+            ],
+            "durationMs": [
+              140,
+              140
+            ],
+            "loop": true
+          },
+          {
+            "clip": "attack",
+            "frames": [
+              "stand",
+              "anticipate",
+              "contact",
+              "stand"
+            ],
+            "durationMs": [
+              95,
+              120,
+              95,
+              145
+            ],
+            "loop": false
+          },
+          {
+            "clip": "hit",
+            "frames": [
+              "stand",
+              "hit",
+              "stand"
+            ],
+            "durationMs": [
+              85,
+              130,
+              150
+            ],
+            "loop": false
+          },
+          {
+            "clip": "defeat",
+            "frames": [
+              "stand",
+              "hit",
+              "defeated"
+            ],
+            "durationMs": [
+              80,
+              125,
+              250
+            ],
+            "loop": false
+          }
+        ]
+      }
+    },
+    {
+      "projectArtworkId": 30014,
+      "name": "云角玉犀",
+      "view": "rear three-quarter, facing screen right",
+      "source": {
+        "file": "assets/creatures/spring-exploration-monster-rear-states-v1/rhino-master.png",
+        "sha256": "de0c5cd7f70273900e435d996a92067581dd35c5d3a2d3e19ddd6594028f5d7e",
+        "size": [
+          1774,
+          887
+        ],
+        "receipt": {
+          "file": "assets/creatures/spring-exploration-monster-rear-states-v1/rhino-master.png.generation.json",
+          "sha256": "73d68d85ba057b229cef3a5efa2afa594c0f27a8af2380dbeb267a6953d0da27"
+        },
+        "prompt": {
+          "file": "assets/creatures/spring-exploration-monster-rear-states-v1/rhino-prompt.txt",
+          "sha256": "0f6f205db272f41e05657d09c297e5dcf731d0ea32397c38bc4227b27eff6c28"
+        },
+        "references": [
+          {
+            "file": "assets/creatures/spring-cloudhorn-rhino-states-v1/state-atlas.png",
+            "sha256": "c8d417ad83f715a40bc12d130c3ebd497fb4408fde1c403a82a411eeb5ec558a",
+            "use": "Existing original character identity, materials, and motion phases"
+          }
+        ]
+      },
+      "scale": 0.9,
+      "frames": [
+        {
+          "state": "stand",
+          "regionLTRB": [
+            0,
+            0,
+            443,
+            443
+          ],
+          "sourceOriginXY": [
+            212,
+            401
+          ],
+          "sourceContactXY": [
+            253,
+            399
+          ],
+          "visibleBoundsLTRB": [
+            113,
+            73,
+            333,
+            362
+          ],
+          "visibleContactXY": [
+            229,
+            359
+          ],
+          "opaquePixelsAt64Px": 1210,
+          "atlasRectXYWH": [
+            0,
+            0,
+            384,
+            384
+          ]
+        },
+        {
+          "state": "walk-a",
+          "regionLTRB": [
+            443,
+            0,
+            887,
+            443
+          ],
+          "sourceOriginXY": [
+            645,
+            401
+          ],
+          "sourceContactXY": [
+            673,
+            399
+          ],
+          "visibleBoundsLTRB": [
+            105,
+            63,
+            337,
+            362
+          ],
+          "visibleContactXY": [
+            217,
+            359
+          ],
+          "opaquePixelsAt64Px": 1190,
+          "atlasRectXYWH": [
+            384,
+            0,
+            384,
+            384
+          ]
+        },
+        {
+          "state": "walk-b",
+          "regionLTRB": [
+            887,
+            0,
+            1330,
+            443
+          ],
+          "sourceOriginXY": [
+            1091,
+            401
+          ],
+          "sourceContactXY": [
+            1090,
+            399
+          ],
+          "visibleBoundsLTRB": [
+            107,
+            65,
+            348,
+            362
+          ],
+          "visibleContactXY": [
+            191,
+            359
+          ],
+          "opaquePixelsAt64Px": 1168,
+          "atlasRectXYWH": [
+            768,
+            0,
+            384,
+            384
+          ]
+        },
+        {
+          "state": "anticipate",
+          "regionLTRB": [
+            1330,
+            0,
+            1774,
+            443
+          ],
+          "sourceOriginXY": [
+            1541,
+            397
+          ],
+          "sourceContactXY": [
+            1453,
+            395
+          ],
+          "visibleBoundsLTRB": [
+            77,
+            87,
+            346,
+            361
+          ],
+          "visibleContactXY": [
+            113,
+            359
+          ],
+          "opaquePixelsAt64Px": 1310,
+          "atlasRectXYWH": [
+            1152,
+            0,
+            384,
+            384
+          ]
+        },
+        {
+          "state": "contact",
+          "regionLTRB": [
+            0,
+            443,
+            443,
+            887
+          ],
+          "sourceOriginXY": [
+            233,
+            835
+          ],
+          "sourceContactXY": [
+            107,
+            833
+          ],
+          "visibleBoundsLTRB": [
+            44,
+            79,
+            372,
+            362
+          ],
+          "visibleContactXY": [
+            79,
+            359
+          ],
+          "opaquePixelsAt64Px": 1328,
+          "atlasRectXYWH": [
+            0,
+            384,
+            384,
+            384
+          ]
+        },
+        {
+          "state": "hit",
+          "regionLTRB": [
+            443,
+            443,
+            887,
+            887
+          ],
+          "sourceOriginXY": [
+            685,
+            822
+          ],
+          "sourceContactXY": [
+            633,
+            820
+          ],
+          "visibleBoundsLTRB": [
+            28,
+            83,
+            342,
+            362
+          ],
+          "visibleContactXY": [
+            145,
+            359
+          ],
+          "opaquePixelsAt64Px": 1348,
+          "atlasRectXYWH": [
+            384,
+            384,
+            384,
+            384
+          ]
+        },
+        {
+          "state": "defeated",
+          "regionLTRB": [
+            887,
+            443,
+            1330,
+            887
+          ],
+          "sourceOriginXY": [
+            1093,
+            824
+          ],
+          "sourceContactXY": [
+            1077,
+            822
+          ],
+          "visibleBoundsLTRB": [
+            37,
+            151,
+            357,
+            362
+          ],
+          "visibleContactXY": [
+            178,
+            359
+          ],
+          "opaquePixelsAt64Px": 1184,
+          "atlasRectXYWH": [
+            768,
+            384,
+            384,
+            384
+          ]
+        }
+      ],
+      "atlas": {
+        "file": "assets/creatures/spring-exploration-monster-rear-states-v1/rhino-rear-atlas.png",
+        "sha256": "df96b0d66ddb8624084121d2868930b21f1306fdc12adb332f25754c62a9e1bd",
+        "size": [
+          1536,
+          768
+        ],
+        "mode": "RGBA"
+      },
+      "preview": {
+        "file": "assets/creatures/spring-exploration-monster-rear-states-v1/rhino-preview.apng",
+        "sha256": "701671080c7299859a3713cbe7e6b4d4449b2c67866826f88e97057779769f25",
+        "encodedFrames": 10,
+        "clips": [
+          {
+            "clip": "walk",
+            "frames": [
+              "walk-a",
+              "walk-b"
+            ],
+            "durationMs": [
+              160,
+              160
+            ],
+            "loop": true
+          },
+          {
+            "clip": "attack",
+            "frames": [
+              "stand",
+              "anticipate",
+              "contact",
+              "stand"
+            ],
+            "durationMs": [
+              105,
+              150,
+              105,
+              160
+            ],
+            "loop": false
+          },
+          {
+            "clip": "hit",
+            "frames": [
+              "stand",
+              "hit",
+              "stand"
+            ],
+            "durationMs": [
+              100,
+              120,
+              155
+            ],
+            "loop": false
+          },
+          {
+            "clip": "defeat",
+            "frames": [
+              "stand",
+              "hit",
+              "defeated"
+            ],
+            "durationMs": [
+              100,
+              110,
+              300
+            ],
+            "loop": false
+          }
+        ]
+      }
+    }
+  ],
+  "scaleReview": {
+    "file": "assets/creatures/spring-exploration-monster-rear-states-v1/scale-review.png",
+    "sha256": "cec1fa7d8418f118ec2ec030a1883d7241e6a63543acca862a680281540082c5",
+    "size": [
+      798,
+      852
+    ],
+    "mode": "RGB"
+  }
+}
