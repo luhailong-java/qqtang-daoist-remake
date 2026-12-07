@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "propFile": "config/errorPPP.ini",
+  "propFileSha256": "e2d68c6ac6a77e010435a7de4038d3a6bb5be67a504b292157a56b5f3054f8f8",
+  "propXmlBytes": 162143,
+  "gameConfigSha256": "f22921281661c246b88cbb17e9cfafd0cb295399ed6b69b82628f9f2352a884e",
+  "skills": [
+    {
+      "skillId": 21025,
+      "registeredBaseName": "siwangliandao.eff",
+      "MoveType": 0,
+      "MoveSpeed": 300,
+      "MaxMoveDistance": 10
+    },
+    {
+      "skillId": 21029,
+      "registeredBaseName": "siwangliandao.eff",
+      "MoveType": 0,
+      "MoveSpeed": 300,
+      "MaxMoveDistance": 5
+    }
+  ],
+  "map1606Sha256": "dfcb16d0c193b7203a96c12ac22878b03d638788e71d384ec06122425b8e5834",
+  "placementColumns": [
+    "mapId",
+    "npcId",
+    "imageId",
+    "skillId",
+    "skillTrigger",
+    "placements"
+  ],
+  "placements": [
+    [
+      1606,
+      30013,
+      84,
+      21025,
+      1,
+      5
+    ],
+    [
+      1606,
+      30014,
+      85,
+      21029,
+      1,
+      1
+    ]
+  ],
+  "route": {
+    "nativeClientSha256": "670af4f24b3db6bac030a61d628cedc8e4522468f4ef4cb88a2239ad6b946f74",
+    "suffixByDirection": [
+      "_RIGHT",
+      "_UP",
+      "_LEFT",
+      "_DOWN"
+    ],
+    "moveConfigProperty": "AnimID",
+    "nativeLoaderPrefix": "effect/",
+    "defaultSuffix": "",
+    "untargetedNoncardinalEndpoint": "start",
+    "targetedNoncardinalSkillUseObserved": false,
+    "instructionWindows": {
+      "moveAttributeReader": {
+        "address": "0x5eaf7b",
+        "bytes": 279,
+        "sha256": "d1cc664a9e79c06a96ab724c227021e436cdc9cccdba462f0dae1359634e8fb1"
+      },
+      "moveEnter": {
+        "address": "0x5f8cec",
+        "bytes": 164,
+        "sha256": "defce6ea4e968f8eb684700b8099177aad7b1a3abf06e5bef3bf69ac8c17d224"
+      },
+      "moveUpdate": {
+        "address": "0x5f8c14",
+        "bytes": 216,
+        "sha256": "ba0d56ddc45097a125fee44cc9ce2a54408e3ef8dbc3920997dde379026cebc6"
+      },
+      "targetAndDirectionEndpoint": {
+        "address": "0x5f913b",
+        "bytes": 109,
+        "sha256": "aa22fb020156b13f8900f851cba6dc2f81e7bf827694141710b7bfa9472f6ae3"
+      },
+      "moveEffectResolver": {
+        "address": "0x5f91a8",
+        "bytes": 327,
+        "sha256": "305b77379fdecfd95b6282ede0f3b77342bbfbe016497759bedafa4275fb28d0"
+      },
+      "effectLoader": {
+        "address": "0x583ff0",
+        "bytes": 197,
+        "sha256": "0d621f851fe4a0406070e1b60fddeef51ee1986832ae1c733fd75f062450d575"
+      }
+    }
+  },
+  "neutralPath": "effect/siwangliandao.eff",
+  "stockNeutralFilePresent": false,
+  "trackColumns": [
+    "magicImageId",
+    "imageFrameIntervalMs",
+    "lastAuthoredTimelineKeyMs"
+  ],
+  "directionalRecipes": [
+    {
+      "direction": 0,
+      "nativePath": "effect/siwangliandao_RIGHT.eff",
+      "sha256": "00123b9bfd02d3575976140714faabc549394a20cb6bb9452d33647a4c7a1283",
+      "recipeVersion": 9,
+      "drawOrder": [
+        1,
+        0
+      ],
+      "tracks": [
+        [
+          93,
+          33,
+          740
+        ],
+        [
+          96,
+          50,
+          740
+        ]
+      ]
+    },
+    {
+      "direction": 1,
+      "nativePath": "effect/siwangliandao_UP.eff",
+      "sha256": "c04be3948563d6b686764c60d70112fe92bf57b5bb5dbc8f8b0f4f92aab716a3",
+      "recipeVersion": 9,
+      "drawOrder": [
+        1,
+        0
+      ],
+      "tracks": [
+        [
+          93,
+          33,
+          740
+        ],
+        [
+          97,
+          74,
+          740
+        ]
+      ]
+    },
+    {
+      "direction": 2,
+      "nativePath": "effect/siwangliandao_LEFT.eff",
+      "sha256": "0c6d8550f0064b7c15dd36d40fed493568878ae1ef2dabd9394b785684e744ea",
+      "recipeVersion": 9,
+      "drawOrder": [
+        1,
+        0
+      ],
+      "tracks": [
+        [
+          93,
+          33,
+          740
+        ],
+        [
+          96,
+          50,
+          740
+        ]
+      ]
+    },
+    {
+      "direction": 3,
+      "nativePath": "effect/siwangliandao_DOWN.eff",
+      "sha256": "70871f809b8acba23b36fe8437340846a146c9cda9f6ecde21e112b6b9420aa9",
+      "recipeVersion": 9,
+      "drawOrder": [
+        1,
+        0
+      ],
+      "tracks": [
+        [
+          93,
+          33,
+          740
+        ],
+        [
+          97,
+          74,
+          740
+        ]
+      ]
+    }
+  ],
+  "approvedPackedOriginalArtSha256": {
+    "object/magic/magic0093.img": "348acaa028702568aca8325946765872588c15777f381a63755a42ccb21be845",
+    "object/magic/magic0096.img": "7ce29f9859b414a1723170998fbbc37e5421fdb7ebd4d0ed9cafa9d74d326ebe",
+    "object/magic/magic0097.img": "5e77d27306b7add9af8d9cd9de8bfd7331e468bbcb5e5e6d2153a6b75424b3fa"
+  },
+  "nativeRuntimeVerified": false
+}
