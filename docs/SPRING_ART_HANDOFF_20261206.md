@@ -107,7 +107,7 @@
 
 ## 仍待完成的原生美术
 
-探险还有 47 个放置未换完全部现有动作。枫甲螳童与青瓦檐灵占 10 处，墨角蝠童占 4 处，六个独占外观 120–125 占 11 处，白瓷瓶灵和夜翎骨鸮占 6 处，镇林木魁、砂鼎铜兽、玄潮蚌王和墨羽判使占 12 处，断岚鹫侯、雪角麒尊、昼轮鹤君和守岳石熊占 4 处。已绘和缺失动作分别保留在对应交付记录。 [玉苔蛙童及同组备稿](../assets/creatures/spring-native-adventure-trio-role27-v1/DELIVERY.md) · [墨角蝠童备稿](../assets/creatures/spring-native-adventure-trio-role77-116-v1/DELIVERY.md) · [外观 120–125 备稿](../assets/creatures/spring-native-adventure-solo-roles120-125-v1/DELIVERY.md)
+探险还有 47 个放置未换完全部现有动作。枫甲螳童与青瓦檐灵占 10 处，墨角蝠童占 4 处，六个独占外观 120–125 占 11 处，白瓷瓶灵和夜翎骨鸮占 6 处，镇林木魁、砂鼎铜兽、玄潮蚌王和墨羽判使占 12 处，断岚鹫侯、雪角麒尊、昼轮鹤君和守岳石熊占 4 处。 [枫甲螳童和青瓦檐灵备稿](../assets/creatures/spring-native-adventure-trio-role27-v1/DELIVERY.md) · [墨角蝠童备稿](../assets/creatures/spring-native-adventure-trio-role77-116-v1/DELIVERY.md) · [逐关放置和动作登记](../assets/creatures/spring-native-adventure-npc-placement-audit-v1/evidence.json)
 
 枫甲螳童、青瓦檐灵与墨角蝠童的 14 处放置已有独立补充装配入口。现有两份清单通过字节级重建，补充入口会在原画或回执缺失时先退出，待四张原画补齐后复验新增动作。 [枫甲螳童和青瓦檐灵](../assets/creatures/spring-native-adventure-trio-role27-v1/DELIVERY.md) · [墨角蝠童](../assets/creatures/spring-native-adventure-trio-role77-116-v1/DELIVERY.md)
 
