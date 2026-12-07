@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "clientExeSha256": "670af4f24b3db6bac030a61d628cedc8e4522468f4ef4cb88a2239ad6b946f74",
+  "classes": {
+    "excite": {
+      "class": "CMEHaloExcite",
+      "effectPath": "effect/Halo_Excite.eff",
+      "initAddress": "0x6147c4"
+    },
+    "compete": {
+      "class": "CMEHaloCompete",
+      "effectPath": "effect/Halo_Compete.eff",
+      "initAddress": "0x61492c"
+    }
+  },
+  "drawOrigins": "40 * tile coordinate + 20",
+  "drawOrder": [
+    "effect",
+    "base map element"
+  ],
+  "displayState": 7,
+  "returnState": 6,
+  "visualStateDurationMs": 3000,
+  "windows": {
+    "exciteFactory": {
+      "address": "0x6146f4",
+      "length": 21,
+      "sha256": "ef39a02eeaf01066868bbeef5b6fc842c668b46f4fb25381de9af6d6caf18162"
+    },
+    "exciteInitialize": {
+      "address": "0x6147c4",
+      "length": 34,
+      "sha256": "40860e9fa0f5bd27d5854c449aa9a26396d3f3d346559fd33959472db8ff3725"
+    },
+    "competeFactory": {
+      "address": "0x61485c",
+      "length": 21,
+      "sha256": "046c13b7b429788f1f1ff945cb5a6481d2aff0a1c99329ac5ba57b83a582c89b"
+    },
+    "competeInitialize": {
+      "address": "0x61492c",
+      "length": 34,
+      "sha256": "225c17929f30747d95fef8bc2b5bcfc0508a0184b3022dc86d92976f7ec49ee4"
+    },
+    "sharedDisplay": {
+      "address": "0x6144f0",
+      "length": 67,
+      "sha256": "ed301793f9db550fab9494a5a3ea016ce7910325cb83e053ee547f1efe7066f8"
+    },
+    "sharedEvent": {
+      "address": "0x614667",
+      "length": 110,
+      "sha256": "10a96412e049539c8bb82ce22fe7ad6f374e84074fe25443c4f9414ad76265b9"
+    },
+    "sharedStateExpiry": {
+      "address": "0x61444d",
+      "length": 90,
+      "sha256": "94b88714bdc21211f0d576695d513d11c65b53132bf4ff560f27e34275e9887d"
+    }
+  },
+  "fixedSourceRecipesAbsent": true,
+  "textureReferences": {
+    "TransDoor.eff": {
+      "sha256": "658579d31e452c74220d86c52723b372d2447c28987066a131e301f12311f840",
+      "resourceId": 8,
+      "spriteIntervalMs": 100
+    },
+    "Totem_Flame.eff": {
+      "sha256": "09952e0bbcdba9930b02d17ee7c39bdee87e8b7e9085722231b89c1b035cfa8d",
+      "resourceId": 131,
+      "spriteIntervalMs": 100
+    },
+    "Totem_Lightning.eff": {
+      "sha256": "e257301b1ab61da6db5d5fc676bb9680a789b5ef26990afafaff0a7484b25b70",
+      "resourceId": 133,
+      "spriteIntervalMs": 50
+    }
+  },
+  "originalArt": {
+    "8": {
+      "file": "assets/native-client-effects/spring-native-portal-transition-v1/magic0008.img",
+      "sha256": "ac641d9195dc4fea97e99d35c6d9e68fc0c8fb3e8068c447a2b84dc6b1a1c145"
+    },
+    "131": {
+      "file": "assets/native-client-effects/spring-native-elemental-totem-casts-v1/magic0131.img",
+      "sha256": "ae8c252145c2850df52cf86a3aef141fdbc5eea69368b2af9dab5af24fd417c2"
+    },
+    "133": {
+      "file": "assets/native-client-effects/spring-native-elemental-totem-casts-v1/magic0133.img",
+      "sha256": "99120bd736816c819f8cf89a53bdf8666fa2f866b97eb01a5c91512574796372"
+    }
+  }
+}
