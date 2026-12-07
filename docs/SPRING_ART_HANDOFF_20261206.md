@@ -129,6 +129,8 @@
 
 孙悟空和赵云补齐等待及机关反应的彩色和灰阶衣层，共 8 条路径和 142 个非空帧位。唐僧、武松、孙尚香、刘备、孙二娘和诸葛亮另补齐 17 条已查明的灰阶结算路径和 82 个非空帧位。222 份清单累计于指定客户端静态读回 6,112 个图形资源和 16,625 个非空帧位。 [等待和机关反应](../assets/native-client-characters/player-pilot-v1/classics-sun-zhao-native-wait-v1/README.md) · [六位角色的灰阶结算](../assets/native-client-characters/player-pilot-v1/classics-result-monochrome-second-wave-v1/README.md)
 
+荷露玉伞与绯绢喜伞补齐四向站走，按实际衣身顺序检查了 96 组叠放。心意字印与玉骨小印补齐四向淡出。两组共 8 条路径、192 个非空帧位，使 224 份清单累计读回 6,120 个图形资源及 16,817 个非空帧位。另补齐商城和库存动态读取的丹星纪念球图标，启动界面范围的 4,211 张与动态库存的这一张分别通过读回。 [伞饰叠放与挂点](../assets/native-client-world/spring-native-parasol-head-motion-v1/README.md) · [脚印四向淡出](../assets/native-client-world/spring-native-letter-skull-footprints-v1/README.md) · [库存图标](../assets/native-client-ui/spring-native-inventory-basketball-v1/README.md)
+
 ## 仍待完成的原生美术
 
-20 位默认角色登记的 100 条普通衣层动作中，已有 60 条接入原创画稿并通过静态读回。35 套有世界站走登记的头饰中，25 套已读回。其他装扮类别仍有原生动作缺项。更新器窗口显示和控件可读性待实机核对。原生对局触发、叠放、画面和动画节拍仍需实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+20 位默认角色登记的 100 条普通衣层动作中，已有 60 条接入原创画稿并通过静态读回。35 套有世界站走登记的头饰中，27 套已读回。其他装扮类别仍有原生动作缺项。更新器窗口显示和控件可读性待实机核对。原生对局触发、叠放、画面和动画节拍仍需实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
