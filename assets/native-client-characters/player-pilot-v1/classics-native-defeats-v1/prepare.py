@@ -151,7 +151,8 @@ def prepare(base, output, check, live):
             raise ValueError(f'{identity} needs precisely two original defeat poses')
         prepared = {i: registered_picture(poses[phase], frame, floor, side)
                     for i, (phase, frame, floor) in enumerate(zip(REPEAT, frames, floors, strict=True))}
-        payload, layout, decoded = NATIVE['replace_frames'](original, {i: pair[0] for i, pair in prepared.items()})
+        payload, _, decoded = NATIVE['replace_frames'](original, {i: pair[0] for i, pair in prepared.items()})
+        layout, _ = NATIVE['inspect_native'](payload, metadata_only=True)
         if IO['framing'](original, frames) != IO['framing'](payload, layout['frames']):
             raise ValueError(f'Non-pixel frame bytes changed for {path}')
         encoded = [row['encodedPixelSha256'] for row in layout['frames']]
