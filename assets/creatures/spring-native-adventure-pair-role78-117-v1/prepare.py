@@ -54,7 +54,7 @@ def prepare(check):
             donor, _ = READER.unpack_resource(package, stock[path])
             banks[action], rendered[action] = WORK['compile_bank'](
                 HERE / str(private_role), f'cloth{cloth}_{action}.img', action, donor, sheets, check,
-                donor_hash=sha256, donor_shape=shape,
+                donor_hash=sha256, donor_shape=shape, side_atlas_faces_west=True,
             )
         maps = {str(map_id): count for map_id, npc, _, count, _ in placements if npc == entity}
         row = {'npcId': entity, 'sourceImageId': source_role, 'privateImageId': private_role,

@@ -41,7 +41,10 @@ def check_relation(action, frames, duplicate_from):
     require(repeats==duplicate_from,f'{action}: exact pose repetition differs from the donor')
     reflected = [(image.size,image.transpose(MIRROR).tobytes()) for image in frames]
     mirrored = {(i,j) for i,key in enumerate(reflected) for j in range(i+1,len(frames)) if key==keys[j]}
-    expected = {(i,i+12) for i in range(6)} if action=='walk' else set()
+    expected = set()
+    if action=='walk':
+        expected = {(east,west) for east in range(6) for west in range(12,18)
+                    if duplicate_from.get(east,east) == duplicate_from.get(west,west)-12}
     require(mirrored==expected,f'{action}: unexpected native mirror relation')
 
 
@@ -52,7 +55,7 @@ def pick_cel(action, i):
     return 'walk',(2 if direction==3 else direction)*6+tick
 
 
-def place_cycle(action, originals, sheets, duplicate_from):
+def place_cycle(action, originals, sheets, duplicate_from, side_atlas_faces_west):
     frames,provenance = {}, {}
     retreat_poses = iter(range(len(originals)))
     for i,original in enumerate(originals):
@@ -73,13 +76,18 @@ def place_cycle(action, originals, sheets, duplicate_from):
             else:
                 atlas,cell = pick_cel(action,i)
             art,bounds = sheets[atlas][cell]
+            reverse_artwork = action=='walk' and i<6 and side_atlas_faces_west
+            if reverse_artwork:
+                art = art.transpose(MIRROR)
             frames[i] = WORK['place_art'](art,original)
             provenance[i] = {'atlas':atlas,'cell':cell,'cropLTRB':bounds}
+            if reverse_artwork:
+                provenance[i]['mirroredAtlasHorizontally'] = True
     return frames,provenance
 
 
 def compile_bank(folder, target, action, donor, sheets, check, *, donor_hash=None, donor_shape=None,
-                 duplicate_from=None):
+                 duplicate_from=None, side_atlas_faces_west=False):
     info,_ = NATIVE['inspect_native'](donor,metadata_only=True)
     width,height = info['declaredCanvas']
     slots = info['frames']
@@ -91,7 +99,7 @@ def compile_bank(folder, target, action, donor, sheets, check, *, donor_hash=Non
     originals = [NATIVE['decode_native_frame'](donor,slot) for slot in slots]
     duplicates = duplicate_from or {}
     check_relation(action,originals,duplicates)
-    placed,provenance = place_cycle(action,originals,sheets,duplicates)
+    placed,provenance = place_cycle(action,originals,sheets,duplicates,side_atlas_faces_west)
     packed,_,frames = NATIVE['replace_frames'](donor,placed)
     check_relation(action,[image for _,image in frames],duplicates)
     columns = 3 if action=='die' else 6
