@@ -82,3 +82,5 @@
 岚耳砂狐、踏霜岩羊和雪鬃小熊完成各自的待机与四向步态，覆盖七张关卡的 16 个放置。保留站立 100×100、行走 104×104 的原生画窗。182 份清单联合静态读回覆盖 5,847 个图形资源和 13,348 个非空帧位，265 个探险放置的已知动作全部换装。 [逐图交付](../assets/creatures/spring-native-adventure-trio-role138-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-adventure-trio-role138-v1/installation-receipt.json)
 
 珊角星童、潮囊海獭和石笠山貘在三张海湾关卡换用各自的待机与四向步态，覆盖 12 个放置，保留原生镜像与重复关系。183 份清单联合静态读回覆盖 5,853 个图形资源和 13,438 个非空帧位，277 个探险放置的已知动作全部换装。 [逐图交付](../assets/creatures/spring-native-adventure-trio-role139-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-adventure-trio-role139-v1/installation-receipt.json)
+
+礁帽螺卫、逐风鳐童、苔掌鼹童与霜壳穿山完成各自待机及四向行走，新增八条资源和 120 个非空帧位，覆盖 21 个放置。185 份清单联合静态读回覆盖 5,861 个图形资源和 13,558 个非空帧位，298 个探险放置的已知动作全部换装。 [礁帽螺卫和逐风鳐童](../assets/creatures/spring-native-adventure-pair-role140-v1/DELIVERY.md) · [苔掌鼹童与霜壳穿山](../assets/creatures/spring-native-adventure-pair-role143-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-adventure-pair-role143-v1/installation-receipt.json)
