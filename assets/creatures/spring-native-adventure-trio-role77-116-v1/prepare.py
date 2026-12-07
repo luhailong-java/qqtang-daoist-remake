@@ -27,7 +27,7 @@ DONORS = {
     'walk': ('c037dce75b12581c3d6554c7673dd2708ab70c325da395491c6e353517f11f83', (120, 120, 4, 24)),
     'die': ('2febe3935cdb2dce5e1355ad50ca2753e7df3aba3511bf3ed73846e86de2b44c', (120, 192, 1, 9)),
 }
-GRIDS = {'idle': (3, 2), 'walk': (6, 3), 'ends': (3, 3), 'front-repair': (3, 1)}
+GRIDS = {'idle': (3, 2), 'walk': (6, 3), 'ends': (3, 3), 'front-repair': (3, 1), 'walk-repair': (3, 3)}
 ACTION_ATLASES = {'stand': 'idle', 'walk': 'walk', 'die': 'ends'}
 CRAB = 'spring-native-crab-fish-role144-v1'
 CHESTNUT = 'spring-native-adventure-pair-role82-v1'
@@ -58,7 +58,15 @@ IMAGE_TARGET = {
 def record_source(entity, atlas, source, size, rows, columns, check):
     stem = source.stem
     original = ROOT / f'assets/maps/exploration/creatures/{entity}-master-v1.png'
-    style = HERE / f'{entity}-walk.png' if atlas == 'front-repair' else CREATURES / STYLE[entity][atlas]
+    style = HERE / f'{entity}-walk.png' if atlas in ('front-repair', 'walk-repair') else CREATURES / STYLE[entity][atlas]
+    prompt = source.with_name(f'{stem}-prompt.txt')
+    references = [{**IO['record'](original), 'purpose': '正式身份立绘'},
+                  {**IO['record'](style), 'purpose': '动作画法和材质参考'}]
+    if entity == 30068 and atlas in ('walk', 'walk-repair'):
+        reference = HERE / ('30068-idle.png' if atlas == 'walk' else '30068-walk.png')
+        references = [{**IO['record'](reference), 'purpose': '实际提交给生成工具的角色与动作参考'}]
+        if atlas == 'walk':
+            prompt = HERE / '30068-walk-built-in-prompt.txt'
     receipt = source.with_name(f'{stem}-tool-output.txt')
     tool_output = receipt.read_text(encoding='ascii').strip()
     require(re.fullmatch(r'exec-[a-f0-9-]{36}\.png', tool_output), f'Missing original image receipt for {stem}')
@@ -73,9 +81,8 @@ def record_source(entity, atlas, source, size, rows, columns, check):
         'unverifiedReason': '宿主管理，回执与嵌入凭据未披露具体发行版本或质量档位。',
         'toolOutput': tool_output,
         'evidence': {'receipt': IO['record'](receipt), 'generatedAt': 'PNG embedded C2PA c2pa.created field'},
-        'prompt': IO['record'](source.with_name(f'{stem}-prompt.txt')),
-        'references': [{**IO['record'](original), 'purpose': '正式身份立绘'},
-                       {**IO['record'](style), 'purpose': '动作画法和材质参考'}],
+        'prompt': IO['record'](prompt),
+        'references': references,
         'reviewedRows': rows, 'reviewedColumns': columns,
     }, check)
 
@@ -86,7 +93,9 @@ def load_atlas(entity, atlas, check):
     cels = []
     with Image.open(source) as image:
         width, height = image.size
-        require(image.mode == 'RGBA' and image.getchannel('A').getextrema()[0] == 0, f'Invalid alpha in {source.name}')
+        repaired_alpha = entity == 30068 and atlas == 'walk-repair'
+        require(image.mode == 'RGBA' and image.getchannel('A').getextrema()[0] < (200 if repaired_alpha else 1),
+                f'Invalid alpha in {source.name}')
         row_cuts = ROW_CUTS.get((entity, atlas), [height * i // rows for i in range(rows + 1)])
         col_cuts = COL_CUTS.get((entity, atlas), [width * i // cols for i in range(cols + 1)])
         require(len(row_cuts) == rows + 1 and row_cuts[0] == 0 and row_cuts[-1] == height
@@ -96,6 +105,9 @@ def load_atlas(entity, atlas, check):
             for left, right in zip(col_cuts, col_cuts[1:]):
                 tile = image.crop((left, top, right, bottom))
                 alpha = tile.getchannel('A')
+                if repaired_alpha:
+                    # The supplied pose atlas has a low-alpha field outside the isolated foreground.
+                    alpha = alpha.point(lambda value: max(0,min(255,round((value-199)*255/48))))
                 box = alpha.point(lambda value: 255 if value >= 72 else 0).getbbox()
                 require(box and min(*box[:2], tile.width - box[2], tile.height - box[3]) >= 1,
                         f'{source.name}: overlapping or empty figure at atlas cell {len(cels)}')
@@ -116,6 +128,12 @@ def load_action(entity, action, check):
         repair = load_atlas(entity, 'front-repair', check)
         arranged[15:18] = repair
         origins[15:18] = [('front-repair', index) for index in range(3)]
+    if entity == 30068 and action == 'walk':
+        repair = load_atlas(entity, 'walk-repair', check)
+        for row in range(3):
+            start = row * 6 + 3
+            arranged[start:start+3] = repair[row*3:row*3+3]
+            origins[start:start+3] = [('walk-repair', row*3+column) for column in range(3)]
     return {atlas: arranged}, origins
 
 
@@ -125,7 +143,9 @@ def prepare(check, *, supplemental=False):
     if supplemental:
         output = HERE / 'supplemental'
         targets = (SUPPLEMENTAL_APPEARANCE,)
-        required = [SUPPLEMENTAL_ATLAS + suffix for suffix in ('.png', '-prompt.txt', '-tool-output.txt')]
+        required = [atlas + suffix for atlas in (SUPPLEMENTAL_ATLAS, SUPPLEMENTAL_ATLAS + '-repair')
+                    for suffix in ('.png', '-tool-output.txt')]
+        required += [SUPPLEMENTAL_ATLAS + '-built-in-prompt.txt', SUPPLEMENTAL_ATLAS + '-repair-prompt.txt']
         missing = [name for name in required if not (HERE / name).is_file()]
         if missing:
             raise SystemExit('Missing supplemental artwork or provenance: ' + ', '.join(missing))
