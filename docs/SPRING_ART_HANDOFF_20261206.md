@@ -57,4 +57,4 @@
 
 探险表中 49 关共有 467 条放置、97 个实体和 67 个外观编号，原生目录有 146 个可确定配方的动作文件。其余怪物动作、共享资源换装、真实触发和缺文件时的回退，继续按逐关登记验收。 [关卡及动作审计](../assets/creatures/spring-native-adventure-npc-placement-audit-v1/README.md)
 
-加入簧耳钟童后，157 份清单的联合静态读回覆盖 5,745 个图形资源和 11,754 个非空帧位。簧耳钟童在 1614 关的十个放置使用独占角色 103，站走保留原生的六相与镜像。 [逐图说明](../assets/creatures/spring-native-bell-child-role103-v1/README.md) · [联合装配读回](../assets/creatures/spring-native-bell-child-role103-v1/installation-receipt.json)
+加入簧耳钟童、铜轮小傀、绢偶小甲和簧尾机关鼠后，160 份清单的联合静态读回覆盖 5,758 个图形资源和 11,964 个非空帧位。簧耳钟童、铜轮小傀和簧尾机关鼠的独占外观合计覆盖 26 个放置。绢偶小甲是 1601 的双层角色，此批装配九条原生资源，绢囊展开资源的实际调用仍待对局确认。 [簧耳钟童](../assets/creatures/spring-native-bell-child-role103-v1/README.md) · [铜轮小傀](../assets/creatures/spring-native-copper-wheel-golem-role101-v1/README.md) · [绢偶小甲](../assets/creatures/spring-native-silk-doll-role28-v1/DELIVERY.md) · [簧尾机关鼠](../assets/creatures/spring-native-clockwork-mouse-role107-v1/README.md) · [联合装配读回](../assets/creatures/spring-native-clockwork-mouse-role107-v1/installation-receipt.json)

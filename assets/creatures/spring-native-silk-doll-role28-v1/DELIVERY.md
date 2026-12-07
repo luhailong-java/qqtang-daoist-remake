@@ -1,0 +1,33 @@
+# 绢偶小甲原生动作
+
+首关 1601 的 NPC 30033 只使用角色 28。对固定归档的 49 关和 109 份角色 INI 复核，`cloth12801` 与 `cladorn12801` 的目标路径没有其他消费者。两层站走沿用原生右、背、左、前顺序和角色挂点。上层从同一幅已经注册的绢面取色，保留独立图层的窗口和原生像素模式，避免重叠处出现双眼或双铃。 [放置与独占证据](../spring-native-adventure-npc-placement-audit-v1/evidence.json) · [原生窗口与层序](source-geometry.json)
+
+| 母图 | 实际用途 | 来源记录 |
+| --- | --- | --- |
+| [locomotion-master.png](locomotion-master.png) | 四向站姿和行走，右、左侧面完整步相及正背第一步 | [生成回执](locomotion-master.png.generation.json) |
+| [gait-counterside-master.png](gait-counterside-master.png) | 正面换脚与抬脚补画，保持同一只右手铃 | [生成回执](gait-counterside-master.png.generation.json) |
+| [rear-opposite-step-master.png](rear-opposite-step-master.png) | 背面右脚反相和抬脚补画 | [生成回执](rear-opposite-step-master.png.generation.json) |
+| [rattle-master.png](rattle-master.png) | 右手铃准备、颤腕、跃起及落地接触 | [生成回执](rattle-master.png.generation.json) |
+| [birth-and-fade-master.png](birth-and-fade-master.png) | 绢囊成长和离地收束 | [生成回执](birth-and-fade-master.png.generation.json) |
+
+每次内置生图实际传入项目 [绢偶小甲原始立绘](../../maps/exploration/creatures/30033-master-v1.png) 和 [已用于项目的小怪手绘参考](../spring-festival-v1/normal.png)。两个换脚母图额外传入该批 [四向站走原画](locomotion-master.png)。各回执保存文件 SHA、工具输出、当次配置、实际参考和提示。内置工具未回传实际模型或质量。
+
+## 原生解包帧与用途
+
+| 包内资源 | 规格 | 用途 | 逐帧图 |
+| --- | --- | --- | --- |
+| [cloth12801_stand.img](native/cloth12801_stand.img) | 4 向 4 帧 | 绢偶身体站姿 | [00](frames/cloth/stand/frame-00.png) [01](frames/cloth/stand/frame-01.png) [02](frames/cloth/stand/frame-02.png) [03](frames/cloth/stand/frame-03.png) |
+| [cloth12801_walk.img](native/cloth12801_walk.img) | 4 向 24 帧 | 迈步、换脚和摇铃随动 | [00](frames/cloth/walk/frame-00.png) [01](frames/cloth/walk/frame-01.png) [02](frames/cloth/walk/frame-02.png) [03](frames/cloth/walk/frame-03.png) [04](frames/cloth/walk/frame-04.png) [05](frames/cloth/walk/frame-05.png) [06](frames/cloth/walk/frame-06.png) [07](frames/cloth/walk/frame-07.png) [08](frames/cloth/walk/frame-08.png) [09](frames/cloth/walk/frame-09.png) [10](frames/cloth/walk/frame-10.png) [11](frames/cloth/walk/frame-11.png) [12](frames/cloth/walk/frame-12.png) [13](frames/cloth/walk/frame-13.png) [14](frames/cloth/walk/frame-14.png) [15](frames/cloth/walk/frame-15.png) [16](frames/cloth/walk/frame-16.png) [17](frames/cloth/walk/frame-17.png) [18](frames/cloth/walk/frame-18.png) [19](frames/cloth/walk/frame-19.png) [20](frames/cloth/walk/frame-20.png) [21](frames/cloth/walk/frame-21.png) [22](frames/cloth/walk/frame-22.png) [23](frames/cloth/walk/frame-23.png) |
+| [cladorn12801_stand.img](native/cladorn12801_stand.img) | 4 向 4 帧 | 绢偶衣面站姿上层 | [00](frames/cladorn/stand/frame-00.png) [01](frames/cladorn/stand/frame-01.png) [02](frames/cladorn/stand/frame-02.png) [03](frames/cladorn/stand/frame-03.png) |
+| [cladorn12801_walk.img](native/cladorn12801_walk.img) | 4 向 24 帧 | 衣面行走上层 | [00](frames/cladorn/walk/frame-00.png) [01](frames/cladorn/walk/frame-01.png) [02](frames/cladorn/walk/frame-02.png) [03](frames/cladorn/walk/frame-03.png) [04](frames/cladorn/walk/frame-04.png) [05](frames/cladorn/walk/frame-05.png) [06](frames/cladorn/walk/frame-06.png) [07](frames/cladorn/walk/frame-07.png) [08](frames/cladorn/walk/frame-08.png) [09](frames/cladorn/walk/frame-09.png) [10](frames/cladorn/walk/frame-10.png) [11](frames/cladorn/walk/frame-11.png) [12](frames/cladorn/walk/frame-12.png) [13](frames/cladorn/walk/frame-13.png) [14](frames/cladorn/walk/frame-14.png) [15](frames/cladorn/walk/frame-15.png) [16](frames/cladorn/walk/frame-16.png) [17](frames/cladorn/walk/frame-17.png) [18](frames/cladorn/walk/frame-18.png) [19](frames/cladorn/walk/frame-19.png) [20](frames/cladorn/walk/frame-20.png) [21](frames/cladorn/walk/frame-21.png) [22](frames/cladorn/walk/frame-22.png) [23](frames/cladorn/walk/frame-23.png) |
+| [cloth12801_trigger.img](native/cloth12801_trigger.img) | 1 向 23 帧 | 举铃、颤腕、跃起和落地 | [00](frames/cloth/trigger/frame-00.png) [01](frames/cloth/trigger/frame-01.png) [02](frames/cloth/trigger/frame-02.png) [03](frames/cloth/trigger/frame-03.png) [04](frames/cloth/trigger/frame-04.png) [05](frames/cloth/trigger/frame-05.png) [06](frames/cloth/trigger/frame-06.png) [07](frames/cloth/trigger/frame-07.png) [08](frames/cloth/trigger/frame-08.png) [09](frames/cloth/trigger/frame-09.png) [10](frames/cloth/trigger/frame-10.png) [11](frames/cloth/trigger/frame-11.png) [12](frames/cloth/trigger/frame-12.png) [13](frames/cloth/trigger/frame-13.png) [14](frames/cloth/trigger/frame-14.png) [15](frames/cloth/trigger/frame-15.png) [16](frames/cloth/trigger/frame-16.png) [17](frames/cloth/trigger/frame-17.png) [18](frames/cloth/trigger/frame-18.png) [19](frames/cloth/trigger/frame-19.png) [20](frames/cloth/trigger/frame-20.png) [21](frames/cloth/trigger/frame-21.png) [22](frames/cloth/trigger/frame-22.png) |
+| [cloth12801_die.img](native/cloth12801_die.img) | 1 向 9 帧 | 升空淡出 | [00](frames/cloth/die/frame-00.png) [01](frames/cloth/die/frame-01.png) [02](frames/cloth/die/frame-02.png) [03](frames/cloth/die/frame-03.png) [04](frames/cloth/die/frame-04.png) [05](frames/cloth/die/frame-05.png) [06](frames/cloth/die/frame-06.png) [07](frames/cloth/die/frame-07.png) [08](frames/cloth/die/frame-08.png) |
+| [cloth12801_cry.img](native/cloth12801_cry.img) | 1 向 9 帧 | 原生同源的升空淡出 | [00](frames/cloth/cry/frame-00.png) [01](frames/cloth/cry/frame-01.png) [02](frames/cloth/cry/frame-02.png) [03](frames/cloth/cry/frame-03.png) [04](frames/cloth/cry/frame-04.png) [05](frames/cloth/cry/frame-05.png) [06](frames/cloth/cry/frame-06.png) [07](frames/cloth/cry/frame-07.png) [08](frames/cloth/cry/frame-08.png) |
+| [cloth12801_lose.img](native/cloth12801_lose.img) | 1 向 9 帧 | 原生同源的升空淡出 | [00](frames/cloth/lose/frame-00.png) [01](frames/cloth/lose/frame-01.png) [02](frames/cloth/lose/frame-02.png) [03](frames/cloth/lose/frame-03.png) [04](frames/cloth/lose/frame-04.png) [05](frames/cloth/lose/frame-05.png) [06](frames/cloth/lose/frame-06.png) [07](frames/cloth/lose/frame-07.png) [08](frames/cloth/lose/frame-08.png) |
+| [cloth12801_birth.img](native/cloth12801_birth.img) | 1 向 8 帧 | 绢囊展开和绢偶显形 | [00](frames/cloth/birth/frame-00.png) [01](frames/cloth/birth/frame-01.png) [02](frames/cloth/birth/frame-02.png) [03](frames/cloth/birth/frame-03.png) [04](frames/cloth/birth/frame-04.png) [05](frames/cloth/birth/frame-05.png) [06](frames/cloth/birth/frame-06.png) [07](frames/cloth/birth/frame-07.png) |
+
+每张逐帧 PNG 都取自实际输出的 A5/RGB565 像素。固定格式、每个色板的透明度频数、原生帧尺寸与偏移、重复帧和三份退场资源的一致性均可复验。出生文件已确认存在，实际调用和各段客户端播放间隔仍需对局核实。 [原生合成目验](native-contact.png) · [逐帧裁片与来源](render-evidence.json) · [隔离接入回执](silk-doll-role28-fixture-v1/fixture-receipt.json)
+
+```powershell
+python -B assets/creatures/spring-native-silk-doll-role28-v1/prepare.py --fixture --check
+```
