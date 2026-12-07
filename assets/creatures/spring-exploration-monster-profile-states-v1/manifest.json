@@ -1,0 +1,1227 @@
+{
+  "schemaVersion": 1,
+  "assetScope": "original artwork views and offline review",
+  "frameSize": [
+    384,
+    384
+  ],
+  "groundAnchorTopLeftPx": [
+    192,
+    361
+  ],
+  "sourceAlphaFloor": 12,
+  "creatures": [
+    {
+      "projectArtworkId": 30005,
+      "name": "赤陶罐妖",
+      "source": {
+        "file": "assets/creatures/spring-exploration-monster-profile-states-v1/jar-master.png",
+        "sha256": "6d632693632295172728e81f310277e640e92595215be934c98ebe19aaf812bf",
+        "size": [
+          2172,
+          724
+        ],
+        "receipt": {
+          "file": "assets/creatures/spring-exploration-monster-profile-states-v1/jar-master.png.generation.json",
+          "sha256": "4c2c6634ac851b3003d8a3aa2f9ece3f07072ec7cd232847f25b3ddf0c919eec"
+        },
+        "prompt": {
+          "file": "assets/creatures/spring-exploration-monster-profile-states-v1/jar-prompt.txt",
+          "sha256": "c87107f40b3f3e9e58caaf0b7d52efe0566a842d7445b53edc574fa63c719b1a"
+        },
+        "references": [
+          {
+            "file": "assets/creatures/spring-terracotta-jar-states-v1/states-atlas.png",
+            "sha256": "72d9315848b30cdf8a430e00812684d8dd8e60d68fef2156686b119e111f501d",
+            "use": "Original front three-quarter character identity, proportions and motion phase"
+          },
+          {
+            "file": "assets/creatures/spring-exploration-monster-rear-states-v1/jar-rear-atlas.png",
+            "sha256": "a49b4caec948d25961ad053c04a8e6a224497646299cd008a368c6d1f5615fdc",
+            "use": "Original rear three-quarter character identity, proportions and motion phase"
+          }
+        ]
+      },
+      "views": [
+        {
+          "view": "left-profile",
+          "scale": 1.09,
+          "atlas": {
+            "file": "assets/creatures/spring-exploration-monster-profile-states-v1/jar-left-profile-atlas.png",
+            "sha256": "1573b687c44b8302c0adb55d207d3d9061dfd047a36e72f4660df84c44efe90e",
+            "size": [
+              1536,
+              768
+            ],
+            "mode": "RGBA"
+          },
+          "frames": [
+            {
+              "state": "stand",
+              "sourceRegionLTRB": [
+                0,
+                0,
+                322,
+                362
+              ],
+              "sourceOriginXY": [
+                157,
+                313
+              ],
+              "sourceContactXY": [
+                171,
+                311
+              ],
+              "visibleBoundsLTRB": [
+                99,
+                95,
+                316,
+                362
+              ],
+              "visibleContactXY": [
+                207,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1135,
+                "112": 3470
+              },
+              "atlasRectXYWH": [
+                0,
+                0,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "walk-a",
+              "sourceRegionLTRB": [
+                322,
+                0,
+                622,
+                362
+              ],
+              "sourceOriginXY": [
+                471,
+                316
+              ],
+              "sourceContactXY": [
+                436,
+                314
+              ],
+              "visibleBoundsLTRB": [
+                86,
+                93,
+                305,
+                362
+              ],
+              "visibleContactXY": [
+                154,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1107,
+                "112": 3372
+              },
+              "atlasRectXYWH": [
+                384,
+                0,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "walk-b",
+              "sourceRegionLTRB": [
+                622,
+                0,
+                920,
+                362
+              ],
+              "sourceOriginXY": [
+                771,
+                316
+              ],
+              "sourceContactXY": [
+                726,
+                314
+              ],
+              "visibleBoundsLTRB": [
+                83,
+                92,
+                303,
+                362
+              ],
+              "visibleContactXY": [
+                143,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1122,
+                "112": 3435
+              },
+              "atlasRectXYWH": [
+                768,
+                0,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "anticipate",
+              "sourceRegionLTRB": [
+                920,
+                0,
+                1206,
+                362
+              ],
+              "sourceOriginXY": [
+                1060,
+                313
+              ],
+              "sourceContactXY": [
+                1007,
+                311
+              ],
+              "visibleBoundsLTRB": [
+                91,
+                116,
+                330,
+                362
+              ],
+              "visibleContactXY": [
+                134,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1175,
+                "112": 3605
+              },
+              "atlasRectXYWH": [
+                1152,
+                0,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "contact",
+              "sourceRegionLTRB": [
+                1206,
+                0,
+                1554,
+                362
+              ],
+              "sourceOriginXY": [
+                1389,
+                313
+              ],
+              "sourceContactXY": [
+                1358,
+                311
+              ],
+              "visibleBoundsLTRB": [
+                17,
+                110,
+                330,
+                362
+              ],
+              "visibleContactXY": [
+                158,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1197,
+                "112": 3663
+              },
+              "atlasRectXYWH": [
+                0,
+                384,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "hit",
+              "sourceRegionLTRB": [
+                1554,
+                0,
+                1863,
+                362
+              ],
+              "sourceOriginXY": [
+                1694,
+                313
+              ],
+              "sourceContactXY": [
+                1689,
+                311
+              ],
+              "visibleBoundsLTRB": [
+                84,
+                96,
+                326,
+                362
+              ],
+              "visibleContactXY": [
+                187,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1172,
+                "112": 3589
+              },
+              "atlasRectXYWH": [
+                384,
+                384,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "defeated",
+              "sourceRegionLTRB": [
+                1863,
+                0,
+                2172,
+                362
+              ],
+              "sourceOriginXY": [
+                2019,
+                322
+              ],
+              "sourceContactXY": [
+                2000,
+                320
+              ],
+              "visibleBoundsLTRB": [
+                73,
+                122,
+                322,
+                362
+              ],
+              "visibleContactXY": [
+                171,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1114,
+                "112": 3403
+              },
+              "atlasRectXYWH": [
+                768,
+                384,
+                384,
+                384
+              ]
+            }
+          ],
+          "walkLowerSilhouette112px": {
+            "changedPixels": 222,
+            "unionPixels": 1105
+          }
+        },
+        {
+          "view": "right-profile",
+          "scale": 1.09,
+          "atlas": {
+            "file": "assets/creatures/spring-exploration-monster-profile-states-v1/jar-right-profile-atlas.png",
+            "sha256": "5225e2d9ec13e2f23f3674fecf04ae1f25ffdfa2eab78ed48709b5c6cb94121a",
+            "size": [
+              1536,
+              768
+            ],
+            "mode": "RGBA"
+          },
+          "frames": [
+            {
+              "state": "stand",
+              "sourceRegionLTRB": [
+                0,
+                362,
+                304,
+                724
+              ],
+              "sourceOriginXY": [
+                174,
+                676
+              ],
+              "sourceContactXY": [
+                161,
+                674
+              ],
+              "visibleBoundsLTRB": [
+                63,
+                86,
+                282,
+                362
+              ],
+              "visibleContactXY": [
+                178,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1094,
+                "112": 3341
+              },
+              "atlasRectXYWH": [
+                0,
+                0,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "walk-a",
+              "sourceRegionLTRB": [
+                304,
+                362,
+                605,
+                724
+              ],
+              "sourceOriginXY": [
+                455,
+                679
+              ],
+              "sourceContactXY": [
+                487,
+                677
+              ],
+              "visibleBoundsLTRB": [
+                81,
+                89,
+                303,
+                363
+              ],
+              "visibleContactXY": [
+                227,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1137,
+                "112": 3486
+              },
+              "atlasRectXYWH": [
+                384,
+                0,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "walk-b",
+              "sourceRegionLTRB": [
+                605,
+                362,
+                901,
+                724
+              ],
+              "sourceOriginXY": [
+                753,
+                678
+              ],
+              "sourceContactXY": [
+                795,
+                676
+              ],
+              "visibleBoundsLTRB": [
+                84,
+                87,
+                300,
+                362
+              ],
+              "visibleContactXY": [
+                238,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1145,
+                "112": 3511
+              },
+              "atlasRectXYWH": [
+                768,
+                0,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "anticipate",
+              "sourceRegionLTRB": [
+                901,
+                362,
+                1215,
+                724
+              ],
+              "sourceOriginXY": [
+                1064,
+                675
+              ],
+              "sourceContactXY": [
+                1013,
+                673
+              ],
+              "visibleBoundsLTRB": [
+                70,
+                111,
+                310,
+                362
+              ],
+              "visibleContactXY": [
+                136,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1201,
+                "112": 3670
+              },
+              "atlasRectXYWH": [
+                1152,
+                0,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "contact",
+              "sourceRegionLTRB": [
+                1215,
+                362,
+                1560,
+                724
+              ],
+              "sourceOriginXY": [
+                1380,
+                676
+              ],
+              "sourceContactXY": [
+                1323,
+                674
+              ],
+              "visibleBoundsLTRB": [
+                63,
+                106,
+                374,
+                362
+              ],
+              "visibleContactXY": [
+                130,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1200,
+                "112": 3699
+              },
+              "atlasRectXYWH": [
+                0,
+                384,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "hit",
+              "sourceRegionLTRB": [
+                1560,
+                362,
+                1837,
+                724
+              ],
+              "sourceOriginXY": [
+                1695,
+                674
+              ],
+              "sourceContactXY": [
+                1703,
+                672
+              ],
+              "visibleBoundsLTRB": [
+                61,
+                91,
+                304,
+                362
+              ],
+              "visibleContactXY": [
+                201,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1197,
+                "112": 3666
+              },
+              "atlasRectXYWH": [
+                384,
+                384,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "defeated",
+              "sourceRegionLTRB": [
+                1837,
+                362,
+                2172,
+                724
+              ],
+              "sourceOriginXY": [
+                2009,
+                682
+              ],
+              "sourceContactXY": [
+                2025,
+                680
+              ],
+              "visibleBoundsLTRB": [
+                47,
+                124,
+                296,
+                362
+              ],
+              "visibleContactXY": [
+                209,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1136,
+                "112": 3479
+              },
+              "atlasRectXYWH": [
+                768,
+                384,
+                384,
+                384
+              ]
+            }
+          ],
+          "walkLowerSilhouette112px": {
+            "changedPixels": 210,
+            "unionPixels": 1127
+          }
+        }
+      ],
+      "preview": {
+        "file": "assets/creatures/spring-exploration-monster-profile-states-v1/jar-profiles-preview.apng",
+        "sha256": "b1d94e33fc96333729b866417746ad1f615eba7501b18a3eb43fd7df429f2c84",
+        "encodedFrames": 10,
+        "durationMs": 1555
+      }
+    },
+    {
+      "projectArtworkId": 30014,
+      "name": "云角玉犀",
+      "source": {
+        "file": "assets/creatures/spring-exploration-monster-profile-states-v1/rhino-master.png",
+        "sha256": "7673bad16c9add86551033fe700e397ea6e41d2b1df376259f8c3e1861d96344",
+        "size": [
+          2172,
+          724
+        ],
+        "receipt": {
+          "file": "assets/creatures/spring-exploration-monster-profile-states-v1/rhino-master.png.generation.json",
+          "sha256": "a03d12073fc4f4e4cd738b98775942602b84bda1b3df5708928a173765f7bac3"
+        },
+        "prompt": {
+          "file": "assets/creatures/spring-exploration-monster-profile-states-v1/rhino-prompt.txt",
+          "sha256": "d09c99b709e78f1e3eb4535b86d89436fc56380233116ba63a2b1340c5530c51"
+        },
+        "references": [
+          {
+            "file": "assets/creatures/spring-cloudhorn-rhino-states-v1/state-atlas.png",
+            "sha256": "c8d417ad83f715a40bc12d130c3ebd497fb4408fde1c403a82a411eeb5ec558a",
+            "use": "Original front three-quarter character identity, proportions and motion phase"
+          },
+          {
+            "file": "assets/creatures/spring-exploration-monster-rear-states-v1/rhino-rear-atlas.png",
+            "sha256": "df96b0d66ddb8624084121d2868930b21f1306fdc12adb332f25754c62a9e1bd",
+            "use": "Original rear three-quarter character identity, proportions and motion phase"
+          }
+        ]
+      },
+      "views": [
+        {
+          "view": "left-profile",
+          "scale": 1.09,
+          "atlas": {
+            "file": "assets/creatures/spring-exploration-monster-profile-states-v1/rhino-left-profile-atlas.png",
+            "sha256": "29ca61f5c89b7125a385921730199ef682b211516bd53bb20b1cd3ba20852e6d",
+            "size": [
+              1536,
+              768
+            ],
+            "mode": "RGBA"
+          },
+          "frames": [
+            {
+              "state": "stand",
+              "sourceRegionLTRB": [
+                0,
+                0,
+                319,
+                362
+              ],
+              "sourceOriginXY": [
+                182,
+                320
+              ],
+              "sourceContactXY": [
+                204,
+                318
+              ],
+              "visibleBoundsLTRB": [
+                79,
+                79,
+                277,
+                362
+              ],
+              "visibleContactXY": [
+                216,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1033,
+                "112": 3153
+              },
+              "atlasRectXYWH": [
+                0,
+                0,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "walk-a",
+              "sourceRegionLTRB": [
+                319,
+                0,
+                621,
+                362
+              ],
+              "sourceOriginXY": [
+                477,
+                318
+              ],
+              "sourceContactXY": [
+                471,
+                316
+              ],
+              "visibleBoundsLTRB": [
+                84,
+                79,
+                289,
+                362
+              ],
+              "visibleContactXY": [
+                185,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1031,
+                "112": 3144
+              },
+              "atlasRectXYWH": [
+                384,
+                0,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "walk-b",
+              "sourceRegionLTRB": [
+                621,
+                0,
+                919,
+                362
+              ],
+              "sourceOriginXY": [
+                773,
+                319
+              ],
+              "sourceContactXY": [
+                766,
+                317
+              ],
+              "visibleBoundsLTRB": [
+                87,
+                80,
+                297,
+                362
+              ],
+              "visibleContactXY": [
+                184,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1043,
+                "112": 3201
+              },
+              "atlasRectXYWH": [
+                768,
+                0,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "anticipate",
+              "sourceRegionLTRB": [
+                919,
+                0,
+                1222,
+                362
+              ],
+              "sourceOriginXY": [
+                1083,
+                320
+              ],
+              "sourceContactXY": [
+                1022,
+                318
+              ],
+              "visibleBoundsLTRB": [
+                69,
+                109,
+                320,
+                362
+              ],
+              "visibleContactXY": [
+                126,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1128,
+                "112": 3449
+              },
+              "atlasRectXYWH": [
+                1152,
+                0,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "contact",
+              "sourceRegionLTRB": [
+                1222,
+                0,
+                1578,
+                362
+              ],
+              "sourceOriginXY": [
+                1399,
+                318
+              ],
+              "sourceContactXY": [
+                1375,
+                316
+              ],
+              "visibleBoundsLTRB": [
+                25,
+                106,
+                349,
+                362
+              ],
+              "visibleContactXY": [
+                166,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1130,
+                "112": 3445
+              },
+              "atlasRectXYWH": [
+                0,
+                384,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "hit",
+              "sourceRegionLTRB": [
+                1578,
+                0,
+                1835,
+                362
+              ],
+              "sourceOriginXY": [
+                1692,
+                319
+              ],
+              "sourceContactXY": [
+                1700,
+                317
+              ],
+              "visibleBoundsLTRB": [
+                106,
+                94,
+                322,
+                362
+              ],
+              "visibleContactXY": [
+                201,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 974,
+                "112": 2988
+              },
+              "atlasRectXYWH": [
+                384,
+                384,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "defeated",
+              "sourceRegionLTRB": [
+                1835,
+                0,
+                2172,
+                362
+              ],
+              "sourceOriginXY": [
+                1995,
+                319
+              ],
+              "sourceContactXY": [
+                2008,
+                317
+              ],
+              "visibleBoundsLTRB": [
+                44,
+                197,
+                335,
+                362
+              ],
+              "visibleContactXY": [
+                206,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 854,
+                "112": 2615
+              },
+              "atlasRectXYWH": [
+                768,
+                384,
+                384,
+                384
+              ]
+            }
+          ],
+          "walkLowerSilhouette112px": {
+            "changedPixels": 158,
+            "unionPixels": 1134
+          }
+        },
+        {
+          "view": "right-profile",
+          "scale": 1.09,
+          "atlas": {
+            "file": "assets/creatures/spring-exploration-monster-profile-states-v1/rhino-right-profile-atlas.png",
+            "sha256": "1f465da75d29f2367ee3dfe247c15afcbca8e509c6c3d0cb897f5342270a9730",
+            "size": [
+              1536,
+              768
+            ],
+            "mode": "RGBA"
+          },
+          "frames": [
+            {
+              "state": "stand",
+              "sourceRegionLTRB": [
+                0,
+                362,
+                322,
+                724
+              ],
+              "sourceOriginXY": [
+                166,
+                671
+              ],
+              "sourceContactXY": [
+                194,
+                669
+              ],
+              "visibleBoundsLTRB": [
+                100,
+                72,
+                290,
+                362
+              ],
+              "visibleContactXY": [
+                223,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1016,
+                "112": 3112
+              },
+              "atlasRectXYWH": [
+                0,
+                0,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "walk-a",
+              "sourceRegionLTRB": [
+                322,
+                362,
+                631,
+                724
+              ],
+              "sourceOriginXY": [
+                472,
+                669
+              ],
+              "sourceContactXY": [
+                436,
+                667
+              ],
+              "visibleBoundsLTRB": [
+                105,
+                79,
+                300,
+                362
+              ],
+              "visibleContactXY": [
+                153,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1014,
+                "112": 3094
+              },
+              "atlasRectXYWH": [
+                384,
+                0,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "walk-b",
+              "sourceRegionLTRB": [
+                631,
+                362,
+                917,
+                724
+              ],
+              "sourceOriginXY": [
+                777,
+                669
+              ],
+              "sourceContactXY": [
+                794,
+                667
+              ],
+              "visibleBoundsLTRB": [
+                99,
+                82,
+                304,
+                362
+              ],
+              "visibleContactXY": [
+                211,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1050,
+                "112": 3216
+              },
+              "atlasRectXYWH": [
+                768,
+                0,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "anticipate",
+              "sourceRegionLTRB": [
+                917,
+                362,
+                1221,
+                724
+              ],
+              "sourceOriginXY": [
+                1066,
+                670
+              ],
+              "sourceContactXY": [
+                997,
+                668
+              ],
+              "visibleBoundsLTRB": [
+                72,
+                108,
+                326,
+                362
+              ],
+              "visibleContactXY": [
+                117,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1132,
+                "112": 3458
+              },
+              "atlasRectXYWH": [
+                1152,
+                0,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "contact",
+              "sourceRegionLTRB": [
+                1221,
+                362,
+                1580,
+                724
+              ],
+              "sourceOriginXY": [
+                1394,
+                670
+              ],
+              "sourceContactXY": [
+                1280,
+                668
+              ],
+              "visibleBoundsLTRB": [
+                40,
+                109,
+                366,
+                362
+              ],
+              "visibleContactXY": [
+                68,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1133,
+                "112": 3474
+              },
+              "atlasRectXYWH": [
+                0,
+                384,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "hit",
+              "sourceRegionLTRB": [
+                1580,
+                362,
+                1843,
+                724
+              ],
+              "sourceOriginXY": [
+                1702,
+                669
+              ],
+              "sourceContactXY": [
+                1719,
+                667
+              ],
+              "visibleBoundsLTRB": [
+                88,
+                89,
+                304,
+                363
+              ],
+              "visibleContactXY": [
+                211,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 1023,
+                "112": 3161
+              },
+              "atlasRectXYWH": [
+                384,
+                384,
+                384,
+                384
+              ]
+            },
+            {
+              "state": "defeated",
+              "sourceRegionLTRB": [
+                1843,
+                362,
+                2172,
+                724
+              ],
+              "sourceOriginXY": [
+                2020,
+                670
+              ],
+              "sourceContactXY": [
+                1994,
+                668
+              ],
+              "visibleBoundsLTRB": [
+                40,
+                193,
+                337,
+                362
+              ],
+              "visibleContactXY": [
+                164,
+                359
+              ],
+              "opaquePixelsByPreviewSize": {
+                "64": 890,
+                "112": 2728
+              },
+              "atlasRectXYWH": [
+                768,
+                384,
+                384,
+                384
+              ]
+            }
+          ],
+          "walkLowerSilhouette112px": {
+            "changedPixels": 140,
+            "unionPixels": 1099
+          }
+        }
+      ],
+      "preview": {
+        "file": "assets/creatures/spring-exploration-monster-profile-states-v1/rhino-profiles-preview.apng",
+        "sha256": "57f25f457ed8669df401c4f6800e045c822335daf574f82d8c28533709507e2d",
+        "encodedFrames": 10,
+        "durationMs": 1725
+      }
+    }
+  ],
+  "scaleReviews": {
+    "64": {
+      "file": "assets/creatures/spring-exploration-monster-profile-states-v1/four-view-64px.png",
+      "sha256": "743334779f4c6ed995fa3bb5f1e3b02ef22b39ffb2fe229b7d18f611893b82bb",
+      "size": [
+        784,
+        768
+      ],
+      "mode": "RGB"
+    },
+    "112": {
+      "file": "assets/creatures/spring-exploration-monster-profile-states-v1/four-view-112px.png",
+      "sha256": "2460dfcb6e033128ddf5360e9e6fd35c16af2625729c118ca65edb753d19868b",
+      "size": [
+        840,
+        1152
+      ],
+      "mode": "RGB"
+    }
+  }
+}

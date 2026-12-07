@@ -1,0 +1,48 @@
+{
+  "provider": "OpenAI",
+  "route": "builtin_image_gen",
+  "configuredTargetAtGeneration": {
+    "product": "ChatGPT Images 2.6",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "high"
+  },
+  "officialHighestQuality": {
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "max",
+    "source": "https://developers.openai.com/api/docs/guides/image-generation#size-and-quality-options"
+  },
+  "submittedParameters": {
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "Host-managed generation. The tool exposed no model or quality selectors, and neither the return nor the PNG disclosed them.",
+  "evidence": {
+    "outputBasename": "exec-92394784-da24-4a7c-a573-5fcb615ab0f1.png",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "mode": "RGBA"
+  },
+  "output": {
+    "file": "assets/creatures/spring-exploration-monster-profile-states-v1/rhino-master.png",
+    "sha256": "7673bad16c9add86551033fe700e397ea6e41d2b1df376259f8c3e1861d96344"
+  },
+  "prompt": {
+    "file": "assets/creatures/spring-exploration-monster-profile-states-v1/rhino-prompt.txt",
+    "sha256": "d09c99b709e78f1e3eb4535b86d89436fc56380233116ba63a2b1340c5530c51"
+  },
+  "references": [
+    {
+      "file": "assets/creatures/spring-cloudhorn-rhino-states-v1/state-atlas.png",
+      "sha256": "c8d417ad83f715a40bc12d130c3ebd497fb4408fde1c403a82a411eeb5ec558a",
+      "use": "Original front three-quarter character identity, proportions and motion phase"
+    },
+    {
+      "file": "assets/creatures/spring-exploration-monster-rear-states-v1/rhino-rear-atlas.png",
+      "sha256": "df96b0d66ddb8624084121d2868930b21f1306fdc12adb332f25754c62a9e1bd",
+      "use": "Original rear three-quarter character identity, proportions and motion phase"
+    }
+  ]
+}

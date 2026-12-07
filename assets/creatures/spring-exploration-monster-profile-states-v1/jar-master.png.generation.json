@@ -1,0 +1,48 @@
+{
+  "provider": "OpenAI",
+  "route": "builtin_image_gen",
+  "configuredTargetAtGeneration": {
+    "product": "ChatGPT Images 2.6",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "high"
+  },
+  "officialHighestQuality": {
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "max",
+    "source": "https://developers.openai.com/api/docs/guides/image-generation#size-and-quality-options"
+  },
+  "submittedParameters": {
+    "transparent_background": true
+  },
+  "actualModel": null,
+  "actualQuality": null,
+  "unverifiedReason": "Host-managed generation. The tool exposed no model or quality selectors, and neither the return nor the PNG disclosed them.",
+  "evidence": {
+    "outputBasename": "exec-6db0457b-43f8-4578-b356-1556a427bd01.png",
+    "nativeSize": [
+      2172,
+      724
+    ],
+    "mode": "RGBA"
+  },
+  "output": {
+    "file": "assets/creatures/spring-exploration-monster-profile-states-v1/jar-master.png",
+    "sha256": "6d632693632295172728e81f310277e640e92595215be934c98ebe19aaf812bf"
+  },
+  "prompt": {
+    "file": "assets/creatures/spring-exploration-monster-profile-states-v1/jar-prompt.txt",
+    "sha256": "c87107f40b3f3e9e58caaf0b7d52efe0566a842d7445b53edc574fa63c719b1a"
+  },
+  "references": [
+    {
+      "file": "assets/creatures/spring-terracotta-jar-states-v1/states-atlas.png",
+      "sha256": "72d9315848b30cdf8a430e00812684d8dd8e60d68fef2156686b119e111f501d",
+      "use": "Original front three-quarter character identity, proportions and motion phase"
+    },
+    {
+      "file": "assets/creatures/spring-exploration-monster-rear-states-v1/jar-rear-atlas.png",
+      "sha256": "a49b4caec948d25961ad053c04a8e6a224497646299cd008a368c6d1f5615fdc",
+      "use": "Original rear three-quarter character identity, proportions and motion phase"
+    }
+  ]
+}
