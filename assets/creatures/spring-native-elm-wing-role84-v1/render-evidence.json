@@ -1,0 +1,889 @@
+{
+  "schemaVersion": 1,
+  "binding": {
+    "npcId": 30013,
+    "imageId": 84,
+    "mapId": 1606,
+    "locations": 5,
+    "audit": {
+      "file": "assets/creatures/spring-native-adventure-npc-placement-audit-v1/evidence.json",
+      "sha256": "40de48cbbd65a73fcf613543881767a65567200889c91eb2bcee1dde069e80a6"
+    },
+    "sourceRoleSha256": "7618f4b66da3f9d860dc1d5ca7abcd925a14d41d89d0dfcb674e3751e2dfef89",
+    "sourceMapSha256": "dfcb16d0c193b7203a96c12ac22878b03d638788e71d384ec06122425b8e5834",
+    "runtimeTimingMs": null
+  },
+  "masters": {
+    "movement": {
+      "png": {
+        "file": "assets/creatures/spring-native-elm-wing-role84-v1/movement-master.png",
+        "sha256": "c4eb17845dda213aae7bea5617260e056fe513c7409f64de717fdcaf9a4911f1"
+      },
+      "generation": {
+        "file": "assets/creatures/spring-native-elm-wing-role84-v1/movement-master.png.generation.json",
+        "sha256": "738e01db3dd95631ec5b67e805122c2828ffbd7c4018cae028a701cc476b38a1"
+      }
+    },
+    "retreat": {
+      "png": {
+        "file": "assets/creatures/spring-native-elm-wing-role84-v1/retreat-master.png",
+        "sha256": "f4c7767a1b6a31f3cfed44888b4cd3a1662450a6ccc34351ec906d558b21c5a8"
+      },
+      "generation": {
+        "file": "assets/creatures/spring-native-elm-wing-role84-v1/retreat-master.png.generation.json",
+        "sha256": "ff9b533c829074d194ecccb9920a8000f915c0c178123660acbfdc8bd1dd2e3d"
+      }
+    }
+  },
+  "frames": [
+    {
+      "nativePath": "object/cloth/cloth18401_stand.img",
+      "phases": [
+        {
+          "index": 0,
+          "nativeAlias": 0,
+          "atlas": "movement",
+          "cell": 3,
+          "cropLTRB": [
+            1101,
+            38,
+            1391,
+            323
+          ],
+          "tiltDegrees": 0,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/stand/00.png",
+            "sha256": "e689e38d4abc3cb479e86b1a4b0e2b294ca9d46f204c56fadc47f4f75f30cbdb"
+          },
+          "offset": [
+            13,
+            5
+          ],
+          "size": [
+            67,
+            78
+          ]
+        },
+        {
+          "index": 1,
+          "nativeAlias": 1,
+          "atlas": "movement",
+          "cell": 7,
+          "cropLTRB": [
+            1108,
+            375,
+            1380,
+            652
+          ],
+          "tiltDegrees": -2,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/stand/01.png",
+            "sha256": "a7dcec1509f07243329590fa985dc2d405e700357e0eca071e6b6ea0531be4e4"
+          },
+          "offset": [
+            13,
+            4
+          ],
+          "size": [
+            67,
+            79
+          ]
+        },
+        {
+          "index": 2,
+          "nativeAlias": 2,
+          "atlas": "movement",
+          "cell": 11,
+          "cropLTRB": [
+            1103,
+            725,
+            1384,
+            1005
+          ],
+          "tiltDegrees": -3,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/stand/02.png",
+            "sha256": "722531e4d07ea62c57f603fb9d4ca8f059ecaf95d1db50d44015111402aaeb5c"
+          },
+          "offset": [
+            13,
+            3
+          ],
+          "size": [
+            67,
+            80
+          ]
+        },
+        {
+          "index": 3,
+          "nativeAlias": 1,
+          "repeatOf": 1,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/stand/03.png",
+            "sha256": "a7dcec1509f07243329590fa985dc2d405e700357e0eca071e6b6ea0531be4e4"
+          },
+          "offset": [
+            13,
+            4
+          ],
+          "size": [
+            67,
+            79
+          ]
+        },
+        {
+          "index": 4,
+          "nativeAlias": 0,
+          "repeatOf": 0,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/stand/04.png",
+            "sha256": "e689e38d4abc3cb479e86b1a4b0e2b294ca9d46f204c56fadc47f4f75f30cbdb"
+          },
+          "offset": [
+            13,
+            5
+          ],
+          "size": [
+            67,
+            78
+          ]
+        },
+        {
+          "index": 5,
+          "nativeAlias": 5,
+          "atlas": "movement",
+          "cell": 11,
+          "cropLTRB": [
+            1103,
+            725,
+            1384,
+            1005
+          ],
+          "tiltDegrees": 3,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/stand/05.png",
+            "sha256": "77a06285a10937c4900136cba578f0e82a930251ab527e8edb32212bb2c84790"
+          },
+          "offset": [
+            13,
+            6
+          ],
+          "size": [
+            67,
+            77
+          ]
+        }
+      ]
+    },
+    {
+      "nativePath": "object/cloth/cloth18401_walk.img",
+      "phases": [
+        {
+          "index": 0,
+          "nativeAlias": 0,
+          "atlas": "movement",
+          "cell": 0,
+          "cropLTRB": [
+            63,
+            37,
+            334,
+            323
+          ],
+          "tiltDegrees": 0,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/00.png",
+            "sha256": "3eb1ba4618f72fecdc090cea4210fe5e4caf382a640eb178f2206d834bedbdf2"
+          },
+          "offset": [
+            16,
+            3
+          ],
+          "size": [
+            68,
+            80
+          ]
+        },
+        {
+          "index": 1,
+          "nativeAlias": 1,
+          "atlas": "movement",
+          "cell": 4,
+          "cropLTRB": [
+            76,
+            374,
+            336,
+            649
+          ],
+          "tiltDegrees": -2,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/01.png",
+            "sha256": "4d9021ee1b1b005de87abbdf2b38296aadd113d096dc1875e54aba884453baf1"
+          },
+          "offset": [
+            18,
+            2
+          ],
+          "size": [
+            65,
+            81
+          ]
+        },
+        {
+          "index": 2,
+          "nativeAlias": 2,
+          "atlas": "movement",
+          "cell": 8,
+          "cropLTRB": [
+            65,
+            725,
+            332,
+            1001
+          ],
+          "tiltDegrees": -3,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/02.png",
+            "sha256": "81fd2ff46e8376d775556d71440828539da95ddb18a723f3d002a9a81c778d1f"
+          },
+          "offset": [
+            20,
+            1
+          ],
+          "size": [
+            62,
+            82
+          ]
+        },
+        {
+          "index": 3,
+          "nativeAlias": 3,
+          "atlas": "movement",
+          "cell": 4,
+          "cropLTRB": [
+            76,
+            374,
+            336,
+            649
+          ],
+          "tiltDegrees": 2,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/03.png",
+            "sha256": "e1211f229548e84a82e1008f4131e3fa2e2c2f4800838b08aabb02fe3d4e910e"
+          },
+          "offset": [
+            18,
+            2
+          ],
+          "size": [
+            66,
+            81
+          ]
+        },
+        {
+          "index": 4,
+          "nativeAlias": 0,
+          "repeatOf": 0,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/04.png",
+            "sha256": "3eb1ba4618f72fecdc090cea4210fe5e4caf382a640eb178f2206d834bedbdf2"
+          },
+          "offset": [
+            16,
+            3
+          ],
+          "size": [
+            68,
+            80
+          ]
+        },
+        {
+          "index": 5,
+          "nativeAlias": 5,
+          "atlas": "movement",
+          "cell": 8,
+          "cropLTRB": [
+            65,
+            725,
+            332,
+            1001
+          ],
+          "tiltDegrees": 3,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/05.png",
+            "sha256": "157925b93e205e0c91e18a09276b6284267915bd218ed1530a82774e23bbb2b6"
+          },
+          "offset": [
+            15,
+            4
+          ],
+          "size": [
+            69,
+            79
+          ]
+        },
+        {
+          "index": 6,
+          "nativeAlias": 6,
+          "atlas": "movement",
+          "cell": 1,
+          "cropLTRB": [
+            400,
+            37,
+            692,
+            322
+          ],
+          "tiltDegrees": 0,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/06.png",
+            "sha256": "e963f9dd1d319cf68e56eb2ebdfdd051b637e3adca27aeb59adb85aae479525d"
+          },
+          "offset": [
+            20,
+            4
+          ],
+          "size": [
+            67,
+            77
+          ]
+        },
+        {
+          "index": 7,
+          "nativeAlias": 7,
+          "atlas": "movement",
+          "cell": 5,
+          "cropLTRB": [
+            419,
+            375,
+            681,
+            653
+          ],
+          "tiltDegrees": -2,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/07.png",
+            "sha256": "8d6c741ef92fe884449f16f335a358a255c187469fca8e7b3191071c72013954"
+          },
+          "offset": [
+            20,
+            3
+          ],
+          "size": [
+            67,
+            78
+          ]
+        },
+        {
+          "index": 8,
+          "nativeAlias": 8,
+          "atlas": "movement",
+          "cell": 9,
+          "cropLTRB": [
+            405,
+            727,
+            691,
+            1002
+          ],
+          "tiltDegrees": -3,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/08.png",
+            "sha256": "b0f2094f1c4635fb3fcd16af7134f6f902f7a6a188aeb1ba8e3e78c5c43efc89"
+          },
+          "offset": [
+            20,
+            2
+          ],
+          "size": [
+            67,
+            79
+          ]
+        },
+        {
+          "index": 9,
+          "nativeAlias": 7,
+          "repeatOf": 7,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/09.png",
+            "sha256": "8d6c741ef92fe884449f16f335a358a255c187469fca8e7b3191071c72013954"
+          },
+          "offset": [
+            20,
+            3
+          ],
+          "size": [
+            67,
+            78
+          ]
+        },
+        {
+          "index": 10,
+          "nativeAlias": 6,
+          "repeatOf": 6,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/10.png",
+            "sha256": "e963f9dd1d319cf68e56eb2ebdfdd051b637e3adca27aeb59adb85aae479525d"
+          },
+          "offset": [
+            20,
+            4
+          ],
+          "size": [
+            67,
+            77
+          ]
+        },
+        {
+          "index": 11,
+          "nativeAlias": 11,
+          "atlas": "movement",
+          "cell": 9,
+          "cropLTRB": [
+            405,
+            727,
+            691,
+            1002
+          ],
+          "tiltDegrees": 3,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/11.png",
+            "sha256": "ef084105011e01edc657cbc0979955fa413e2fe1296e7a2491e789641d97b8cf"
+          },
+          "offset": [
+            20,
+            5
+          ],
+          "size": [
+            67,
+            77
+          ]
+        },
+        {
+          "index": 12,
+          "nativeAlias": 12,
+          "atlas": "movement",
+          "cell": 2,
+          "cropLTRB": [
+            761,
+            36,
+            1031,
+            323
+          ],
+          "tiltDegrees": 0,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/12.png",
+            "sha256": "24ca43c4a9638da633ba9263014dc02bdb00a81433377cd5d8b996117d5bec0f"
+          },
+          "offset": [
+            16,
+            3
+          ],
+          "size": [
+            68,
+            80
+          ]
+        },
+        {
+          "index": 13,
+          "nativeAlias": 13,
+          "atlas": "movement",
+          "cell": 6,
+          "cropLTRB": [
+            759,
+            373,
+            1018,
+            649
+          ],
+          "tiltDegrees": 2,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/13.png",
+            "sha256": "34b9fd2c27c3b7a575e50052c906c0415b793f4f3779736a47d7cbed0c30fe46"
+          },
+          "offset": [
+            17,
+            2
+          ],
+          "size": [
+            65,
+            81
+          ]
+        },
+        {
+          "index": 14,
+          "nativeAlias": 14,
+          "atlas": "movement",
+          "cell": 10,
+          "cropLTRB": [
+            772,
+            723,
+            1032,
+            1000
+          ],
+          "tiltDegrees": 3,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/14.png",
+            "sha256": "0a745f957b975625d335ce6783d62cf52241c329eaee2a21fbca38b91d8f9061"
+          },
+          "offset": [
+            18,
+            1
+          ],
+          "size": [
+            62,
+            82
+          ]
+        },
+        {
+          "index": 15,
+          "nativeAlias": 15,
+          "atlas": "movement",
+          "cell": 6,
+          "cropLTRB": [
+            759,
+            373,
+            1018,
+            649
+          ],
+          "tiltDegrees": -2,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/15.png",
+            "sha256": "d029e1e42c74f5a76c7f4ad9c78f1976ad03a26fd201809d74c32ef6d99ae4cc"
+          },
+          "offset": [
+            16,
+            2
+          ],
+          "size": [
+            66,
+            81
+          ]
+        },
+        {
+          "index": 16,
+          "nativeAlias": 12,
+          "repeatOf": 12,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/16.png",
+            "sha256": "24ca43c4a9638da633ba9263014dc02bdb00a81433377cd5d8b996117d5bec0f"
+          },
+          "offset": [
+            16,
+            3
+          ],
+          "size": [
+            68,
+            80
+          ]
+        },
+        {
+          "index": 17,
+          "nativeAlias": 17,
+          "atlas": "movement",
+          "cell": 10,
+          "cropLTRB": [
+            772,
+            723,
+            1032,
+            1000
+          ],
+          "tiltDegrees": -3,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/17.png",
+            "sha256": "0e01abac8002a0109bcb6d6a6ff3ff3cce81926dcac4e51397440d0f759af847"
+          },
+          "offset": [
+            16,
+            4
+          ],
+          "size": [
+            69,
+            79
+          ]
+        },
+        {
+          "index": 18,
+          "nativeAlias": 18,
+          "atlas": "movement",
+          "cell": 3,
+          "cropLTRB": [
+            1101,
+            38,
+            1391,
+            323
+          ],
+          "tiltDegrees": 0,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/18.png",
+            "sha256": "e689e38d4abc3cb479e86b1a4b0e2b294ca9d46f204c56fadc47f4f75f30cbdb"
+          },
+          "offset": [
+            13,
+            5
+          ],
+          "size": [
+            67,
+            78
+          ]
+        },
+        {
+          "index": 19,
+          "nativeAlias": 19,
+          "atlas": "movement",
+          "cell": 7,
+          "cropLTRB": [
+            1108,
+            375,
+            1380,
+            652
+          ],
+          "tiltDegrees": -2,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/19.png",
+            "sha256": "a7dcec1509f07243329590fa985dc2d405e700357e0eca071e6b6ea0531be4e4"
+          },
+          "offset": [
+            13,
+            4
+          ],
+          "size": [
+            67,
+            79
+          ]
+        },
+        {
+          "index": 20,
+          "nativeAlias": 20,
+          "atlas": "movement",
+          "cell": 11,
+          "cropLTRB": [
+            1103,
+            725,
+            1384,
+            1005
+          ],
+          "tiltDegrees": -3,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/20.png",
+            "sha256": "722531e4d07ea62c57f603fb9d4ca8f059ecaf95d1db50d44015111402aaeb5c"
+          },
+          "offset": [
+            13,
+            3
+          ],
+          "size": [
+            67,
+            80
+          ]
+        },
+        {
+          "index": 21,
+          "nativeAlias": 19,
+          "repeatOf": 19,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/21.png",
+            "sha256": "a7dcec1509f07243329590fa985dc2d405e700357e0eca071e6b6ea0531be4e4"
+          },
+          "offset": [
+            13,
+            4
+          ],
+          "size": [
+            67,
+            79
+          ]
+        },
+        {
+          "index": 22,
+          "nativeAlias": 18,
+          "repeatOf": 18,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/22.png",
+            "sha256": "e689e38d4abc3cb479e86b1a4b0e2b294ca9d46f204c56fadc47f4f75f30cbdb"
+          },
+          "offset": [
+            13,
+            5
+          ],
+          "size": [
+            67,
+            78
+          ]
+        },
+        {
+          "index": 23,
+          "nativeAlias": 23,
+          "atlas": "movement",
+          "cell": 11,
+          "cropLTRB": [
+            1103,
+            725,
+            1384,
+            1005
+          ],
+          "tiltDegrees": 3,
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/walk/23.png",
+            "sha256": "77a06285a10937c4900136cba578f0e82a930251ab527e8edb32212bb2c84790"
+          },
+          "offset": [
+            13,
+            6
+          ],
+          "size": [
+            67,
+            77
+          ]
+        }
+      ]
+    },
+    {
+      "nativePath": "object/cloth/cloth18401_die.img",
+      "phases": [
+        {
+          "index": 0,
+          "nativeAlias": 0,
+          "atlas": "retreat",
+          "cell": 0,
+          "cropLTRB": [
+            74,
+            33,
+            476,
+            487
+          ],
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/die/00.png",
+            "sha256": "043fbfc462564277ef054b517667eb980a4a14ed1006fe643c9851ae79a36bbe"
+          },
+          "offset": [
+            13,
+            5
+          ],
+          "size": [
+            67,
+            78
+          ]
+        },
+        {
+          "index": 1,
+          "nativeAlias": 1,
+          "atlas": "retreat",
+          "cell": 1,
+          "cropLTRB": [
+            563,
+            46,
+            993,
+            485
+          ],
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/die/01.png",
+            "sha256": "d719cfe3da5c6c0bb857efdf69a1e6cbafe953f6f86088d3c9f85ccf8df5f082"
+          },
+          "offset": [
+            11,
+            4
+          ],
+          "size": [
+            62,
+            82
+          ]
+        },
+        {
+          "index": 2,
+          "nativeAlias": 2,
+          "atlas": "retreat",
+          "cell": 2,
+          "cropLTRB": [
+            1078,
+            98,
+            1477,
+            451
+          ],
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/die/02.png",
+            "sha256": "5dff4b9beffa2b6f5ccb06c3a64670146a695e5f6aa0fde522023758c1a81a23"
+          },
+          "offset": [
+            11,
+            10
+          ],
+          "size": [
+            68,
+            74
+          ]
+        },
+        {
+          "index": 3,
+          "nativeAlias": 3,
+          "atlas": "retreat",
+          "cell": 3,
+          "cropLTRB": [
+            93,
+            614,
+            441,
+            892
+          ],
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/die/03.png",
+            "sha256": "d461c0d5d5b817282ce28eebbb6eb6fba49e5bc7d6307d84905e2cda3e1eeb83"
+          },
+          "offset": [
+            19,
+            15
+          ],
+          "size": [
+            63,
+            60
+          ]
+        },
+        {
+          "index": 4,
+          "nativeAlias": 4,
+          "atlas": "retreat",
+          "cell": 4,
+          "cropLTRB": [
+            699,
+            688,
+            870,
+            832
+          ],
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/die/04.png",
+            "sha256": "b5a593b5f378e58f3220191b6cf08b83f0e29fc83ac8cbb42a2bb078fef8611d"
+          },
+          "offset": [
+            34,
+            24
+          ],
+          "size": [
+            39,
+            42
+          ]
+        },
+        {
+          "index": 5,
+          "nativeAlias": 5,
+          "atlas": "retreat",
+          "cell": 5,
+          "cropLTRB": [
+            1245,
+            736,
+            1306,
+            797
+          ],
+          "image": {
+            "file": "assets/creatures/spring-native-elm-wing-role84-v1/die/05.png",
+            "sha256": "de978b3a1f5634cb349bbf83437916806b1f6c9e3b22376e92a9a5d0364233b5"
+          },
+          "offset": [
+            44,
+            43
+          ],
+          "size": [
+            34,
+            27
+          ]
+        }
+      ]
+    }
+  ],
+  "preview": {
+    "file": "assets/creatures/spring-native-elm-wing-role84-v1/native-contact.png",
+    "sha256": "95cce0382d85cdb88efd312e1e4905f6ec82dcf6a2bbd6e877675f7df837b990"
+  }
+}
