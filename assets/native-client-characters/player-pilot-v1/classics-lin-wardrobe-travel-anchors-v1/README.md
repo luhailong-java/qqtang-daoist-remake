@@ -32,3 +32,11 @@ python -B assets/native-client-characters/player-pilot-v1/classics-lin-wardrobe-
 python -B assets/native-client-characters/player-pilot-v1/classics-lin-wardrobe-travel-anchors-v1/prepare-fit.py --client <client-patched>
 python -B assets/native-client-characters/player-pilot-v1/classics-lin-wardrobe-travel-anchors-v1/prepare-install.py --client <client-patched>
 ```
+
+## 其余四款背饰的接续安装
+
+蹴云圆囊、月兔行囊、福豚锦囊和灵酪甜筒囊的侧窗向角色一侧拓宽 1–7 像素。新增固定带仅位于新列的原生 Y 64–72。原像素保留在相同角色坐标，正背帧、画布、帧数、像素模式、重复帧和左右镜像保持一致。 [原创固定带与接触证据](../../../native-client-world/spring-native-travel-lower-straps-v1/geometry-evidence.json)
+
+[八路径事务](wide-side-fit-transaction-v1/manifest.json)通过隔离预检、首次安装、重复安装和还原，同时验证了未经授权的窗口变化会被拒绝。[十二路径 v3 清单](travel-backpack-anchor-fit-live-v3/manifest.json)沿用原始来源合同，完整解码 288 个帧位。实际安装后，快照刷新使用 `--manifest-successor` 和[八路径接续选择清单](wide-snapshot-successor.json)。 [隔离验收](wide-fit-fixture-receipt.json)
+
+在仓库根目录运行 `python -B assets/native-client-characters/player-pilot-v1/classics-lin-wardrobe-travel-anchors-v1/prepare-wide-install.py --check --client <client-patched>` 可复验安装合同及隔离事务。

@@ -136,6 +136,12 @@ def native_replacement(item, source):
         raise ValueError('Native patch image differs')
     inspected, _ = inspect_replacement(item, source, replacement)
     original = source['metadata']
+    if 'travelBackpackWindowExtension' in item:
+        spec = importlib.util.spec_from_file_location('travel_backpack_window_extension', ROOT/'scripts/native-travel-window-extension.py')
+        validator = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(validator)
+        validator.validate(item, source, replacement, inspected, codec)
+        return replacement
     if original.get('format') == 'ICO':
         keys = ('byteLength', 'declaredCanvas', 'frameCount', 'directions',
                 'nonPixelPrefixHex', 'icoProperties', 'frames')
