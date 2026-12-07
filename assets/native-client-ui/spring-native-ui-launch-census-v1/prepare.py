@@ -19,6 +19,11 @@ PASSIVE = {'Loading.swf', 'QQT2.wmv', 'res/GBK12.bmp', 'icon/jade.ico'}
 STORAGE = {'packed', 'loose'}
 TABLE_HEADER = 'canonicalPath\tnativePath\tstorage\tformat\tsourceSha256\tauthoredSha256\n'
 SHA256 = re.compile(r'[0-9a-f]{64}')
+VNET_TAB = 'object/ui/shop/rad_vnet.img'
+VNET_ART = {
+    'file': 'assets/native-client-ui/spring-native-shop-vnet-tab-v1/manifest.json',
+    'sha256': '9707c8eddca7de0a8351715bf78d4ff0add6ff659dab31c47644787617a5d9c3',
+}
 
 
 def canonical(name):
@@ -148,12 +153,30 @@ def check_receipt(receipt):
     return images
 
 
+def verify_vnet_tab(codec, path):
+    manifest = json.loads(checked(VNET_ART))
+    item, = manifest['images']
+    if (manifest['schemaVersion'], canonical(item['nativePath']), item['storage'],
+            item['sizePx'], item['frameCount'], item['pixelMode']) != (1, VNET_TAB, 'loose', [95, 23], 2, 8):
+        raise ValueError('Invalid authored VNET tab registry disclosure')
+    expected = checked(item)
+    if path.read_bytes() != expected:
+        raise ValueError('The added VNET tab differs from the authored resource')
+    native, _ = codec['inspect_native'](expected, metadata_only=True)
+    frames = native['frames']
+    if (native['version'], native['declaredCanvas'], native['frameCount']) != (65537, [95, 23], 2) or any(
+            (frame['width'], frame['height'], frame['frameOffset'], frame['pixelMode'], frame['unknownImageHeaderWord'])
+            != (95, 23, [0, 0], 8, 380) for frame in frames):
+        raise ValueError('The added VNET tab does not match the fixed native radio-button framing')
+
+
 def verify_client(root, images, receipt):
     root = root.resolve(strict=True)
     codec = runpy.run_path(str(ROOT / 'scripts/native-ui-format.py'))
     reader = codec['reader']
     idx, pkg = (inside(root, f'data/object.{suffix}') for suffix in ('idx', 'pkg'))
     idx_bytes, pkg_stat = idx.read_bytes(), file_identity(pkg)
+    authored_additions = 0
     with pkg.open('rb') as handle, mmap(handle.fileno(), 0, access=ACCESS_READ) as package:
         entries = reader.parse_index(idx_bytes, len(package))['entries']
         indexed = {canonical(entry['path']): entry for entry in entries}
@@ -173,7 +196,11 @@ def verify_client(root, images, receipt):
             if actual != expected:
                 raise ValueError(f'Active UI graphic differs from its authored hash: {relative}')
         for name, row in receipt['absentQualifiedPaths'].items():
-            if name in indexed or inside(root, row['registeredPath']).exists():
+            path = inside(root, row['registeredPath'])
+            if name == VNET_TAB and name not in indexed and path.is_file():
+                verify_vnet_tab(codec, path)
+                authored_additions += 1
+            elif name in indexed or path.exists():
                 raise ValueError(f'A formerly absent native UI path has appeared: {row["registeredPath"]}')
         for name, versions in receipt['passiveAssets'].items():
             if canonical(name) in indexed:
@@ -185,8 +212,8 @@ def verify_client(root, images, receipt):
             print(f'{name}: {match}')
     if idx.read_bytes() != idx_bytes or file_identity(pkg) != pkg_stat:
         raise ValueError('The client package or index changed during the audit')
-    print(f'Actual client: {len(images)} authored UI graphics, {len(receipt["passiveAssets"])} passive assets, '
-          f'{len(receipt["absentQualifiedPaths"])} absent qualified paths.')
+    print(f'Actual client: {len(images)} source-covered authored UI graphics, {authored_additions} added UI graphics, '
+          f'{len(receipt["passiveAssets"])} passive assets, {len(receipt["absentQualifiedPaths"])-authored_additions} absent qualified paths.')
 
 
 def file_identity(path):

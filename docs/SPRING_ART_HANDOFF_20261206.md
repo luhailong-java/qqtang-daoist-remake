@@ -123,6 +123,8 @@
 
 刘备与孙二娘新增胜利、对局退场和结算落败六条路径，共 18 个非空帧位。云绢羽护补齐四方向的站立和行走两条路径，共 48 个帧位。218 份清单累计静态读回 6,068 个图形资源、16,247 个非空帧位。 [刘备和孙二娘结算](../assets/native-client-characters/player-pilot-v1/classics-liu-sun-native-results-v1/README.md) · [云绢羽护帧窗与装配](../assets/native-client-world/spring-native-cloud-silk-wings-v1/README.md)
 
+关羽、貂蝉、孙悟空、赵云和小乔新增 15 条灰阶胜利、退场和落败路径，共 58 帧。关羽和赵云的兵器已修正为连贯剪影。219 份图像清单合计读回 6,083 个图形资源及 16,305 个非空帧位。商城另补上 VNET 登录使用的普通与选中两态标签，使启动界面审计确认的原创图增至 4,211 张。原生灰阶触发及 VNET 登录显示待实机验收。 [灰阶动作与修正回执](../assets/native-client-characters/player-pilot-v1/classics-result-monochrome-continuation-v1/README.md) · [商城两态原图及装配](../assets/native-client-ui/spring-native-shop-vnet-tab-v1/README.md)
+
 ## 仍待完成的原生美术
 
 20 位默认角色登记的 100 条普通衣层动作中，已有 56 条接入原创画稿并通过静态读回。35 套有世界站走登记的头饰中，25 套已读回。其他装扮类别仍有原生动作缺项。更新器窗口显示和控件可读性待实机核对。原生对局触发、叠放、画面和动画节拍仍需实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
