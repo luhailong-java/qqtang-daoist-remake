@@ -64,7 +64,7 @@ def suppress_specks(image):
     return image
 
 
-def prepare(base_data, client, check, *, output=HERE, role_id=16, cloth_id=11601, bindings=None):
+def prepare(base_data, client, check, *, output=HERE, role_id=16, cloth_id=11601, bindings=None, max_alpha_loss=.015):
     branch = gray_branch(client, role_id, cloth_id)
     if bindings is None:
         bindings = {label: HERE.parent / folder / 'manifest.json' for label, folder in COLOR_DIRECTORIES.items()}
@@ -117,8 +117,9 @@ def prepare(base_data, client, check, *, output=HERE, role_id=16, cloth_id=11601
                 raise ValueError(f'Frame header or alignment changed: {native_path} {i}')
             coverage = FIT['coverage'](actual.getchannel('A'))
             for reference, measured in zip(record['expectedCoverage'], coverage, strict=True):
-                if abs(measured['pixels']/reference['pixels']-1) > .015:
-                    raise ValueError(f'Gray native alpha coverage drift: {native_path} {i}')
+                loss = 1 - measured['pixels']/reference['pixels']
+                if not 0 <= loss <= max_alpha_loss:
+                    raise ValueError(f'Gray native alpha coverage drift: {native_path} {i}, lost {loss:.2%}')
             previous_end = head + original_slot['pixelByteLength']
             seen_colors = (max(r,g,b)-min(r,g,b) for r,g,b,a in actual.get_flattened_data() if a>=8)
             if max(seen_colors) > 8:
