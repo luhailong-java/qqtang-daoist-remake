@@ -1,0 +1,2437 @@
+{
+  "schemaVersion": 1,
+  "route": {
+    "roleId": 16,
+    "exclusiveConsumers": {
+      "stand.cloth": [
+        16
+      ],
+      "stand.leg": [
+        16
+      ],
+      "walk.cloth": [
+        16
+      ],
+      "walk.leg": [
+        16
+      ]
+    },
+    "fixedIniSha256": {
+      "object/player/player16.ini": "8a848299afe79639edbaff5ff7d46db57af4a3b93fbe4f20c47df7cb175a1e2a",
+      "object/player/player_z.ini": "17e6ba5775cadb8ae57cfb341587acefedbaefdb22b396b598036e5e97496276"
+    },
+    "directionOrder": [
+      "right",
+      "up",
+      "left",
+      "down"
+    ]
+  },
+  "masters": {
+    "cloth": {
+      "master": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/robe-master.png",
+        "sha256": "57ce0b768e75031bace4596aef881b1f7a09abd30d2b95de8f5dbec14575847b"
+      },
+      "generation": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/robe-master.png.generation.json",
+        "sha256": "e5bda7aef640ba6ed0a8a1919633a0b3b7ffb462e2fbd0e25f5a9a91bea9b3fe"
+      }
+    },
+    "leg": {
+      "master": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/leg-master.png",
+        "sha256": "2c68a9c895ccaf92fd615f7fb94e91a82c02415582682fcfd86e51f42f43b372"
+      },
+      "generation": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/leg-master.png.generation.json",
+        "sha256": "07bbec88fd1ce1c8c50d5556b239937f90865d987a48b06ad834bc8b9814ee43"
+      }
+    }
+  },
+  "resources": [
+    {
+      "nativePath": "object/cloth/cloth11601_stand.img",
+      "frames": [
+        {
+          "neutralCell": [
+            0,
+            0,
+            341,
+            384
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                18,
+                14
+              ],
+              "pixels": 176
+            },
+            {
+              "box": [
+                0,
+                0,
+                18,
+                14
+              ],
+              "pixels": 176
+            }
+          ],
+          "index": 0,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/stand/cloth/frame-00.png",
+            "sha256": "56fa2f1f06bb262f4a8264fd45caaea72b5f65b90d05f5fa5bca21ef142bd9a3"
+          },
+          "offset": [
+            41,
+            60
+          ],
+          "nativeAlias": 0
+        },
+        {
+          "neutralCell": [
+            0,
+            384,
+            341,
+            768
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                24,
+                15
+              ],
+              "pixels": 271
+            },
+            {
+              "box": [
+                0,
+                0,
+                24,
+                15
+              ],
+              "pixels": 271
+            }
+          ],
+          "index": 1,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/stand/cloth/frame-01.png",
+            "sha256": "3c850ebd84cc3b274bb45c5ccf09b0c33b73ae1e782776e3efd765b208732799"
+          },
+          "offset": [
+            38,
+            60
+          ],
+          "nativeAlias": 1
+        },
+        {
+          "neutralCell": [
+            0,
+            768,
+            341,
+            1152
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                18,
+                14
+              ],
+              "pixels": 176
+            },
+            {
+              "box": [
+                0,
+                0,
+                18,
+                14
+              ],
+              "pixels": 176
+            }
+          ],
+          "index": 2,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/stand/cloth/frame-02.png",
+            "sha256": "33bf71d0653df1bba8eb9661b35eab5336f234937ee10de720c342492258d42f"
+          },
+          "offset": [
+            41,
+            60
+          ],
+          "nativeAlias": 2
+        },
+        {
+          "neutralCell": [
+            0,
+            1152,
+            341,
+            1536
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                24,
+                15
+              ],
+              "pixels": 274
+            },
+            {
+              "box": [
+                0,
+                0,
+                24,
+                15
+              ],
+              "pixels": 274
+            }
+          ],
+          "index": 3,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/stand/cloth/frame-03.png",
+            "sha256": "b72ad9102a64111ca96d652410cfcfeb15704a50c245f88e5bd2b35072925b8e"
+          },
+          "offset": [
+            38,
+            60
+          ],
+          "nativeAlias": 3
+        }
+      ]
+    },
+    {
+      "nativePath": "object/leg/leg11601_stand.img",
+      "frames": [
+        {
+          "neutralCell": [
+            0,
+            0,
+            341,
+            384
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                11,
+                7
+              ],
+              "pixels": 58
+            },
+            {
+              "box": [
+                0,
+                0,
+                11,
+                7
+              ],
+              "pixels": 58
+            }
+          ],
+          "index": 0,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/stand/leg/frame-00.png",
+            "sha256": "ab901734ef75f83d80ddcdfe713b9880e3aafc5a724795534c6e553566333365"
+          },
+          "offset": [
+            45,
+            74
+          ],
+          "nativeAlias": 0
+        },
+        {
+          "neutralCell": [
+            0,
+            384,
+            341,
+            768
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                16,
+                5
+              ],
+              "pixels": 70
+            },
+            {
+              "box": [
+                0,
+                0,
+                16,
+                5
+              ],
+              "pixels": 70
+            }
+          ],
+          "index": 1,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/stand/leg/frame-01.png",
+            "sha256": "382ecce0ccc13ca37caf3e5587a9354e959307f0767183cb752384a8dcee8f05"
+          },
+          "offset": [
+            42,
+            76
+          ],
+          "nativeAlias": 1
+        },
+        {
+          "neutralCell": [
+            0,
+            768,
+            341,
+            1152
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                11,
+                7
+              ],
+              "pixels": 58
+            },
+            {
+              "box": [
+                0,
+                0,
+                11,
+                7
+              ],
+              "pixels": 58
+            }
+          ],
+          "index": 2,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/stand/leg/frame-02.png",
+            "sha256": "181484b62292b104a9d545ac961096bc046b33c3d88d1e9c4d85b59aafeeec7c"
+          },
+          "offset": [
+            44,
+            74
+          ],
+          "nativeAlias": 2
+        },
+        {
+          "neutralCell": [
+            0,
+            384,
+            341,
+            768
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                16,
+                5
+              ],
+              "pixels": 70
+            },
+            {
+              "box": [
+                0,
+                0,
+                16,
+                5
+              ],
+              "pixels": 70
+            }
+          ],
+          "index": 3,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/stand/leg/frame-03.png",
+            "sha256": "382ecce0ccc13ca37caf3e5587a9354e959307f0767183cb752384a8dcee8f05"
+          },
+          "offset": [
+            42,
+            76
+          ],
+          "nativeAlias": 1
+        }
+      ]
+    },
+    {
+      "nativePath": "object/cloth/cloth11601_walk.img",
+      "frames": [
+        {
+          "neutralCell": [
+            0,
+            0,
+            341,
+            384
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                18,
+                14
+              ],
+              "pixels": 176
+            },
+            {
+              "box": [
+                0,
+                0,
+                18,
+                14
+              ],
+              "pixels": 176
+            }
+          ],
+          "index": 0,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-00.png",
+            "sha256": "56fa2f1f06bb262f4a8264fd45caaea72b5f65b90d05f5fa5bca21ef142bd9a3"
+          },
+          "offset": [
+            41,
+            60
+          ],
+          "nativeAlias": 0
+        },
+        {
+          "neutralCell": [
+            0,
+            0,
+            341,
+            384
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                18,
+                15
+              ],
+              "pixels": 186
+            },
+            {
+              "box": [
+                0,
+                0,
+                18,
+                15
+              ],
+              "pixels": 186
+            }
+          ],
+          "swingCell": [
+            341,
+            0,
+            682,
+            384
+          ],
+          "blend": 0.59,
+          "index": 1,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-01.png",
+            "sha256": "6ac704af1f913c365b93ae06f6ecf8081c7aa5f9391fcde667228ac18cd169a0"
+          },
+          "offset": [
+            41,
+            60
+          ],
+          "nativeAlias": 1
+        },
+        {
+          "neutralCell": [
+            0,
+            0,
+            341,
+            384
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                18,
+                15
+              ],
+              "pixels": 191
+            },
+            {
+              "box": [
+                0,
+                0,
+                18,
+                15
+              ],
+              "pixels": 191
+            }
+          ],
+          "swingCell": [
+            341,
+            0,
+            682,
+            384
+          ],
+          "blend": 1,
+          "index": 2,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-02.png",
+            "sha256": "b3c669c0df7eb736ed4eeffe556dccc1eb8d394bd9513b63cfa625e32bf4d131"
+          },
+          "offset": [
+            41,
+            60
+          ],
+          "nativeAlias": 2
+        },
+        {
+          "neutralCell": [
+            0,
+            0,
+            341,
+            384
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                18,
+                14
+              ],
+              "pixels": 176
+            },
+            {
+              "box": [
+                0,
+                0,
+                18,
+                14
+              ],
+              "pixels": 176
+            }
+          ],
+          "index": 3,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-03.png",
+            "sha256": "56fa2f1f06bb262f4a8264fd45caaea72b5f65b90d05f5fa5bca21ef142bd9a3"
+          },
+          "offset": [
+            41,
+            60
+          ],
+          "nativeAlias": 0
+        },
+        {
+          "neutralCell": [
+            0,
+            0,
+            341,
+            384
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                18,
+                15
+              ],
+              "pixels": 183
+            },
+            {
+              "box": [
+                0,
+                0,
+                18,
+                15
+              ],
+              "pixels": 183
+            }
+          ],
+          "swingCell": [
+            682,
+            0,
+            1024,
+            384
+          ],
+          "blend": 0.59,
+          "index": 4,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-04.png",
+            "sha256": "1fa6a92860ba8a1650dcac3e725cd23b12bbbdb64044d659fddcd21573656fdd"
+          },
+          "offset": [
+            41,
+            60
+          ],
+          "nativeAlias": 4
+        },
+        {
+          "neutralCell": [
+            0,
+            0,
+            341,
+            384
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                18,
+                15
+              ],
+              "pixels": 176
+            },
+            {
+              "box": [
+                0,
+                0,
+                18,
+                15
+              ],
+              "pixels": 176
+            }
+          ],
+          "swingCell": [
+            682,
+            0,
+            1024,
+            384
+          ],
+          "blend": 1,
+          "index": 5,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-05.png",
+            "sha256": "978c5c3ab779c9054a6c993d7af30318e163a197dd68c2d50e9f8fad227cdd74"
+          },
+          "offset": [
+            41,
+            60
+          ],
+          "nativeAlias": 5
+        },
+        {
+          "neutralCell": [
+            0,
+            384,
+            341,
+            768
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                24,
+                15
+              ],
+              "pixels": 271
+            },
+            {
+              "box": [
+                0,
+                0,
+                24,
+                15
+              ],
+              "pixels": 271
+            }
+          ],
+          "index": 6,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-06.png",
+            "sha256": "3c850ebd84cc3b274bb45c5ccf09b0c33b73ae1e782776e3efd765b208732799"
+          },
+          "offset": [
+            38,
+            60
+          ],
+          "nativeAlias": 6
+        },
+        {
+          "neutralCell": [
+            0,
+            384,
+            341,
+            768
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                22,
+                15
+              ],
+              "pixels": 225
+            },
+            {
+              "box": [
+                0,
+                0,
+                22,
+                15
+              ],
+              "pixels": 225
+            }
+          ],
+          "swingCell": [
+            341,
+            384,
+            682,
+            768
+          ],
+          "blend": 0.59,
+          "index": 7,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-07.png",
+            "sha256": "fccd484125f1f619623d2d457be5d40a87616d81142a73259c2ac0e25972ef42"
+          },
+          "offset": [
+            39,
+            60
+          ],
+          "nativeAlias": 7
+        },
+        {
+          "neutralCell": [
+            0,
+            384,
+            341,
+            768
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                22,
+                15
+              ],
+              "pixels": 211
+            },
+            {
+              "box": [
+                0,
+                0,
+                22,
+                15
+              ],
+              "pixels": 211
+            }
+          ],
+          "swingCell": [
+            341,
+            384,
+            682,
+            768
+          ],
+          "blend": 1,
+          "index": 8,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-08.png",
+            "sha256": "aa7ef73189e16275d9018015ebcb3985efc16694a17327fc657c55ba3967fc0e"
+          },
+          "offset": [
+            38,
+            60
+          ],
+          "nativeAlias": 8
+        },
+        {
+          "neutralCell": [
+            0,
+            384,
+            341,
+            768
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                24,
+                15
+              ],
+              "pixels": 271
+            },
+            {
+              "box": [
+                0,
+                0,
+                24,
+                15
+              ],
+              "pixels": 271
+            }
+          ],
+          "index": 9,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-09.png",
+            "sha256": "3c850ebd84cc3b274bb45c5ccf09b0c33b73ae1e782776e3efd765b208732799"
+          },
+          "offset": [
+            38,
+            60
+          ],
+          "nativeAlias": 6
+        },
+        {
+          "neutralCell": [
+            0,
+            384,
+            341,
+            768
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                22,
+                15
+              ],
+              "pixels": 225
+            },
+            {
+              "box": [
+                0,
+                0,
+                22,
+                15
+              ],
+              "pixels": 225
+            }
+          ],
+          "swingCell": [
+            682,
+            384,
+            1024,
+            768
+          ],
+          "blend": 0.59,
+          "index": 10,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-10.png",
+            "sha256": "eaba8c38f99e3fb01bb0ef29fa68101a933249f70064958ed48e2f4da0fce5de"
+          },
+          "offset": [
+            39,
+            60
+          ],
+          "nativeAlias": 10
+        },
+        {
+          "neutralCell": [
+            0,
+            384,
+            341,
+            768
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                22,
+                15
+              ],
+              "pixels": 211
+            },
+            {
+              "box": [
+                0,
+                0,
+                22,
+                15
+              ],
+              "pixels": 211
+            }
+          ],
+          "swingCell": [
+            682,
+            384,
+            1024,
+            768
+          ],
+          "blend": 1,
+          "index": 11,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-11.png",
+            "sha256": "d347b8ed86320d32f725daf94a88638a151d7c3c3b38052e9d73d10e35475522"
+          },
+          "offset": [
+            40,
+            60
+          ],
+          "nativeAlias": 11
+        },
+        {
+          "neutralCell": [
+            0,
+            768,
+            341,
+            1152
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                18,
+                14
+              ],
+              "pixels": 176
+            },
+            {
+              "box": [
+                0,
+                0,
+                18,
+                14
+              ],
+              "pixels": 176
+            }
+          ],
+          "index": 12,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-12.png",
+            "sha256": "33bf71d0653df1bba8eb9661b35eab5336f234937ee10de720c342492258d42f"
+          },
+          "offset": [
+            41,
+            60
+          ],
+          "nativeAlias": 12
+        },
+        {
+          "neutralCell": [
+            0,
+            768,
+            341,
+            1152
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                18,
+                15
+              ],
+              "pixels": 186
+            },
+            {
+              "box": [
+                0,
+                0,
+                18,
+                15
+              ],
+              "pixels": 186
+            }
+          ],
+          "swingCell": [
+            341,
+            768,
+            682,
+            1152
+          ],
+          "blend": 0.59,
+          "index": 13,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-13.png",
+            "sha256": "8066f725e65f63391144c78817f3a1fa96875e26280a78522d24944521018355"
+          },
+          "offset": [
+            41,
+            60
+          ],
+          "nativeAlias": 13
+        },
+        {
+          "neutralCell": [
+            0,
+            768,
+            341,
+            1152
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                18,
+                15
+              ],
+              "pixels": 191
+            },
+            {
+              "box": [
+                0,
+                0,
+                18,
+                15
+              ],
+              "pixels": 191
+            }
+          ],
+          "swingCell": [
+            341,
+            768,
+            682,
+            1152
+          ],
+          "blend": 1,
+          "index": 14,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-14.png",
+            "sha256": "563f29a34ef6cb3eb74d1b8474b5a600ebf2d81344279f99d7b5b432e96acc3f"
+          },
+          "offset": [
+            41,
+            60
+          ],
+          "nativeAlias": 14
+        },
+        {
+          "neutralCell": [
+            0,
+            768,
+            341,
+            1152
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                18,
+                14
+              ],
+              "pixels": 176
+            },
+            {
+              "box": [
+                0,
+                0,
+                18,
+                14
+              ],
+              "pixels": 176
+            }
+          ],
+          "index": 15,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-15.png",
+            "sha256": "33bf71d0653df1bba8eb9661b35eab5336f234937ee10de720c342492258d42f"
+          },
+          "offset": [
+            41,
+            60
+          ],
+          "nativeAlias": 12
+        },
+        {
+          "neutralCell": [
+            0,
+            768,
+            341,
+            1152
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                18,
+                15
+              ],
+              "pixels": 183
+            },
+            {
+              "box": [
+                0,
+                0,
+                18,
+                15
+              ],
+              "pixels": 183
+            }
+          ],
+          "swingCell": [
+            682,
+            768,
+            1024,
+            1152
+          ],
+          "blend": 0.59,
+          "index": 16,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-16.png",
+            "sha256": "c791c0f639913932a5f0f1e1958540b86315fcdc93ceb13f91e7c954d4c1494c"
+          },
+          "offset": [
+            41,
+            60
+          ],
+          "nativeAlias": 16
+        },
+        {
+          "neutralCell": [
+            0,
+            768,
+            341,
+            1152
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                18,
+                15
+              ],
+              "pixels": 176
+            },
+            {
+              "box": [
+                0,
+                0,
+                18,
+                15
+              ],
+              "pixels": 176
+            }
+          ],
+          "swingCell": [
+            682,
+            768,
+            1024,
+            1152
+          ],
+          "blend": 1,
+          "index": 17,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-17.png",
+            "sha256": "2dd8d6c5ac0e4fb7fbb70639950588addaa3ac80dd19fbd648bd7a17e3fb4f1c"
+          },
+          "offset": [
+            41,
+            60
+          ],
+          "nativeAlias": 17
+        },
+        {
+          "neutralCell": [
+            0,
+            1152,
+            341,
+            1536
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                24,
+                15
+              ],
+              "pixels": 274
+            },
+            {
+              "box": [
+                0,
+                0,
+                24,
+                15
+              ],
+              "pixels": 274
+            }
+          ],
+          "index": 18,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-18.png",
+            "sha256": "b72ad9102a64111ca96d652410cfcfeb15704a50c245f88e5bd2b35072925b8e"
+          },
+          "offset": [
+            38,
+            60
+          ],
+          "nativeAlias": 18
+        },
+        {
+          "neutralCell": [
+            0,
+            1152,
+            341,
+            1536
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                23,
+                15
+              ],
+              "pixels": 232
+            },
+            {
+              "box": [
+                0,
+                0,
+                23,
+                15
+              ],
+              "pixels": 232
+            }
+          ],
+          "swingCell": [
+            341,
+            1152,
+            682,
+            1536
+          ],
+          "blend": 0.59,
+          "index": 19,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-19.png",
+            "sha256": "9da1cdcb0126d3b4518359e579e6e00e4d2ee9c011f46044075e4b388b5b317e"
+          },
+          "offset": [
+            39,
+            60
+          ],
+          "nativeAlias": 19
+        },
+        {
+          "neutralCell": [
+            0,
+            1152,
+            341,
+            1536
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                21,
+                15
+              ],
+              "pixels": 200
+            },
+            {
+              "box": [
+                0,
+                0,
+                21,
+                15
+              ],
+              "pixels": 200
+            }
+          ],
+          "swingCell": [
+            341,
+            1152,
+            682,
+            1536
+          ],
+          "blend": 1,
+          "index": 20,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-20.png",
+            "sha256": "13beda204e67df6e471b1da092e464be70a6213dfccca8658e2d86d635bdf2aa"
+          },
+          "offset": [
+            39,
+            60
+          ],
+          "nativeAlias": 20
+        },
+        {
+          "neutralCell": [
+            0,
+            1152,
+            341,
+            1536
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                24,
+                15
+              ],
+              "pixels": 274
+            },
+            {
+              "box": [
+                0,
+                0,
+                24,
+                15
+              ],
+              "pixels": 274
+            }
+          ],
+          "swingCell": [
+            682,
+            1152,
+            1024,
+            1536
+          ],
+          "blend": 0.17,
+          "index": 21,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-21.png",
+            "sha256": "4fdbc4562c455efd438cfd2101de707a7e3e32f3537a286693edc76f88e8e165"
+          },
+          "offset": [
+            38,
+            60
+          ],
+          "nativeAlias": 21
+        },
+        {
+          "neutralCell": [
+            0,
+            1152,
+            341,
+            1536
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                23,
+                15
+              ],
+              "pixels": 232
+            },
+            {
+              "box": [
+                0,
+                0,
+                23,
+                15
+              ],
+              "pixels": 232
+            }
+          ],
+          "swingCell": [
+            682,
+            1152,
+            1024,
+            1536
+          ],
+          "blend": 0.59,
+          "index": 22,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-22.png",
+            "sha256": "d372638540aff711ca7232fa314031a2f7e984642414952eeab03de745904aab"
+          },
+          "offset": [
+            38,
+            60
+          ],
+          "nativeAlias": 22
+        },
+        {
+          "neutralCell": [
+            0,
+            1152,
+            341,
+            1536
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                21,
+                15
+              ],
+              "pixels": 197
+            },
+            {
+              "box": [
+                0,
+                0,
+                21,
+                15
+              ],
+              "pixels": 197
+            }
+          ],
+          "swingCell": [
+            682,
+            1152,
+            1024,
+            1536
+          ],
+          "blend": 1,
+          "index": 23,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/cloth/frame-23.png",
+            "sha256": "a6a30ce7c739d97135f07c36d842f6b38caa6a08c81a4ba81064c82ace078926"
+          },
+          "offset": [
+            40,
+            60
+          ],
+          "nativeAlias": 23
+        }
+      ]
+    },
+    {
+      "nativePath": "object/leg/leg11601_walk.img",
+      "frames": [
+        {
+          "neutralCell": [
+            0,
+            0,
+            341,
+            384
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                11,
+                7
+              ],
+              "pixels": 58
+            },
+            {
+              "box": [
+                0,
+                0,
+                11,
+                7
+              ],
+              "pixels": 58
+            }
+          ],
+          "index": 0,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-00.png",
+            "sha256": "ab901734ef75f83d80ddcdfe713b9880e3aafc5a724795534c6e553566333365"
+          },
+          "offset": [
+            45,
+            74
+          ],
+          "nativeAlias": 0
+        },
+        {
+          "neutralCell": [
+            0,
+            0,
+            341,
+            384
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                20,
+                7
+              ],
+              "pixels": 70
+            },
+            {
+              "box": [
+                0,
+                0,
+                20,
+                7
+              ],
+              "pixels": 70
+            }
+          ],
+          "swingCell": [
+            341,
+            0,
+            682,
+            384
+          ],
+          "blend": 0.59,
+          "index": 1,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-01.png",
+            "sha256": "dc30527c8c902bb89047f84abef6952495357bbf8f8426fb6559c402ddcb1583"
+          },
+          "offset": [
+            41,
+            74
+          ],
+          "nativeAlias": 1
+        },
+        {
+          "neutralCell": [
+            0,
+            0,
+            341,
+            384
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                20,
+                9
+              ],
+              "pixels": 66
+            },
+            {
+              "box": [
+                0,
+                0,
+                20,
+                9
+              ],
+              "pixels": 66
+            }
+          ],
+          "swingCell": [
+            341,
+            0,
+            682,
+            384
+          ],
+          "blend": 1,
+          "index": 2,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-02.png",
+            "sha256": "f7e31d05db97a20bf82df7a6c90a38896332271303f0b8532ef4c4199e90089f"
+          },
+          "offset": [
+            40,
+            72
+          ],
+          "nativeAlias": 2
+        },
+        {
+          "neutralCell": [
+            0,
+            0,
+            341,
+            384
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                11,
+                7
+              ],
+              "pixels": 58
+            },
+            {
+              "box": [
+                0,
+                0,
+                11,
+                7
+              ],
+              "pixels": 58
+            }
+          ],
+          "index": 3,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-03.png",
+            "sha256": "ab901734ef75f83d80ddcdfe713b9880e3aafc5a724795534c6e553566333365"
+          },
+          "offset": [
+            45,
+            74
+          ],
+          "nativeAlias": 0
+        },
+        {
+          "neutralCell": [
+            0,
+            0,
+            341,
+            384
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                20,
+                8
+              ],
+              "pixels": 70
+            },
+            {
+              "box": [
+                0,
+                0,
+                20,
+                8
+              ],
+              "pixels": 70
+            }
+          ],
+          "swingCell": [
+            682,
+            0,
+            1024,
+            384
+          ],
+          "blend": 0.59,
+          "index": 4,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-04.png",
+            "sha256": "d01e12d908aeda5ccfa72c1b9efe7a734218014cb9be04fdf74f44e8fa92de6d"
+          },
+          "offset": [
+            40,
+            73
+          ],
+          "nativeAlias": 4
+        },
+        {
+          "neutralCell": [
+            0,
+            0,
+            341,
+            384
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                19,
+                9
+              ],
+              "pixels": 69
+            },
+            {
+              "box": [
+                0,
+                0,
+                19,
+                9
+              ],
+              "pixels": 69
+            }
+          ],
+          "swingCell": [
+            682,
+            0,
+            1024,
+            384
+          ],
+          "blend": 1,
+          "index": 5,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-05.png",
+            "sha256": "ad470332088f9b8d1406f503d836afaba435b0ed27cb08b60039edc6d5efbbbe"
+          },
+          "offset": [
+            40,
+            72
+          ],
+          "nativeAlias": 5
+        },
+        {
+          "neutralCell": [
+            0,
+            384,
+            341,
+            768
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                16,
+                5
+              ],
+              "pixels": 70
+            },
+            {
+              "box": [
+                0,
+                0,
+                16,
+                5
+              ],
+              "pixels": 70
+            }
+          ],
+          "index": 6,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-06.png",
+            "sha256": "382ecce0ccc13ca37caf3e5587a9354e959307f0767183cb752384a8dcee8f05"
+          },
+          "offset": [
+            42,
+            76
+          ],
+          "nativeAlias": 6
+        },
+        {
+          "neutralCell": [
+            0,
+            384,
+            341,
+            768
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                15,
+                9
+              ],
+              "pixels": 53
+            },
+            {
+              "box": [
+                0,
+                0,
+                15,
+                9
+              ],
+              "pixels": 53
+            }
+          ],
+          "swingCell": [
+            341,
+            384,
+            682,
+            768
+          ],
+          "blend": 0.59,
+          "index": 7,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-07.png",
+            "sha256": "3150312fa4958ae7c09b4cff3787ee78938cf10c83f672978742274304f46bb1"
+          },
+          "offset": [
+            43,
+            74
+          ],
+          "nativeAlias": 7
+        },
+        {
+          "neutralCell": [
+            0,
+            384,
+            341,
+            768
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                15,
+                9
+              ],
+              "pixels": 60
+            },
+            {
+              "box": [
+                0,
+                0,
+                15,
+                9
+              ],
+              "pixels": 60
+            }
+          ],
+          "swingCell": [
+            341,
+            384,
+            682,
+            768
+          ],
+          "blend": 1,
+          "index": 8,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-08.png",
+            "sha256": "fe7f497633b6c851d8c13214430a9a4c5ac15c607dcf3f249f2dd0a94af763be"
+          },
+          "offset": [
+            43,
+            74
+          ],
+          "nativeAlias": 8
+        },
+        {
+          "neutralCell": [
+            0,
+            384,
+            341,
+            768
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                16,
+                5
+              ],
+              "pixels": 70
+            },
+            {
+              "box": [
+                0,
+                0,
+                16,
+                5
+              ],
+              "pixels": 70
+            }
+          ],
+          "index": 9,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-09.png",
+            "sha256": "382ecce0ccc13ca37caf3e5587a9354e959307f0767183cb752384a8dcee8f05"
+          },
+          "offset": [
+            42,
+            76
+          ],
+          "nativeAlias": 6
+        },
+        {
+          "neutralCell": [
+            0,
+            384,
+            341,
+            768
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                15,
+                9
+              ],
+              "pixels": 53
+            },
+            {
+              "box": [
+                0,
+                0,
+                15,
+                9
+              ],
+              "pixels": 53
+            }
+          ],
+          "swingCell": [
+            682,
+            384,
+            1024,
+            768
+          ],
+          "blend": 0.59,
+          "index": 10,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-10.png",
+            "sha256": "3a2f43b2d965c7ba210405655894c612bb27e313b2902656d39413287ae02c86"
+          },
+          "offset": [
+            42,
+            72
+          ],
+          "nativeAlias": 10
+        },
+        {
+          "neutralCell": [
+            0,
+            384,
+            341,
+            768
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                15,
+                9
+              ],
+              "pixels": 60
+            },
+            {
+              "box": [
+                0,
+                0,
+                15,
+                9
+              ],
+              "pixels": 60
+            }
+          ],
+          "swingCell": [
+            682,
+            384,
+            1024,
+            768
+          ],
+          "blend": 1,
+          "index": 11,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-11.png",
+            "sha256": "ed5ae996408fa987995aa36a97e97e25a45e9b0e80f2237cb586efdee7f73d01"
+          },
+          "offset": [
+            42,
+            72
+          ],
+          "nativeAlias": 11
+        },
+        {
+          "neutralCell": [
+            0,
+            768,
+            341,
+            1152
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                11,
+                7
+              ],
+              "pixels": 58
+            },
+            {
+              "box": [
+                0,
+                0,
+                11,
+                7
+              ],
+              "pixels": 58
+            }
+          ],
+          "index": 12,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-12.png",
+            "sha256": "181484b62292b104a9d545ac961096bc046b33c3d88d1e9c4d85b59aafeeec7c"
+          },
+          "offset": [
+            44,
+            74
+          ],
+          "nativeAlias": 12
+        },
+        {
+          "neutralCell": [
+            0,
+            768,
+            341,
+            1152
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                20,
+                7
+              ],
+              "pixels": 70
+            },
+            {
+              "box": [
+                0,
+                0,
+                20,
+                7
+              ],
+              "pixels": 70
+            }
+          ],
+          "swingCell": [
+            341,
+            768,
+            682,
+            1152
+          ],
+          "blend": 0.59,
+          "index": 13,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-13.png",
+            "sha256": "cf2a85047d75af9945a7b019a4c165e237dce4ac6cefea8f3835799de73d0e71"
+          },
+          "offset": [
+            39,
+            74
+          ],
+          "nativeAlias": 13
+        },
+        {
+          "neutralCell": [
+            0,
+            768,
+            341,
+            1152
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                20,
+                9
+              ],
+              "pixels": 66
+            },
+            {
+              "box": [
+                0,
+                0,
+                20,
+                9
+              ],
+              "pixels": 66
+            }
+          ],
+          "swingCell": [
+            341,
+            768,
+            682,
+            1152
+          ],
+          "blend": 1,
+          "index": 14,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-14.png",
+            "sha256": "00c3e7f9a5497cb572f47fee2b248fb6fee89ef43c41865a1ba633bec97d2d38"
+          },
+          "offset": [
+            40,
+            72
+          ],
+          "nativeAlias": 14
+        },
+        {
+          "neutralCell": [
+            0,
+            768,
+            341,
+            1152
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                11,
+                7
+              ],
+              "pixels": 58
+            },
+            {
+              "box": [
+                0,
+                0,
+                11,
+                7
+              ],
+              "pixels": 58
+            }
+          ],
+          "index": 15,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-15.png",
+            "sha256": "181484b62292b104a9d545ac961096bc046b33c3d88d1e9c4d85b59aafeeec7c"
+          },
+          "offset": [
+            44,
+            74
+          ],
+          "nativeAlias": 12
+        },
+        {
+          "neutralCell": [
+            0,
+            768,
+            341,
+            1152
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                20,
+                8
+              ],
+              "pixels": 70
+            },
+            {
+              "box": [
+                0,
+                0,
+                20,
+                8
+              ],
+              "pixels": 70
+            }
+          ],
+          "swingCell": [
+            682,
+            768,
+            1024,
+            1152
+          ],
+          "blend": 0.59,
+          "index": 16,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-16.png",
+            "sha256": "f226da3a7437b932ef82922a1e5386798c82cf912b8b9f2bec42004419fdb67f"
+          },
+          "offset": [
+            40,
+            73
+          ],
+          "nativeAlias": 16
+        },
+        {
+          "neutralCell": [
+            0,
+            768,
+            341,
+            1152
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                19,
+                9
+              ],
+              "pixels": 69
+            },
+            {
+              "box": [
+                0,
+                0,
+                19,
+                9
+              ],
+              "pixels": 69
+            }
+          ],
+          "swingCell": [
+            682,
+            768,
+            1024,
+            1152
+          ],
+          "blend": 1,
+          "index": 17,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-17.png",
+            "sha256": "f2e66b8d189afba899df005dc0616d25ce748504d08a919d3d02b4e1d05c7f61"
+          },
+          "offset": [
+            41,
+            72
+          ],
+          "nativeAlias": 17
+        },
+        {
+          "neutralCell": [
+            0,
+            384,
+            341,
+            768
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                16,
+                5
+              ],
+              "pixels": 70
+            },
+            {
+              "box": [
+                0,
+                0,
+                16,
+                5
+              ],
+              "pixels": 70
+            }
+          ],
+          "index": 18,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-18.png",
+            "sha256": "382ecce0ccc13ca37caf3e5587a9354e959307f0767183cb752384a8dcee8f05"
+          },
+          "offset": [
+            42,
+            76
+          ],
+          "nativeAlias": 6
+        },
+        {
+          "neutralCell": [
+            0,
+            1152,
+            341,
+            1536
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                15,
+                8
+              ],
+              "pixels": 61
+            },
+            {
+              "box": [
+                0,
+                0,
+                15,
+                8
+              ],
+              "pixels": 61
+            }
+          ],
+          "swingCell": [
+            341,
+            1152,
+            682,
+            1536
+          ],
+          "blend": 0.59,
+          "index": 19,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-19.png",
+            "sha256": "c1d744abc57a9c2e01cbbb4b2b6663af2e0f820e97c3d72fb802650dd71ec8a0"
+          },
+          "offset": [
+            43,
+            74
+          ],
+          "nativeAlias": 19
+        },
+        {
+          "neutralCell": [
+            0,
+            384,
+            341,
+            768
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                15,
+                9
+              ],
+              "pixels": 53
+            },
+            {
+              "box": [
+                0,
+                0,
+                15,
+                9
+              ],
+              "pixels": 53
+            }
+          ],
+          "swingCell": [
+            341,
+            384,
+            682,
+            768
+          ],
+          "blend": 0.59,
+          "index": 20,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-20.png",
+            "sha256": "3150312fa4958ae7c09b4cff3787ee78938cf10c83f672978742274304f46bb1"
+          },
+          "offset": [
+            43,
+            74
+          ],
+          "nativeAlias": 7
+        },
+        {
+          "neutralCell": [
+            0,
+            384,
+            341,
+            768
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                16,
+                5
+              ],
+              "pixels": 70
+            },
+            {
+              "box": [
+                0,
+                0,
+                16,
+                5
+              ],
+              "pixels": 70
+            }
+          ],
+          "index": 21,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-21.png",
+            "sha256": "382ecce0ccc13ca37caf3e5587a9354e959307f0767183cb752384a8dcee8f05"
+          },
+          "offset": [
+            42,
+            76
+          ],
+          "nativeAlias": 6
+        },
+        {
+          "neutralCell": [
+            0,
+            1152,
+            341,
+            1536
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                15,
+                8
+              ],
+              "pixels": 61
+            },
+            {
+              "box": [
+                0,
+                0,
+                15,
+                8
+              ],
+              "pixels": 61
+            }
+          ],
+          "swingCell": [
+            682,
+            1152,
+            1024,
+            1536
+          ],
+          "blend": 0.59,
+          "index": 22,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-22.png",
+            "sha256": "0880609a044ae194bb25f0575305b8e75991fa412823b43a3847b5774ba79030"
+          },
+          "offset": [
+            42,
+            74
+          ],
+          "nativeAlias": 22
+        },
+        {
+          "neutralCell": [
+            0,
+            384,
+            341,
+            768
+          ],
+          "nativeAlpha": [
+            {
+              "box": [
+                0,
+                0,
+                15,
+                9
+              ],
+              "pixels": 53
+            },
+            {
+              "box": [
+                0,
+                0,
+                15,
+                9
+              ],
+              "pixels": 53
+            }
+          ],
+          "swingCell": [
+            682,
+            384,
+            1024,
+            768
+          ],
+          "blend": 0.59,
+          "index": 23,
+          "image": {
+            "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/walk/leg/frame-23.png",
+            "sha256": "3a2f43b2d965c7ba210405655894c612bb27e313b2902656d39413287ae02c86"
+          },
+          "offset": [
+            42,
+            74
+          ],
+          "nativeAlias": 10
+        }
+      ]
+    }
+  ],
+  "review": {
+    "file": "assets/native-client-characters/player-pilot-v1/classics-zhang-fei-native-robes-v1/native-contact.png",
+    "sha256": "ae1690af9cac0f1fc0a93ab80332669e30e97db50da8ec625425e71d155e81a5"
+  }
+}
