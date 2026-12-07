@@ -68,3 +68,5 @@
 1604 的青瓷盏灵与 1605 的青铜铃精换用了各自的站立、行走和退场。六条关卡专属动作共 76 个非空帧位，保留两个原有退场空位。171 份清单联合静态读回覆盖 5,798 个图形资源和 12,586 个非空帧位，97 个探险放置的现存动作全部换装。 [逐图交付](../assets/creatures/spring-native-teacup-bronze-bell-role71-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-teacup-bronze-bell-role71-v1/installation-receipt.json)
 
 抱籽莲童和云囊灯妖已在六张关卡接入各自的静立与四向走姿，共 60 个非空帧位。与苔玉石灵、砂尾灵狸共用的关卡保留两批的绑定。172 份清单联合静态读回覆盖 5,802 个图形资源和 12,646 个非空帧位，467 个探险放置中有 118 个的已知动作全部换装。 [逐图交付](../assets/creatures/spring-native-lotus-lantern-role126-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-lotus-lantern-role126-v1/installation-receipt.json)
+
+簧钟蛙侯、流砂葫芦妖、铃冠蘑灵、折叶符灵和青节竹偶新增 12 条站走资源及 216 个非空帧位。175 份清单联合静态读回覆盖 5,814 个图形资源和 12,862 个非空帧位，160 个探险放置的已知动作全部换装。 [簧钟蛙侯](../assets/creatures/spring-native-bell-crown-frog-role104-v1/README.md) · [流砂葫芦妖与铃冠蘑灵](../assets/creatures/spring-native-gourd-mushroom-role129-v1/DELIVERY.md) · [折叶符灵和青节竹偶](../assets/creatures/spring-native-paper-bamboo-role127-v1/DELIVERY.md) · [联合装配读回](../assets/creatures/spring-native-paper-bamboo-role127-v1/installation-receipt.json)

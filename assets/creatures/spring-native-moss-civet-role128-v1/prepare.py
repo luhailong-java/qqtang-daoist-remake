@@ -80,12 +80,13 @@ def drawing(cels, direction, phase, extra_tilt):
 def make_bank(path, resource, key, source, art, check, cel_for_slot=drawing, keep_proportions=False):
     info, _ = NATIVE['inspect_native'](source, metadata_only=True)
     slots = info['frames']
-    require(info['declaredCanvas'] == [100, 100] and len(slots) == info['directions'] * 6 and
+    width, height = info['declaredCanvas']
+    require(0 < width <= 256 and 0 < height <= 256 and len(slots) == info['directions'] * 6 and
             all(not slot['empty'] and slot['pixelMode'] == 3 for slot in slots),
             f'Unexpected native source shape: {resource}')
     action, donor = key
     output, evidence, originals = {}, [], {}
-    contact = Image.new('RGBA', (600, info['directions'] * 100), '#263f35')
+    contact = Image.new('RGBA', (6 * width, info['directions'] * height), '#263f35')
     labels = ImageDraw.Draw(contact)
     for i, slot in enumerate(slots):
         old = NATIVE['decode_native_frame'](source, slot)
@@ -132,7 +133,7 @@ def make_bank(path, resource, key, source, art, check, cel_for_slot=drawing, kee
         require(alias == evidence[i].get('samePoseAs', i), 'Native duplicate slot relationship changed')
         frame_path = path / action / f'{i:02}.png'
         frames.append({'index': i, **IO['png_write'](frame_path, actual, check)})
-        x, y = i % 6 * 100, i // 6 * 100
+        x, y = i % 6 * width, i // 6 * height
         contact.alpha_composite(actual, (x + dx, y + dy))
         labels.text((x + 2, y + 4), f'{action} {i:02}', fill='#ffefd5')
     img = IO['write'](path / resource, packed, check)
