@@ -1,0 +1,2189 @@
+{
+  "schemaVersion": 1,
+  "registration": {
+    "player": {
+      "playerIni": "object/player/Player55.ini",
+      "iniSha256": "697367a1bfb0f0315b6298140838fa6ed7a94ee913e3fa33b43e24257bed246d",
+      "bodyId": 15501,
+      "legacyLegValue": 1,
+      "neighborWalkPath": "object/body/body15501_walk.img",
+      "sceneObjectId": 115
+    },
+    "consumer": {
+      "clientSha256": "670af4f24b3db6bac030a61d628cedc8e4522468f4ef4cb88a2239ad6b946f74",
+      "bodyPathStem": "../object/body/body"
+    }
+  },
+  "installedStandingStyle": {
+    "installedPath": "object/body/body15501_stand.img",
+    "manifest": {
+      "file": "assets/native-client-characters/player-pilot-v1/native-transformation-standing-v1/manifest.json",
+      "sha256": "3780d989bf28321672b498312e6749e16a1a76f9cc9093ef9cd0c4297d994e57"
+    },
+    "authoredStorageSha256": "70423d501581fcc6a81943c58721b62f785d569fde1b8b068a50ec69c97ebc82",
+    "art": [
+      {
+        "index": 0,
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-standing-v1/55/stand-00.png",
+        "sha256": "a05beb4788d72b698fdb34dbc921d9b9b3cbf1202bcefc0b954dc35a0ceed65d"
+      },
+      {
+        "index": 1,
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-standing-v1/55/stand-01.png",
+        "sha256": "52cd15a892629edbdd509371009a43068711b9554659257dcd37b31cf5077301"
+      },
+      {
+        "index": 2,
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-standing-v1/55/stand-02.png",
+        "sha256": "ab89ef97066ab04cd3867dcc5843cea6784aa2ef2084452f02847edb690a1580"
+      },
+      {
+        "index": 3,
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-standing-v1/55/stand-03.png",
+        "sha256": "c44e1ee9c871de4e701997ad0c319333e1d88a1fafd6a5822dc2a334a05ca223"
+      }
+    ]
+  },
+  "directions": [
+    "right",
+    "back",
+    "left",
+    "front"
+  ],
+  "masters": {
+    "jade-walk-right": {
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-walk-right-master.png",
+        "sha256": "5a86c0d58d9b227261efa804b1fa4335d50b7106b37c84c9771d4a6c717626b7"
+      },
+      "generation": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-walk-right-master.png.generation.json",
+        "sha256": "3f7eb5c57747923c8d2bbf436cccc55bd692c050814fd0122a78fd3892adf4f8"
+      }
+    },
+    "jade-walk-up": {
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-walk-up-master.png",
+        "sha256": "0393ee922c984a80f4a3f856c21e0dbb35ca02a43ff3f8abb53d33c3801f4054"
+      },
+      "generation": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-walk-up-master.png.generation.json",
+        "sha256": "be36327973a70934fbe83cf4d32916c14dd3581e5e126365dcc442e339600150"
+      }
+    },
+    "jade-walk-left": {
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-walk-left-master.png",
+        "sha256": "91a1e6ec1ce36acc3275cb91bce58fb28a35c7eb4a253af3bebddb3926b73d85"
+      },
+      "generation": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-walk-left-master.png.generation.json",
+        "sha256": "0a202af6e4e36c86fb9ba7b09e87861ea8ca349174043a5edc05edd8b79f2bc2"
+      }
+    },
+    "jade-walk-down": {
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-walk-down-master.png",
+        "sha256": "8ed91133f709689220597f1e6fdfb388f27d4b9ab3a1f4bbc2b1ec3f303aac33"
+      },
+      "generation": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-walk-down-master.png.generation.json",
+        "sha256": "734a7ef7f00af20310d6bf8929ffec9d5a33b073e6f021b51b49dd19c1f9de93"
+      }
+    },
+    "jade-left-reverse": {
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-left-reverse-master.png",
+        "sha256": "62176b7dc798763c61a4831bcfdaaf981aa312f90a7c766635f5248dc50d8f0d"
+      },
+      "generation": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-left-reverse-master.png.generation.json",
+        "sha256": "0516c780aad0c60c0256c4cdbf793961c7c1043b70f18be64be4b0551ad91c35"
+      }
+    },
+    "jade-left-weight": {
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-left-weight-master.png",
+        "sha256": "df05022444c91451ae2c56d257ab965aa1f2003e7ffa638bf834cde9aef1ed33"
+      },
+      "generation": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-left-weight-master.png.generation.json",
+        "sha256": "6fd9154e8b7e05b80f50bb3c175b20842147a853b588ab2616380c43168e5bca"
+      }
+    },
+    "jade-right-axes": {
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-right-axes-master.png",
+        "sha256": "1fcf6cac9348fa4333d9ee0c1456271424fe064215a8aa3938534c20405a7eef"
+      },
+      "generation": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-right-axes-master.png.generation.json",
+        "sha256": "bdaeeb1cfeb1856a58b559e69d6d8aa8798ba82a3ff214af643b37845962978a"
+      }
+    }
+  },
+  "nativeFramePositions": 24,
+  "differentPaintedPositions": 20,
+  "frames": [
+    {
+      "position": 0,
+      "facing": "right",
+      "phaseIndex": 0,
+      "artistCell": [
+        "jade-walk-right",
+        0
+      ],
+      "registration": {
+        "source": {
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-walk-right-master.png",
+          "sha256": "5a86c0d58d9b227261efa804b1fa4335d50b7106b37c84c9771d4a6c717626b7"
+        },
+        "sourceRegion": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "cropInRegion": [
+          125,
+          35,
+          446,
+          465
+        ],
+        "matteFilterRadius": 0,
+        "targetXYWH": [
+          0,
+          0,
+          51,
+          71
+        ],
+        "footRegistrationShiftY": 0
+      },
+      "pixelAliasOf": 0,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-00.png",
+        "sha256": "283d2e682c556760b9aba9f0696b46a666d12ed4128ca0b5e045a951b07617b2"
+      },
+      "nativeOffsetXY": [
+        25,
+        15
+      ],
+      "drawSize": [
+        51,
+        71
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2110
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2110
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2260
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2176
+        }
+      ],
+      "maxCoverageDeviation": 0.07109004739336493,
+      "maxBoundaryDeviationPx": 0,
+      "bodyGroundWorldY": 86
+    },
+    {
+      "position": 1,
+      "facing": "right",
+      "phaseIndex": 1,
+      "artistCell": [
+        "jade-walk-right",
+        1
+      ],
+      "registration": {
+        "source": {
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-walk-right-master.png",
+          "sha256": "5a86c0d58d9b227261efa804b1fa4335d50b7106b37c84c9771d4a6c717626b7"
+        },
+        "sourceRegion": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "cropInRegion": [
+          97,
+          34,
+          410,
+          467
+        ],
+        "matteFilterRadius": 0,
+        "targetXYWH": [
+          0,
+          0,
+          51,
+          72
+        ],
+        "footRegistrationShiftY": 0
+      },
+      "pixelAliasOf": 1,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-01.png",
+        "sha256": "14bf0869077be03fb4a820488c044b673b7aa60234912ed3878681b7b4bd6e7f"
+      },
+      "nativeOffsetXY": [
+        25,
+        15
+      ],
+      "drawSize": [
+        51,
+        72
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2139
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2139
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2193
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2104
+        }
+      ],
+      "maxCoverageDeviation": 0.025245441795231416,
+      "maxBoundaryDeviationPx": 0,
+      "bodyGroundWorldY": 87
+    },
+    {
+      "position": 2,
+      "facing": "right",
+      "phaseIndex": 2,
+      "artistCell": null,
+      "registration": {
+        "adoptedStandingFrame": {
+          "index": 0,
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-standing-v1/55/stand-00.png",
+          "sha256": "a05beb4788d72b698fdb34dbc921d9b9b3cbf1202bcefc0b954dc35a0ceed65d"
+        },
+        "stockStandingAndWalkingPixelSha256": "296866017b8420ca29e8706fc1f71b90f93b73afd644ace568d40aa872ec1235"
+      },
+      "pixelAliasOf": 2,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-02.png",
+        "sha256": "a05beb4788d72b698fdb34dbc921d9b9b3cbf1202bcefc0b954dc35a0ceed65d"
+      },
+      "nativeOffsetXY": [
+        26,
+        15
+      ],
+      "drawSize": [
+        51,
+        71
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2051
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2051
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            1,
+            50,
+            71
+          ],
+          "pixels": 2291
+        },
+        {
+          "box": [
+            0,
+            1,
+            50,
+            71
+          ],
+          "pixels": 2220
+        }
+      ],
+      "maxCoverageDeviation": 0.11701608971233544,
+      "maxBoundaryDeviationPx": 1,
+      "bodyGroundWorldY": 86
+    },
+    {
+      "position": 3,
+      "facing": "right",
+      "phaseIndex": 3,
+      "artistCell": [
+        "jade-right-axes",
+        0
+      ],
+      "registration": {
+        "source": {
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-right-axes-master.png",
+          "sha256": "1fcf6cac9348fa4333d9ee0c1456271424fe064215a8aa3938534c20405a7eef"
+        },
+        "sourceRegion": [
+          0,
+          0,
+          887,
+          887
+        ],
+        "cropInRegion": [
+          134,
+          26,
+          741,
+          849
+        ],
+        "matteFilterRadius": 0,
+        "targetXYWH": [
+          0,
+          0,
+          51,
+          71
+        ],
+        "footRegistrationShiftY": 0
+      },
+      "pixelAliasOf": 3,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-03.png",
+        "sha256": "6abf71673a8d9655a7813c759804e0b774ad9fc8e041833a0e4e266a70bad7e3"
+      },
+      "nativeOffsetXY": [
+        27,
+        15
+      ],
+      "drawSize": [
+        51,
+        71
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2100
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2100
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2283
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2182
+        }
+      ],
+      "maxCoverageDeviation": 0.08714285714285715,
+      "maxBoundaryDeviationPx": 0,
+      "bodyGroundWorldY": 86
+    },
+    {
+      "position": 4,
+      "facing": "right",
+      "phaseIndex": 4,
+      "artistCell": [
+        "jade-right-axes",
+        1
+      ],
+      "registration": {
+        "source": {
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-right-axes-master.png",
+          "sha256": "1fcf6cac9348fa4333d9ee0c1456271424fe064215a8aa3938534c20405a7eef"
+        },
+        "sourceRegion": [
+          887,
+          0,
+          1774,
+          887
+        ],
+        "cropInRegion": [
+          139,
+          33,
+          751,
+          847
+        ],
+        "matteFilterRadius": 0,
+        "targetXYWH": [
+          0,
+          0,
+          51,
+          71
+        ],
+        "footRegistrationShiftY": 0
+      },
+      "pixelAliasOf": 4,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-04.png",
+        "sha256": "164991e08b25054447b59871a9fb39ce6016b24e9fc519fce75e45c63a1a0e29"
+      },
+      "nativeOffsetXY": [
+        27,
+        15
+      ],
+      "drawSize": [
+        51,
+        71
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2120
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2120
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2153
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2066
+        }
+      ],
+      "maxCoverageDeviation": 0.02547169811320755,
+      "maxBoundaryDeviationPx": 0,
+      "bodyGroundWorldY": 86
+    },
+    {
+      "position": 5,
+      "facing": "right",
+      "phaseIndex": 5,
+      "artistCell": null,
+      "registration": {
+        "adoptedStandingFrame": {
+          "index": 0,
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-standing-v1/55/stand-00.png",
+          "sha256": "a05beb4788d72b698fdb34dbc921d9b9b3cbf1202bcefc0b954dc35a0ceed65d"
+        },
+        "stockStandingAndWalkingPixelSha256": "296866017b8420ca29e8706fc1f71b90f93b73afd644ace568d40aa872ec1235"
+      },
+      "pixelAliasOf": 2,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-05.png",
+        "sha256": "a05beb4788d72b698fdb34dbc921d9b9b3cbf1202bcefc0b954dc35a0ceed65d"
+      },
+      "nativeOffsetXY": [
+        26,
+        15
+      ],
+      "drawSize": [
+        51,
+        71
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2051
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2051
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            1,
+            50,
+            71
+          ],
+          "pixels": 2291
+        },
+        {
+          "box": [
+            0,
+            1,
+            50,
+            71
+          ],
+          "pixels": 2220
+        }
+      ],
+      "maxCoverageDeviation": 0.11701608971233544,
+      "maxBoundaryDeviationPx": 1,
+      "bodyGroundWorldY": 86
+    },
+    {
+      "position": 6,
+      "facing": "back",
+      "phaseIndex": 0,
+      "artistCell": [
+        "jade-walk-up",
+        0
+      ],
+      "registration": {
+        "source": {
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-walk-up-master.png",
+          "sha256": "0393ee922c984a80f4a3f856c21e0dbb35ca02a43ff3f8abb53d33c3801f4054"
+        },
+        "sourceRegion": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "cropInRegion": [
+          114,
+          30,
+          457,
+          455
+        ],
+        "matteFilterRadius": 0,
+        "targetXYWH": [
+          0,
+          0,
+          51,
+          73
+        ],
+        "footRegistrationShiftY": 0
+      },
+      "pixelAliasOf": 6,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-06.png",
+        "sha256": "eb17a2098b0fa50003ffe7f5d60b37b888fbd8adca5f58e8d0127b5203f9af37"
+      },
+      "nativeOffsetXY": [
+        24,
+        14
+      ],
+      "drawSize": [
+        51,
+        73
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            73
+          ],
+          "pixels": 2223
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            73
+          ],
+          "pixels": 2223
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            73
+          ],
+          "pixels": 2320
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            73
+          ],
+          "pixels": 2227
+        }
+      ],
+      "maxCoverageDeviation": 0.04363472784525416,
+      "maxBoundaryDeviationPx": 0,
+      "bodyGroundWorldY": 87
+    },
+    {
+      "position": 7,
+      "facing": "back",
+      "phaseIndex": 1,
+      "artistCell": [
+        "jade-walk-up",
+        1
+      ],
+      "registration": {
+        "source": {
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-walk-up-master.png",
+          "sha256": "0393ee922c984a80f4a3f856c21e0dbb35ca02a43ff3f8abb53d33c3801f4054"
+        },
+        "sourceRegion": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "cropInRegion": [
+          85,
+          30,
+          428,
+          453
+        ],
+        "matteFilterRadius": 0,
+        "targetXYWH": [
+          0,
+          0,
+          51,
+          71
+        ],
+        "footRegistrationShiftY": 0
+      },
+      "pixelAliasOf": 7,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-07.png",
+        "sha256": "b304c23feaeb79496aa581e23207c3798c9537817534ea0423f7ef732f4cfa6a"
+      },
+      "nativeOffsetXY": [
+        24,
+        16
+      ],
+      "drawSize": [
+        51,
+        71
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2200
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2200
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2220
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2137
+        }
+      ],
+      "maxCoverageDeviation": 0.028636363636363637,
+      "maxBoundaryDeviationPx": 0,
+      "bodyGroundWorldY": 87
+    },
+    {
+      "position": 8,
+      "facing": "back",
+      "phaseIndex": 2,
+      "artistCell": null,
+      "registration": {
+        "adoptedStandingFrame": {
+          "index": 1,
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-standing-v1/55/stand-01.png",
+          "sha256": "52cd15a892629edbdd509371009a43068711b9554659257dcd37b31cf5077301"
+        },
+        "stockStandingAndWalkingPixelSha256": "040bc78bdb75100c9f21fbbdb3aa5f2659ab393c11b9e0e1c0e8f831ce26b65a"
+      },
+      "pixelAliasOf": 8,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-08.png",
+        "sha256": "52cd15a892629edbdd509371009a43068711b9554659257dcd37b31cf5077301"
+      },
+      "nativeOffsetXY": [
+        24,
+        13
+      ],
+      "drawSize": [
+        51,
+        72
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2238
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2238
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2469
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2372
+        }
+      ],
+      "maxCoverageDeviation": 0.1032171581769437,
+      "maxBoundaryDeviationPx": 0,
+      "bodyGroundWorldY": 85
+    },
+    {
+      "position": 9,
+      "facing": "back",
+      "phaseIndex": 3,
+      "artistCell": [
+        "jade-walk-up",
+        3
+      ],
+      "registration": {
+        "source": {
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-walk-up-master.png",
+          "sha256": "0393ee922c984a80f4a3f856c21e0dbb35ca02a43ff3f8abb53d33c3801f4054"
+        },
+        "sourceRegion": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "cropInRegion": [
+          117,
+          32,
+          463,
+          451
+        ],
+        "matteFilterRadius": 0,
+        "targetXYWH": [
+          0,
+          0,
+          51,
+          73
+        ],
+        "footRegistrationShiftY": 0
+      },
+      "pixelAliasOf": 9,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-09.png",
+        "sha256": "3038b498da278af4ffa44a36e6259ec03f7caa393b0856b35f6dc0aa2bc98270"
+      },
+      "nativeOffsetXY": [
+        24,
+        14
+      ],
+      "drawSize": [
+        51,
+        73
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            73
+          ],
+          "pixels": 2223
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            73
+          ],
+          "pixels": 2223
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            73
+          ],
+          "pixels": 2300
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            73
+          ],
+          "pixels": 2207
+        }
+      ],
+      "maxCoverageDeviation": 0.0346378767431399,
+      "maxBoundaryDeviationPx": 0,
+      "bodyGroundWorldY": 87
+    },
+    {
+      "position": 10,
+      "facing": "back",
+      "phaseIndex": 4,
+      "artistCell": [
+        "jade-walk-up",
+        4
+      ],
+      "registration": {
+        "source": {
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-walk-up-master.png",
+          "sha256": "0393ee922c984a80f4a3f856c21e0dbb35ca02a43ff3f8abb53d33c3801f4054"
+        },
+        "sourceRegion": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "cropInRegion": [
+          84,
+          32,
+          430,
+          451
+        ],
+        "matteFilterRadius": 0,
+        "targetXYWH": [
+          0,
+          0,
+          51,
+          71
+        ],
+        "footRegistrationShiftY": 0
+      },
+      "pixelAliasOf": 10,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-10.png",
+        "sha256": "9d3bda947e03629fab8fa38f7ff3f72301c1fcbff236455836154df04c2fcf7e"
+      },
+      "nativeOffsetXY": [
+        24,
+        16
+      ],
+      "drawSize": [
+        51,
+        71
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2202
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2202
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2208
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2103
+        }
+      ],
+      "maxCoverageDeviation": 0.04495912806539509,
+      "maxBoundaryDeviationPx": 0,
+      "bodyGroundWorldY": 87
+    },
+    {
+      "position": 11,
+      "facing": "back",
+      "phaseIndex": 5,
+      "artistCell": null,
+      "registration": {
+        "adoptedStandingFrame": {
+          "index": 1,
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-standing-v1/55/stand-01.png",
+          "sha256": "52cd15a892629edbdd509371009a43068711b9554659257dcd37b31cf5077301"
+        },
+        "stockStandingAndWalkingPixelSha256": "040bc78bdb75100c9f21fbbdb3aa5f2659ab393c11b9e0e1c0e8f831ce26b65a"
+      },
+      "pixelAliasOf": 8,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-11.png",
+        "sha256": "52cd15a892629edbdd509371009a43068711b9554659257dcd37b31cf5077301"
+      },
+      "nativeOffsetXY": [
+        24,
+        13
+      ],
+      "drawSize": [
+        51,
+        72
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2238
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2238
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2469
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2372
+        }
+      ],
+      "maxCoverageDeviation": 0.1032171581769437,
+      "maxBoundaryDeviationPx": 0,
+      "bodyGroundWorldY": 85
+    },
+    {
+      "position": 12,
+      "facing": "left",
+      "phaseIndex": 0,
+      "artistCell": [
+        "jade-walk-left",
+        0
+      ],
+      "registration": {
+        "source": {
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-walk-left-master.png",
+          "sha256": "91a1e6ec1ce36acc3275cb91bce58fb28a35c7eb4a253af3bebddb3926b73d85"
+        },
+        "sourceRegion": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "cropInRegion": [
+          126,
+          29,
+          432,
+          466
+        ],
+        "matteFilterRadius": 0,
+        "targetXYWH": [
+          0,
+          0,
+          51,
+          70
+        ],
+        "footRegistrationShiftY": 1
+      },
+      "pixelAliasOf": 12,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-12.png",
+        "sha256": "51b7b6c919d153d312198f233fc71f9a3d066ae7e12c6e5de1ec5d353d014b06"
+      },
+      "nativeOffsetXY": [
+        24,
+        15
+      ],
+      "drawSize": [
+        51,
+        71
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2110
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2110
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            1,
+            51,
+            71
+          ],
+          "pixels": 2356
+        },
+        {
+          "box": [
+            0,
+            1,
+            51,
+            71
+          ],
+          "pixels": 2269
+        }
+      ],
+      "maxCoverageDeviation": 0.11658767772511848,
+      "maxBoundaryDeviationPx": 1,
+      "bodyGroundWorldY": 86
+    },
+    {
+      "position": 13,
+      "facing": "left",
+      "phaseIndex": 1,
+      "artistCell": [
+        "jade-walk-left",
+        1
+      ],
+      "registration": {
+        "source": {
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-walk-left-master.png",
+          "sha256": "91a1e6ec1ce36acc3275cb91bce58fb28a35c7eb4a253af3bebddb3926b73d85"
+        },
+        "sourceRegion": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "cropInRegion": [
+          94,
+          29,
+          411,
+          466
+        ],
+        "matteFilterRadius": 0,
+        "targetXYWH": [
+          0,
+          0,
+          51,
+          72
+        ],
+        "footRegistrationShiftY": 0
+      },
+      "pixelAliasOf": 13,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-13.png",
+        "sha256": "d24441327b8388df868cfdc581b1327b1ff72882649958cb7c49ee4617c492db"
+      },
+      "nativeOffsetXY": [
+        24,
+        15
+      ],
+      "drawSize": [
+        51,
+        72
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2139
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2139
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2287
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2192
+        }
+      ],
+      "maxCoverageDeviation": 0.0691912108461898,
+      "maxBoundaryDeviationPx": 0,
+      "bodyGroundWorldY": 87
+    },
+    {
+      "position": 14,
+      "facing": "left",
+      "phaseIndex": 2,
+      "artistCell": null,
+      "registration": {
+        "adoptedStandingFrame": {
+          "index": 2,
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-standing-v1/55/stand-02.png",
+          "sha256": "ab89ef97066ab04cd3867dcc5843cea6784aa2ef2084452f02847edb690a1580"
+        },
+        "stockStandingAndWalkingPixelSha256": "9f12a680f3b85563e4bffa6ba07b3a7b31dc4555feac2c923de7d6ebe40b7a33"
+      },
+      "pixelAliasOf": 14,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-14.png",
+        "sha256": "ab89ef97066ab04cd3867dcc5843cea6784aa2ef2084452f02847edb690a1580"
+      },
+      "nativeOffsetXY": [
+        23,
+        15
+      ],
+      "drawSize": [
+        51,
+        71
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2051
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2051
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            1,
+            50,
+            71
+          ],
+          "pixels": 2295
+        },
+        {
+          "box": [
+            0,
+            1,
+            50,
+            71
+          ],
+          "pixels": 2215
+        }
+      ],
+      "maxCoverageDeviation": 0.1189663578742077,
+      "maxBoundaryDeviationPx": 1,
+      "bodyGroundWorldY": 86
+    },
+    {
+      "position": 15,
+      "facing": "left",
+      "phaseIndex": 3,
+      "artistCell": [
+        "jade-left-reverse",
+        0
+      ],
+      "registration": {
+        "source": {
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-left-reverse-master.png",
+          "sha256": "62176b7dc798763c61a4831bcfdaaf981aa312f90a7c766635f5248dc50d8f0d"
+        },
+        "sourceRegion": [
+          0,
+          0,
+          1206,
+          1305
+        ],
+        "cropInRegion": [
+          85,
+          18,
+          1112,
+          1265
+        ],
+        "targetXYWH": [
+          0,
+          0,
+          51,
+          71
+        ],
+        "projection": "maintain chest and face aspect, fit side weapon spans to the frame width",
+        "sourceToSupersampleSegmentsX": [
+          [
+            0,
+            246,
+            0,
+            41
+          ],
+          [
+            246,
+            781,
+            41,
+            163
+          ],
+          [
+            781,
+            1027,
+            163,
+            204
+          ]
+        ],
+        "footRegistrationShiftY": 0
+      },
+      "pixelAliasOf": 15,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-15.png",
+        "sha256": "8b4e0fa3f3035610c97ef605a21f09a939b15baccebd35a77174179c45804744"
+      },
+      "nativeOffsetXY": [
+        22,
+        15
+      ],
+      "drawSize": [
+        51,
+        71
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2100
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2100
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2164
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2077
+        }
+      ],
+      "maxCoverageDeviation": 0.030476190476190476,
+      "maxBoundaryDeviationPx": 0,
+      "bodyGroundWorldY": 86
+    },
+    {
+      "position": 16,
+      "facing": "left",
+      "phaseIndex": 4,
+      "artistCell": [
+        "jade-left-weight",
+        0
+      ],
+      "registration": {
+        "source": {
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-left-weight-master.png",
+          "sha256": "df05022444c91451ae2c56d257ab965aa1f2003e7ffa638bf834cde9aef1ed33"
+        },
+        "sourceRegion": [
+          0,
+          0,
+          1198,
+          1313
+        ],
+        "cropInRegion": [
+          63,
+          26,
+          1033,
+          1232
+        ],
+        "targetXYWH": [
+          0,
+          0,
+          51,
+          71
+        ],
+        "projection": "maintain chest and face aspect, fit side weapon spans to the frame width",
+        "sourceToSupersampleSegmentsX": [
+          [
+            0,
+            233,
+            0,
+            42
+          ],
+          [
+            233,
+            737,
+            42,
+            161
+          ],
+          [
+            737,
+            970,
+            161,
+            204
+          ]
+        ],
+        "footRegistrationShiftY": 0
+      },
+      "pixelAliasOf": 16,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-16.png",
+        "sha256": "2c11ee402a3bbbfc3ffe646b1c386711ade1beffcd887255997d88ff8578aea6"
+      },
+      "nativeOffsetXY": [
+        22,
+        15
+      ],
+      "drawSize": [
+        51,
+        71
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2120
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2120
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2237
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2156
+        }
+      ],
+      "maxCoverageDeviation": 0.05518867924528302,
+      "maxBoundaryDeviationPx": 0,
+      "bodyGroundWorldY": 86
+    },
+    {
+      "position": 17,
+      "facing": "left",
+      "phaseIndex": 5,
+      "artistCell": null,
+      "registration": {
+        "adoptedStandingFrame": {
+          "index": 2,
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-standing-v1/55/stand-02.png",
+          "sha256": "ab89ef97066ab04cd3867dcc5843cea6784aa2ef2084452f02847edb690a1580"
+        },
+        "stockStandingAndWalkingPixelSha256": "9f12a680f3b85563e4bffa6ba07b3a7b31dc4555feac2c923de7d6ebe40b7a33"
+      },
+      "pixelAliasOf": 14,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-17.png",
+        "sha256": "ab89ef97066ab04cd3867dcc5843cea6784aa2ef2084452f02847edb690a1580"
+      },
+      "nativeOffsetXY": [
+        23,
+        15
+      ],
+      "drawSize": [
+        51,
+        71
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2051
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2051
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            1,
+            50,
+            71
+          ],
+          "pixels": 2295
+        },
+        {
+          "box": [
+            0,
+            1,
+            50,
+            71
+          ],
+          "pixels": 2215
+        }
+      ],
+      "maxCoverageDeviation": 0.1189663578742077,
+      "maxBoundaryDeviationPx": 1,
+      "bodyGroundWorldY": 86
+    },
+    {
+      "position": 18,
+      "facing": "front",
+      "phaseIndex": 0,
+      "artistCell": [
+        "jade-walk-down",
+        0
+      ],
+      "registration": {
+        "source": {
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-walk-down-master.png",
+          "sha256": "8ed91133f709689220597f1e6fdfb388f27d4b9ab3a1f4bbc2b1ec3f303aac33"
+        },
+        "sourceRegion": [
+          0,
+          0,
+          512,
+          512
+        ],
+        "cropInRegion": [
+          79,
+          27,
+          426,
+          467
+        ],
+        "matteFilterRadius": 0,
+        "targetXYWH": [
+          0,
+          0,
+          51,
+          71
+        ],
+        "footRegistrationShiftY": 0
+      },
+      "pixelAliasOf": 18,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-18.png",
+        "sha256": "0b8336cc874eb2a9fb492b89e66bea4b9cdf537e1379be39e16dd43513b1c5c2"
+      },
+      "nativeOffsetXY": [
+        25,
+        15
+      ],
+      "drawSize": [
+        51,
+        71
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2210
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2210
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2188
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2102
+        }
+      ],
+      "maxCoverageDeviation": 0.048868778280542986,
+      "maxBoundaryDeviationPx": 0,
+      "bodyGroundWorldY": 86
+    },
+    {
+      "position": 19,
+      "facing": "front",
+      "phaseIndex": 1,
+      "artistCell": [
+        "jade-walk-down",
+        1
+      ],
+      "registration": {
+        "source": {
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-walk-down-master.png",
+          "sha256": "8ed91133f709689220597f1e6fdfb388f27d4b9ab3a1f4bbc2b1ec3f303aac33"
+        },
+        "sourceRegion": [
+          512,
+          0,
+          1024,
+          512
+        ],
+        "cropInRegion": [
+          81,
+          22,
+          430,
+          467
+        ],
+        "matteFilterRadius": 0,
+        "targetXYWH": [
+          0,
+          0,
+          51,
+          72
+        ],
+        "footRegistrationShiftY": 0
+      },
+      "pixelAliasOf": 19,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-19.png",
+        "sha256": "60bdcf714b7f7a7123f5dcd1feb3a579b39589e5f22ab6a27817b211e8b2d533"
+      },
+      "nativeOffsetXY": [
+        25,
+        15
+      ],
+      "drawSize": [
+        51,
+        72
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2183
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2183
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2199
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2099
+        }
+      ],
+      "maxCoverageDeviation": 0.03847915712322492,
+      "maxBoundaryDeviationPx": 0,
+      "bodyGroundWorldY": 87
+    },
+    {
+      "position": 20,
+      "facing": "front",
+      "phaseIndex": 2,
+      "artistCell": null,
+      "registration": {
+        "adoptedStandingFrame": {
+          "index": 3,
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-standing-v1/55/stand-03.png",
+          "sha256": "c44e1ee9c871de4e701997ad0c319333e1d88a1fafd6a5822dc2a334a05ca223"
+        },
+        "stockStandingAndWalkingPixelSha256": "b406ff2e27fe0d35de57dc9dda4bd1bba632045608ffc745a78241a93c5db76a"
+      },
+      "pixelAliasOf": 20,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-20.png",
+        "sha256": "c44e1ee9c871de4e701997ad0c319333e1d88a1fafd6a5822dc2a334a05ca223"
+      },
+      "nativeOffsetXY": [
+        24,
+        15
+      ],
+      "drawSize": [
+        51,
+        71
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2226
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2226
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2436
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2336
+        }
+      ],
+      "maxCoverageDeviation": 0.09433962264150944,
+      "maxBoundaryDeviationPx": 0,
+      "bodyGroundWorldY": 86
+    },
+    {
+      "position": 21,
+      "facing": "front",
+      "phaseIndex": 3,
+      "artistCell": [
+        "jade-walk-down",
+        3
+      ],
+      "registration": {
+        "source": {
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-walk-down-master.png",
+          "sha256": "8ed91133f709689220597f1e6fdfb388f27d4b9ab3a1f4bbc2b1ec3f303aac33"
+        },
+        "sourceRegion": [
+          0,
+          512,
+          512,
+          1024
+        ],
+        "cropInRegion": [
+          81,
+          31,
+          429,
+          470
+        ],
+        "matteFilterRadius": 0,
+        "targetXYWH": [
+          0,
+          0,
+          51,
+          71
+        ],
+        "footRegistrationShiftY": 0
+      },
+      "pixelAliasOf": 21,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-21.png",
+        "sha256": "c39f7b4df33d916d0f9eca5f2df23cc8fc909358c9c7054acbd09eec03539975"
+      },
+      "nativeOffsetXY": [
+        24,
+        15
+      ],
+      "drawSize": [
+        51,
+        71
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2221
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2221
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2163
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2083
+        }
+      ],
+      "maxCoverageDeviation": 0.062134173795587576,
+      "maxBoundaryDeviationPx": 0,
+      "bodyGroundWorldY": 86
+    },
+    {
+      "position": 22,
+      "facing": "front",
+      "phaseIndex": 4,
+      "artistCell": [
+        "jade-walk-down",
+        4
+      ],
+      "registration": {
+        "source": {
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/jade-walk-down-master.png",
+          "sha256": "8ed91133f709689220597f1e6fdfb388f27d4b9ab3a1f4bbc2b1ec3f303aac33"
+        },
+        "sourceRegion": [
+          512,
+          512,
+          1024,
+          1024
+        ],
+        "cropInRegion": [
+          81,
+          24,
+          430,
+          469
+        ],
+        "matteFilterRadius": 0,
+        "targetXYWH": [
+          0,
+          0,
+          51,
+          72
+        ],
+        "footRegistrationShiftY": 0
+      },
+      "pixelAliasOf": 22,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-22.png",
+        "sha256": "d766d657a3139cc9e864d85ed000d6dcb50737b8ec6564f45f1bf19c72beb748"
+      },
+      "nativeOffsetXY": [
+        23,
+        15
+      ],
+      "drawSize": [
+        51,
+        72
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2184
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2184
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2175
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            72
+          ],
+          "pixels": 2090
+        }
+      ],
+      "maxCoverageDeviation": 0.04304029304029304,
+      "maxBoundaryDeviationPx": 0,
+      "bodyGroundWorldY": 87
+    },
+    {
+      "position": 23,
+      "facing": "front",
+      "phaseIndex": 5,
+      "artistCell": null,
+      "registration": {
+        "adoptedStandingFrame": {
+          "index": 3,
+          "file": "assets/native-client-characters/player-pilot-v1/native-transformation-standing-v1/55/stand-03.png",
+          "sha256": "c44e1ee9c871de4e701997ad0c319333e1d88a1fafd6a5822dc2a334a05ca223"
+        },
+        "stockStandingAndWalkingPixelSha256": "b406ff2e27fe0d35de57dc9dda4bd1bba632045608ffc745a78241a93c5db76a"
+      },
+      "pixelAliasOf": 20,
+      "art": {
+        "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/frames/walk-23.png",
+        "sha256": "c44e1ee9c871de4e701997ad0c319333e1d88a1fafd6a5822dc2a334a05ca223"
+      },
+      "nativeOffsetXY": [
+        24,
+        15
+      ],
+      "drawSize": [
+        51,
+        71
+      ],
+      "originalA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2226
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2226
+        }
+      ],
+      "readbackA8A32": [
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2436
+        },
+        {
+          "box": [
+            0,
+            0,
+            51,
+            71
+          ],
+          "pixels": 2336
+        }
+      ],
+      "maxCoverageDeviation": 0.09433962264150944,
+      "maxBoundaryDeviationPx": 0,
+      "bodyGroundWorldY": 86
+    }
+  ],
+  "visualReview": {
+    "file": "assets/native-client-characters/player-pilot-v1/native-transformation-jade-axe-walk-v1/native-review.png",
+    "sha256": "dfef5b784dcce3ccff0fef2b3488ae7f5ccb0f3c90ca458fce4980a278200875"
+  }
+}
