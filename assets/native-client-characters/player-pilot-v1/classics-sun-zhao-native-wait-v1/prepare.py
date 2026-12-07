@@ -5,6 +5,7 @@ from configparser import RawConfigParser
 from io import BytesIO
 from pathlib import Path
 import runpy
+import struct
 from zipfile import ZipFile
 
 from PIL import Image, ImageDraw, ImageFilter, ImageOps
@@ -16,6 +17,7 @@ GRAY = runpy.run_path(str(HERE.parent / 'classics-result-monochrome-continuation
 ROOT, SOURCE, PREFIX, IO, NATIVE, READER, FIXTURE = (
     DEF[key] for key in ('ROOT', 'SOURCE', 'PREFIX', 'IO', 'NATIVE', 'READER', 'FIXTURE'))
 CODE = {'wait': 11, 'trigger': 2}
+CONFIG_SLOT = {'wait': 6, 'trigger': 2}
 ZHAO_TRIGGER = (0, 0, 1, 2, 3, 4, 4, 0, 5, 0, 6, 0, 5, 0, 6, 0, 5, 0, 5, 7, 8, 9, 10)
 DESIGNS = {
     (3, 'wait'): ('sun-wukong', (2, 2),
@@ -36,7 +38,7 @@ ROW_EDGES = {
 CEL_ORDER = {('sun-wukong', 'trigger'): (0, 1, 2, 3, 8, 5, 6, 7, 10, 9, 13, 11, 12, 4, 14, 15, 16)}
 
 
-def routes(entries, live):
+def routes(entries, live, designs):
     route = IO['read'](DEF['VICTORY']['ROUTING'])
     source = IO['read'](HERE.parent / 'source-evidence.json')
     roles = {row['roleId']: row for row in source['players']}
@@ -53,9 +55,9 @@ def routes(entries, live):
             raise ValueError('The pinned ordinary and grayscale resolvers changed')
         if live and IO['digest']((live / 'Client.exe').read_bytes()) != exe_sha:
             raise ValueError('The target executable differs')
-        loose = {name.removeprefix(PREFIX).casefold() for name in archive.namelist()
+        loose = {name.removeprefix(PREFIX).casefold(): name for name in archive.namelist()
                  if name.startswith(PREFIX)}
-        for (role, action), (identity, *_unused) in DESIGNS.items():
+        for (role, action), (identity, *_unused) in designs.items():
             row = roles[role]
             native_ini = row['archiveMember'].removeprefix(PREFIX)
             ini = archive.read(row['archiveMember'])
@@ -63,13 +65,23 @@ def routes(entries, live):
             config.read_string(ini.decode(row['encoding']))
             cloth = config.getint('stand', 'cloth')
             gate = config.getint(action, 'cloth')
+            cfg_path = Path(native_ini).with_suffix('.cfg').as_posix()
+            cfg_name = loose.get(cfg_path.casefold())
+            compiled = archive.read(cfg_name) if cfg_name else None
             if (IO['digest'](ini) != row['sha256'] or cloth != 10001 + 100 * role
-                    or gate != cloth + (5 if action == 'wait' else 1)
-                    or str(Path(native_ini).with_suffix('.cfg').as_posix()).casefold() in loose):
+                    or gate != cloth + (5 if action == 'wait' else 1)):
                 raise ValueError(f'Unexpected cloth registration for Role{role} {action}')
-            if live and ((live / native_ini).read_bytes() != ini
-                         or (live / native_ini).with_suffix('.cfg').exists()):
-                raise ValueError(f'The client resolves a different descriptor for Role{role}')
+            if compiled is not None:
+                if len(compiled) != 532:
+                    raise ValueError(f'The effective compiled descriptor is malformed: {cfg_path}')
+                values = struct.unpack_from('<7I', compiled, 13 * 28)
+                if (values[0], values[CONFIG_SLOT[action]]) != (cloth, gate):
+                    raise ValueError(f'Compiled and text action registrations disagree for Role{role}')
+            if live:
+                client_cfg = live / cfg_path
+                if ((live / native_ini).read_bytes() != ini or client_cfg.exists() != (compiled is not None)
+                        or compiled is not None and client_cfg.read_bytes() != compiled):
+                    raise ValueError(f'The client resolves a different descriptor for Role{role}')
             for variant in (False, True):
                 suffix = '_m' if variant else ''
                 path = f'object/cloth/cloth{cloth}_{action}{suffix}.img'
@@ -83,11 +95,13 @@ def routes(entries, live):
                     'baseClothId': cloth, 'configuredGate': gate, 'absentGateNumberPath': alternate,
                     'resourceKey': (22 << 24) | (cloth << 8) | CODE[action] | (0x80 if variant else 0),
                 }
+                if compiled is not None:
+                    result[(role, action, variant)].update(roleCfg=cfg_path, roleCfgSha256=IO['digest'](compiled))
     return result
 
 
-def load_cels(identity, action, grid, count):
-    folder = HERE / identity
+def load_cels(identity, action, grid, count, folder, row_edges, cel_order):
+    folder = folder / identity
     master = folder / f'{action}-master.png'
     receipt = folder / f'{master.name}.generation.json'
     provenance = IO['read'](receipt)
@@ -102,13 +116,13 @@ def load_cels(identity, action, grid, count):
         alpha_min, alpha_max = sheet.getchannel('A').getextrema()
         if alpha_min != 0 or alpha_max < 248:
             raise ValueError('The original master needs a transparent margin and solid interior')
-        row_edges = ROW_EDGES.get((identity, action), tuple(row * sheet.height // rows for row in range(rows + 1)))
-        if row_edges[-1] != sheet.height:
+        edges = row_edges.get((identity, action), tuple(row * sheet.height // rows for row in range(rows + 1)))
+        if edges[-1] != sheet.height:
             raise ValueError('The source atlas height changed')
-        for index in CEL_ORDER.get((identity, action), range(count)):
+        for index in cel_order.get((identity, action), range(count)):
             row, col = divmod(index, cols)
-            cell = (col * sheet.width // cols, row_edges[row],
-                    (col + 1) * sheet.width // cols, row_edges[row + 1])
+            cell = (col * sheet.width // cols, edges[row],
+                    (col + 1) * sheet.width // cols, edges[row + 1])
             image = sheet.crop(cell)
             alpha = image.getchannel('A')
             # A tight strong matte avoids isolated image-generation fringe pixels.
@@ -145,7 +159,7 @@ def registered(cel, source, gray):
     return art, {'stockStrongBounds': target, 'positionAndSize': [x, y, *size]}
 
 
-def render(art_input, stock_bank, base_bank, route, phase_order, color_order, gray, check):
+def render(art_input, stock_bank, base_bank, route, phase_order, color_order, gray, check, folder):
     path = route['nativePath']
     package, _idx, entries = stock_bank
     base, _idx, base_entries = base_bank
@@ -168,15 +182,16 @@ def render(art_input, stock_bank, base_bank, route, phase_order, color_order, gr
         cel, source = cels[color_phase]
         painted[phase], registration = registered(cel, original, gray)
         painted_metrics[phase] = {'colorPhase': color_phase, **source, **registration}
-    binary, after, decoded = NATIVE['replace_frames'](
+    binary, _, decoded = NATIVE['replace_frames'](
         stock, {i: painted[phase] for i, phase in enumerate(phase_order)})
+    after, _ = NATIVE['inspect_native'](binary, metadata_only=True)
     encoded = [frame['encodedPixelSha256'] for frame in after['frames']]
     unique_encoded = list(dict.fromkeys(encoded))
     if (IO['framing'](stock, slots) != IO['framing'](binary, after['frames'])
             or tuple(unique_encoded.index(value) for value in encoded) != phase_order):
         raise ValueError(f'Native framing or authored alias topology changed at {path}')
 
-    folder = HERE / route['identity'] / (route['action'] + ('-gray' if gray else ''))
+    folder = folder / route['identity'] / (route['action'] + ('-gray' if gray else ''))
     ncols = min(8, len(slots))
     review = Image.new('RGBA', (ncols * 100, ((len(slots) + ncols - 1) // ncols) * 100), '#293e35')
     draw = ImageDraw.Draw(review)
@@ -214,30 +229,31 @@ def render(art_input, stock_bank, base_bank, route, phase_order, color_order, gr
     return manifest, contract
 
 
-def build(base, live, check):
+def build(base, live, check, *, folder=HERE, designs=DESIGNS, row_edges=ROW_EDGES, cel_order=CEL_ORDER,
+          overlay_slug='sun-zhao-wait', purpose=__doc__):
     stock = DEF['indexed'](SOURCE)
     target = stock if base == SOURCE else DEF['indexed'](base)
     if not target[0].startswith(stock[0]):
         raise ValueError('The application base no longer has the original package prefix')
-    paths = routes(stock[2], live)
+    paths = routes(stock[2], live, designs)
     items, sources, evidence = [], [], []
-    for (role, action), (identity, grid, color_order, gray_order) in DESIGNS.items():
-        cels = load_cels(identity, action, grid, max(color_order) + 1)
+    for (role, action), (identity, grid, color_order, gray_order) in designs.items():
+        cels = load_cels(identity, action, grid, max(color_order) + 1, folder, row_edges, cel_order)
         for gray, order in ((False, color_order), (True, gray_order)):
             route = paths[(role, action, gray)]
-            item, source = render(cels, stock, target, route, order, color_order, gray, check)
+            item, source = render(cels, stock, target, route, order, color_order, gray, check, folder)
             items.append(item)
             sources.append(source)
             evidence.append({**route, 'grayscale': gray, 'nativeAliases': order,
                              'distinctOriginalCels': max(color_order) + 1})
-    destination = HERE / ('sun-zhao-wait-stock-v1' if base == SOURCE else 'sun-zhao-wait-overlay-v1')
+    destination = folder / (f'{overlay_slug}-stock-v1' if base == SOURCE else f'{overlay_slug}-overlay-v1')
     contract = {'schemaVersion': 1, 'sourceArchiveSha256': READER.ARCHIVE_SHA256,
                 'sourcePackage': {'sha256': IO['digest'](target[0])},
                 'sourceIndex': {'sha256': IO['digest'](target[1])}, 'items': sources}
     manifest = destination / 'manifest.json'
-    IO['json_write'](manifest, {'schemaVersion': 1, 'purpose': __doc__, 'items': items,
+    IO['json_write'](manifest, {'schemaVersion': 1, 'purpose': purpose, 'items': items,
                                'sourceContract': IO['json_write'](destination / 'source-contract.json', contract, check),
-                               'route': IO['json_write'](HERE / 'routing-evidence.json', {'items': evidence}, check),
+                               'route': IO['json_write'](folder / 'routing-evidence.json', {'items': evidence}, check),
                                'nativeRuntimeVerified': False}, check)
     return manifest, contract, sum(len(item['frames']) for item in items)
 
