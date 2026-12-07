@@ -25,6 +25,7 @@ DONOR_ROLE = 27
 DONOR_CLOTH = 12701
 DESIGNS = ((30048, 66, 26601), (30052, 52, 25201), (30054, 53, 25301))
 PLACEMENTS = [(1608, 30048, 27, 6, 0), (1609, 30052, 27, 4, 0), (1610, 30054, 27, 4, 0)]
+FROZEN_MISSING = {30048: ('trigger',), 30054: ('trigger', 'retreat')}
 DIRECTIONS = ('east', 'north', 'west', 'south')
 GEOMETRY = {'stand': ((100, 100), 4, 4), 'walk': ((100, 100), 4, 24),
             'trigger': ((100, 100), 1, 20), 'die': ((85, 142), 1, 12)}
@@ -102,16 +103,18 @@ def read_sheet(entity, action, layout, references, check):
     return cels
 
 
-def read_art(entity, check):
+def read_art(entity, check, supplemental):
     movement = (MOVEMENT_REFERENCES[entity],)
     actions = {'half1': ((4, 3), movement), 'half2': ((4, 3), movement),
                'trigger': ((3, 3), (EARLIER_PAIR / '30046-idle.png',)),
                'retreat': ((4, 3), (EARLIER_PAIR / '30046-retreat.png',))}
     if entity in (30048, 30052):
         actions['north-exchange'] = ((2, 1), (HERE / f'{entity}-half2.png', HERE / f'{entity}-half1.png'))
-    return {action: read_sheet(entity, action, layout, references, check)
+    added = FROZEN_MISSING.get(entity, ())
+    return {action: read_sheet(entity, action, layout, references,
+                               check or (supplemental and action not in added))
             for action, (layout, references) in actions.items()
-            if action not in ('trigger', 'retreat') or (HERE / f'{entity}-{action}.png').is_file()}
+            if supplemental or action not in added}
 
 
 def action_cel(art, action, index):
@@ -220,12 +223,22 @@ def make_bank(folder, cloth, action, raw, art, check):
     return {**recorded, 'frames': previews}, {'donorSha256': IO['digest'](raw), 'grid': board, 'art': trace}
 
 
-def compile_art(check):
+def compile_art(check, *, supplemental=False):
+    output = HERE
+    designs = DESIGNS
+    if supplemental:
+        output = HERE / 'supplemental'
+        designs = [design for design in DESIGNS if design[0] in FROZEN_MISSING]
+        required = [f'{npc}-{action}{suffix}' for npc, actions in FROZEN_MISSING.items()
+                    for action in actions for suffix in ('.png', '-prompt.txt', '-tool-output.txt')]
+        missing = [name for name in required if not (HERE / name).is_file()]
+        if missing:
+            raise SystemExit('Missing supplemental artwork or provenance: ' + ', '.join(missing))
     sources = source_roles()
     plans, witnesses = [], []
-    for npc, role, cloth in DESIGNS:
-        art = read_art(npc, check)
-        folder = HERE / str(role)
+    for npc, role, cloth in designs:
+        art = read_art(npc, check, supplemental)
+        folder = output / str(role)
         banks, actions = {}, {}
         for action in GEOMETRY:
             if action == 'trigger' and 'trigger' not in art:
@@ -247,9 +260,9 @@ def compile_art(check):
                           'privateCloth': cloth, 'maps': maps, 'frames': banks})
         witnesses.append({'npcId': npc, 'privateImageId': role, 'maps': maps, 'positions': actions,
                           'missingAtlases': [f'{npc}-{name}.png' for name in missing]})
-    manifest = HERE / 'appearance-manifest.json'
+    manifest = output / 'appearance-manifest.json'
     IO['json_write'](manifest, {'nativeAdventureAppearanceVersion': 1, 'appearances': plans}, check)
-    IO['json_write'](HERE / 'render-evidence.json', {'schemaVersion': 1, 'render': witnesses}, check)
+    IO['json_write'](output / 'render-evidence.json', {'schemaVersion': 1, 'render': witnesses}, check)
     _, _, _, maps, rows = ADVENTURE['load'](manifest)
     print(f'{len(rows)} native destinations, {sum(row["nonemptyPositions"] for row in rows)} occupied slots, '
           f'{len(maps)} battlefields, {sum(sum(plan["maps"].values()) for plan in plans)} map placements')
@@ -258,4 +271,7 @@ def compile_art(check):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true')
-    compile_art(parser.parse_args().check)
+    parser.add_argument('--supplemental', action='store_true',
+                        help='build the mantis and roof spirit in a separate appearance manifest')
+    args = parser.parse_args()
+    compile_art(args.check, supplemental=args.supplemental)

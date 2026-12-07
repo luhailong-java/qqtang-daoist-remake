@@ -103,8 +103,12 @@
 
 镇石生命值 1、2 时读取的两张散装状态图，已接入与原图逐字节对应的原创碎裂和开裂画稿。关羽胜利的三张原创姿势完成原生装配，保留原画窗、偏移及 7 像素腾起高度。202 份清单的联合静态读回覆盖 5,970 个图形资源和 15,058 个非空帧位。 [镇石两阶段证据](../assets/native-client-effects/spring-native-stone-life-states-v1/README.md) · [关羽胜利动作](../assets/native-client-characters/player-pilot-v1/classics-guan-yu-native-victory-v1/README.md) · [联合装配读回](../assets/native-client-characters/player-pilot-v1/classics-guan-yu-native-victory-v1/installation-receipt.json)
 
+孙悟空和赵云各将三张已有原创胜利画稿接入原生胜利动作，共两条路径、八个非空帧位。孙悟空保留原生复帧次序，赵云保留第三帧 4 像素腾起高度。隔离副本通过试装、重装、解包读回和逐字节恢复。203 份清单的联合静态读回覆盖 5,972 个图形资源和 15,066 个非空帧位。 [逐帧原画与用途](../assets/native-client-characters/player-pilot-v1/classics-native-victories-v1/README.md) · [联合装配读回](../assets/native-client-characters/player-pilot-v1/classics-native-victories-v1/installation-receipt.json)
+
 ## 仍待完成的原生美术
 
 探险还有 47 个放置未换完全部现有动作。枫甲螳童与青瓦檐灵占 10 处，墨角蝠童占 4 处，六个独占外观 120–125 占 11 处，白瓷瓶灵和夜翎骨鸮占 6 处，镇林木魁、砂鼎铜兽、玄潮蚌王和墨羽判使占 12 处，断岚鹫侯、雪角麒尊、昼轮鹤君和守岳石熊占 4 处。已绘和缺失动作分别保留在对应交付记录。 [玉苔蛙童及同组备稿](../assets/creatures/spring-native-adventure-trio-role27-v1/DELIVERY.md) · [墨角蝠童备稿](../assets/creatures/spring-native-adventure-trio-role77-116-v1/DELIVERY.md) · [外观 120–125 备稿](../assets/creatures/spring-native-adventure-solo-roles120-125-v1/DELIVERY.md)
 
-原生人物的世界动作与装扮层仍有缺项。当前已绘的 20 套头饰都有世界站走读回，另 15 套待绘站走。更新器底图已有原画，实机显示待核。四个直接点名的同版特效配方待补来源，原生对局实际触发、画面和动画节拍待复验。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+枫甲螳童、青瓦檐灵与墨角蝠童的 14 处放置已有独立补充装配入口。现有两份清单通过字节级重建，补充入口会在原画或回执缺失时先退出，待四张原画补齐后复验新增动作。 [枫甲螳童和青瓦檐灵](../assets/creatures/spring-native-adventure-trio-role27-v1/DELIVERY.md) · [墨角蝠童](../assets/creatures/spring-native-adventure-trio-role77-116-v1/DELIVERY.md)
+
+原生人物的世界动作与装扮层仍有缺项。20 位默认角色登记的 100 条普通衣层动作资源（惊觉、退场、胜利、失败和等待）中，23 条已接入原创画稿并通过静态读回。当前已绘的 20 套头饰都有世界站走读回，另 15 套待绘站走。更新器底图已有原画，实机显示待核。四个直接点名的同版特效配方待补来源，原生对局实际触发、画面和动画节拍待复验。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)

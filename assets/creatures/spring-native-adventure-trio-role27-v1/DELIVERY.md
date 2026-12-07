@@ -46,4 +46,4 @@
 | `30054-trigger.png` | 青瓦檐灵前向抬檐、惊呼和接地回稳 | [提示词](30054-trigger-prompt.txt) |
 | `30054-retreat.png` | 青瓦檐灵收伏原身，卷檐残影升起 | [提示词](30054-retreat-prompt.txt) |
 
-补齐源图和对应的工具输出记录后，运行 `python -B assets/creatures/spring-native-adventure-trio-role27-v1/prepare.py` 重新编码，随后用 `--check` 和离线夹具回验新增的完整怪物。
+补齐三张原画和逐图工具回执后，用 `agent-sprite-forge` 环境的 Python 运行 `python -B assets/creatures/spring-native-adventure-trio-role27-v1/prepare.py --supplemental`。补充清单写入 `supplemental/appearance-manifest.json`，只收录枫甲螳童和青瓦檐灵的 10 处放置。加上 `--check` 复验构建，再将补充清单放入包含既有外观的离线夹具，检验叠装、重复安装、读回和精确回滚。单独使用 `--check` 可复验已装配的玉苔蛙童批次及当时的在制预览。

@@ -1,4 +1,4 @@
-"""Prepare the authored assets that have complete cloth17701 action sets."""
+"""Prepare authored cloth17701 actions for the beetle, pine sprite and bat spirit."""
 
 import argparse
 import json
@@ -19,6 +19,9 @@ ADVENTURE, FIT, IO, READER, STOCK, TOOLS, require = (
 PLACEMENTS = [[1608, 30049, 77, 1, 0], [1611, 30059, 77, 1, 0],
               [1618, 30068, 116, 1, 0], [1619, 30068, 116, 3, 0]]
 APPEARANCES = ((30049, 77, 17, 21701), (30059, 77, 38, 23801), (30068, 116, 39, 23901))
+# Keep the original draft exports at 39. A deployed ImageID has to match donor 116 in width.
+SUPPLEMENTAL_APPEARANCE = (30068, 116, 184, 38401)
+SUPPLEMENTAL_ATLAS = '30068-walk'
 DONORS = {
     'stand': ('366f2564b82e779c94b2bf5e408c71c1e650bb79a4e61673998148cfcc439ef2', (120, 120, 1, 6)),
     'walk': ('c037dce75b12581c3d6554c7673dd2708ab70c325da395491c6e353517f11f83', (120, 120, 4, 24)),
@@ -116,7 +119,16 @@ def load_action(entity, action, check):
     return {atlas: arranged}, origins
 
 
-def prepare(check):
+def prepare(check, *, supplemental=False):
+    output = HERE
+    targets = APPEARANCES
+    if supplemental:
+        output = HERE / 'supplemental'
+        targets = (SUPPLEMENTAL_APPEARANCE,)
+        required = [SUPPLEMENTAL_ATLAS + suffix for suffix in ('.png', '-prompt.txt', '-tool-output.txt')]
+        missing = [name for name in required if not (HERE / name).is_file()]
+        if missing:
+            raise SystemExit('Missing supplemental artwork or provenance: ' + ', '.join(missing))
     catalog = json.loads(ADVENTURE['CATALOG'].read_bytes())
     actors = {actor[0] for actor in APPEARANCES}
     placements = [row for row in catalog['placements'] if row[2] in (77, 116) or row[1] in actors]
@@ -124,20 +136,21 @@ def prepare(check):
     package, _, rows = FIT['package'](STOCK)
     stocks = TOOLS['entries_by_path'](rows)
     appearances, reviewed = [], []
-    for entity, role, private, cloth in APPEARANCES:
+    for entity, role, private, cloth in targets:
         maps = {str(map_id): count for map_id, npc, _, count, _ in placements if npc == entity}
         config = {'npcId': entity, 'sourceImageId': role, 'privateImageId': private,
                   'privateCloth': cloth, 'maps': maps}
         banks, rendered, missing = {}, {}, []
         for action, (sha256, shape) in DONORS.items():
             atlas = ACTION_ATLASES[action]
-            if entity == 30068 and action == 'walk' and not (HERE / f'{entity}-{atlas}.png').is_file():
-                missing.append(f'{entity}-{atlas}.png')
+            added = f'{entity}-{atlas}' == SUPPLEMENTAL_ATLAS
+            if not supplemental and added:
+                missing.append(SUPPLEMENTAL_ATLAS + '.png')
                 continue
-            cels, origins = load_action(entity, action, check)
+            cels, origins = load_action(entity, action, check or (supplemental and not added))
             donor, _ = READER.unpack_resource(package, stocks[f'object/cloth/cloth17701_{action}.img'])
             banks[action], rendered[action] = SHARED['compile_bank'](
-                HERE / str(private), f'cloth{cloth}_{action}.img', action, donor, cels, check,
+                output / str(private), f'cloth{cloth}_{action}.img', action, donor, cels, check,
                 donor_hash=sha256, donor_shape=shape,
             )
             for frame in rendered[action]['frames']:
@@ -146,10 +159,12 @@ def prepare(check):
         if not missing:
             appearances.append({**config, 'frames': banks})
         reviewed.append({**config, 'banks': rendered, 'missingAtlas': missing})
-    manifest = HERE / 'appearance-manifest.json'
+    manifest = output / 'appearance-manifest.json'
     IO['json_write'](manifest, {'nativeAdventureAppearanceVersion': 1, 'appearances': appearances}, check)
-    IO['json_write'](HERE / 'render-evidence.json', {'schemaVersion': 1, 'sourcePlacements': placements,
-                                                  'appearances': reviewed}, check)
+    target_ids = {record[0] for record in targets}
+    source_placements = [row for row in placements if row[1] in target_ids]
+    IO['json_write'](output / 'render-evidence.json', {'schemaVersion': 1, 'sourcePlacements': source_placements,
+                                                    'appearances': reviewed}, check)
     _, _, _, maps, banks = ADVENTURE['load'](manifest)
     print(f'{len(banks)} banks, {sum(bank["nonemptyPositions"] for bank in banks)} placed positions, {len(maps)} battlefields.')
 
@@ -157,4 +172,7 @@ def prepare(check):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true')
-    prepare(parser.parse_args().check)
+    parser.add_argument('--supplemental', action='store_true',
+                        help='build the bat spirit in a separate appearance manifest')
+    args = parser.parse_args()
+    prepare(args.check, supplemental=args.supplemental)
