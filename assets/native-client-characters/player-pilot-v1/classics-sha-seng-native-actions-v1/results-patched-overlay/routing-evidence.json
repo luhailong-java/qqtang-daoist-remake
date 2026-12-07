@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "roleId": 21,
+  "identity": "sha-seng",
+  "baseClothId": 12101,
+  "sourceRoleIni": {
+    "archiveMember": "QQTang-Local/runtime/client-patched/object/player/player21.ini",
+    "sha256": "73dba92c18d4edfb401cda57d441e1d0cfd9212aac455f60fc9d1bb75a9a0d22"
+  },
+  "sourceRoleCfgAbsent": true,
+  "iniConsumersScanned": 109,
+  "cfgConsumersScanned": 2,
+  "sourceClientExeSha256": "670af4f24b3db6bac030a61d628cedc8e4522468f4ef4cb88a2239ad6b946f74",
+  "sourceIndexSha256": "7f26487ceef121ab4352fab8d26051ddb88c8db8fc591c4ac4f267ac5c6e355e",
+  "clothPathEvidence": {
+    "file": "assets/native-client-characters/player-pilot-v1/classics-native-cloth-action-routing-v1/routing-evidence.json",
+    "sha256": "d2b06e6f9cd2341f1d02273bd17616b45a5e520c3ffb333a11e24402f3f50057"
+  },
+  "standaloneCryRouteVerified": false,
+  "actions": [
+    {
+      "action": "win",
+      "nativePath": "object/cloth/cloth12101_win.img",
+      "stockSha": "a6340a90bdf555e524eec8f0bee427843ee2a8b71c29fc9a4e9079264c61e146",
+      "defaultConsumers": [
+        21
+      ],
+      "actionGate": 12104,
+      "encodedResourceId": 372196618,
+      "unverifiedVariant": "object/cloth/cloth12101_win_m.img"
+    },
+    {
+      "action": "die",
+      "nativePath": "object/cloth/cloth12101_die.img",
+      "stockSha": "1f6d523f0909b050ec51d258898636ef02bbf3e34d1d83cdebe2975837a7aeab",
+      "defaultConsumers": [
+        21
+      ],
+      "actionGate": 12105,
+      "encodedResourceId": 372196614,
+      "unverifiedVariant": null
+    },
+    {
+      "action": "lose",
+      "nativePath": "object/cloth/cloth12101_lose.img",
+      "stockSha": "fab694a199b73c82d736134bbea787faa77448da20cf07dec164f156a31d5494",
+      "defaultConsumers": [
+        21
+      ],
+      "actionGate": 12105,
+      "encodedResourceId": 372196616,
+      "unverifiedVariant": "object/cloth/cloth12101_lose_m.img"
+    }
+  ]
+}

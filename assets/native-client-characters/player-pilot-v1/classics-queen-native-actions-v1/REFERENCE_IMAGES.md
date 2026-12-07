@@ -1,0 +1,15 @@
+# 女儿国国王五组母图逐图实际参考
+
+五个动作各用独立的内置 ImageGen 调用绘制。最初五次调用均实际传入角色母图 `E:/work/qqtang-daoist-remake/assets/characters/classics-masters-v1/nu-er-guo-wang/master-rgba.png`，以锁定凤冠、玉花钿、粉绢玉带和青玉如意。以下两张项目图按实际提交顺序传入。
+
+| 原画及最终导出 | 两张实际动作或风格附件 |
+| --- | --- |
+| [胜利十格](win/master-v1.png)，导出 `win/frames/frame-00.png` 至 `frame-09.png` | `E:/work/qqtang-daoist-remake/assets/native-client-characters/player-pilot-v1/classics-diao-xiao-native-results-v1/xiao-qiao/master.png`，女性礼动作及细绢质感。 `E:/work/qqtang-daoist-remake/assets/native-client-characters/player-pilot-v1/classics-diao-xiao-native-results-v1/diao-chan/master.png`，温和脸部变化与小袖势。 |
+| [落败首稿](lose/master-v1.png)，用于定下蹲姿并给下一次修图实际输入 | `E:/work/qqtang-daoist-remake/assets/native-client-characters/player-pilot-v1/classics-diao-xiao-native-results-v1/diao-chan/master.png`，低身与脸部变化。 `E:/work/qqtang-daoist-remake/assets/native-client-characters/player-pilot-v1/classics-liu-bei-native-results-v1/lose/master-v1.png`，青泪颜色和透明层。 |
+| [退场三相](die/master-v1.png)，导出 `die/frames/frame-00.png` 至 `frame-08.png` | `E:/work/qqtang-daoist-remake/assets/native-client-characters/player-pilot-v1/classics-zhuge-liang-native-departure-v1/master-v1.png`，三相云尾和青玉环。 `E:/work/qqtang-daoist-remake/assets/effects/states/rescue-upper-cloud-arc/00.png`，手绘青玉云弧的描边。 |
+| [触发十五格](trigger/master-v1.png)，按原生复帧规则导出 `trigger/frames/frame-00.png` 至 `frame-22.png` | `E:/work/qqtang-daoist-remake/assets/native-client-characters/player-pilot-v1/classics-diao-xiao-native-results-v1/xiao-qiao/master.png`，女性衣袖、蹲伏与腾起体量。 `E:/work/qqtang-daoist-remake/assets/native-client-characters/player-pilot-v1/classics-zhang-fei-idle-trigger-v1/trigger-master.png`，原生触发的收势、起跳、回落结构。 |
+| [等待八格](wait/master-v1.png)，依原生七个独立相位导出 `wait/frames/frame-00.png` 至 `frame-09.png` | `E:/work/qqtang-daoist-remake/assets/native-client-characters/player-pilot-v1/classics-diao-xiao-native-results-v1/diao-chan/master.png`，女性正向衣袖、手势和象牙绢布。 `E:/work/qqtang-daoist-remake/assets/native-client-characters/player-pilot-v1/classics-zhang-fei-idle-trigger-v1/idle-master.png`，原生等待里的细微视线和头肩幅度。 |
+
+落败返修依序实际传入 `E:/work/qqtang-daoist-remake/assets/native-client-characters/player-pilot-v1/classics-queen-native-actions-v1/lose/master-v1.png` 的低伏姿态、`E:/work/qqtang-daoist-remake/assets/characters/classics-masters-v1/nu-er-guo-wang/master-rgba.png` 的身份细节、`E:/work/qqtang-daoist-remake/assets/native-client-characters/player-pilot-v1/classics-song-jiang-native-results-v1/lose/master-v1.png` 的清楚泪带。 [返修母图](lose/master-v2.png) 直接对应 [第 0 帧](lose/frames/frame-00.png) 和 [第 1 帧](lose/frames/frame-01.png)。保留首稿作为实际返修输入。
+
+成图绝对目录为 `E:/work/qqtang-daoist-remake/assets/native-client-characters/player-pilot-v1/classics-queen-native-actions-v1/`。每组母图旁的 `*.png.generation.json` 保存实际附件 SHA、准确提交、提示和返回证据。宿主未披露实际模型及画质值。各组原生帧和尺寸预览均从最终 DIMG 读回。 [胜利模型记录](win/master-v1.png.generation.json) · [落败首稿记录](lose/master-v1.png.generation.json) · [落败返修记录](lose/master-v2.png.generation.json) · [退场模型记录](die/master-v1.png.generation.json) · [触发模型记录](trigger/master-v1.png.generation.json) · [等待模型记录](wait/master-v1.png.generation.json)
