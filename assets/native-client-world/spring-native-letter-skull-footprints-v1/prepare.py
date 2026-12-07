@@ -186,7 +186,7 @@ def review(items, check):
             'fadePreview': IO['write'](HERE / 'native-fade.png', buffer.getvalue(), check)}
 
 
-def fixture(manifest, record, originals, check):
+def fixture(manifest, record, originals, check, output=OVERLAY):
     def install(client, *opts):
         result = subprocess.run([sys.executable, '-B', 'scripts/install-native-ui.py', '--client-root',
                                  str(client), '--manifest', str(manifest), *opts],
@@ -211,7 +211,7 @@ def fixture(manifest, record, originals, check):
                 or (client / 'Client.exe').read_bytes() != sentinel
                 or any((client / native).read_bytes() != binary for native, binary in originals.items())):
             raise ValueError('Isolated install, readback, repeat or restore fails')
-    IO['json_write'](OVERLAY / 'fixture-receipt.json', {'schemaVersion': 1, 'manifest': record,
+    IO['json_write'](output / 'fixture-receipt.json', {'schemaVersion': 1, 'manifest': record,
                      'installedSha256ByPath': installed, 'preflightApplyIdempotencyAndRestorationVerified': True,
                      'nativeRuntimeVerified': False}, check)
 

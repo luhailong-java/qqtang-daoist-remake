@@ -135,6 +135,8 @@
 
 朱风云带冠与晴翎晨冠补齐四向站走，共 4 条路径、96 个非空帧位。固定编译层级验证四向帽层覆盖发层，林冲、关羽和赵云的 288 组静态叠放均核对发层接触及面部可见。229 份清单累计读回 6,140 个图形资源和 17,235 个非空帧位。 [帽饰叠放、路由与读回](../assets/native-client-world/spring-native-sun-dawn-cap-motion-v1/README.md)
 
+刘备和孙二娘补齐 8 条彩色与灰阶等待和机关反应。其余 32 条已验收的彩色原画已装进指定客户端，20 位角色登记的 100 条默认彩色动作全部读回。已批准的其余 8 套头饰补完四向站走，累计达到 35/35 套。桃锦绢冠、绛罗云檐帽、鸡羽小背翼、蔷薇和翠蔓的原生站走及挂点也已核对。婚礼烟花接入两组原画共 56 帧，合成核对心焰和花焰的实际收束时间。236 份清单累计读回 6,208 个图形资源、18,470 个非空帧位。 [彩色动作联合装配](../assets/native-client-characters/player-pilot-v1/classics-native-default-actions-release-v1/README.md) · [完整头饰](../assets/native-client-world/spring-native-head-adornments-completion-v1/installation-receipt.json) · [原生婚礼烟花](../assets/native-client-effects/spring-native-wedding-fireworks-v1/README.md)
+
 ## 仍待完成的原生美术
 
-20 位默认角色登记的 100 条普通衣层动作中，已有 64 条接入原创画稿并通过静态读回。35 套有世界站走登记的头饰中，27 套已读回。背饰和口饰分别完成已登记的 13/197 和 8/145 套世界资源，其他装扮类别仍有原生动作缺项。更新器、原生对局触发、叠放、画面和动画节拍待实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+默认灰阶动作与其余装扮仍有缺项。按已登记世界路径，背饰 13/197、随身饰 7/146、口饰 8/145、环绕 8/62、衣饰 2/365、帽饰 4/447 套已接入全部原生站走路径。更新器、原生对局触发、叠放、画面和动画节拍待实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
