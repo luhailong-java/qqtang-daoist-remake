@@ -11,7 +11,7 @@
 
 探险清单已核对 49 张地图的 467 次放置，覆盖 97 个 NPCID、67 个 ImageID。150 条可读 DIMG 已登记帧数和方向。两只指定怪物已装入原生源包中存在的独立动作路径；攻击、受击、待机回退和对局时序仍待对应运行状态确认。 [全量绑定账](../assets/creatures/spring-native-exploration-bindings-v1/README.md)
 
-云角玉犀技能 `21029` 的移动配方声明为 `effect/siwangliandao.eff`。固定包提供四向死镰配方，已配套原创图形。无方向后缀的文件未收录，其运行中如何选择四向配方仍待确认。 [原生死镰画稿](../assets/native-client-effects/spring-native-qi-and-scythe-v1/README.md)
+赤陶罐妖的 `21007` 陷阱和生效配方均有同版文件。云角玉犀的 `21027`、`21028` 及 `21029` 的蓄势和命中特效也有记录。`21029` 移动阶段引用的 `effect/siwangliandao.eff` 在固定包中缺失。四向死镰图形已用于竞技踢泡配方，其读取路径由竞技规则和方向触发。 [探险技能路径](https://github.com/Fireblossom/qqtang/blob/a407bd3660f2eebc383abc9ff9de7fd9705a1d3f/client/native/docs/adventure-npc-ai-re.md#L296-L339) · [竞技四向死镰选择器](https://github.com/kuuhaku1314/qqtang/blob/4b3a245fd985cabd4abd68ade6c282cc163d9edb/scripts/asm/client-platform-effects.asm#L479-L529)
 
 ## 换装、对局动画和 UI
 
