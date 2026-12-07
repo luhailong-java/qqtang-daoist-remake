@@ -119,8 +119,10 @@
 
 补齐雾石、激斗光环和竞技光环的原生配方。冰石、雾石及两种光环的四个直接引用均已装配并读回，实际关卡触发、画面层级和清除时机待实机验收。清霄环另补齐四向站立和行走两条路径的 48 个帧位。212 份图像清单合计读回 6,009 个图形资源、15,548 个非空帧位。 [雾石配方](../assets/native-client-effects/spring-native-fog-stone-ground-mist-v1/README.md) · [两份光环配方](../assets/native-client-effects/spring-native-halo-floor-cues-v1/README.md) · [清霄环预览与装配](../assets/native-client-world/spring-native-clear-sky-halo-v1/README.md)
 
+原生探险的 49 张地图、467 处登记放置均已在指定客户端完成可查动作路径的逐关绑定与像素读回。保留地图原有坐标和首领标记。原生关卡触发、遮挡和节拍待实机验收。 [探险动作、装配与完整度证据](SPRING_NATIVE_EXPEDITION_ART_20261207.md)
+
+刘备与孙二娘新增胜利、对局退场和结算落败六条路径，共 18 个非空帧位。云绢羽护补齐四方向的站立和行走两条路径，共 48 个帧位。218 份清单累计静态读回 6,068 个图形资源、16,247 个非空帧位。 [刘备和孙二娘结算](../assets/native-client-characters/player-pilot-v1/classics-liu-sun-native-results-v1/README.md) · [云绢羽护帧窗与装配](../assets/native-client-world/spring-native-cloud-silk-wings-v1/README.md)
+
 ## 仍待完成的原生美术
 
-探险仍有 33 处放置待换完已有动作。六个独占外观 120–125 占 11 处，白瓷瓶灵和夜翎骨鸮占 6 处，镇林木魁、砂鼎铜兽、玄潮蚌王和墨羽判使占 12 处，断岚鹫侯、雪角麒尊、昼轮鹤君和守岳石熊占 4 处。 [逐关放置和动作登记](../assets/creatures/spring-native-adventure-npc-placement-audit-v1/evidence.json)
-
-20 位默认角色登记的 100 条普通衣层动作中，35 条已接入原创画稿并通过静态读回。35 套有世界站走登记的头饰中，23 套已读回，另 12 套待绘。其他装扮类别仍有原生动作缺项。更新器窗口显示和控件可读性待实机核对。原生对局触发、叠放、画面和动画节拍仍需实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+20 位默认角色登记的 100 条普通衣层动作中，已有 56 条接入原创画稿并通过静态读回。35 套有世界站走登记的头饰中，25 套已读回。其他装扮类别仍有原生动作缺项。更新器窗口显示和控件可读性待实机核对。原生对局触发、叠放、画面和动画节拍仍需实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)

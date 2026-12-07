@@ -39,7 +39,7 @@ FOOT_CENTERS_X = {'diao-chan': (232, 664, 1098, 1551, 241, 674),
                   'xiao-qiao': (172, 472, 773, 1104, 168, 457)}
 
 
-def routes(archive, stock_entries, live):
+def routes(archive, stock_entries, live, roles=ROLES):
     fixed = IO['read'](VICTORY['ROUTING'])
     exe = IO['digest'](archive.read(PREFIX + 'Client.exe'))
     idx = IO['digest'](archive.read(PREFIX + 'data/object.idx'))
@@ -74,7 +74,7 @@ def routes(archive, stock_entries, live):
 
     roster = {row['plannedNativeRoleId']: row['slug'] for row in IO['read'](VICTORY['ROSTER'])['characters']}
     scoped = []
-    for role, identity in ROLES.items():
+    for role, identity in roles.items():
         base, *gates = bindings[role]
         ini_path, ini_sha = ini[role]
         if role in compiled or base != 10001 + 100 * role or roster[role] != identity:
@@ -97,23 +97,27 @@ def routes(archive, stock_entries, live):
             'numberedIniConsumersScanned': len(ini), 'numberedCfgConsumersScanned': len(compiled), 'actions': scoped}
 
 
-def master(identity, check):
-    path = HERE/identity/'master.png'
+def master(identity, check, folder=HERE, sheet=None):
+    sheet = sheet or {'name':'master','size':SHEET_SIZE[identity],'cells':CELLS[identity]}
+    stem = sheet['name']
+    path = folder/identity/f'{stem}.png'
     reference = ROOT/'assets/characters/classics-masters-v1'/identity/'master.json'
     expected = IO['read'](reference)['packagedMaster']
     if IO['record'](ROOT/expected['file']) != expected:
         raise ValueError(f'Original character identity reference differs at {identity}')
-    tool_receipt = HERE/identity/'tool-output.txt'
+    prefix = '' if stem == 'master' else f'{stem}-'
+    tool_receipt = folder/identity/f'{prefix}tool-output.txt'
     service_name = tool_receipt.read_text(encoding='ascii').strip()
     raw = path.read_bytes()
     stamp = re.search(rb'c2pa\.created[^\d]{1,16}(20[\d:T.Z-]+Z)', raw)
     if not re.fullmatch(r'exec-[a-f0-9-]{36}\.png',service_name) or stamp is None:
         raise ValueError(f'Original atlas is missing image tool provenance at {identity}')
     with Image.open(path) as image:
-        if image.mode != 'RGBA' or image.size != SHEET_SIZE[identity] or image.getchannel('A').getextrema() != (0, 255):
+        if (image.mode != 'RGBA' or image.size != tuple(sheet['size'])
+                or image.getchannel('A').getextrema()[0] != 0 or image.getchannel('A').getextrema()[1] < 250):
             raise ValueError(f'The generated atlas does not match the reviewed source alpha and canvas for {identity}')
         cels = []
-        for index, bounds in enumerate(CELLS[identity]):
+        for index, bounds in enumerate(sheet['cells']):
             tile = image.crop(bounds)
             # Respect the source edge matte while clearing the low-opacity field around each independent figure.
             alpha = tile.getchannel('A').point(lambda value: max(0, min(255, round((value-99)*255/148))))
@@ -123,28 +127,41 @@ def master(identity, check):
                 raise ValueError(f'The original figure clips or joins a neighbor at {identity} atlas cell {index}')
             tile.putalpha(alpha)
             cels.append((tile.crop(occupied), bounds[0] + occupied[0]))
-    source = IO['json_write'](HERE/identity/'master.png.generation.json', {
+    source = IO['json_write'](folder/identity/f'{stem}.png.generation.json', {
         **IO['record'](path), 'sourceTool': 'image_gen', 'route': 'built-in', 'toolOutput': service_name,
         'submittedParameters': {'transparent_background': True},
         'generatedAt': stamp[1].decode('ascii'), 'actualModel': None, 'actualQuality': None,
-        'reference': expected, 'prompt': IO['record'](HERE/identity/'prompt.txt'),
-        'toolOutputReceipt': IO['record'](tool_receipt), 'reviewedCells': [list(box) for box in CELLS[identity]],
+        'reference': expected, 'prompt': IO['record'](folder/identity/f'{prefix}prompt.txt'),
+        'toolOutputReceipt': IO['record'](tool_receipt), 'reviewedCells': [list(box) for box in sheet['cells']],
     }, check)
     return cels, source
 
 
-def register(identity, cell, cel, frame, floor):
+def register(identity, cell, cel, frame, floor, design=None):
     picture, crop_left = cel
-    height = ART_HEIGHTS[identity][cell]
-    scale = height / picture.height
-    size = (round(picture.width * scale), height)
+    heights = design['heights'] if design else ART_HEIGHTS[identity]
+    contacts = design['footCentersX'] if design else FOOT_CENTERS_X[identity]
+    height = heights[cell]
+    width = round(picture.width * height / picture.height)
+    limit = design['maxWidths'][cell] if design else width
+    target_width = min(width, limit)
+    if target_width / width < 0.88:
+        raise ValueError(f'The narrow native pose needs a more compact original drawing at {identity} cell {cell}')
+    size = (target_width,height)
     art = picture.convert('RGBa').resize(size,Image.Resampling.LANCZOS).convert('RGBA')
-    root_x = round((FOOT_CENTERS_X[identity][cell] - crop_left) * scale)
+    contact_scale = target_width / picture.width if target_width < width else height / picture.height
+    root_x = round((contacts[cell] - crop_left) * contact_scale)
     left, top = frame['frameOffset']
     right, bottom = left + frame['width'], top + frame['height']
     if bottom != floor:
         raise ValueError(f'Unexpected native floor at {identity} cell {cell}')
-    origin = (49 - root_x, floor - height)
+    artwork_x = 49 - root_x
+    if design:
+        aligned_x = min(max(artwork_x,left),right-target_width)
+        if abs(artwork_x-aligned_x)>3:
+            raise ValueError(f'The artwork needs a different contact pose at {identity} cell {cell}')
+        artwork_x = aligned_x
+    origin = (artwork_x, floor - height)
     canvas = Image.new('RGBA',CANVAS)
     canvas.alpha_composite(art,origin)
     visible = IO['alpha'](canvas,8)['bounds']
@@ -173,14 +190,21 @@ def preview(rows):
     return sheet
 
 
-def prepare(base, output, check, live):
+def prepare(base, output, check, live, *, folder=HERE, designs=None, purpose=__doc__):
     stock_package, _, stock_entries = INDEXED(SOURCE)
     base_package, base_index, base_entries = INDEXED(base)
+    roles = {role:design['identity'] for role,design in designs.items()} if designs else ROLES
     with ZipFile(SOURCE/'QQTang-Local-v1.3.4.zip') as archive:
-        route = routes(archive,stock_entries,live)
+        route = routes(archive,stock_entries,live,roles)
         if IO['digest'](stock_package) != IO['digest'](archive.read(PREFIX+'data/object.pkg')):
             raise ValueError('The unpacked baseline package differs from the fixed archive')
-    sources = {name:master(name,check) for name in ROLES.values()}
+    sources = {}
+    for role,identity in roles.items():
+        if designs:
+            sheets = [master(identity,check,folder,sheet) for sheet in designs[role]['sheets']]
+            sources[identity] = ([cel for cells,_ in sheets for cel in cells], [ref for _,ref in sheets])
+        else:
+            sources[identity] = master(identity,check)
     manifests, contracts, previews, retreats = [], [], [], {}
     for row in route['actions']:
         role, identity, action, name = (row[key] for key in ('roleId','identity','action','nativePath'))
@@ -189,14 +213,19 @@ def prepare(base, output, check, live):
             raise ValueError(f'The prepared baseline already changes {name}')
         before,_ = NATIVE['inspect_native'](native,metadata_only=True)
         frames = before['frames']
-        order,floors = (WIN_ORDER[role],WIN_FLOORS[role]) if action == 'win' else (DEFEAT_ORDER,DEFEAT_FLOORS[role])
+        design = designs[role] if designs else None
+        if design:
+            stage = 'win' if action == 'win' else 'defeat'
+            order,floors = design[stage+'Order'],design[stage+'Floors']
+        else:
+            order,floors = (WIN_ORDER[role],WIN_FLOORS[role]) if action == 'win' else (DEFEAT_ORDER,DEFEAT_FLOORS[role])
         stock_aliases = list(dict.fromkeys(frame['encodedPixelSha256'] for frame in frames))
         distinct = tuple(stock_aliases.index(f['encodedPixelSha256']) for f in frames)
         artist_aliases = list(dict.fromkeys(order))
         if (before['directions'] != 1 or before['declaredCanvas'] != list(CANVAS)
                 or distinct != tuple(artist_aliases.index(i) for i in order)):
             raise ValueError(f'Unexpected native phase declaration at {name}')
-        registered = {i:register(identity,cell,sources[identity][0][cell],frame,floor)
+        registered = {i:register(identity,cell,sources[identity][0][cell],frame,floor,design)
                       for i,(cell,frame,floor) in enumerate(zip(order,frames,floors,strict=True))}
         asset,_,decoded = NATIVE['replace_frames'](native,{i:value[0] for i,value in registered.items()})
         after,_ = NATIVE['inspect_native'](asset,metadata_only=True)
@@ -218,19 +247,19 @@ def prepare(base, output, check, live):
             bounds = alpha['8']['bounds']
             if bounds is None or bounds[3]+slot['frameOffset'][1] < floors[index]-2:
                 raise ValueError(f'Defeat or victory feet float after native quantization at {name} frame {index}')
-            projected.append({'index':index,**IO['png_write'](HERE/identity/action/f'{index:02}.png',image,check),
+            projected.append({'index':index,**IO['png_write'](folder/identity/action/f'{index:02}.png',image,check),
                               **registered[index][1],'nativeFrameOffset':slot['frameOffset'],'decodedAlpha':alpha})
         ref = {'nativePath':name,'sourceSha256':IO['digest'](native),'sourcePacked':True,'sourceLoose':False}
-        manifests.append({**ref,**IO['write'](HERE/identity/Path(name).name,asset,check),'frames':projected})
+        manifests.append({**ref,**IO['write'](folder/identity/Path(name).name,asset,check),'frames':projected})
         contracts.append({**ref,'sourcePackageEntry':base_entries[name],'sourceCompressedSha256':compressed,'metadata':before})
     contract = {'schemaVersion':1,'sourceArchiveSha256':READER.ARCHIVE_SHA256,
                 'sourcePackage':{'sha256':IO['digest'](base_package)},'sourceIndex':{'sha256':IO['digest'](base_index)},
                 'items':contracts}
     manifest = output/'manifest.json'
-    IO['json_write'](manifest, {'schemaVersion':1,'purpose':__doc__,'items':manifests,
+    IO['json_write'](manifest, {'schemaVersion':1,'purpose':purpose,'items':manifests,
         'sourceContract':IO['json_write'](output/'source-contract.json',contract,check),
-        'routing':IO['json_write'](HERE/'routing-evidence.json',route,check),
-        'preview':IO['png_write'](HERE/'preview.png',preview(previews),check),
+        'routing':IO['json_write'](folder/'routing-evidence.json',route,check),
+        'preview':IO['png_write'](folder/'preview.png',preview(previews),check),
         'originalAtlases':{key:record for key,(_,record) in sources.items()},
         'nativeRuntimeVerified':False,'userVisualAccepted':False},check)
     return manifest,contract
