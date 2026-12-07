@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 2,
+  "verifiedOn": "2026-12-06",
+  "clientRootAlias": "QQTang-Local/runtime/client-patched",
+  "scope": "固定发行包图像清单与指定客户端的按路径、存储位置和 SHA-256 静态核验",
+  "sourceCensus": {
+    "file": "references/qqtang-ui-data/native-ui-inventory.json",
+    "sha256": "400c1ecf633858276906092c9d340037ebd036957aab0327fea33c5a7f682197"
+  },
+  "fixedArchive": {
+    "file": ".artifacts/reference-inputs/QQTang-Local-v1.3.4.zip",
+    "sha256": "fd9d80320605bebbe6c5d42fa182dfbe74486405fa3718093513b10969fabec7",
+    "bytes": 288298460,
+    "rehashVerifiedInThisAudit": true
+  },
+  "selectedAuthoredBundle": {
+    "file": "assets/native-client-bundle/review-v1/manifest.json",
+    "sha256": "7daa06bfd6abf407da7df5a6e9b8f734ac32b29c5f3c1644f203423edaae5c4f"
+  },
+  "graphicsCoverage": {
+    "graphics": 4210,
+    "nonGraphicScriptData": 13,
+    "storage": {
+      "packed": 772,
+      "loose": 3438
+    },
+    "formats": {
+      "QQF/DIMG": 4205,
+      "opaque-native-cursor-animation": 1,
+      "TGA": 2,
+      "GIF": 2
+    },
+    "nativePathStorageAuthoredSha256": "41c9fc720796c317d9d6ab5c864f6e58c99b3c6d9abddb56c77cad138fb45fde"
+  },
+  "absentQualifiedPaths": {
+    "object/ui/marriage/dlg_marriageconfirm.img": {
+      "registeredPath": "object/ui/marriage/dlg_marriageConfirm.img",
+      "module": "uiMain",
+      "scope": "?.UI.children.marriageConfirmDlg",
+      "reason": "婚礼确认控件保留通用图名。固定源提供中式与西式两张明确变体，原生 SetWeddingRoom 按婚礼模式设置确认图，两张变体已进入原创清单。"
+    },
+    "object/ui/selroom/tip_guidemid.img": {
+      "registeredPath": "object/ui/selRoom/tip_GuideMid.img",
+      "module": "uiSelRoom",
+      "scope": "?.UI_children_selRoom.children.tipGuide",
+      "reason": "大厅引导控件的初始矩形为 1×1。固定源提供 Right、Under、Upper 三张方向变体，三张已进入原创清单，初始图未收录。"
+    },
+    "object/ui/shop/rad_vnet.img": {
+      "registeredPath": "object/ui/shop/rad_VNet.img",
+      "module": "uiShop",
+      "scope": "?.UI_children_shop.children.useVNetRad",
+      "reason": "商城 useVNetRad 控件的静态贴图引用。固定源未提供同名图，实际显示状态和贴图格式缺少证据。"
+    },
+    "res/uires/face/faces/00.img": {
+      "registeredPath": "res/uiRes/face/faces/00.img",
+      "module": "uiRoom",
+      "scope": "?.UI_children_room.children.chatArea.children.faceBtn.children.faceDlg.children.box.children.face0",
+      "reason": "房间表情选择器的首格声明使用两个数字。发行包已有各自登记的三位数字贴图，例如已原创覆盖的 000.img。两种命名在运行时的关系待核实。"
+    },
+    "res/uires/help/arrow_up_left.img": {
+      "registeredPath": "res/uiRes/help/arrow_up_left.img",
+      "module": "uiMain",
+      "scope": "?.TTipDown.children.point",
+      "reason": "帮助提示类的 10×10 指针，父控件 TTipDown 声明 enable=0。固定源未提供指针贴图，实际调用待核实。"
+    },
+    "res/uires/help/help_small.img": {
+      "registeredPath": "res/uiRes/help/help_small.img",
+      "module": "uiMain",
+      "scope": "?.TTipDown",
+      "reason": "帮助提示类的 138×71 底板，父控件 TTipDown 声明 enable=0。固定源未提供底板贴图，实际调用待核实。"
+    },
+    "res/uires/help/help_tittle.img": {
+      "registeredPath": "res/uiRes/help/help_tittle.img",
+      "module": "uiMain",
+      "scope": "?.TTipDown.children.title",
+      "reason": "帮助提示类的 40×16 标题层，父控件 TTipDown 声明 enable=0。固定源未提供标题贴图，实际调用待核实。"
+    },
+    "res/uires/selroom/fangjian_time.img": {
+      "registeredPath": "res/uiRes/selRoom/fangjian_time.img",
+      "module": "uiSelRoom",
+      "scope": "?.UI_children_selRoom.children.room1.children.time",
+      "reason": "大厅房间卡内的时间控件声明 visible=0，固定源未提供该图。切换到可见的运行条件待核实。"
+    },
+    "res/verify.bmp": {
+      "registeredPath": "res/verify.bmp",
+      "module": "uiLogin",
+      "scope": "?.ShowVerifyDlg",
+      "reason": "登录验证对话框引用的位图。固定源与指定目录均未提供文件，验证时的图像来源仍待核实。"
+    }
+  },
+  "passiveAssets": {
+    "Loading.swf": [
+      {
+        "variant": "authored gourd loading animation",
+        "file": "assets/native-client-ui/loading-movie-v1/patch/Loading.swf",
+        "sha256": "6834a387754187bb35b2f0e8e1f651a04c6b2ab215fa7a8cbf856374ed2ed1f6",
+        "evidence": {
+          "file": "docs/native-loading-readback-20261129.json",
+          "sha256": "b367a0ee2b8d0d7f7660fae54798cea867651e41fea4da864bc26f73df7a6772",
+          "authoredShaField": "actualSha256"
+        }
+      }
+    ],
+    "QQT2.wmv": [
+      {
+        "variant": "authored spring introduction",
+        "file": "assets/native-client-ui/spring-launch-intro-v1/QQT2.wmv",
+        "sha256": "6557ee2f2ea8df9683835f474d0d73bddcb0f7b5fb54b7a65280cbf6891bd121",
+        "evidence": {
+          "file": "docs/native-spring-intro-installation-20261206.json",
+          "sha256": "c594c959e5dbac4a4685d7fa029a6f70c42c72d3c2750e7162f54bd29afc9deb",
+          "authoredShaField": "actualSha256"
+        }
+      }
+    ],
+    "res/GBK12.bmp": [
+      {
+        "variant": "authored font with 15 legacy extensions",
+        "file": "assets/native-client-ui/spring-gbk12-legacy-extensions-v1/GBK12.bmp",
+        "sha256": "8aac7d89c0dc6a43450bf0d9bb55a7b850c798e99f2a17bc331d90c60a99aacd",
+        "evidence": {
+          "file": "assets/native-client-ui/spring-gbk12-legacy-extensions-v1/installation-receipt.json",
+          "sha256": "ff0c617091def479c628d25cc24a26346caf53e62863baac73a42080730e6301",
+          "authoredShaField": "actualSha256"
+        }
+      },
+      {
+        "variant": "authored base font",
+        "file": "assets/native-client-ui/spring-gbk12-font-v1/GBK12.bmp",
+        "sha256": "455ceb20858fa271ec1a4416f32a34ed8217e6526dfe0b473c354e0f4d4f405d",
+        "evidence": {
+          "file": "assets/native-client-ui/spring-gbk12-native-overlay-v1/installation-receipt.json",
+          "sha256": "d2c911c02433811703f15b301b027814df6e8b540ae6f86c4618cb795bc38744",
+          "authoredShaField": "installedSha256"
+        }
+      }
+    ],
+    "icon/jade.ico": [
+      {
+        "variant": "authored jade gourd icon",
+        "file": "assets/native-client-ui/launcher-icon-v1/patch/icon/jade.ico",
+        "sha256": "9330d24fe096c11a71f4dbdab795be84ca5a5f1400f09ea2a2ddce0e7b6d5b4d",
+        "evidence": {
+          "file": "docs/NATIVE_LAUNCHER_ICON_READBACK_20261129.json",
+          "sha256": "c031e0d6752f2375fd099406ed134606fc20d1f87fc43c633e2e19c8ab9d16c2",
+          "authoredShaField": "installedCandidateSha256"
+        }
+      }
+    ]
+  },
+  "nativeRuntimeVerified": false,
+  "userVisualAccepted": false,
+  "fullNativeUiAccepted": false,
+  "graphicsTable": {
+    "file": "assets/native-client-ui/spring-native-ui-launch-census-v1/graphics.tsv",
+    "sha256": "e501e3196c3e8fb3cff83bb8fa4ef672d54570ed9e387491bbd0b2055e5f80f7"
+  },
+  "nonGraphicScriptPaths": [
+    "res/uires/levelcfg.pyc",
+    "res/uires/uiconst.pyc",
+    "res/uires/uifunc.pyc",
+    "res/uires/uigame.pyc",
+    "res/uires/uilogin.pyc",
+    "res/uires/uilogo.pyc",
+    "res/uires/uimain.pyc",
+    "res/uires/uiroom.pyc",
+    "res/uires/uiselroom.pyc",
+    "res/uires/uiselsect.pyc",
+    "res/uires/uishop.pyc",
+    "res/uires/uitemplate.pyc",
+    "res/uires/uiweb.pyc"
+  ]
+}
