@@ -1,0 +1,1420 @@
+{
+  "scope": "Static pixels and masks composited in the original eight slot order",
+  "runtimeVerified": false,
+  "sourceLayeringFiles": {
+    "object/player/player_z.ini": "17e6ba5775cadb8ae57cfb341587acefedbaefdb22b396b598036e5e97496276",
+    "object/player/player_z.cfg": "de5faf2143bd9b2657985872c3f91313368932aef6798868a9ad90e099a5bcb8"
+  },
+  "layerOrder": {
+    "stand": {
+      "right": [
+        "foot",
+        "leg",
+        "body",
+        "cloth",
+        "head",
+        "face",
+        "hair",
+        "mouth"
+      ],
+      "back": [
+        "mouth",
+        "foot",
+        "leg",
+        "body",
+        "cloth",
+        "head",
+        "face",
+        "hair"
+      ],
+      "left": [
+        "foot",
+        "leg",
+        "body",
+        "cloth",
+        "head",
+        "face",
+        "hair",
+        "mouth"
+      ],
+      "front": [
+        "foot",
+        "leg",
+        "body",
+        "cloth",
+        "head",
+        "face",
+        "hair",
+        "mouth"
+      ]
+    },
+    "walk": {
+      "right": [
+        "foot",
+        "leg",
+        "body",
+        "cloth",
+        "head",
+        "face",
+        "hair",
+        "mouth"
+      ],
+      "back": [
+        "mouth",
+        "foot",
+        "leg",
+        "body",
+        "cloth",
+        "head",
+        "face",
+        "hair"
+      ],
+      "left": [
+        "foot",
+        "leg",
+        "body",
+        "cloth",
+        "head",
+        "face",
+        "hair",
+        "mouth"
+      ],
+      "front": [
+        "foot",
+        "leg",
+        "body",
+        "cloth",
+        "head",
+        "face",
+        "hair",
+        "mouth"
+      ]
+    }
+  },
+  "entries": [
+    {
+      "action": "stand",
+      "facing": "right",
+      "position": 0,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1300,
+        "perLayerVisibleAlpha32": {
+          "mouth": 46,
+          "hair": 810,
+          "face": 211,
+          "head": 0,
+          "cloth": 188,
+          "body": 21,
+          "leg": 45,
+          "foot": 18
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 232,
+        "perLayerVisibleAlpha32": {
+          "mouth": 64,
+          "hair": 620,
+          "face": 167,
+          "head": 59,
+          "cloth": 187,
+          "body": 21,
+          "leg": 45,
+          "foot": 18
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "mouth": 64,
+          "hair": 620,
+          "face": 167,
+          "head": 59,
+          "cloth": 86,
+          "body": 18,
+          "leg": 48,
+          "foot": 41
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "stand",
+      "facing": "back",
+      "position": 1,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1467,
+        "perLayerVisibleAlpha32": {
+          "hair": 1153,
+          "face": 0,
+          "head": 0,
+          "cloth": 274,
+          "body": 0,
+          "leg": 40,
+          "foot": 32,
+          "mouth": 0
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 314,
+        "perLayerVisibleAlpha32": {
+          "hair": 700,
+          "face": 65,
+          "head": 48,
+          "cloth": 274,
+          "body": 0,
+          "leg": 40,
+          "foot": 32,
+          "mouth": 0
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "hair": 700,
+          "face": 65,
+          "head": 48,
+          "cloth": 122,
+          "body": 23,
+          "leg": 39,
+          "foot": 86,
+          "mouth": 0
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "stand",
+      "facing": "left",
+      "position": 2,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1300,
+        "perLayerVisibleAlpha32": {
+          "mouth": 46,
+          "hair": 810,
+          "face": 211,
+          "head": 0,
+          "cloth": 188,
+          "body": 27,
+          "leg": 45,
+          "foot": 15
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 233,
+        "perLayerVisibleAlpha32": {
+          "mouth": 74,
+          "hair": 626,
+          "face": 191,
+          "head": 35,
+          "cloth": 188,
+          "body": 27,
+          "leg": 45,
+          "foot": 15
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "mouth": 74,
+          "hair": 626,
+          "face": 191,
+          "head": 35,
+          "cloth": 84,
+          "body": 24,
+          "leg": 46,
+          "foot": 38
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "stand",
+      "facing": "front",
+      "position": 3,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1396,
+        "perLayerVisibleAlpha32": {
+          "mouth": 98,
+          "hair": 699,
+          "face": 285,
+          "head": 7,
+          "cloth": 274,
+          "body": 0,
+          "leg": 40,
+          "foot": 27
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 314,
+        "perLayerVisibleAlpha32": {
+          "mouth": 153,
+          "hair": 516,
+          "face": 185,
+          "head": 78,
+          "cloth": 274,
+          "body": 0,
+          "leg": 40,
+          "foot": 27
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "mouth": 153,
+          "hair": 516,
+          "face": 185,
+          "head": 78,
+          "cloth": 125,
+          "body": 23,
+          "leg": 35,
+          "foot": 73
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "right",
+      "position": 0,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1300,
+        "perLayerVisibleAlpha32": {
+          "mouth": 46,
+          "hair": 810,
+          "face": 211,
+          "head": 0,
+          "cloth": 188,
+          "body": 22,
+          "leg": 45,
+          "foot": 15
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 661,
+        "perLayerVisibleAlpha32": {
+          "mouth": 46,
+          "hair": 621,
+          "face": 382,
+          "head": 0,
+          "cloth": 188,
+          "body": 22,
+          "leg": 45,
+          "foot": 15
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "mouth": 64,
+          "hair": 620,
+          "face": 167,
+          "head": 65,
+          "cloth": 102,
+          "body": 20,
+          "leg": 21,
+          "foot": 38
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "right",
+      "position": 1,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1314,
+        "perLayerVisibleAlpha32": {
+          "mouth": 39,
+          "hair": 810,
+          "face": 207,
+          "head": 0,
+          "cloth": 201,
+          "body": 5,
+          "leg": 57,
+          "foot": 19
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 704,
+        "perLayerVisibleAlpha32": {
+          "mouth": 39,
+          "hair": 601,
+          "face": 407,
+          "head": 0,
+          "cloth": 201,
+          "body": 5,
+          "leg": 57,
+          "foot": 19
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "mouth": 88,
+          "hair": 604,
+          "face": 222,
+          "head": 67,
+          "cloth": 114,
+          "body": 17,
+          "leg": 22,
+          "foot": 50
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "right",
+      "position": 2,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1307,
+        "perLayerVisibleAlpha32": {
+          "mouth": 36,
+          "hair": 807,
+          "face": 199,
+          "head": 0,
+          "cloth": 208,
+          "body": 0,
+          "leg": 57,
+          "foot": 16
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 722,
+        "perLayerVisibleAlpha32": {
+          "mouth": 36,
+          "hair": 569,
+          "face": 421,
+          "head": 0,
+          "cloth": 208,
+          "body": 0,
+          "leg": 57,
+          "foot": 16
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "mouth": 74,
+          "hair": 570,
+          "face": 219,
+          "head": 71,
+          "cloth": 122,
+          "body": 23,
+          "leg": 13,
+          "foot": 47
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "right",
+      "position": 3,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1300,
+        "perLayerVisibleAlpha32": {
+          "mouth": 46,
+          "hair": 810,
+          "face": 211,
+          "head": 0,
+          "cloth": 188,
+          "body": 22,
+          "leg": 45,
+          "foot": 15
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 661,
+        "perLayerVisibleAlpha32": {
+          "mouth": 46,
+          "hair": 621,
+          "face": 382,
+          "head": 0,
+          "cloth": 188,
+          "body": 22,
+          "leg": 45,
+          "foot": 15
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "mouth": 64,
+          "hair": 620,
+          "face": 167,
+          "head": 65,
+          "cloth": 102,
+          "body": 20,
+          "leg": 22,
+          "foot": 40
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "right",
+      "position": 4,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1320,
+        "perLayerVisibleAlpha32": {
+          "mouth": 52,
+          "hair": 798,
+          "face": 217,
+          "head": 0,
+          "cloth": 190,
+          "body": 24,
+          "leg": 63,
+          "foot": 24
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 677,
+        "perLayerVisibleAlpha32": {
+          "mouth": 52,
+          "hair": 648,
+          "face": 372,
+          "head": 0,
+          "cloth": 190,
+          "body": 24,
+          "leg": 63,
+          "foot": 24
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "mouth": 103,
+          "hair": 649,
+          "face": 210,
+          "head": 57,
+          "cloth": 114,
+          "body": 22,
+          "leg": 14,
+          "foot": 44
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "right",
+      "position": 5,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1317,
+        "perLayerVisibleAlpha32": {
+          "mouth": 54,
+          "hair": 783,
+          "face": 229,
+          "head": 0,
+          "cloth": 193,
+          "body": 9,
+          "leg": 58,
+          "foot": 8
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 666,
+        "perLayerVisibleAlpha32": {
+          "mouth": 54,
+          "hair": 672,
+          "face": 361,
+          "head": 0,
+          "cloth": 193,
+          "body": 9,
+          "leg": 58,
+          "foot": 8
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "mouth": 100,
+          "hair": 671,
+          "face": 203,
+          "head": 56,
+          "cloth": 118,
+          "body": 21,
+          "leg": 15,
+          "foot": 49
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "back",
+      "position": 6,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1467,
+        "perLayerVisibleAlpha32": {
+          "hair": 1153,
+          "face": 0,
+          "head": 0,
+          "cloth": 274,
+          "body": 0,
+          "leg": 40,
+          "foot": 21,
+          "mouth": 0
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 644,
+        "perLayerVisibleAlpha32": {
+          "hair": 700,
+          "face": 328,
+          "head": 0,
+          "cloth": 274,
+          "body": 0,
+          "leg": 40,
+          "foot": 21,
+          "mouth": 2
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "hair": 700,
+          "face": 65,
+          "head": 50,
+          "cloth": 144,
+          "body": 27,
+          "leg": 9,
+          "foot": 55,
+          "mouth": 0
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "back",
+      "position": 7,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1449,
+        "perLayerVisibleAlpha32": {
+          "hair": 1150,
+          "face": 0,
+          "head": 0,
+          "cloth": 268,
+          "body": 0,
+          "leg": 31,
+          "foot": 25,
+          "mouth": 0
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 621,
+        "perLayerVisibleAlpha32": {
+          "hair": 706,
+          "face": 321,
+          "head": 0,
+          "cloth": 268,
+          "body": 0,
+          "leg": 31,
+          "foot": 25,
+          "mouth": 1
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "hair": 706,
+          "face": 77,
+          "head": 53,
+          "cloth": 144,
+          "body": 29,
+          "leg": 21,
+          "foot": 50,
+          "mouth": 0
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "back",
+      "position": 8,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1457,
+        "perLayerVisibleAlpha32": {
+          "hair": 1147,
+          "face": 0,
+          "head": 0,
+          "cloth": 260,
+          "body": 1,
+          "leg": 50,
+          "foot": 18,
+          "mouth": 0
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 614,
+        "perLayerVisibleAlpha32": {
+          "hair": 709,
+          "face": 303,
+          "head": 0,
+          "cloth": 260,
+          "body": 1,
+          "leg": 50,
+          "foot": 18,
+          "mouth": 1
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "hair": 709,
+          "face": 80,
+          "head": 55,
+          "cloth": 154,
+          "body": 29,
+          "leg": 26,
+          "foot": 54,
+          "mouth": 0
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "back",
+      "position": 9,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1467,
+        "perLayerVisibleAlpha32": {
+          "hair": 1153,
+          "face": 0,
+          "head": 0,
+          "cloth": 274,
+          "body": 0,
+          "leg": 40,
+          "foot": 21,
+          "mouth": 0
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 644,
+        "perLayerVisibleAlpha32": {
+          "hair": 700,
+          "face": 328,
+          "head": 0,
+          "cloth": 274,
+          "body": 0,
+          "leg": 40,
+          "foot": 21,
+          "mouth": 2
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "hair": 700,
+          "face": 65,
+          "head": 50,
+          "cloth": 144,
+          "body": 27,
+          "leg": 10,
+          "foot": 58,
+          "mouth": 0
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "back",
+      "position": 10,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1452,
+        "perLayerVisibleAlpha32": {
+          "hair": 1153,
+          "face": 0,
+          "head": 0,
+          "cloth": 268,
+          "body": 0,
+          "leg": 31,
+          "foot": 28,
+          "mouth": 0
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 626,
+        "perLayerVisibleAlpha32": {
+          "hair": 707,
+          "face": 322,
+          "head": 0,
+          "cloth": 268,
+          "body": 0,
+          "leg": 31,
+          "foot": 28,
+          "mouth": 5
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "hair": 707,
+          "face": 83,
+          "head": 48,
+          "cloth": 146,
+          "body": 25,
+          "leg": 21,
+          "foot": 55,
+          "mouth": 0
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "back",
+      "position": 11,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1459,
+        "perLayerVisibleAlpha32": {
+          "hair": 1148,
+          "face": 0,
+          "head": 0,
+          "cloth": 260,
+          "body": 0,
+          "leg": 50,
+          "foot": 19,
+          "mouth": 1
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 625,
+        "perLayerVisibleAlpha32": {
+          "hair": 708,
+          "face": 303,
+          "head": 0,
+          "cloth": 260,
+          "body": 0,
+          "leg": 50,
+          "foot": 19,
+          "mouth": 12
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "hair": 708,
+          "face": 82,
+          "head": 50,
+          "cloth": 151,
+          "body": 27,
+          "leg": 27,
+          "foot": 53,
+          "mouth": 0
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "left",
+      "position": 12,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1300,
+        "perLayerVisibleAlpha32": {
+          "mouth": 46,
+          "hair": 810,
+          "face": 211,
+          "head": 0,
+          "cloth": 188,
+          "body": 28,
+          "leg": 45,
+          "foot": 12
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 687,
+        "perLayerVisibleAlpha32": {
+          "mouth": 46,
+          "hair": 624,
+          "face": 408,
+          "head": 0,
+          "cloth": 188,
+          "body": 28,
+          "leg": 45,
+          "foot": 12
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "mouth": 74,
+          "hair": 626,
+          "face": 191,
+          "head": 37,
+          "cloth": 112,
+          "body": 17,
+          "leg": 16,
+          "foot": 32
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "left",
+      "position": 13,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1314,
+        "perLayerVisibleAlpha32": {
+          "mouth": 39,
+          "hair": 810,
+          "face": 207,
+          "head": 0,
+          "cloth": 201,
+          "body": 10,
+          "leg": 57,
+          "foot": 15
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 714,
+        "perLayerVisibleAlpha32": {
+          "mouth": 39,
+          "hair": 615,
+          "face": 417,
+          "head": 0,
+          "cloth": 201,
+          "body": 10,
+          "leg": 57,
+          "foot": 15
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "mouth": 87,
+          "hair": 618,
+          "face": 218,
+          "head": 45,
+          "cloth": 126,
+          "body": 19,
+          "leg": 18,
+          "foot": 40
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "left",
+      "position": 14,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1307,
+        "perLayerVisibleAlpha32": {
+          "mouth": 36,
+          "hair": 807,
+          "face": 199,
+          "head": 0,
+          "cloth": 208,
+          "body": 2,
+          "leg": 57,
+          "foot": 13
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 727,
+        "perLayerVisibleAlpha32": {
+          "mouth": 36,
+          "hair": 576,
+          "face": 426,
+          "head": 0,
+          "cloth": 208,
+          "body": 2,
+          "leg": 57,
+          "foot": 13
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "mouth": 70,
+          "hair": 576,
+          "face": 208,
+          "head": 53,
+          "cloth": 129,
+          "body": 22,
+          "leg": 20,
+          "foot": 45
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "left",
+      "position": 15,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1300,
+        "perLayerVisibleAlpha32": {
+          "mouth": 46,
+          "hair": 810,
+          "face": 211,
+          "head": 0,
+          "cloth": 188,
+          "body": 28,
+          "leg": 45,
+          "foot": 14
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 687,
+        "perLayerVisibleAlpha32": {
+          "mouth": 46,
+          "hair": 624,
+          "face": 408,
+          "head": 0,
+          "cloth": 188,
+          "body": 28,
+          "leg": 45,
+          "foot": 14
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "mouth": 74,
+          "hair": 626,
+          "face": 191,
+          "head": 37,
+          "cloth": 112,
+          "body": 17,
+          "leg": 19,
+          "foot": 37
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "left",
+      "position": 16,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1320,
+        "perLayerVisibleAlpha32": {
+          "mouth": 52,
+          "hair": 798,
+          "face": 217,
+          "head": 0,
+          "cloth": 190,
+          "body": 27,
+          "leg": 63,
+          "foot": 21
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 727,
+        "perLayerVisibleAlpha32": {
+          "mouth": 52,
+          "hair": 658,
+          "face": 422,
+          "head": 0,
+          "cloth": 190,
+          "body": 27,
+          "leg": 63,
+          "foot": 21
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "mouth": 105,
+          "hair": 661,
+          "face": 242,
+          "head": 35,
+          "cloth": 125,
+          "body": 21,
+          "leg": 18,
+          "foot": 40
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "left",
+      "position": 17,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1317,
+        "perLayerVisibleAlpha32": {
+          "mouth": 54,
+          "hair": 783,
+          "face": 229,
+          "head": 0,
+          "cloth": 193,
+          "body": 17,
+          "leg": 58,
+          "foot": 7
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 731,
+        "perLayerVisibleAlpha32": {
+          "mouth": 54,
+          "hair": 673,
+          "face": 426,
+          "head": 0,
+          "cloth": 193,
+          "body": 17,
+          "leg": 58,
+          "foot": 7
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "mouth": 103,
+          "hair": 675,
+          "face": 252,
+          "head": 40,
+          "cloth": 127,
+          "body": 25,
+          "leg": 14,
+          "foot": 47
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "front",
+      "position": 18,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1396,
+        "perLayerVisibleAlpha32": {
+          "mouth": 98,
+          "hair": 699,
+          "face": 285,
+          "head": 8,
+          "cloth": 274,
+          "body": 0,
+          "leg": 40,
+          "foot": 20
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 829,
+        "perLayerVisibleAlpha32": {
+          "mouth": 98,
+          "hair": 509,
+          "face": 417,
+          "head": 8,
+          "cloth": 274,
+          "body": 0,
+          "leg": 40,
+          "foot": 20
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "mouth": 153,
+          "hair": 516,
+          "face": 185,
+          "head": 83,
+          "cloth": 159,
+          "body": 25,
+          "leg": 11,
+          "foot": 59
+        }
+      },
+      "solidSoleY": 79,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "front",
+      "position": 19,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1411,
+        "perLayerVisibleAlpha32": {
+          "mouth": 95,
+          "hair": 722,
+          "face": 281,
+          "head": 4,
+          "cloth": 267,
+          "body": 0,
+          "leg": 46,
+          "foot": 27
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 805,
+        "perLayerVisibleAlpha32": {
+          "mouth": 95,
+          "hair": 509,
+          "face": 397,
+          "head": 8,
+          "cloth": 267,
+          "body": 0,
+          "leg": 46,
+          "foot": 27
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "mouth": 202,
+          "hair": 518,
+          "face": 219,
+          "head": 89,
+          "cloth": 162,
+          "body": 22,
+          "leg": 25,
+          "foot": 58
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "front",
+      "position": 20,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1383,
+        "perLayerVisibleAlpha32": {
+          "mouth": 93,
+          "hair": 726,
+          "face": 299,
+          "head": 4,
+          "cloth": 230,
+          "body": 21,
+          "leg": 35,
+          "foot": 32
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 821,
+        "perLayerVisibleAlpha32": {
+          "mouth": 93,
+          "hair": 518,
+          "face": 463,
+          "head": 2,
+          "cloth": 230,
+          "body": 21,
+          "leg": 35,
+          "foot": 32
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "mouth": 190,
+          "hair": 522,
+          "face": 209,
+          "head": 96,
+          "cloth": 160,
+          "body": 25,
+          "leg": 26,
+          "foot": 60
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "front",
+      "position": 21,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1396,
+        "perLayerVisibleAlpha32": {
+          "mouth": 98,
+          "hair": 699,
+          "face": 285,
+          "head": 8,
+          "cloth": 274,
+          "body": 0,
+          "leg": 40,
+          "foot": 20
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 829,
+        "perLayerVisibleAlpha32": {
+          "mouth": 98,
+          "hair": 509,
+          "face": 417,
+          "head": 8,
+          "cloth": 274,
+          "body": 0,
+          "leg": 40,
+          "foot": 20
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "mouth": 153,
+          "hair": 516,
+          "face": 185,
+          "head": 83,
+          "cloth": 158,
+          "body": 25,
+          "leg": 11,
+          "foot": 59
+        }
+      },
+      "solidSoleY": 79,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "front",
+      "position": 22,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1416,
+        "perLayerVisibleAlpha32": {
+          "mouth": 95,
+          "hair": 722,
+          "face": 286,
+          "head": 11,
+          "cloth": 267,
+          "body": 0,
+          "leg": 46,
+          "foot": 25
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 850,
+        "perLayerVisibleAlpha32": {
+          "mouth": 95,
+          "hair": 513,
+          "face": 442,
+          "head": 11,
+          "cloth": 267,
+          "body": 0,
+          "leg": 46,
+          "foot": 25
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "mouth": 197,
+          "hair": 523,
+          "face": 214,
+          "head": 85,
+          "cloth": 158,
+          "body": 25,
+          "leg": 21,
+          "foot": 59
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    },
+    {
+      "action": "walk",
+      "facing": "front",
+      "position": 23,
+      "baseOnly": {
+        "stockVisibleAlpha32": 1383,
+        "perLayerVisibleAlpha32": {
+          "mouth": 93,
+          "hair": 726,
+          "face": 299,
+          "head": 11,
+          "cloth": 230,
+          "body": 8,
+          "leg": 35,
+          "foot": 33
+        }
+      },
+      "baseAndOwnedHeadOverlays": {
+        "stockVisibleAlpha32": 821,
+        "perLayerVisibleAlpha32": {
+          "mouth": 93,
+          "hair": 517,
+          "face": 463,
+          "head": 11,
+          "cloth": 230,
+          "body": 8,
+          "leg": 35,
+          "foot": 33
+        }
+      },
+      "allOwned": {
+        "stockVisibleAlpha32": 0,
+        "perLayerVisibleAlpha32": {
+          "mouth": 187,
+          "hair": 525,
+          "face": 194,
+          "head": 80,
+          "cloth": 160,
+          "body": 25,
+          "leg": 25,
+          "foot": 68
+        }
+      },
+      "solidSoleY": 80,
+      "ownedBodyToBoots": true,
+      "ownedHeadToBody": true
+    }
+  ],
+  "ownedStandingPreview": {
+    "file": "assets/native-client-characters/player-pilot-v1/classics-lin-private-body-motion-v1/owned-role15-standing-preview.png",
+    "sha256": "96539f67cc5e47ad8b5eca84d99d6d95a62676ac92c35f9f4faf4476b7fb3138"
+  },
+  "ownedLocomotionPreview": {
+    "file": "assets/native-client-characters/player-pilot-v1/classics-lin-private-body-motion-v1/owned-role15-locomotion-preview.png",
+    "sha256": "a30ec52340e323561040dc579010b1a276062e4e81ae79720d315935e7ea4686"
+  }
+}
