@@ -24,6 +24,11 @@ VNET_ART = {
     'file': 'assets/native-client-ui/spring-native-shop-vnet-tab-v1/manifest.json',
     'sha256': '9707c8eddca7de0a8351715bf78d4ff0add6ff659dab31c47644787617a5d9c3',
 }
+BASKETBALL_ICON = 'res/uiRes/icon/eye/eye12.img'
+BASKETBALL_ART = {
+    'file': 'assets/native-client-ui/spring-native-inventory-basketball-v1/manifest.json',
+    'sha256': '9128aeebc5ea11143c81544d0ce418e0fa2a4ae7bddb2b75e651c5c6c578d914',
+}
 TRANSIENT_VERIFY_IMAGE = 'res/verify.bmp'
 CONDITIONAL_UI_AUDIT = HERE.parent / 'spring-native-ui-conditional-literals-v1/audit.py'
 
@@ -172,6 +177,21 @@ def verify_vnet_tab(codec, path):
         raise ValueError('The added VNET tab does not match the fixed native radio-button framing')
 
 
+def verify_basketball_icon(root, indexed):
+    path = inside(root, BASKETBALL_ICON)
+    if canonical(BASKETBALL_ICON) in indexed:
+        raise ValueError('An indexed path shadows the standalone basketball icon')
+    if not path.exists():
+        return 0
+    manifest = json.loads(checked(BASKETBALL_ART))
+    registry = (manifest['itemId'], manifest['resourceId'], canonical(manifest['nativePath']), manifest['storage'])
+    if registry != (3767, 12, canonical(BASKETBALL_ICON), 'loose'):
+        raise ValueError('The basketball icon registry entry differs')
+    if path.read_bytes() != checked(manifest['asset']):
+        raise ValueError('The installed basketball icon differs from the authored resource')
+    return 1
+
+
 def verify_client(root, images, receipt):
     root = root.resolve(strict=True)
     codec = runpy.run_path(str(ROOT / 'scripts/native-ui-format.py'))
@@ -210,6 +230,7 @@ def verify_client(root, images, receipt):
                 transient_present += 1
             elif name in indexed or path.exists():
                 raise ValueError(f'A formerly absent native UI path has appeared: {row["registeredPath"]}')
+        standalone_additions = verify_basketball_icon(root, indexed)
         for name, versions in receipt['passiveAssets'].items():
             if canonical(name) in indexed:
                 raise ValueError(f'An indexed path shadows a passive launch asset: {name}')
@@ -221,7 +242,8 @@ def verify_client(root, images, receipt):
     if idx.read_bytes() != idx_bytes or file_identity(pkg) != pkg_stat:
         raise ValueError('The client package or index changed during the audit')
     absent_count = len(receipt['absentQualifiedPaths'])-authored_additions-transient_present
-    print(f'Actual client: {len(images)} source-covered authored UI graphics, {authored_additions} added UI graphics, '
+    print(f'Actual client: {len(images)} source-covered authored UI graphics, '
+          f'{authored_additions + standalone_additions} added UI graphics, '
           f'{len(receipt["passiveAssets"])} passive assets, {transient_present} live-generated files, '
           f'{absent_count} absent qualified paths.')
 

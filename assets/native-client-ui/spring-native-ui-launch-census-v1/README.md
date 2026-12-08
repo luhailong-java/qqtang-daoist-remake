@@ -2,7 +2,7 @@
 
 指定客户端的 4,210 个原生界面图像均与已选原创资源的 SHA-256 一致，其中 772 个从 `object.pkg` 解包读回，3,438 个为散文件。清单包含 4,205 个 DIMG、2 个 TGA、2 个 GIF 和 1 个原生光标动画。回执另列 13 份界面脚本数据。 [回执](receipt.json) · [逐路径哈希表](graphics.tsv)
 
-商城 VNET 专区是从固定来源缺失路径中补装的一张两态图。指定客户端累计读回 4,211 张原创界面图，其中 4,210 张为原始清单覆盖，VNET 标签作为新增路径单独计数。 [商城 VNET 路由及装配回执](../spring-native-shop-vnet-tab-v1/README.md)
+另有两张原创图接入固定包中缺失的已登记路径。VNET 专区使用普通和选中两态标签，物品 3767 使用商城、库存和交易共用的篮球图标。与固定清单的 4,210 张合计读回 4,212 张。 [商城 VNET 路由及装配回执](../spring-native-shop-vnet-tab-v1/README.md) · [篮球图标路由及装配回执](../spring-native-inventory-basketball-v1/README.md)
 
 剩余八条条件路径另有逐项取证。登录验证图 `res/verify.bmp` 出现时，核验只读其文件头并单独计为运行时生成文件。隐藏模板、方向变体和临时文件仍按各自路径检查，指南和婚礼界面的切换顺序待实机验收。 [条件路径核验](../spring-native-ui-conditional-literals-v1/README.md)
 
