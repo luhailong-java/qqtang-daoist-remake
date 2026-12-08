@@ -1,0 +1,2649 @@
+{
+  "schemaVersion": 1,
+  "newWorldIdentity": "Original moonflame gourd growth for Pet25058",
+  "registeredPetTypes": {
+    "25058": {
+      "1": 100,
+      "4": 97,
+      "7": 98
+    }
+  },
+  "configurationSources": {
+    "config/PetCfg.ini": "2be70df5e4f0878a04fb10c553fe3f34232ddea2cab9721ac9a58e8ac351ab0d",
+    "config/DealProp2.xml": "7a85c000673dd0ba50757c72f948bd52ffe398248d1a8a1b6098d464aa3d0d53",
+    "config/Commodity.ini": "8a589a1251dd7a32fc32de08f1740ed7195f7945d281d062e91ab90b0d95964b",
+    "object/itemCFG.py": "7ed2f6e1a325aa1a147ed32e19fd7e7ea04d4cc835866024f2ba5aa9947cbcf0",
+    "QQTSection.dll": "3121d24f1652a57a6ed80791326bdc67ab303fa04c43e0ae5d3413e27d9ebf44",
+    "Client.exe": "670af4f24b3db6bac030a61d628cedc8e4522468f4ef4cb88a2239ad6b946f74",
+    "res/uiRes/uiSelRoom.pyc": "ee192f1559429bce3a1cf432df128f22b84ce4d41c5fa12ba89c0d22507f3296"
+  },
+  "actualOriginalStyleReferences": {
+    "luminousFlameBody": {
+      "file": "assets/items/petcards/icons/28017-light-flame-spirit-card.png",
+      "sha256": "daac85fd18a1d4c4feb0c09e85f29cd6d1f744e56c1db3198d38e34993f07c1a"
+    },
+    "warmGoldAndGourdRibs": {
+      "file": "assets/items/eye-adornments/icons/4421-red-gourd-festival-lantern.png",
+      "sha256": "16cd727d445c57235b0315bad9629430a988245d7e4ece322b6a04e4f95b1096"
+    },
+    "authoredAngles": {
+      "file": "assets/native-client-world/spring-native-pet-growth-moonflame-gourd-v1/master.png",
+      "sha256": "3cd1aaffb089a36af8ffc0bcf8b6b7eecad255a50f389859edda9d218682f2d1"
+    }
+  },
+  "historicalItemIdentityClaimed": false,
+  "replacementFrames": [
+    {
+      "nativePath": "object/pet/pet97_stand.img",
+      "frames": [
+        {
+          "index": 0,
+          "direction": "east",
+          "nativeRepeatOf": 0,
+          "sourceBodyBounds": [
+            0,
+            0,
+            32,
+            54
+          ],
+          "replacementBodyBounds": [
+            0,
+            0,
+            32,
+            53
+          ],
+          "shadowBounds": [
+            4,
+            63,
+            32,
+            73
+          ],
+          "nativeFrameOffset": [
+            34,
+            13
+          ]
+        },
+        {
+          "index": 1,
+          "direction": "east",
+          "nativeRepeatOf": 1,
+          "sourceBodyBounds": [
+            0,
+            8,
+            33,
+            62
+          ],
+          "replacementBodyBounds": [
+            0,
+            8,
+            33,
+            61
+          ],
+          "shadowBounds": [
+            2,
+            68,
+            34,
+            80
+          ],
+          "nativeFrameOffset": [
+            34,
+            7
+          ]
+        },
+        {
+          "index": 2,
+          "direction": "east",
+          "nativeRepeatOf": 2,
+          "sourceBodyBounds": [
+            0,
+            5,
+            33,
+            64
+          ],
+          "replacementBodyBounds": [
+            0,
+            5,
+            33,
+            63
+          ],
+          "shadowBounds": [
+            1,
+            69,
+            35,
+            81
+          ],
+          "nativeFrameOffset": [
+            34,
+            6
+          ]
+        },
+        {
+          "index": 3,
+          "direction": "east",
+          "nativeRepeatOf": 3,
+          "sourceBodyBounds": [
+            0,
+            8,
+            33,
+            63
+          ],
+          "replacementBodyBounds": [
+            0,
+            8,
+            32,
+            62
+          ],
+          "shadowBounds": [
+            4,
+            71,
+            32,
+            81
+          ],
+          "nativeFrameOffset": [
+            34,
+            5
+          ]
+        },
+        {
+          "index": 4,
+          "direction": "east",
+          "nativeRepeatOf": 4,
+          "sourceBodyBounds": [
+            0,
+            9,
+            31,
+            65
+          ],
+          "replacementBodyBounds": [
+            0,
+            9,
+            31,
+            64
+          ],
+          "shadowBounds": [
+            6,
+            74,
+            30,
+            82
+          ],
+          "nativeFrameOffset": [
+            34,
+            3
+          ]
+        },
+        {
+          "index": 5,
+          "direction": "east",
+          "nativeRepeatOf": 5,
+          "sourceBodyBounds": [
+            1,
+            3,
+            33,
+            58
+          ],
+          "replacementBodyBounds": [
+            1,
+            4,
+            33,
+            57
+          ],
+          "shadowBounds": [
+            6,
+            69,
+            29,
+            77
+          ],
+          "nativeFrameOffset": [
+            34,
+            8
+          ]
+        },
+        {
+          "index": 6,
+          "direction": "north",
+          "nativeRepeatOf": 6,
+          "sourceBodyBounds": [
+            0,
+            1,
+            38,
+            55
+          ],
+          "replacementBodyBounds": [
+            1,
+            1,
+            37,
+            54
+          ],
+          "shadowBounds": [
+            5,
+            63,
+            33,
+            73
+          ],
+          "nativeFrameOffset": [
+            29,
+            13
+          ]
+        },
+        {
+          "index": 7,
+          "direction": "north",
+          "nativeRepeatOf": 7,
+          "sourceBodyBounds": [
+            0,
+            0,
+            38,
+            54
+          ],
+          "replacementBodyBounds": [
+            1,
+            0,
+            37,
+            53
+          ],
+          "shadowBounds": [
+            3,
+            61,
+            35,
+            73
+          ],
+          "nativeFrameOffset": [
+            29,
+            14
+          ]
+        },
+        {
+          "index": 8,
+          "direction": "north",
+          "nativeRepeatOf": 8,
+          "sourceBodyBounds": [
+            0,
+            4,
+            39,
+            62
+          ],
+          "replacementBodyBounds": [
+            1,
+            4,
+            39,
+            61
+          ],
+          "shadowBounds": [
+            2,
+            67,
+            36,
+            79
+          ],
+          "nativeFrameOffset": [
+            29,
+            8
+          ]
+        },
+        {
+          "index": 9,
+          "direction": "north",
+          "nativeRepeatOf": 9,
+          "sourceBodyBounds": [
+            0,
+            5,
+            38,
+            64
+          ],
+          "replacementBodyBounds": [
+            1,
+            5,
+            37,
+            63
+          ],
+          "shadowBounds": [
+            5,
+            72,
+            33,
+            82
+          ],
+          "nativeFrameOffset": [
+            29,
+            4
+          ]
+        },
+        {
+          "index": 10,
+          "direction": "north",
+          "nativeRepeatOf": 10,
+          "sourceBodyBounds": [
+            0,
+            8,
+            39,
+            63
+          ],
+          "replacementBodyBounds": [
+            1,
+            8,
+            38,
+            62
+          ],
+          "shadowBounds": [
+            7,
+            73,
+            31,
+            81
+          ],
+          "nativeFrameOffset": [
+            29,
+            4
+          ]
+        },
+        {
+          "index": 11,
+          "direction": "north",
+          "nativeRepeatOf": 11,
+          "sourceBodyBounds": [
+            0,
+            9,
+            39,
+            65
+          ],
+          "replacementBodyBounds": [
+            2,
+            10,
+            38,
+            64
+          ],
+          "shadowBounds": [
+            8,
+            75,
+            31,
+            83
+          ],
+          "nativeFrameOffset": [
+            29,
+            2
+          ]
+        },
+        {
+          "index": 12,
+          "direction": "west",
+          "nativeRepeatOf": 12,
+          "sourceBodyBounds": [
+            0,
+            0,
+            32,
+            54
+          ],
+          "replacementBodyBounds": [
+            0,
+            0,
+            32,
+            53
+          ],
+          "shadowBounds": [
+            0,
+            63,
+            28,
+            73
+          ],
+          "nativeFrameOffset": [
+            34,
+            13
+          ]
+        },
+        {
+          "index": 13,
+          "direction": "west",
+          "nativeRepeatOf": 13,
+          "sourceBodyBounds": [
+            1,
+            8,
+            34,
+            62
+          ],
+          "replacementBodyBounds": [
+            1,
+            8,
+            34,
+            61
+          ],
+          "shadowBounds": [
+            0,
+            68,
+            32,
+            80
+          ],
+          "nativeFrameOffset": [
+            32,
+            7
+          ]
+        },
+        {
+          "index": 14,
+          "direction": "west",
+          "nativeRepeatOf": 14,
+          "sourceBodyBounds": [
+            2,
+            5,
+            35,
+            64
+          ],
+          "replacementBodyBounds": [
+            2,
+            5,
+            35,
+            63
+          ],
+          "shadowBounds": [
+            0,
+            69,
+            34,
+            81
+          ],
+          "nativeFrameOffset": [
+            31,
+            6
+          ]
+        },
+        {
+          "index": 15,
+          "direction": "west",
+          "nativeRepeatOf": 15,
+          "sourceBodyBounds": [
+            0,
+            8,
+            33,
+            63
+          ],
+          "replacementBodyBounds": [
+            1,
+            8,
+            33,
+            62
+          ],
+          "shadowBounds": [
+            1,
+            71,
+            29,
+            81
+          ],
+          "nativeFrameOffset": [
+            33,
+            5
+          ]
+        },
+        {
+          "index": 16,
+          "direction": "west",
+          "nativeRepeatOf": 16,
+          "sourceBodyBounds": [
+            0,
+            9,
+            31,
+            65
+          ],
+          "replacementBodyBounds": [
+            0,
+            9,
+            31,
+            64
+          ],
+          "shadowBounds": [
+            1,
+            74,
+            25,
+            82
+          ],
+          "nativeFrameOffset": [
+            35,
+            3
+          ]
+        },
+        {
+          "index": 17,
+          "direction": "west",
+          "nativeRepeatOf": 17,
+          "sourceBodyBounds": [
+            0,
+            3,
+            32,
+            58
+          ],
+          "replacementBodyBounds": [
+            0,
+            4,
+            32,
+            57
+          ],
+          "shadowBounds": [
+            4,
+            69,
+            27,
+            77
+          ],
+          "nativeFrameOffset": [
+            33,
+            8
+          ]
+        },
+        {
+          "index": 18,
+          "direction": "south",
+          "nativeRepeatOf": 18,
+          "sourceBodyBounds": [
+            0,
+            1,
+            38,
+            55
+          ],
+          "replacementBodyBounds": [
+            2,
+            1,
+            38,
+            54
+          ],
+          "shadowBounds": [
+            4,
+            63,
+            32,
+            73
+          ],
+          "nativeFrameOffset": [
+            30,
+            13
+          ]
+        },
+        {
+          "index": 19,
+          "direction": "south",
+          "nativeRepeatOf": 19,
+          "sourceBodyBounds": [
+            0,
+            0,
+            38,
+            54
+          ],
+          "replacementBodyBounds": [
+            1,
+            0,
+            38,
+            53
+          ],
+          "shadowBounds": [
+            2,
+            61,
+            34,
+            73
+          ],
+          "nativeFrameOffset": [
+            30,
+            14
+          ]
+        },
+        {
+          "index": 20,
+          "direction": "south",
+          "nativeRepeatOf": 20,
+          "sourceBodyBounds": [
+            0,
+            4,
+            39,
+            62
+          ],
+          "replacementBodyBounds": [
+            1,
+            4,
+            39,
+            61
+          ],
+          "shadowBounds": [
+            2,
+            67,
+            36,
+            79
+          ],
+          "nativeFrameOffset": [
+            29,
+            8
+          ]
+        },
+        {
+          "index": 21,
+          "direction": "south",
+          "nativeRepeatOf": 21,
+          "sourceBodyBounds": [
+            0,
+            5,
+            38,
+            64
+          ],
+          "replacementBodyBounds": [
+            1,
+            5,
+            38,
+            63
+          ],
+          "shadowBounds": [
+            4,
+            72,
+            32,
+            82
+          ],
+          "nativeFrameOffset": [
+            30,
+            4
+          ]
+        },
+        {
+          "index": 22,
+          "direction": "south",
+          "nativeRepeatOf": 22,
+          "sourceBodyBounds": [
+            0,
+            8,
+            39,
+            63
+          ],
+          "replacementBodyBounds": [
+            2,
+            8,
+            38,
+            62
+          ],
+          "shadowBounds": [
+            7,
+            73,
+            31,
+            81
+          ],
+          "nativeFrameOffset": [
+            29,
+            4
+          ]
+        },
+        {
+          "index": 23,
+          "direction": "south",
+          "nativeRepeatOf": 23,
+          "sourceBodyBounds": [
+            0,
+            9,
+            39,
+            65
+          ],
+          "replacementBodyBounds": [
+            2,
+            9,
+            39,
+            64
+          ],
+          "shadowBounds": [
+            8,
+            75,
+            31,
+            83
+          ],
+          "nativeFrameOffset": [
+            29,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "nativePath": "object/pet/pet97_walk.img",
+      "frames": [
+        {
+          "index": 0,
+          "direction": "east",
+          "nativeRepeatOf": 0,
+          "sourceBodyBounds": [
+            0,
+            0,
+            32,
+            54
+          ],
+          "replacementBodyBounds": [
+            0,
+            0,
+            32,
+            53
+          ],
+          "shadowBounds": [
+            4,
+            63,
+            32,
+            73
+          ],
+          "nativeFrameOffset": [
+            34,
+            13
+          ]
+        },
+        {
+          "index": 1,
+          "direction": "east",
+          "nativeRepeatOf": 1,
+          "sourceBodyBounds": [
+            0,
+            8,
+            33,
+            62
+          ],
+          "replacementBodyBounds": [
+            0,
+            8,
+            33,
+            61
+          ],
+          "shadowBounds": [
+            2,
+            68,
+            34,
+            80
+          ],
+          "nativeFrameOffset": [
+            34,
+            7
+          ]
+        },
+        {
+          "index": 2,
+          "direction": "east",
+          "nativeRepeatOf": 2,
+          "sourceBodyBounds": [
+            0,
+            5,
+            33,
+            64
+          ],
+          "replacementBodyBounds": [
+            0,
+            5,
+            33,
+            63
+          ],
+          "shadowBounds": [
+            1,
+            69,
+            35,
+            81
+          ],
+          "nativeFrameOffset": [
+            34,
+            6
+          ]
+        },
+        {
+          "index": 3,
+          "direction": "east",
+          "nativeRepeatOf": 3,
+          "sourceBodyBounds": [
+            0,
+            8,
+            33,
+            63
+          ],
+          "replacementBodyBounds": [
+            0,
+            8,
+            32,
+            62
+          ],
+          "shadowBounds": [
+            4,
+            71,
+            32,
+            81
+          ],
+          "nativeFrameOffset": [
+            34,
+            5
+          ]
+        },
+        {
+          "index": 4,
+          "direction": "east",
+          "nativeRepeatOf": 4,
+          "sourceBodyBounds": [
+            0,
+            9,
+            31,
+            65
+          ],
+          "replacementBodyBounds": [
+            0,
+            9,
+            31,
+            64
+          ],
+          "shadowBounds": [
+            6,
+            74,
+            30,
+            82
+          ],
+          "nativeFrameOffset": [
+            34,
+            3
+          ]
+        },
+        {
+          "index": 5,
+          "direction": "east",
+          "nativeRepeatOf": 5,
+          "sourceBodyBounds": [
+            1,
+            3,
+            33,
+            58
+          ],
+          "replacementBodyBounds": [
+            1,
+            4,
+            33,
+            57
+          ],
+          "shadowBounds": [
+            6,
+            69,
+            29,
+            77
+          ],
+          "nativeFrameOffset": [
+            34,
+            8
+          ]
+        },
+        {
+          "index": 6,
+          "direction": "north",
+          "nativeRepeatOf": 6,
+          "sourceBodyBounds": [
+            0,
+            1,
+            38,
+            55
+          ],
+          "replacementBodyBounds": [
+            1,
+            2,
+            37,
+            54
+          ],
+          "shadowBounds": [
+            5,
+            63,
+            33,
+            73
+          ],
+          "nativeFrameOffset": [
+            29,
+            13
+          ]
+        },
+        {
+          "index": 7,
+          "direction": "north",
+          "nativeRepeatOf": 7,
+          "sourceBodyBounds": [
+            0,
+            0,
+            38,
+            54
+          ],
+          "replacementBodyBounds": [
+            1,
+            0,
+            38,
+            53
+          ],
+          "shadowBounds": [
+            3,
+            61,
+            35,
+            73
+          ],
+          "nativeFrameOffset": [
+            29,
+            14
+          ]
+        },
+        {
+          "index": 8,
+          "direction": "north",
+          "nativeRepeatOf": 8,
+          "sourceBodyBounds": [
+            0,
+            4,
+            39,
+            62
+          ],
+          "replacementBodyBounds": [
+            1,
+            4,
+            38,
+            61
+          ],
+          "shadowBounds": [
+            2,
+            67,
+            36,
+            79
+          ],
+          "nativeFrameOffset": [
+            29,
+            8
+          ]
+        },
+        {
+          "index": 9,
+          "direction": "north",
+          "nativeRepeatOf": 9,
+          "sourceBodyBounds": [
+            0,
+            5,
+            38,
+            64
+          ],
+          "replacementBodyBounds": [
+            1,
+            5,
+            37,
+            63
+          ],
+          "shadowBounds": [
+            5,
+            72,
+            33,
+            82
+          ],
+          "nativeFrameOffset": [
+            29,
+            4
+          ]
+        },
+        {
+          "index": 10,
+          "direction": "north",
+          "nativeRepeatOf": 10,
+          "sourceBodyBounds": [
+            0,
+            8,
+            39,
+            63
+          ],
+          "replacementBodyBounds": [
+            1,
+            8,
+            38,
+            62
+          ],
+          "shadowBounds": [
+            7,
+            73,
+            31,
+            81
+          ],
+          "nativeFrameOffset": [
+            29,
+            4
+          ]
+        },
+        {
+          "index": 11,
+          "direction": "north",
+          "nativeRepeatOf": 11,
+          "sourceBodyBounds": [
+            0,
+            9,
+            39,
+            65
+          ],
+          "replacementBodyBounds": [
+            1,
+            10,
+            39,
+            64
+          ],
+          "shadowBounds": [
+            8,
+            75,
+            31,
+            83
+          ],
+          "nativeFrameOffset": [
+            29,
+            2
+          ]
+        },
+        {
+          "index": 12,
+          "direction": "west",
+          "nativeRepeatOf": 12,
+          "sourceBodyBounds": [
+            0,
+            0,
+            32,
+            54
+          ],
+          "replacementBodyBounds": [
+            0,
+            0,
+            32,
+            53
+          ],
+          "shadowBounds": [
+            0,
+            63,
+            28,
+            73
+          ],
+          "nativeFrameOffset": [
+            34,
+            13
+          ]
+        },
+        {
+          "index": 13,
+          "direction": "west",
+          "nativeRepeatOf": 13,
+          "sourceBodyBounds": [
+            1,
+            8,
+            34,
+            62
+          ],
+          "replacementBodyBounds": [
+            1,
+            8,
+            34,
+            61
+          ],
+          "shadowBounds": [
+            0,
+            68,
+            32,
+            80
+          ],
+          "nativeFrameOffset": [
+            32,
+            7
+          ]
+        },
+        {
+          "index": 14,
+          "direction": "west",
+          "nativeRepeatOf": 14,
+          "sourceBodyBounds": [
+            2,
+            5,
+            35,
+            64
+          ],
+          "replacementBodyBounds": [
+            2,
+            5,
+            35,
+            63
+          ],
+          "shadowBounds": [
+            0,
+            69,
+            34,
+            81
+          ],
+          "nativeFrameOffset": [
+            31,
+            6
+          ]
+        },
+        {
+          "index": 15,
+          "direction": "west",
+          "nativeRepeatOf": 15,
+          "sourceBodyBounds": [
+            0,
+            8,
+            33,
+            63
+          ],
+          "replacementBodyBounds": [
+            1,
+            8,
+            33,
+            62
+          ],
+          "shadowBounds": [
+            1,
+            71,
+            29,
+            81
+          ],
+          "nativeFrameOffset": [
+            33,
+            5
+          ]
+        },
+        {
+          "index": 16,
+          "direction": "west",
+          "nativeRepeatOf": 16,
+          "sourceBodyBounds": [
+            0,
+            9,
+            31,
+            65
+          ],
+          "replacementBodyBounds": [
+            0,
+            9,
+            31,
+            64
+          ],
+          "shadowBounds": [
+            1,
+            74,
+            25,
+            82
+          ],
+          "nativeFrameOffset": [
+            35,
+            3
+          ]
+        },
+        {
+          "index": 17,
+          "direction": "west",
+          "nativeRepeatOf": 17,
+          "sourceBodyBounds": [
+            0,
+            3,
+            32,
+            58
+          ],
+          "replacementBodyBounds": [
+            0,
+            4,
+            32,
+            57
+          ],
+          "shadowBounds": [
+            4,
+            69,
+            27,
+            77
+          ],
+          "nativeFrameOffset": [
+            33,
+            8
+          ]
+        },
+        {
+          "index": 18,
+          "direction": "south",
+          "nativeRepeatOf": 18,
+          "sourceBodyBounds": [
+            0,
+            1,
+            38,
+            55
+          ],
+          "replacementBodyBounds": [
+            2,
+            1,
+            38,
+            54
+          ],
+          "shadowBounds": [
+            4,
+            63,
+            32,
+            73
+          ],
+          "nativeFrameOffset": [
+            30,
+            13
+          ]
+        },
+        {
+          "index": 19,
+          "direction": "south",
+          "nativeRepeatOf": 19,
+          "sourceBodyBounds": [
+            0,
+            0,
+            38,
+            54
+          ],
+          "replacementBodyBounds": [
+            1,
+            0,
+            38,
+            53
+          ],
+          "shadowBounds": [
+            2,
+            61,
+            34,
+            73
+          ],
+          "nativeFrameOffset": [
+            30,
+            14
+          ]
+        },
+        {
+          "index": 20,
+          "direction": "south",
+          "nativeRepeatOf": 20,
+          "sourceBodyBounds": [
+            0,
+            4,
+            39,
+            62
+          ],
+          "replacementBodyBounds": [
+            1,
+            4,
+            39,
+            61
+          ],
+          "shadowBounds": [
+            2,
+            67,
+            36,
+            79
+          ],
+          "nativeFrameOffset": [
+            29,
+            8
+          ]
+        },
+        {
+          "index": 21,
+          "direction": "south",
+          "nativeRepeatOf": 21,
+          "sourceBodyBounds": [
+            0,
+            5,
+            38,
+            64
+          ],
+          "replacementBodyBounds": [
+            1,
+            5,
+            38,
+            63
+          ],
+          "shadowBounds": [
+            4,
+            72,
+            32,
+            82
+          ],
+          "nativeFrameOffset": [
+            30,
+            4
+          ]
+        },
+        {
+          "index": 22,
+          "direction": "south",
+          "nativeRepeatOf": 22,
+          "sourceBodyBounds": [
+            0,
+            8,
+            39,
+            63
+          ],
+          "replacementBodyBounds": [
+            2,
+            8,
+            38,
+            62
+          ],
+          "shadowBounds": [
+            7,
+            73,
+            31,
+            81
+          ],
+          "nativeFrameOffset": [
+            29,
+            4
+          ]
+        },
+        {
+          "index": 23,
+          "direction": "south",
+          "nativeRepeatOf": 23,
+          "sourceBodyBounds": [
+            0,
+            9,
+            39,
+            65
+          ],
+          "replacementBodyBounds": [
+            2,
+            9,
+            39,
+            63
+          ],
+          "shadowBounds": [
+            8,
+            75,
+            31,
+            83
+          ],
+          "nativeFrameOffset": [
+            29,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "nativePath": "object/pet/pet98_stand.img",
+      "frames": [
+        {
+          "index": 0,
+          "direction": "east",
+          "nativeRepeatOf": 0,
+          "sourceBodyBounds": [
+            0,
+            0,
+            67,
+            61
+          ],
+          "replacementBodyBounds": [
+            0,
+            0,
+            66,
+            60
+          ],
+          "shadowBounds": [
+            17,
+            65,
+            59,
+            83
+          ],
+          "nativeFrameOffset": [
+            11,
+            4
+          ]
+        },
+        {
+          "index": 1,
+          "direction": "east",
+          "nativeRepeatOf": 1,
+          "sourceBodyBounds": [
+            0,
+            0,
+            67,
+            61
+          ],
+          "replacementBodyBounds": [
+            1,
+            1,
+            67,
+            60
+          ],
+          "shadowBounds": [
+            12,
+            63,
+            64,
+            83
+          ],
+          "nativeFrameOffset": [
+            11,
+            5
+          ]
+        },
+        {
+          "index": 2,
+          "direction": "east",
+          "nativeRepeatOf": 2,
+          "sourceBodyBounds": [
+            0,
+            3,
+            69,
+            64
+          ],
+          "replacementBodyBounds": [
+            1,
+            3,
+            69,
+            63
+          ],
+          "shadowBounds": [
+            12,
+            65,
+            66,
+            85
+          ],
+          "nativeFrameOffset": [
+            10,
+            3
+          ]
+        },
+        {
+          "index": 3,
+          "direction": "east",
+          "nativeRepeatOf": 3,
+          "sourceBodyBounds": [
+            0,
+            1,
+            68,
+            62
+          ],
+          "replacementBodyBounds": [
+            1,
+            2,
+            68,
+            61
+          ],
+          "shadowBounds": [
+            18,
+            66,
+            60,
+            84
+          ],
+          "nativeFrameOffset": [
+            10,
+            3
+          ]
+        },
+        {
+          "index": 4,
+          "direction": "east",
+          "nativeRepeatOf": 4,
+          "sourceBodyBounds": [
+            0,
+            0,
+            71,
+            61
+          ],
+          "replacementBodyBounds": [
+            0,
+            0,
+            70,
+            60
+          ],
+          "shadowBounds": [
+            21,
+            68,
+            61,
+            82
+          ],
+          "nativeFrameOffset": [
+            8,
+            3
+          ]
+        },
+        {
+          "index": 5,
+          "direction": "east",
+          "nativeRepeatOf": 5,
+          "sourceBodyBounds": [
+            0,
+            0,
+            69,
+            61
+          ],
+          "replacementBodyBounds": [
+            1,
+            1,
+            68,
+            60
+          ],
+          "shadowBounds": [
+            19,
+            69,
+            59,
+            83
+          ],
+          "nativeFrameOffset": [
+            10,
+            2
+          ]
+        },
+        {
+          "index": 6,
+          "direction": "north",
+          "nativeRepeatOf": 6,
+          "sourceBodyBounds": [
+            0,
+            0,
+            69,
+            61
+          ],
+          "replacementBodyBounds": [
+            0,
+            1,
+            69,
+            60
+          ],
+          "shadowBounds": [
+            15,
+            64,
+            57,
+            82
+          ],
+          "nativeFrameOffset": [
+            14,
+            5
+          ]
+        },
+        {
+          "index": 7,
+          "direction": "north",
+          "nativeRepeatOf": 7,
+          "sourceBodyBounds": [
+            0,
+            0,
+            69,
+            61
+          ],
+          "replacementBodyBounds": [
+            0,
+            0,
+            69,
+            60
+          ],
+          "shadowBounds": [
+            10,
+            62,
+            62,
+            82
+          ],
+          "nativeFrameOffset": [
+            14,
+            6
+          ]
+        },
+        {
+          "index": 8,
+          "direction": "north",
+          "nativeRepeatOf": 8,
+          "sourceBodyBounds": [
+            0,
+            3,
+            69,
+            64
+          ],
+          "replacementBodyBounds": [
+            1,
+            3,
+            69,
+            63
+          ],
+          "shadowBounds": [
+            9,
+            64,
+            63,
+            84
+          ],
+          "nativeFrameOffset": [
+            14,
+            4
+          ]
+        },
+        {
+          "index": 9,
+          "direction": "north",
+          "nativeRepeatOf": 9,
+          "sourceBodyBounds": [
+            0,
+            1,
+            69,
+            62
+          ],
+          "replacementBodyBounds": [
+            0,
+            1,
+            69,
+            61
+          ],
+          "shadowBounds": [
+            15,
+            65,
+            57,
+            83
+          ],
+          "nativeFrameOffset": [
+            14,
+            4
+          ]
+        },
+        {
+          "index": 10,
+          "direction": "north",
+          "nativeRepeatOf": 10,
+          "sourceBodyBounds": [
+            0,
+            0,
+            69,
+            61
+          ],
+          "replacementBodyBounds": [
+            0,
+            1,
+            69,
+            60
+          ],
+          "shadowBounds": [
+            16,
+            67,
+            56,
+            81
+          ],
+          "nativeFrameOffset": [
+            14,
+            4
+          ]
+        },
+        {
+          "index": 11,
+          "direction": "north",
+          "nativeRepeatOf": 11,
+          "sourceBodyBounds": [
+            0,
+            0,
+            69,
+            61
+          ],
+          "replacementBodyBounds": [
+            0,
+            1,
+            69,
+            60
+          ],
+          "shadowBounds": [
+            16,
+            68,
+            56,
+            82
+          ],
+          "nativeFrameOffset": [
+            14,
+            3
+          ]
+        },
+        {
+          "index": 12,
+          "direction": "west",
+          "nativeRepeatOf": 12,
+          "sourceBodyBounds": [
+            0,
+            0,
+            67,
+            61
+          ],
+          "replacementBodyBounds": [
+            1,
+            0,
+            67,
+            60
+          ],
+          "shadowBounds": [
+            8,
+            65,
+            50,
+            83
+          ],
+          "nativeFrameOffset": [
+            22,
+            4
+          ]
+        },
+        {
+          "index": 13,
+          "direction": "west",
+          "nativeRepeatOf": 13,
+          "sourceBodyBounds": [
+            0,
+            0,
+            67,
+            61
+          ],
+          "replacementBodyBounds": [
+            0,
+            1,
+            66,
+            60
+          ],
+          "shadowBounds": [
+            3,
+            63,
+            55,
+            83
+          ],
+          "nativeFrameOffset": [
+            22,
+            5
+          ]
+        },
+        {
+          "index": 14,
+          "direction": "west",
+          "nativeRepeatOf": 14,
+          "sourceBodyBounds": [
+            0,
+            3,
+            69,
+            64
+          ],
+          "replacementBodyBounds": [
+            0,
+            3,
+            68,
+            63
+          ],
+          "shadowBounds": [
+            3,
+            65,
+            57,
+            85
+          ],
+          "nativeFrameOffset": [
+            21,
+            3
+          ]
+        },
+        {
+          "index": 15,
+          "direction": "west",
+          "nativeRepeatOf": 15,
+          "sourceBodyBounds": [
+            0,
+            1,
+            68,
+            62
+          ],
+          "replacementBodyBounds": [
+            0,
+            2,
+            67,
+            61
+          ],
+          "shadowBounds": [
+            8,
+            66,
+            50,
+            84
+          ],
+          "nativeFrameOffset": [
+            22,
+            3
+          ]
+        },
+        {
+          "index": 16,
+          "direction": "west",
+          "nativeRepeatOf": 16,
+          "sourceBodyBounds": [
+            0,
+            0,
+            71,
+            61
+          ],
+          "replacementBodyBounds": [
+            1,
+            0,
+            71,
+            60
+          ],
+          "shadowBounds": [
+            10,
+            68,
+            50,
+            82
+          ],
+          "nativeFrameOffset": [
+            21,
+            3
+          ]
+        },
+        {
+          "index": 17,
+          "direction": "west",
+          "nativeRepeatOf": 17,
+          "sourceBodyBounds": [
+            0,
+            0,
+            69,
+            61
+          ],
+          "replacementBodyBounds": [
+            1,
+            1,
+            68,
+            60
+          ],
+          "shadowBounds": [
+            10,
+            69,
+            50,
+            83
+          ],
+          "nativeFrameOffset": [
+            21,
+            2
+          ]
+        },
+        {
+          "index": 18,
+          "direction": "south",
+          "nativeRepeatOf": 18,
+          "sourceBodyBounds": [
+            0,
+            0,
+            64,
+            61
+          ],
+          "replacementBodyBounds": [
+            0,
+            0,
+            64,
+            60
+          ],
+          "shadowBounds": [
+            11,
+            65,
+            53,
+            83
+          ],
+          "nativeFrameOffset": [
+            19,
+            4
+          ]
+        },
+        {
+          "index": 19,
+          "direction": "south",
+          "nativeRepeatOf": 19,
+          "sourceBodyBounds": [
+            0,
+            1,
+            64,
+            63
+          ],
+          "replacementBodyBounds": [
+            0,
+            2,
+            64,
+            62
+          ],
+          "shadowBounds": [
+            6,
+            65,
+            58,
+            85
+          ],
+          "nativeFrameOffset": [
+            19,
+            3
+          ]
+        },
+        {
+          "index": 20,
+          "direction": "south",
+          "nativeRepeatOf": 20,
+          "sourceBodyBounds": [
+            0,
+            4,
+            64,
+            67
+          ],
+          "replacementBodyBounds": [
+            0,
+            5,
+            64,
+            66
+          ],
+          "shadowBounds": [
+            5,
+            68,
+            59,
+            88
+          ],
+          "nativeFrameOffset": [
+            19,
+            0
+          ]
+        },
+        {
+          "index": 21,
+          "direction": "south",
+          "nativeRepeatOf": 21,
+          "sourceBodyBounds": [
+            0,
+            3,
+            64,
+            65
+          ],
+          "replacementBodyBounds": [
+            0,
+            4,
+            64,
+            64
+          ],
+          "shadowBounds": [
+            11,
+            69,
+            53,
+            87
+          ],
+          "nativeFrameOffset": [
+            19,
+            0
+          ]
+        },
+        {
+          "index": 22,
+          "direction": "south",
+          "nativeRepeatOf": 22,
+          "sourceBodyBounds": [
+            0,
+            2,
+            64,
+            63
+          ],
+          "replacementBodyBounds": [
+            0,
+            3,
+            64,
+            62
+          ],
+          "shadowBounds": [
+            12,
+            70,
+            52,
+            84
+          ],
+          "nativeFrameOffset": [
+            19,
+            1
+          ]
+        },
+        {
+          "index": 23,
+          "direction": "south",
+          "nativeRepeatOf": 23,
+          "sourceBodyBounds": [
+            0,
+            1,
+            64,
+            62
+          ],
+          "replacementBodyBounds": [
+            0,
+            1,
+            64,
+            61
+          ],
+          "shadowBounds": [
+            12,
+            70,
+            52,
+            84
+          ],
+          "nativeFrameOffset": [
+            19,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "nativePath": "object/pet/pet98_walk.img",
+      "frames": [
+        {
+          "index": 0,
+          "direction": "east",
+          "nativeRepeatOf": 0,
+          "sourceBodyBounds": [
+            0,
+            0,
+            67,
+            61
+          ],
+          "replacementBodyBounds": [
+            0,
+            0,
+            66,
+            60
+          ],
+          "shadowBounds": [
+            17,
+            65,
+            59,
+            83
+          ],
+          "nativeFrameOffset": [
+            11,
+            4
+          ]
+        },
+        {
+          "index": 1,
+          "direction": "east",
+          "nativeRepeatOf": 1,
+          "sourceBodyBounds": [
+            0,
+            0,
+            67,
+            61
+          ],
+          "replacementBodyBounds": [
+            1,
+            1,
+            67,
+            60
+          ],
+          "shadowBounds": [
+            12,
+            63,
+            64,
+            83
+          ],
+          "nativeFrameOffset": [
+            11,
+            5
+          ]
+        },
+        {
+          "index": 2,
+          "direction": "east",
+          "nativeRepeatOf": 2,
+          "sourceBodyBounds": [
+            0,
+            3,
+            69,
+            64
+          ],
+          "replacementBodyBounds": [
+            1,
+            4,
+            69,
+            63
+          ],
+          "shadowBounds": [
+            12,
+            65,
+            66,
+            85
+          ],
+          "nativeFrameOffset": [
+            10,
+            3
+          ]
+        },
+        {
+          "index": 3,
+          "direction": "east",
+          "nativeRepeatOf": 3,
+          "sourceBodyBounds": [
+            0,
+            1,
+            68,
+            62
+          ],
+          "replacementBodyBounds": [
+            1,
+            1,
+            68,
+            61
+          ],
+          "shadowBounds": [
+            18,
+            66,
+            60,
+            84
+          ],
+          "nativeFrameOffset": [
+            10,
+            3
+          ]
+        },
+        {
+          "index": 4,
+          "direction": "east",
+          "nativeRepeatOf": 4,
+          "sourceBodyBounds": [
+            0,
+            0,
+            71,
+            61
+          ],
+          "replacementBodyBounds": [
+            0,
+            0,
+            70,
+            60
+          ],
+          "shadowBounds": [
+            21,
+            68,
+            61,
+            82
+          ],
+          "nativeFrameOffset": [
+            8,
+            3
+          ]
+        },
+        {
+          "index": 5,
+          "direction": "east",
+          "nativeRepeatOf": 5,
+          "sourceBodyBounds": [
+            0,
+            0,
+            69,
+            61
+          ],
+          "replacementBodyBounds": [
+            2,
+            1,
+            68,
+            60
+          ],
+          "shadowBounds": [
+            19,
+            69,
+            59,
+            83
+          ],
+          "nativeFrameOffset": [
+            10,
+            2
+          ]
+        },
+        {
+          "index": 6,
+          "direction": "north",
+          "nativeRepeatOf": 6,
+          "sourceBodyBounds": [
+            0,
+            0,
+            69,
+            61
+          ],
+          "replacementBodyBounds": [
+            0,
+            1,
+            69,
+            60
+          ],
+          "shadowBounds": [
+            15,
+            64,
+            57,
+            82
+          ],
+          "nativeFrameOffset": [
+            14,
+            5
+          ]
+        },
+        {
+          "index": 7,
+          "direction": "north",
+          "nativeRepeatOf": 7,
+          "sourceBodyBounds": [
+            0,
+            0,
+            69,
+            61
+          ],
+          "replacementBodyBounds": [
+            0,
+            0,
+            69,
+            60
+          ],
+          "shadowBounds": [
+            10,
+            62,
+            62,
+            82
+          ],
+          "nativeFrameOffset": [
+            14,
+            6
+          ]
+        },
+        {
+          "index": 8,
+          "direction": "north",
+          "nativeRepeatOf": 8,
+          "sourceBodyBounds": [
+            0,
+            3,
+            69,
+            64
+          ],
+          "replacementBodyBounds": [
+            1,
+            4,
+            69,
+            63
+          ],
+          "shadowBounds": [
+            9,
+            64,
+            63,
+            84
+          ],
+          "nativeFrameOffset": [
+            14,
+            4
+          ]
+        },
+        {
+          "index": 9,
+          "direction": "north",
+          "nativeRepeatOf": 9,
+          "sourceBodyBounds": [
+            0,
+            1,
+            69,
+            62
+          ],
+          "replacementBodyBounds": [
+            0,
+            1,
+            69,
+            61
+          ],
+          "shadowBounds": [
+            15,
+            65,
+            57,
+            83
+          ],
+          "nativeFrameOffset": [
+            14,
+            4
+          ]
+        },
+        {
+          "index": 10,
+          "direction": "north",
+          "nativeRepeatOf": 10,
+          "sourceBodyBounds": [
+            0,
+            0,
+            69,
+            61
+          ],
+          "replacementBodyBounds": [
+            0,
+            1,
+            69,
+            60
+          ],
+          "shadowBounds": [
+            16,
+            67,
+            56,
+            81
+          ],
+          "nativeFrameOffset": [
+            14,
+            4
+          ]
+        },
+        {
+          "index": 11,
+          "direction": "north",
+          "nativeRepeatOf": 11,
+          "sourceBodyBounds": [
+            0,
+            0,
+            69,
+            61
+          ],
+          "replacementBodyBounds": [
+            0,
+            1,
+            69,
+            60
+          ],
+          "shadowBounds": [
+            16,
+            68,
+            56,
+            82
+          ],
+          "nativeFrameOffset": [
+            14,
+            3
+          ]
+        },
+        {
+          "index": 12,
+          "direction": "west",
+          "nativeRepeatOf": 12,
+          "sourceBodyBounds": [
+            0,
+            0,
+            67,
+            61
+          ],
+          "replacementBodyBounds": [
+            1,
+            0,
+            67,
+            60
+          ],
+          "shadowBounds": [
+            8,
+            65,
+            50,
+            83
+          ],
+          "nativeFrameOffset": [
+            22,
+            4
+          ]
+        },
+        {
+          "index": 13,
+          "direction": "west",
+          "nativeRepeatOf": 13,
+          "sourceBodyBounds": [
+            0,
+            0,
+            67,
+            61
+          ],
+          "replacementBodyBounds": [
+            0,
+            1,
+            66,
+            60
+          ],
+          "shadowBounds": [
+            3,
+            63,
+            55,
+            83
+          ],
+          "nativeFrameOffset": [
+            22,
+            5
+          ]
+        },
+        {
+          "index": 14,
+          "direction": "west",
+          "nativeRepeatOf": 14,
+          "sourceBodyBounds": [
+            0,
+            3,
+            69,
+            64
+          ],
+          "replacementBodyBounds": [
+            0,
+            4,
+            68,
+            63
+          ],
+          "shadowBounds": [
+            3,
+            65,
+            57,
+            85
+          ],
+          "nativeFrameOffset": [
+            21,
+            3
+          ]
+        },
+        {
+          "index": 15,
+          "direction": "west",
+          "nativeRepeatOf": 15,
+          "sourceBodyBounds": [
+            0,
+            1,
+            68,
+            62
+          ],
+          "replacementBodyBounds": [
+            0,
+            1,
+            67,
+            61
+          ],
+          "shadowBounds": [
+            8,
+            66,
+            50,
+            84
+          ],
+          "nativeFrameOffset": [
+            22,
+            3
+          ]
+        },
+        {
+          "index": 16,
+          "direction": "west",
+          "nativeRepeatOf": 16,
+          "sourceBodyBounds": [
+            0,
+            0,
+            71,
+            61
+          ],
+          "replacementBodyBounds": [
+            1,
+            0,
+            71,
+            60
+          ],
+          "shadowBounds": [
+            10,
+            68,
+            50,
+            82
+          ],
+          "nativeFrameOffset": [
+            21,
+            3
+          ]
+        },
+        {
+          "index": 17,
+          "direction": "west",
+          "nativeRepeatOf": 17,
+          "sourceBodyBounds": [
+            0,
+            0,
+            69,
+            61
+          ],
+          "replacementBodyBounds": [
+            1,
+            1,
+            67,
+            60
+          ],
+          "shadowBounds": [
+            10,
+            69,
+            50,
+            83
+          ],
+          "nativeFrameOffset": [
+            21,
+            2
+          ]
+        },
+        {
+          "index": 18,
+          "direction": "south",
+          "nativeRepeatOf": 18,
+          "sourceBodyBounds": [
+            0,
+            0,
+            64,
+            61
+          ],
+          "replacementBodyBounds": [
+            0,
+            0,
+            64,
+            60
+          ],
+          "shadowBounds": [
+            11,
+            65,
+            53,
+            83
+          ],
+          "nativeFrameOffset": [
+            19,
+            4
+          ]
+        },
+        {
+          "index": 19,
+          "direction": "south",
+          "nativeRepeatOf": 19,
+          "sourceBodyBounds": [
+            0,
+            1,
+            64,
+            63
+          ],
+          "replacementBodyBounds": [
+            0,
+            2,
+            64,
+            62
+          ],
+          "shadowBounds": [
+            6,
+            65,
+            58,
+            85
+          ],
+          "nativeFrameOffset": [
+            19,
+            3
+          ]
+        },
+        {
+          "index": 20,
+          "direction": "south",
+          "nativeRepeatOf": 20,
+          "sourceBodyBounds": [
+            0,
+            4,
+            64,
+            67
+          ],
+          "replacementBodyBounds": [
+            0,
+            5,
+            64,
+            66
+          ],
+          "shadowBounds": [
+            5,
+            68,
+            59,
+            88
+          ],
+          "nativeFrameOffset": [
+            19,
+            0
+          ]
+        },
+        {
+          "index": 21,
+          "direction": "south",
+          "nativeRepeatOf": 21,
+          "sourceBodyBounds": [
+            0,
+            3,
+            64,
+            65
+          ],
+          "replacementBodyBounds": [
+            0,
+            4,
+            64,
+            64
+          ],
+          "shadowBounds": [
+            11,
+            69,
+            53,
+            87
+          ],
+          "nativeFrameOffset": [
+            19,
+            0
+          ]
+        },
+        {
+          "index": 22,
+          "direction": "south",
+          "nativeRepeatOf": 22,
+          "sourceBodyBounds": [
+            0,
+            2,
+            64,
+            63
+          ],
+          "replacementBodyBounds": [
+            0,
+            2,
+            64,
+            62
+          ],
+          "shadowBounds": [
+            12,
+            70,
+            52,
+            84
+          ],
+          "nativeFrameOffset": [
+            19,
+            1
+          ]
+        },
+        {
+          "index": 23,
+          "direction": "south",
+          "nativeRepeatOf": 23,
+          "sourceBodyBounds": [
+            0,
+            1,
+            64,
+            62
+          ],
+          "replacementBodyBounds": [
+            0,
+            2,
+            64,
+            61
+          ],
+          "shadowBounds": [
+            12,
+            70,
+            52,
+            84
+          ],
+          "nativeFrameOffset": [
+            19,
+            1
+          ]
+        }
+      ]
+    }
+  ]
+}
