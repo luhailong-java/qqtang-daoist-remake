@@ -165,8 +165,10 @@
 
 宋江接入四向站走和两类局部染色，保留乌巾、金云扣、短髭与文卷。共用脚底四条路径全部换成原创中性鞋沿，18 位使用者共完成 544 组静态叠放。该批还接入 14 款帽饰、12 款幼年灵伴及 3 套随身饰，联合读回 9,012 个图形资源、73,246 个非空帧位。 [宋江站走](../assets/native-client-characters/player-pilot-v1/classics-song-jiang-native-locomotion-v1/README.md) · [宋江染色](../assets/native-client-characters/player-pilot-v1/classics-song-jiang-native-locomotion-dye-v1/README.md) · [共用脚底和遮挡验证](../assets/native-client-characters/player-pilot-v1/classics-native-shared-foot-locomotion-v1/README.md)
 
+刘备补齐四向站走和局部染色，孙二娘补齐含头饰与衣身的五组四向站走彩层。两人的 24 条路径及 336 个非空帧位通过指定客户端读回。此批联合读回 9,036 个图形资源、73,582 个非空帧位。 [刘备站走](../assets/native-client-characters/player-pilot-v1/classics-liu-bei-native-locomotion-v1/README.md) · [刘备染色](../assets/native-client-characters/player-pilot-v1/classics-liu-bei-native-locomotion-dye-v1/README.md) · [孙二娘站走](../assets/native-client-characters/player-pilot-v1/classics-sun-er-niang-native-locomotion-v1/README.md)
+
 ## 仍待完成的原生美术
 
-默认角色主衣身站走累计 28/40 条。商城覆盖仍需补齐剩余的衣饰、帽饰、背饰、翼饰和环绕。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+默认角色主衣身站走累计 32/40 条。商城覆盖仍需补齐剩余的衣饰、帽饰、背饰、翼饰和环绕。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
 
 有效角色配置显示，18 位角色共用默认头、身与两套脚部底层。足层重绘沿用了原生帧窗和透明轮廓，基础角色 12 的暗色鞋沿会可见。唐僧的衣身外缘、孙尚香的袖口及其他共用身层接缝仍需逐角色配准。
