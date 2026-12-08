@@ -74,7 +74,7 @@
 
 ## 候选包扩展验收
 
-可移植候选已完成 9,680 个图形资源和 88,030 个非空帧位的联合读回。固定商城登记的衣装覆盖 365/365，帽饰覆盖 431/447，后背饰覆盖 144/197，翼饰与仪仗覆盖 142/146，坐骑及环绕覆盖 44/62。宠物登记的 248 条逻辑站走路径中有 160 条通过原创读回，初始灵伴的两条包内资源另由专用装配流程校验。
+可移植候选已完成 9,918 个图形资源和 93,542 个非空帧位的联合读回，并通过从固定源包安装、重复应用和还原。固定商城登记的衣装覆盖 365/365，帽饰覆盖 447/447，后背饰覆盖 180/197，翼饰与仪仗覆盖 146/146，坐骑及环绕覆盖 62/62。宠物的 248 条逻辑站走路径已全部通过原创读回，初始灵伴的两条包内资源另由专用装配流程校验。
 
 | 新增范围 | 逐图路径、用途、预览和回执 |
 | --- | --- |
@@ -84,5 +84,7 @@
 | 新生及成长宠物 | [玉铃奶牛](../assets/native-client-world/spring-native-pet-growth-jade-calf-v1/README.md) · [墨绢灯蝶](../assets/native-client-world/spring-native-pet-growth-ink-lantern-moth-v1/README.md) · [云脊青麟](../assets/native-client-world/spring-native-pet-growth-cloud-spine-loong-v1/README.md) · [铜潮甲蟹](../assets/native-client-world/spring-native-pet-growth-bronze-crab-v1/README.md) · [织彩灵雀](../assets/native-client-world/spring-native-pet-growth-woven-sunbird-v1/README.md) · [松灯灵树](../assets/native-client-world/spring-native-pet-growth-pine-lantern-v1/README.md) · [霜纹玉驹](../assets/native-client-world/spring-native-pet-growth-frost-colt-v1/README.md) |
 
 另有阶段装配已经逐批冻结，包括 [四款座驾](../assets/native-client-world/spring-native-festival-rider-turns-v1/README.md)、[护身灵光](../assets/native-client-world/spring-native-festival-aura-turns-v1/README.md)、[三个灵兽头与玄玉面](../assets/native-client-world/spring-native-festival-caps-four-crests-v1/README.md)、[墨砂耳灵](../assets/native-client-world/spring-native-pet-growth-ink-ear-v1/README.md) 与 [岁囊灯使](../assets/native-client-world/spring-native-pet-growth-festival-courier-v1/README.md)。
+
+最近的四向座驾与披风含原生独立的四帧站立和二十四帧行走。成长宠物同时核对幼体和成体，包括必须共用的尾段。 [春节座驾](../assets/native-client-world/spring-native-festival-jade-vehicles-v1/README.md) · [双兽座驾](../assets/native-client-world/spring-native-festival-mantle-rides-v1/README.md) · [两件环绕披风](../assets/native-client-world/spring-native-split-surrounding-capes-v1/README.md) · [玉潮鲲](../assets/native-client-world/spring-native-pet-growth-glazed-tide-kun-v1/README.md)
 
 候选包依据固定源包实测安装、重复应用与恢复。覆盖统计来自路径和解码画面，原生运行时的图层、触发、回退、特效消失时机和完整对局仍待实际走查。
