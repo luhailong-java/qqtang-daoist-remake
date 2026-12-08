@@ -1,0 +1,36 @@
+{
+  "provider": "built-in image_gen",
+  "transparentBackgroundRequested": true,
+  "actualInputs": [
+    {
+      "file": "assets/native-client-ui/cap-extra-v1/painted-cells/class-000.png",
+      "sha256": "18cf93437b1829b0320b9225bf0f728b3307c3afcc7b7ba9743ba78852f2e43a"
+    }
+  ],
+  "initialGeneration": {
+    "prompt": "Create a wide 3:1 three direction game sprite atlas of the EXACT original golden-horned warm copper-brown New Year lion hood in the attached inventory painting. Empty transparent background. Three equally spaced clear cells with wide transparent gutters and margins. LEFT: fully right-facing profile of the copper-brown scalloped mane and ivory cloud eyebrows/muzzle, one golden spiral horn in profile, red ruby on gold front crest readable above the forehead in profile, one slender red tassel hanging down from gold clasp under front cheek, ivory teeth and green eye toward the right. CENTER: true back view, a full rounded layered scalloped brown lion mane with visible gold curl-shaped ends at the edges, small ruby on top visible against genuine transparency, no visible face, gold clasp and very small red silks underneath if visible from the rear. RIGHT: straight front with the original two gold spiral horns, warm brown curly mane, white cloud brows, one red round ruby in a gold claw setting at top center, lively jade-brown eyes, ivory muzzle and two separate narrow red silk hanging tassels. No wearer, body, mannequin, label, text, shadows, stage or floor. Keep exact attached identity and proportion, all parts fully in frame and isolated. Original project painterly chibi style, crisp alpha silhouette, controlled material separation. Make the ruby and tassels clearly red with a little dark red shade so they can be isolated as dyeable materials.",
+    "originalToolOutput": "C:/Users/luyua/.codex/generated_images/01a25443-1dc8-7750-8f5f-4d323cd3c0d8/exec-50417a38-1029-4c4e-a577-ca77a4554d82.png",
+    "savedInputForBackgroundRemoval": {
+      "file": "assets/native-client-world/spring-native-cap433-lion-jewel-v1/bg-removal-input.png",
+      "sha256": "b85133139371cf8e65d6adb989fe30d0e942b7a95171c4fe81c7977d8b482869"
+    }
+  },
+  "backgroundRemoval": {
+    "prompt": "Background removal for a 2D game sprite asset. EDIT the first attached image only. Erase every trace of its white background, floor and soft pale exterior shadow. Output a true transparent RGBA background with alpha exactly 0 throughout the outer canvas and wide gutters separating the three existing sprites, just like the transparency on the third attached standard. The second attachment is the matching project inventory identity reference only. Keep all three exact directional original lion hood paintings in their current East | North | South order, framing and proportions. Teeth, white brows and muzzle are opaque authored costume material; fully preserve them. Keep the entire warm brown fur silhouette, gold horns and all the red ruby and separate tassels. Preserve each original outline, subtle antialiasing on its edges, core RGB and finishing; don't repaint or move the three views. No backdrop, pale matte, added design, text or floor. Deliver the same wide 3:1 sprite atlas on fully clear transparent background.",
+    "actualToolInputs": [
+      "C:/Users/luyua/.codex/generated_images/01a25443-1dc8-7750-8f5f-4d323cd3c0d8/exec-50417a38-1029-4c4e-a577-ca77a4554d82.png",
+      "E:/work/qqtang-daoist-remake/assets/native-client-ui/cap-extra-v1/painted-cells/class-000.png",
+      "C:/Users/luyua/.codex/generated_images/01a25443-1dc8-7750-8f5f-4d323cd3c0d8/exec-2e76e5a4-52ff-42eb-be16-eb885f0719d6.png"
+    ],
+    "transparencyReference": {
+      "file": "assets/native-client-world/spring-native-cap161-cloud-prayer-v1/original-three-views.png",
+      "sha256": "8d463efbea7cdd0059319a241a9d10197fd11aad843d16b238ed0bdc04734bde"
+    },
+    "originalToolOutput": "C:/Users/luyua/.codex/generated_images/01a25443-1dc8-7750-8f5f-4d323cd3c0d8/exec-1aed7cea-fa97-481f-9bc9-17501d0cc4da.png"
+  },
+  "layoutColumns": ["east", "north", "south"],
+  "localMaster": {
+    "file": "assets/native-client-world/spring-native-cap433-lion-jewel-v1/original-three-views.png",
+    "sha256": "9a4f16fae60ee5e316197297cb72463e0d55c7e97c1def406d4addb0484c0640"
+  }
+}

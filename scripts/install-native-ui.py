@@ -22,6 +22,10 @@ BACKUP = ROOT/'.artifacts/native-client-ui-backup/review-v1'
 MANIFEST_PATH = ROOT/'assets/native-client-bundle/review-v1/manifest.json'
 LEGACY_MOUTH_STAND = 'object/mouth/mouth226_stand.img'
 LEGACY_MOUTH_WALK = 'object/mouth/mouth229_walk.img'
+legacy_pet_spec = importlib.util.spec_from_file_location(
+    'native_legacy_pet_growth_envelope', ROOT/'scripts/native-legacy-pet-growth-envelope.py')
+legacy_pet = importlib.util.module_from_spec(legacy_pet_spec)
+legacy_pet_spec.loader.exec_module(legacy_pet)
 
 
 def digest(data):
@@ -85,6 +89,8 @@ def legacy_mouth_envelope():
 
 def inspect_replacement(item, source, replacement):
     """Inspect supported pixels under their exact source envelope contracts."""
+    if item['nativePath'] in legacy_pet.PAIRS:
+        return legacy_pet.inspect_replacement(item, source, replacement, codec, ROOT)
     if item['nativePath'] == 'icon/jade.ico':
         source_sha = '1e1e145591bef479002988d349457c1cd7150d4ecfa7e90f29d133cf8e25857a'
         original = source.get('metadata', {})
@@ -222,6 +228,7 @@ def prepare_loose(client, manifest, contract):
         files[native_path] = native_replacement(item,sources[native_path])
     if LEGACY_MOUTH_STAND in files:
         legacy_mouth_envelope().validate_linked_replacements(files)
+    legacy_pet.verify_batch_links(manifest['items'], files)
     summary = {'sourceManifestSha256':digest(MANIFEST_PATH.read_bytes()), 'clientRoot':str(client),
                'nativeResources':len(files), 'patchedPackedResources':0, 'patchedLooseResources':len(files),
                'nativeRuntimeVerified':False,
@@ -274,6 +281,7 @@ def prepare(client):
     if LEGACY_MOUTH_STAND in loose:
         legacy_mouth_envelope().validate_linked_replacements(loose)
     output_package, output_index = bytes(output_package), bytes(output_index)
+    legacy_pet.verify_batch_links(manifest['items'], loose)
     inspected_entries = codec.reader.parse_index(output_index, len(output_package))['entries']
     # Every old compressed stream stays untouched. Replaced streams must unpack to the own IMG.
     for before, after in zip(entries, inspected_entries, strict=True):

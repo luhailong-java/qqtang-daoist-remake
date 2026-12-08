@@ -181,6 +181,9 @@ def verify(client, manifest_paths, verified_on=None, *, refinement_paths=()):
             if item['sourceLoose']:
                 if loose.read_bytes() != expected:
                     raise ValueError(f'Installed loose art differs: {item["nativePath"]}')
+                if sibling := item.get('legacyPetSibling'):
+                    if sha(installer.child(client,sibling['nativePath']).read_bytes()) != sibling['sha256']:
+                        raise ValueError(f'Installed adult pet bank differs: {sibling["nativePath"]}')
             elif loose.exists():
                 raise ValueError('An unexpected loose file may shadow packed art')
             if item['sourcePacked']:
