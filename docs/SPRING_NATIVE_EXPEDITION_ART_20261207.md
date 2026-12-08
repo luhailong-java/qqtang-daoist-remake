@@ -74,7 +74,7 @@
 
 ## 候选包扩展验收
 
-隔离客户端已完成 9,504 个图形资源和 84,006 个非空帧位的联合读回。固定商城登记的帽饰覆盖 406/447，衣装覆盖 348/365，后背饰覆盖 133/197，翼饰与仪仗覆盖 136/146，坐骑及环绕覆盖 38/62。宠物登记的 248 条逻辑站走路径中有 116 条通过原创读回，初始灵伴的两条包内资源另由专用装配流程校验。
+可移植候选已完成 9,680 个图形资源和 88,030 个非空帧位的联合读回。固定商城登记的衣装覆盖 365/365，帽饰覆盖 431/447，后背饰覆盖 144/197，翼饰与仪仗覆盖 142/146，坐骑及环绕覆盖 44/62。宠物登记的 248 条逻辑站走路径中有 160 条通过原创读回，初始灵伴的两条包内资源另由专用装配流程校验。
 
 | 新增范围 | 逐图路径、用途、预览和回执 |
 | --- | --- |
@@ -82,5 +82,7 @@
 | 四向帽型、发型和面饰 | [四款首组头部蒙皮](../assets/native-client-world/spring-native-festival-caps-skins-v1/README.md) · [四款发型](../assets/native-client-world/spring-native-festival-caps-hair-skins-v1/README.md) · [六款瑞兽面饰](../assets/native-client-world/spring-native-festival-caps-mascot-skins-v1/README.md) · [六款节庆冠盔](../assets/native-client-world/spring-native-festival-caps-forged-skins-v1/README.md) |
 | 仪仗、挂件和座驾 | [成对漆筒](../assets/native-client-world/spring-native-fpack42-twin-cylinders-v1/README.md) · [朱砂云印](../assets/native-client-world/spring-native-fpack124-cinnabar-cloud-seal-v1/README.md) · [云猫金杖](../assets/native-client-world/spring-native-fpack98-cat-cloud-wand-v1/README.md) · [玉手绸带](../assets/native-client-world/spring-native-fpack99-jade-hand-ribbons-v1/README.md) · [紫焰灯羽](../assets/native-client-world/spring-native-fpack119-lantern-motes-v1/README.md) · [玉辔白马](../assets/native-client-world/spring-native-fpack129-ivory-horse-v1/README.md) · [四款春节赛车](../assets/native-client-world/spring-native-open-wheel-cars-v1/README.md) |
 | 新生及成长宠物 | [玉铃奶牛](../assets/native-client-world/spring-native-pet-growth-jade-calf-v1/README.md) · [墨绢灯蝶](../assets/native-client-world/spring-native-pet-growth-ink-lantern-moth-v1/README.md) · [云脊青麟](../assets/native-client-world/spring-native-pet-growth-cloud-spine-loong-v1/README.md) · [铜潮甲蟹](../assets/native-client-world/spring-native-pet-growth-bronze-crab-v1/README.md) · [织彩灵雀](../assets/native-client-world/spring-native-pet-growth-woven-sunbird-v1/README.md) · [松灯灵树](../assets/native-client-world/spring-native-pet-growth-pine-lantern-v1/README.md) · [霜纹玉驹](../assets/native-client-world/spring-native-pet-growth-frost-colt-v1/README.md) |
+
+另有阶段装配已经逐批冻结，包括 [四款座驾](../assets/native-client-world/spring-native-festival-rider-turns-v1/README.md)、[护身灵光](../assets/native-client-world/spring-native-festival-aura-turns-v1/README.md)、[三个灵兽头与玄玉面](../assets/native-client-world/spring-native-festival-caps-four-crests-v1/README.md)、[墨砂耳灵](../assets/native-client-world/spring-native-pet-growth-ink-ear-v1/README.md) 与 [岁囊灯使](../assets/native-client-world/spring-native-pet-growth-festival-courier-v1/README.md)。
 
 候选包依据固定源包实测安装、重复应用与恢复。覆盖统计来自路径和解码画面，原生运行时的图层、触发、回退、特效消失时机和完整对局仍待实际走查。
