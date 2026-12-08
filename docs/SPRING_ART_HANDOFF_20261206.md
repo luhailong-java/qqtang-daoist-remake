@@ -179,6 +179,8 @@
 
 随后装入 9 套衣装、25 件帽饰、4 套翼饰与随身饰、4 套四向赛车，以及莲铃童子、榫甲石蝎、桃芽童、月芽鹿、玉铃奶牛和云绒羊驼的两阶段原生站走。联合静态读回达到 9,458 个原生路径、82,922 个非空帧位，另有包内 Model 100 的 48 帧位。衣饰达到 348/365、帽饰 396/447、背饰 133/197、翼饰与随身饰 131/146、环绕 38/62。固定宠物配置的 248 条站走路径已有 100 条原创读回。 [新增衣装](../assets/native-client-world/spring-native-catalog-apparel-held-fits-v4/README.md) · [分向帽饰](../assets/native-client-world/spring-native-caps-direction-final-candidates-v1/README.md) · [四款赛车](../assets/native-client-world/spring-native-open-wheel-cars-v1/README.md) · [云绒羊驼](../assets/native-client-world/spring-native-pet-growth-cloud-alpaca-v1/README.md)
 
+又装入 9 件衣饰、13 件帽饰、5 套随身饰以及墨绢灯蝶、云脊灵龙、丹羽企鹅和潮玉蟹的双阶段站走。紫金冠按原生窗口分别绘制北向开放长须与后扣、侧向小徽和南向紫宝石。联合静态读回 9,528 条原生资源、84,502 个非空帧位，另有 Model 100 包内形态 48 个帧位。衣饰 357/365、帽饰 409/447、背饰 133/197、翼饰与随身饰 136/146、环绕 38/62，固定宠物的原生站走为 116/248。 [新衣装](../assets/native-client-world/spring-native-catalog-apparel-held-fits-v6/README.md) · [紫金冠](../assets/native-client-world/spring-native-caps-direction-followup-v1/crown4199/README.md) · [丹羽企鹅](../assets/native-client-world/spring-native-pet-growth-plume-penguin-v1/README.md) · [潮玉蟹](../assets/native-client-world/spring-native-pet-growth-tide-shell-crab-v1/README.md)
+
 ## 仍待完成的原生美术
 
 商城覆盖仍需补齐剩余的衣饰、帽饰、背饰、翼饰和环绕。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
