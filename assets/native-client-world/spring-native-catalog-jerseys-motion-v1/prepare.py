@@ -106,7 +106,7 @@ def encode(raw, artwork, rear, item_id, action, mixed_catalog, regions=False):
     return encoded, metadata, images, record
 
 
-def build(check, formal, mixed_catalog, readback, remaining=False, regions=False):
+def build(check, formal, mixed_catalog, readback, remaining=False, regions=False, custom=None):
     catalog = IO['read'](SHARED['CATALOG'])
     refs = IO['read'](ROOT / 'assets/native-client-ui/cladorn-extra-v1/manifest.json')['items']
     by_icon = {item['nativePath']: item for item in refs}
@@ -119,7 +119,23 @@ def build(check, formal, mixed_catalog, readback, remaining=False, regions=False
     if formal:
         root = HERE.parent / 'spring-native-catalog-formal-garments-motion-v1'
         target = FORMALS
-    if mixed_catalog:
+    if custom is not None:
+        root = custom
+        formal = True
+        selection = root / 'selection.json'
+        target = {int(ident): res for ident, res in IO['read'](selection)['items'].items()}
+        if readback:
+            installed = {entry['nativePath'].casefold(): entry['installedSha256']
+                         for entry in IO['read'](readback)['resources']}
+            for ident, res in target.items():
+                icon = by_icon[f'res/uiRes/icon/cladorn/cladorn{res}.img']
+                stem = f'object/cladorn/cladorn{res}_'
+                registered = [stem + action + '.img' for action in ('stand', 'walk')]
+                if icon['itemId'] != ident or installed.get(icon['nativePath'].casefold()) != icon['sha256']:
+                    raise ValueError(f'{ident}: original inventory painting is unverified')
+                if any(path in installed for path in registered):
+                    raise ValueError(f'{ident}: an existing verified garment occupies a requested path')
+    elif mixed_catalog:
         root = HERE.parent / 'spring-native-catalog-additional-garments-motion-v1'
         formal = True
         excluded = {*BY_ITEM, *FORMALS}
