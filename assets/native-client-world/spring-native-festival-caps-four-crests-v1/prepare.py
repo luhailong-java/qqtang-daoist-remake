@@ -15,21 +15,21 @@ ROW_EDGES = (0, 380, 685, 1047, 1448)
 MASTER = 'e873e64b7bd5bb3aa566dd980ca4053ee1cd7eb9defed78bb53d91db8ee0a6f8'
 
 
-def read_artwork(check):
-    source = CAP['checked_path']({'file': IO['record'](HERE/'master.png')['file'], 'sha256': MASTER})
+def read_artwork(check, here=HERE, items=ITEMS, master_sha=MASTER, bounds=(1086, 1448), row_edges=ROW_EDGES):
+    source = CAP['checked_path']({'file': IO['record'](here/'master.png')['file'], 'sha256': master_sha})
     saved = {}
     with Image.open(source) as master:
-        if master.mode != 'RGBA' or master.size != (1086, 1448):
+        if master.mode != 'RGBA' or master.size != bounds:
             raise ValueError('Original mask atlas dimensions or alpha changed')
-        for row, item in enumerate(ITEMS):
-            top, bottom = ROW_EDGES[row:row+2]
+        for row, item in enumerate(items):
+            top, bottom = row_edges[row:row+2]
             strip = master.crop((0, top, master.width, bottom))
             strip.putalpha(strip.getchannel('A').point(lambda alpha: 0 if alpha < 144 else alpha))
             poses, edges = MASCOTS['isolate_wide_profile'](strip, item)
             entries = []
             for heading, pose, (x0,y0,x1,y1) in zip(('east', 'north', 'south'),
                                                    (poses[0],poses[1],poses[3]), edges, strict=True):
-                path = HERE/'views'/str(item)/f'{heading}.png'
+                path = here/'views'/str(item)/f'{heading}.png'
                 entries.append({'heading': heading, 'atlasBounds': [x0,y0+top,x1,y1+top],
                                 **IO['png_write'](path, pose, check)})
             saved[item] = (poses, entries)

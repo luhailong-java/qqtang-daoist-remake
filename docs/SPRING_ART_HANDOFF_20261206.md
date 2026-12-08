@@ -191,6 +191,8 @@
 
 金弧红心弓与青羽爪弓完成原生四向站走，固定目录的 146 款翼饰与随身饰登记路径已全部读回。金钩玉络按实际已装配的冻结资产复核。另接入青玉鼠车、涌泉浴盆和三款帽饰。此次读回为 9,732 条原生路径、89,198 个非空帧位，另有 Model 100 的包内 48 帧位。帽饰 442/447、背饰 149/197、环绕 46/62、宠物站走 168/248。 [两种弓饰](../assets/native-client-world/spring-native-fpack46-and-131-bow-views-v1/README.md) · [金钩玉络的私库冻结版本](https://github.com/luyuan-cpp/qqtang-daoist-art-backup/tree/4b634bcba6c3d002547677709a925e83548c5a00/assets/native-client-world/spring-native-fpack141-jade-tendrils-v1) · [鼠车与浴盆](../assets/native-client-world/spring-native-jade-kart-and-spring-basin-v1/README.md)
 
+再接入三套原创冠片、42×54 画布的宣纸帽、四套身体环绕，以及节庆信使、墨耳灵、玉笋跃兔和榛栗松鼠的双阶段动作。联合静态读回 9,764 条原生路径、89,966 个非空帧位，另有 Model 100 包内的 48 帧位。帽饰 446/447、环绕 50/62、宠物站走 184/248。 [宣纸帽](../assets/native-client-world/spring-native-cap161-cloud-prayer-v1/README.md) · [四套环绕](../assets/native-client-world/spring-native-festival-aura-turns-v1/README.md) · [玉笋跃兔](../assets/native-client-world/spring-native-pet-growth-jade-shoot-hare-v1/README.md)
+
 ## 仍待完成的原生美术
 
 商城覆盖仍需补齐剩余的帽饰、背饰、环绕及灵伴动作。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
