@@ -1,4 +1,4 @@
-"""Validate the shared adult image suffix in the fixed young Pet67 and Pet69 files."""
+"""Validate reference pet files with a suffix shared by another image bank."""
 
 from hashlib import sha256
 from typing import NamedTuple
@@ -42,6 +42,20 @@ PAIRS = {
         '287423b656b1423f1d6639a5be289e6bbde6b7b409e91db740be22feb619a41a',
         '17dce1b79e4542f361d7b5440444de8141d372d180485d693376c9da4ee8c60e',
         'aee70331a89046b2602de9dfe262aa2287ccb11b4bf07f2178176e801533a831',
+    ),
+    'object/pet/pet89_stand.img': SourcePair(
+        'object/pet/pet90_stand.img', 527532, 261400,
+        '138dba5d3536811d1509e20a43ba6f8064e701c06e05771372e5c6ea4fcd3ce4',
+        'd37d80772268044f815f0d0c7194e314e6248c69322a345acb0b309cdd35dc44',
+        'd2af6fdc64d21b58edeb8e96c2a28faf9d2d0ad2fb0b903f4f475ed8c912d247',
+        '3c87bee9a8153c0185c3def1db66a44c3143f763b7464e5381c49f0aa4d6d8b5',
+    ),
+    'object/pet/pet89_walk.img': SourcePair(
+        'object/pet/pet90_walk.img', 532112, 263008,
+        'b788eb99a202fa8bc40f3f4a22f19679acbc1c176adc5d368b344130fcc711cc',
+        '1c4c9a9beb870451b003b59aa41c0a09d8f79b4203e5cf05bdef2d980f167a26',
+        '44454d25202152e06ad60d04a6a50d8a61870515841f944c5ad5f953fd845d6d',
+        '4673f511ba0116b5b1070f782ee0affb7e4f8128822d80b43fb0d48213b0f6d0',
     ),
 }
 
