@@ -180,8 +180,9 @@ def actor_data():
 
 def constraints(frames, old, repeats, mirrors, sample):
     groups,frames_checks = {},[]
+    stride = len(frames)//4
     for index, (meta, source) in enumerate(zip(frames,old,strict=True)):
-        direction,phase = divmod(index,6)
+        direction,phase = divmod(index,stride)
         x,y = meta['frameOffset']
         rect = (x,y,x+source.width,y+source.height)
         source_masks = {level:source.getchannel('A').point(lambda a:255 if a>=level else 0) for level in (32,128)}
@@ -273,15 +274,16 @@ def validate(repeats,mirrors,photos,audits):
     return checks
 
 
-def review(item,photos,frames,actors,layer):
-    board = Image.new('RGB',(6*106,4*108),'#273a31')
+def review(item,photos,frames,actors,layer,action='walk'):
+    stride = len(frames)//4
+    board = Image.new('RGB',(stride*106,4*108),'#273a31')
     d = ImageDraw.Draw(board)
-    actor = next(iter(actors.values()))['walk']
+    actor = next(iter(actors.values()))[action]
     for index,(pic,frame) in enumerate(zip(photos,frames,strict=True)):
-        direction,phase = divmod(index,6)
+        direction,phase = divmod(index,stride)
         tile = Image.new('RGBA',(100,100),'#43644f')
-        model = WARDROBE['at_camera'](actor,direction,phase,'walk')
-        for part in layer['walk'][direction]:
+        model = WARDROBE['at_camera'](actor,direction,phase,action)
+        for part in layer[action][direction]:
             if part in model:
                 skin,xy = model[part]
                 tile.alpha_composite(skin,tuple(xy))
@@ -290,6 +292,32 @@ def review(item,photos,frames,actors,layer):
         board.paste(tile,(x+2,y+5))
         d.text((x+3,y),f'{item} · {index:02}',fill='#ffedcc')
     return board
+
+
+def render_bank(source, item, views, samples, frame_count):
+    meta, _ = CODEC['inspect_native'](source, metadata_only=True)
+    if (meta['declaredCanvas'], meta['directions'], meta['frameCount'], meta['trailingByteLength']) != (
+            [100,100],4,frame_count,0) or any(frame['empty'] for frame in meta['frames']):
+        raise ValueError(f'{item}: original native action envelope differs')
+    old,repeats,mirrors = CAP['repeat_and_mirror'](source,meta)
+    groups,audits = constraints(meta['frames'],old,repeats,mirrors,samples)
+    poses,painted = {},{}
+    for i,(rep,slot) in enumerate(zip(repeats,meta['frames'],strict=True)):
+        if rep!=i:
+            painted[i],poses[i] = painted[rep],{'repeatOf':rep}
+        elif i in mirrors:
+            painted[i],poses[i] = ImageOps.mirror(painted[mirrors[i]]),{'mirrorOf':mirrors[i]}
+        else:
+            direction,phase = divmod(i,frame_count//4)
+            try:
+                painted[i],poses[i] = local_fit(views[direction],old[i],phase,groups[i],slot['pixelMode'],item)
+            except ValueError as error:
+                raise ValueError(f'Frame {i}: {error}') from error
+    raw,after,images = CODEC['replace_frames'](source,painted)
+    if IO['framing'](source,meta['frames'])!=IO['framing'](raw,after['frames']):
+        raise ValueError(f'{item}: original nonpixel bytes changed')
+    photos = [png for _,png in images]
+    return raw,meta,photos,poses,validate(repeats,mirrors,photos,audits)
 
 
 def build(readback,check):
@@ -339,51 +367,37 @@ def build(readback,check):
             row = catalog[item]
             if not set(paths)<=set(row['installed_files']) or set(paths)&packed or item not in offers:
                 raise ValueError(f'{item}: exact installed item routes differ')
-            source,other = (archive.read(prefix+path) for path in paths)
-            meta,_ = CODEC['inspect_native'](source,metadata_only=True)
-            if (source!=other or meta['declaredCanvas']!=[100,100] or meta['directions']!=4
-                or meta['frameCount']!=24 or meta['trailingByteLength'] or any(f['empty'] for f in meta['frames'])):
-                raise ValueError(f'{item}: original stand/walk native container differs')
+            stand,walk = (archive.read(prefix+path) for path in paths)
             art,provenance = own_art(item,icons,inventory)
             if registry['sourceArchiveSha256']!=READER.ARCHIVE_SHA256:
                 raise ValueError('Original immutable package SHA differs')
             views = distinct_views(item,art)
-            old,repeats,mirrors = CAP['repeat_and_mirror'](source,meta)
-            groups,audits = constraints(meta['frames'],old,repeats,mirrors,samples)
-            poses,painted = {},{}
+            same = stand == walk
+            banks = [(paths, walk, 'walk', 24, samples)] if same else [
+                ((path,), source, action, count, {key:value for key,value in samples.items() if key[1]==action})
+                for path,source,action,count in zip(paths,(stand,walk),('stand','walk'),(4,24),strict=True)]
+            rendered = []
             try:
-                for i,(rep,slot) in enumerate(zip(repeats,meta['frames'],strict=True)):
-                    if rep!=i:
-                        painted[i],poses[i] = painted[rep],{'repeatOf':rep}
-                    elif i in mirrors:
-                        painted[i],poses[i] = ImageOps.mirror(painted[mirrors[i]]),{'mirrorOf':mirrors[i]}
-                    else:
-                        direction,phase = divmod(i,6)
-                        painted[i],poses[i] = local_fit(views[direction],old[i],phase,groups[i],slot['pixelMode'],item)
+                for routes,source,action,count,actor_samples in banks:
+                    rendered.append((routes,source,action,render_bank(source,item,views,actor_samples,count)))
             except ValueError as error:
-                pending.append({'itemId':item,'resourceId':ITEMS[item],'failingFrame':i,'reason':str(error)})
+                pending.append({'itemId':item,'resourceId':ITEMS[item],'action':action,'reason':str(error)})
                 continue
-            raw,after,images = CODEC['replace_frames'](source,painted)
-            if IO['framing'](source,meta['frames'])!=IO['framing'](raw,after['frames']):
-                raise ValueError(f'{item}: original nonpixel bytes changed')
-            photos = [png for _,png in images]
-            try:
-                audited = validate(repeats,mirrors,photos,audits)
-            except ValueError as error:
-                pending.append({'itemId':item,'resourceId':ITEMS[item],'reason':str(error)})
-                continue
-            out = HERE/str(item)
-            cp = IO['png_write'](out/'native-contact.png',review(item,photos,meta['frames'],actors,
-                                 actors_pin['registration']['layerOrders']),check)
-            pngs = [{'index':i,**IO['png_write'](out/'frames'/f'{i:02}.png',im,check)}
-                    for i,im in enumerate(photos)]
-            for path in paths:
-                common = {'nativePath':path,'sourceSha256':IO['digest'](source),'sourceLoose':True,'sourcePacked':False}
-                built.append({**common,**IO['write'](out/Path(path).name,raw,check),'frames':pngs})
-                sources.append({**common,'metadata':meta})
-                stock[path] = source
-            results.append({'itemId':item,'resourceId':ITEMS[item],'shopEntries':offers[item],'nativeContact':cp,
-                            'poses':poses,'riderAndFace':audited,**provenance})
+            details = {}
+            for routes,source,action,(raw,meta,photos,poses,audited) in rendered:
+                out = HERE/str(item) if same else HERE/str(item)/action
+                cp = IO['png_write'](out/'native-contact.png',review(item,photos,meta['frames'],actors,
+                                     actors_pin['registration']['layerOrders'],action),check)
+                pngs = [{'index':i,**IO['png_write'](out/'frames'/f'{i:02}.png',im,check)}
+                        for i,im in enumerate(photos)]
+                for path in routes:
+                    common = {'nativePath':path,'sourceSha256':IO['digest'](source),'sourceLoose':True,'sourcePacked':False}
+                    built.append({**common,**IO['write'](out/Path(path).name,raw,check),'frames':pngs})
+                    sources.append({**common,'metadata':meta})
+                    stock[path] = source
+                details[action] = {'nativeContact':cp,'poses':poses,'riderAndFace':audited}
+            displayed = details['walk'] if same else {'actions':details}
+            results.append({'itemId':item,'resourceId':ITEMS[item],'shopEntries':offers[item],**displayed,**provenance})
     provenance = IO['json_write'](HERE/'render-evidence.json',{'schemaVersion':1,'selection':selection,'items':results,
         'pending':pending,'shopSha256':IO['digest'](shop),'nativeDrawOrderSha256':IO['digest'](layer_ini),
         'nativeRuntimeVerified':False},check)

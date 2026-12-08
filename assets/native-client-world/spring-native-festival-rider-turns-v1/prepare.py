@@ -17,7 +17,8 @@ COLUMN_EDGES = ((0, 362, 724, 1086), (0, 394, 714, 1086),
                 (0, 394, 724, 1086), (0, 371, 720, 1086))
 
 
-def original_views(check, here=HERE, items=ITEMS, master_sha=MASTER, columns=COLUMN_EDGES, adapt=None):
+def original_views(check, here=HERE, items=ITEMS, master_sha=MASTER, columns=COLUMN_EDGES,
+                   row_edges=(0, 362, 724, 1086, 1448)):
     source = here / 'master.png'
     if IO['digest'](source.read_bytes()) != master_sha:
         raise ValueError('Original mounted vehicle atlas changed')
@@ -27,10 +28,10 @@ def original_views(check, here=HERE, items=ITEMS, master_sha=MASTER, columns=COL
             raise ValueError('Original mounted vehicle atlas dimensions or alpha changed')
         for row, item in enumerate(items):
             views = []
-            y = row*362
+            top, bottom = row_edges[row:row+2]
             edges = columns[row]
             for index, heading in enumerate(('east', 'north', 'south')):
-                bounds = (edges[index], y, edges[index+1], y+362)
+                bounds = (edges[index], top, edges[index+1], bottom)
                 image = master.crop(bounds)
                 alpha = image.getchannel('A')
                 box = alpha.point(lambda a: 255 if a >= 144 else 0).getbbox()
@@ -44,10 +45,6 @@ def original_views(check, here=HERE, items=ITEMS, master_sha=MASTER, columns=COL
                     cel = seat_rim(cel, item, index)
                     panel = IO['png_write'](here/'panels'/str(item)/f'{heading}.png', cel, check)
                     frames[-1]['closedLowerHull'] = panel
-                if adapt is not None:
-                    cel = adapt(cel, item, index)
-                    panel = IO['png_write'](here/'panels'/str(item)/f'{heading}.png', cel, check)
-                    frames[-1]['nativeArtwork'] = panel
                 views.append(cel)
             east, north, south = views
             artwork[item] = (east, north, ImageOps.mirror(east), south)
