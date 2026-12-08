@@ -193,8 +193,12 @@
 
 再接入三套原创冠片、42×54 画布的宣纸帽、四套身体环绕，以及节庆信使、墨耳灵、玉笋跃兔和榛栗松鼠的双阶段动作。联合静态读回 9,764 条原生路径、89,966 个非空帧位，另有 Model 100 包内的 48 帧位。帽饰 446/447、环绕 50/62、宠物站走 184/248。 [宣纸帽](../assets/native-client-world/spring-native-cap161-cloud-prayer-v1/README.md) · [四套环绕](../assets/native-client-world/spring-native-festival-aura-turns-v1/README.md) · [玉笋跃兔](../assets/native-client-world/spring-native-pet-growth-jade-shoot-hare-v1/README.md)
 
+年兽角的普通层与染色层完成四条路径、56 个帧位，固定目录的 447 款帽饰全部读回。玉甲霜虎和金绶山虎的幼体资源同时含有成年动作片段，四份幼体文件保留原长，并与对应的新绘成年资源一起安装。 [帽饰染色](../assets/native-client-world/spring-native-cap433-lion-jewel-v1/README.md) · [玉甲霜虎](../assets/native-client-world/spring-native-pet-growth-jade-frost-tiger-v1/README.md) · [金绶山虎](../assets/native-client-world/spring-native-pet-growth-amber-ribbon-tiger-v1/README.md)
+
+截至 2026 年 12 月 8 日本批，联合静态读回覆盖 9,864 条原生资源、92,306 个非空帧位，另有 Model 100 包内形态 48 个帧位。固定目录覆盖衣饰 365/365、帽饰 447/447、翼饰与随身饰 146/146、背饰 164/197、环绕 59/62，宠物站走 232/248。新增尚方宝剑与霜晶杖分别保留细窄侧向和南向独立挂法。 [两款背饰](../assets/native-client-world/spring-native-special-back-mounts-v1/README.md) · [绿蛙车与双灯轨车](../assets/native-client-world/spring-native-frog-and-twin-lantern-rovers-v1/README.md) · [新增宠物成长线读回](../assets/native-client-world/spring-native-pet-growth-rose-pinion-v1/installation-receipt.json)
+
 ## 仍待完成的原生美术
 
-商城覆盖仍需补齐剩余的帽饰、背饰、环绕及灵伴动作。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+商城覆盖仍需补齐背饰、环绕及灵伴的剩余动作。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
 
 20 位默认角色的 40 条主衣身站走路径和固定包内 106 条站走染色路径已全量读回，跨角色换装后的合成表现仍待实机走查。固定界面盘点覆盖 4,212 条图形路径，另有八条条件性路径缺少同版可核对资源。Model 100 的包内灵团和散文件兔形均通过静态读回，实际加载优先级仍待实机验收。
