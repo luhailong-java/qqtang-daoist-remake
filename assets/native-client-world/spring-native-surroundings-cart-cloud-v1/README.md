@@ -10,7 +10,7 @@
 | 3905 星葫飞舱 | [星葫飞舱原画](../../items/surroundings/icons/3905-star-gourd-flight-pod.png) | 座舱、环形底舱和蓝焰喷口按原生显示窗口转向。[四向站走](3905/native-contact.png) |
 | 4426 缘起玫瑰 | [缘起玫瑰原画](../../items/surroundings/icons/4426-affinity-rose-garland.png) | 朱红花冠与绿叶在背视围绕身体下半部。[四向站走](4426/native-contact.png) |
 
-[装配清单](overlay/manifest.json) · [逐帧遮挡与实际原画校验](render-evidence.json) · [隔离安装与还原记录](overlay/fixture-receipt.json)
+[装配清单](spring-native-surroundings-cart-cloud-v1-loose-transaction/manifest.json) · [逐帧遮挡与实际原画校验](render-evidence.json) · [隔离安装与还原记录](overlay/fixture-receipt.json) · [指定客户端读回](installation-receipt.json)
 
 南瓜车、纪念桨艇、星际飞艇和四组环绕饰物各有需调整的帧，当前随验证记录保留原始路径。五件已装配饰物的换装和对局播放待实机验收。
 

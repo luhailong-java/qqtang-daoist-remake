@@ -149,6 +149,10 @@
 
 孙悟空、小乔的站走又补齐 14 条局部染色层和 196 个帧位。貂蝉四向站走接入 10 条彩色图层、140 个帧位，默认主衣身累计 18/40 条。追加的商城进场已覆盖 71/71，保留贺彩队和绿衫舞童各自的原生节拍和复帧。新增三组衣装与挂点后，衣饰 183/365、背饰 97/197、翼饰 48/146。此批联合读回 8,352 个图形资源、58,630 个非空帧位。 [孙悟空与小乔染色](../assets/characters/classics-xiao-wukong-locomotion-dye-v1/README.md) · [貂蝉四向站走](../assets/native-client-characters/player-pilot-v1/classics-diao-chan-native-locomotion-v1/README.md) · [最后两条进场](../assets/native-client-world/spring-native-catalog-entrances-final-cels-v1/README.md)
 
+16 款帽饰补齐转身时的后片和侧向佩戴，另有 8 件背饰完成四向站立和行走。两类新增 48 条原生路径、1,152 个非空帧位。帽饰累计 287/447，背饰 105/197。此批联合读回 8,400 个图形资源、59,782 个非空帧位。 [帽饰后片](../assets/native-client-world/spring-native-festival-caps-rear-angles-v1/README.md) · [飞行帽与米雪绒鼠帽](../assets/native-client-world/spring-native-festival-caps-direction-refinement-v1/README.md) · [小型背饰与披风](../assets/native-client-world/spring-native-catalog-backpack-specials-v1/README.md)
+
+两件帽饰、三只宠物与五套福车和云座另补 20 条原生站走路径、480 个非空帧位。帽饰累计 289/447、环绕 22/62，联合读回 8,420 个图形资源及 60,262 个非空帧位。 [帽饰与挂点](../assets/native-client-world/spring-native-caps-side-margin-v1/README.md) · [宠物跑动](../assets/native-client-world/spring-native-catalog-pets-articulated-v1/README.md) · [福车与云座](../assets/native-client-world/spring-native-surroundings-cart-cloud-v1/README.md)
+
 ## 仍待完成的原生美术
 
 角色主衣身尚有 22 条站走路径需要原创画稿。商城覆盖仍需补齐剩余的衣饰、帽饰、背饰、翼饰和环绕。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)

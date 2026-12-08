@@ -105,7 +105,7 @@ def layer_frames(action, part, source, geometry):
     return encoded, [(slot, result[slot['index']]) for slot in after['frames']], original
 
 
-def contact(clips, depth, check):
+def contact(clips, depth, destination, check, include_shared=False):
     poster = Image.new('RGBA', (756, 528), '#263831')
     captions = ImageDraw.Draw(poster)
     for facing, direction in enumerate(DIRECTIONS):
@@ -114,15 +114,17 @@ def contact(clips, depth, check):
             index = facing * 6 + column - 1 if column else facing
             tile = Image.new('RGBA', (100, 100))
             for part in depth[action][facing]:
+                if part in SHARED and not include_shared:
+                    continue
                 slot, picture = clips[action, part][index]
                 tile.alpha_composite(picture, tuple(slot['frameOffset']))
             x, y = 108 * column, 132 * facing
             poster.alpha_composite(tile.crop((19, 18, 82, 87)).resize((102, 112), Image.Resampling.NEAREST), (x + 2, y))
             captions.text((x + 8, y + 113), f'{direction} {action} {max(0, column-1)}', fill='#f6dcba')
-    return IO['png_write'](HERE / 'native-contact.png', poster, check)
+    return IO['png_write'](destination, poster, check)
 
 
-def build(base, client, check):
+def build(base, client, check, review_shared):
     evidence = capture(client)
     geometry = IO['capture'](asset_path(action, part) for action in ACTIONS for part in PARTS)['resources']
     stock, _, fixed_rows = FIT['package'](ORIGINAL)
@@ -147,7 +149,10 @@ def build(base, client, check):
                     for slot, pic in frames]
             items.append({**common, **IO['write'](folder / Path(path).name, output, check), 'frames': pngs})
             sources.append({**common, 'sourcePackageEntry': current[path], 'sourceCompressedSha256': stream, 'metadata': meta})
-    evidence['preview'] = contact(clips, evidence['depthOrder'], check)
+    evidence['preview'] = contact(clips, evidence['depthOrder'], HERE / 'native-contact.png', check)
+    if review_shared:
+        contact(clips, evidence['depthOrder'], ROOT / '.artifacts/online-art-20261206/diao-role2-live-underlays.png',
+                False, include_shared=True)
     routing = IO['json_write'](HERE / 'routing-evidence.json', evidence, check)
     contract = {'schemaVersion': 1, 'sourceArchiveSha256': READER.ARCHIVE_SHA256, 'items': sources,
                 'sourcePackage': {'sha256': IO['digest'](active)}, 'sourceIndex': {'sha256': IO['digest'](index)}}
@@ -165,9 +170,10 @@ def main():
     cli.add_argument('--client-root', type=Path)
     cli.add_argument('--check', action='store_true')
     cli.add_argument('--fixture', action='store_true')
+    cli.add_argument('--review-shared', action='store_true', help='Write the local composite including shared native layers')
     args = cli.parse_args()
     base = args.base_data.resolve(strict=True)
-    manifest, contract = build(base, args.client_root, args.check)
+    manifest, contract = build(base, args.client_root, args.check, args.review_shared)
     if args.fixture:
         FIT['UTIL']['fixture'](base, manifest, contract, args.check)
     print('Diao Chan four-way locomotion: 10 native part paths, 140 occupied slots.')

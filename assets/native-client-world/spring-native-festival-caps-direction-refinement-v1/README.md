@@ -7,7 +7,7 @@
 | 281 青云护目飞行帽 | [原创皮革帽](../../items/hats/cloud-masquerade-g/281-jade-goggle-aviator-cap.png) | [北向后片](281/view-n.png) | [三位角色的四向叠放](281/native-contact.png) |
 | 3622 米雪灵鼠绒帽 | [原创绒鼠帽](../../native-client-ui/cap-extra-v1/painted-cells/class-264.png) | [北向绒面](3622/view-n.png) · [南向面口及铃铛](3622/view-s.png) | [三位角色的四向叠放](3622/native-contact.png) |
 
-4 条原生站走路径、96 个非空帧。保持原有挂点、帧窗、颜色编码、复帧和镜像。用林冲、关羽、赵云完成帽发接触和 Alpha 32／128 面部覆盖对比。隔离试装、读回、重复应用及恢复通过。其他尝试的帽饰保留具体未过帧位。实际客户端佩戴、切换和动画节拍待走查。 [原生安装清单](overlay/manifest.json) · [逐帧证据](render-evidence.json) · [隔离回执](overlay/fixture-receipt.json)
+4 条原生站走路径、96 个非空帧。保持原有挂点、帧窗、颜色编码、复帧和镜像。用林冲、关羽、赵云完成帽发接触和 Alpha 32／128 面部覆盖对比。隔离试装、读回、重复应用及恢复通过。实装清单使用独立备份目录，实际客户端佩戴、切换和动画节拍待走查。 [原生安装清单](festival-caps-refined-loose-transaction-v1/manifest.json) · [逐帧证据](render-evidence.json) · [隔离回执](overlay/fixture-receipt.json)
 
 在仓库根目录使用具有 Pillow 的 Python 校验导出。
 
