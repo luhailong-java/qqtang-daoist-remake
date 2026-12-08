@@ -102,7 +102,12 @@ def pack(package, index, rows, replacement):
                f'Unexpected resource route: {name}')
         template_entry = existing[template]
         source = reader.unpack_resource(package, template_entry)[0]
-        expect(digest(source) == row['sourceSha256'], f'Original authored input no longer applies: {template}')
+        portable_template = row.get('portableTemplateSha256')
+        expect(portable_template is None or added and template in {
+            'object/foot/foot2_stand.img', 'object/foot/foot2_walk.img',
+        }, f'Unrecognized portable template predecessor: {template}')
+        template_sha = row['sourceSha256'] if portable_template is None else portable_template
+        expect(digest(source) == template_sha, f'Original authored input no longer applies: {template}')
         envelope, frames = metadata(data)
         expect(len(frames) == count and envelope[3:5] == (4, [100, 100]) and (envelope, frames) == metadata(source),
                f'Native frame geometry differs: {name}')
