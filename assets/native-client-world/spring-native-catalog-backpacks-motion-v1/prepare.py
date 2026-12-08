@@ -19,7 +19,7 @@ CATALOG = SHARED['CATALOG']
 PHASE_TILT = (0, 3, 5, 0, -3, -5)
 
 
-def choose(readback, inventory, icons, maximum, category):
+def choose(readback, inventory, icons, maximum, category, excluded):
     pinned = IO['read'](readback)
     installed = {entry['nativePath'].casefold(): entry['installedSha256'] for entry in pinned['resources']}
     selected = []
@@ -29,7 +29,7 @@ def choose(readback, inventory, icons, maximum, category):
         item_id, resource_id = item['item_id'], item['resource_id']
         routes = [f'object/{category}/{category}{resource_id}_{action}.img' for action in ('stand', 'walk')]
         icon_path = f'res/uiRes/icon/{category}/{category}{resource_id}.img'
-        if any(route.casefold() in installed for route in routes) or icon_path not in icons:
+        if item_id in excluded or any(route.casefold() in installed for route in routes) or icon_path not in icons:
             continue
         icon = icons[icon_path]
         if installed.get(icon_path.casefold()) != icon['sha256']:
@@ -178,7 +178,7 @@ def settle(source, candidate, limits):
     return best[1:]
 
 
-def bank(stock, art, check, output, mounting, actors, reflow=False):
+def bank(stock, art, check, output, mounting, actors, reflow=False, adaptive=False):
     meta, _ = CODEC['inspect_native'](stock, metadata_only=True)
     if (meta['declaredCanvas'] != [100, 100] or meta['directions'] != 4
         or meta['frameCount'] not in (4, 24) or meta['trailingByteLength']
@@ -200,8 +200,15 @@ def bank(stock, art, check, output, mounting, actors, reflow=False):
             continue
         directions = orientation.get(d)
         if not directions:
+            long_shape = max(art.width / art.height, art.height / art.width) >= 1.5
+            angles = (0, -15, 15, -35, 35, -55, 55)
+            if adaptive and long_shape:
+                angles += (-75, 75, -90, 90)
             directions = [(rotation, mirrored) for mirrored in (False, True)
-                          for rotation in (0, -15, 15, -35, 35, -55, 55)]
+                          for rotation in angles]
+        elif adaptive:
+            anchor, flipped = directions[0]
+            directions = [(anchor+change, flipped) for change in (0, -12, 12, -20, 20)]
         tilt = PHASE_TILT[beat]
         image, angle, mirrored, score = layout(art, originals[index], directions, tilt, variants)
         if d not in orientation:
@@ -268,7 +275,7 @@ def contact(items, actor, z):
     return board
 
 
-def build(readback, maximum, check, category, reflow=False):
+def build(readback, maximum, check, category, reflow=False, adaptive=False, excluded=()):
     inventory = IO['read'](CATALOG)
     icon_manifest = ROOT / f'assets/native-client-ui/{category}-extra-v1/manifest.json'
     icons = {entry['nativePath']: entry for entry in IO['read'](icon_manifest)['items']}
@@ -276,8 +283,10 @@ def build(readback, maximum, check, category, reflow=False):
     root = HERE if category == 'npack' else HERE.parent / 'spring-native-catalog-wing-adornments-motion-v1'
     if reflow:
         root = root.with_name(root.name.replace('-motion-v1', '-placement-v1'))
+    if adaptive:
+        root = root.with_name(root.name.replace('-placement-v1', '-projection-v1'))
     choice = root / 'selection.json'
-    selected = choose(readback, inventory, icons, maximum, category) if readback else IO['read'](choice)['items']
+    selected = choose(readback, inventory, icons, maximum, category, excluded) if readback else IO['read'](choice)['items']
     selection_ref = IO['json_write'](choice, {'items': selected}, check)
     actors = SHARED['load_actors'](IO['read'](HALO['SOURCE'])['previewRoleLayers'])
     actor = next(iter(actors.values()))
@@ -313,7 +322,8 @@ def build(readback, maximum, check, category, reflow=False):
             artwork, evidence = own_art(entry, icons)
             output = root / str(item_id)
             try:
-                replacement, metadata, frames, geometry, raster = bank(pair[paths[0]], artwork, check, output, depths, actors, reflow)
+                replacement, metadata, frames, geometry, raster = bank(
+                    pair[paths[0]], artwork, check, output, depths, actors, reflow, adaptive)
             except ValueError as error:
                 pending.append({'itemId': item_id, 'reason': str(error)})
                 continue
@@ -351,11 +361,15 @@ if __name__ == '__main__':
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument('--from-readback', type=Path)
     cli.add_argument('--category', choices=('npack', 'fpack'), default='npack')
-    cli.add_argument('--refit-attachment', action='store_true')
+    fitting = cli.add_mutually_exclusive_group()
+    fitting.add_argument('--refit-attachment', action='store_true')
+    fitting.add_argument('--adaptive-projection', action='store_true')
+    cli.add_argument('--exclude-item', type=int, action='append', default=[])
     cli.add_argument('--max', type=int)
     cli.add_argument('--check', action='store_true')
     cli.add_argument('--fixture', action='store_true')
     args = cli.parse_args()
-    report = build(args.from_readback, args.max, args.check, args.category, args.refit_attachment)
+    report = build(args.from_readback, args.max, args.check, args.category,
+                   args.refit_attachment or args.adaptive_projection, args.adaptive_projection, args.exclude_item)
     if args.fixture:
         WORLD['exercise'](*report, args.check)
