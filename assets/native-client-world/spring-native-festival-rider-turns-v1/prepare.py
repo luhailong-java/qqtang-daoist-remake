@@ -17,18 +17,18 @@ COLUMN_EDGES = ((0, 362, 724, 1086), (0, 394, 714, 1086),
                 (0, 394, 724, 1086), (0, 371, 720, 1086))
 
 
-def original_views(check):
-    source = HERE / 'master.png'
-    if IO['digest'](source.read_bytes()) != MASTER:
+def original_views(check, here=HERE, items=ITEMS, master_sha=MASTER, columns=COLUMN_EDGES, adapt=None):
+    source = here / 'master.png'
+    if IO['digest'](source.read_bytes()) != master_sha:
         raise ValueError('Original mounted vehicle atlas changed')
     frames, artwork = [], {}
     with Image.open(source) as master:
         if master.mode != 'RGBA' or master.size != (1086, 1448):
             raise ValueError('Original mounted vehicle atlas dimensions or alpha changed')
-        for row, item in enumerate(ITEMS):
+        for row, item in enumerate(items):
             views = []
             y = row*362
-            edges = COLUMN_EDGES[row]
+            edges = columns[row]
             for index, heading in enumerate(('east', 'north', 'south')):
                 bounds = (edges[index], y, edges[index+1], y+362)
                 image = master.crop(bounds)
@@ -38,17 +38,21 @@ def original_views(check):
                     raise ValueError(f'{item}/{heading}: vehicle touches another atlas cell')
                 image.putalpha(alpha.point(lambda a: 0 if a < 90 else a))
                 cel = image.crop(box)
-                entry = IO['png_write'](HERE/'views'/str(item)/f'{heading}.png', cel, check)
+                entry = IO['png_write'](here/'views'/str(item)/f'{heading}.png', cel, check)
                 frames.append({'itemId': item, 'direction': heading, 'cell': bounds, 'crop': box, **entry})
                 if item in (1480, 2993):
                     cel = seat_rim(cel, item, index)
-                    panel = IO['png_write'](HERE/'panels'/str(item)/f'{heading}.png', cel, check)
+                    panel = IO['png_write'](here/'panels'/str(item)/f'{heading}.png', cel, check)
                     frames[-1]['closedLowerHull'] = panel
+                if adapt is not None:
+                    cel = adapt(cel, item, index)
+                    panel = IO['png_write'](here/'panels'/str(item)/f'{heading}.png', cel, check)
+                    frames[-1]['nativeArtwork'] = panel
                 views.append(cel)
             east, north, south = views
             artwork[item] = (east, north, ImageOps.mirror(east), south)
-    IO['json_write'](HERE/'cel-evidence.json', {'master': IO['record'](source),
-                     'actualGeneration': IO['record'](HERE/'generation.json'), 'views': frames}, check)
+    IO['json_write'](here/'cel-evidence.json', {'master': IO['record'](source),
+                     'actualGeneration': IO['record'](here/'generation.json'), 'views': frames}, check)
     return artwork
 
 
