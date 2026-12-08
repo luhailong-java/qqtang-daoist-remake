@@ -153,6 +153,8 @@
 
 两件帽饰、三只宠物与五套福车和云座另补 20 条原生站走路径、480 个非空帧位。帽饰累计 289/447、环绕 22/62，联合读回 8,420 个图形资源及 60,262 个非空帧位。 [帽饰与挂点](../assets/native-client-world/spring-native-caps-side-margin-v1/README.md) · [宠物跑动](../assets/native-client-world/spring-native-catalog-pets-articulated-v1/README.md) · [福车与云座](../assets/native-client-world/spring-native-surroundings-cart-cloud-v1/README.md)
 
+诸葛亮四向站走补齐发帽、脸、衣身和靴子，另补发帽和衣身染色。彩层与染色共 12 条路径、168 个帧位。貂蝉另补帽饰、衣身和鞋靴的 6 条原生染色路径、84 个帧位。追加 8 件背饰、2 套环绕动画和 4 款灵伴后，联合读回 8,466 个图形资源、61,186 个非空帧位。 [诸葛亮彩层和挂点](../assets/native-client-characters/player-pilot-v1/classics-zhuge-liang-native-locomotion-v1/README.md) · [诸葛亮染色](../assets/native-client-characters/player-pilot-v1/classics-zhuge-liang-native-locomotion-dye-v1/installation-receipt.json) · [貂蝉染色](../assets/native-client-characters/player-pilot-v1/classics-diao-chan-native-locomotion-dye-v1/installation-receipt.json) · [球拍、乐器与悬挂背饰](../assets/native-client-world/spring-native-catalog-held-backpack-cels-v1/README.md) · [转轮与金钱绕身](../assets/native-client-world/spring-native-surroundings-orbits-v1/README.md) · [灵鹤与蝶翼灵龙](../assets/native-client-world/spring-native-catalog-pets-cranes-and-loongs-v1/README.md)
+
 ## 仍待完成的原生美术
 
-角色主衣身尚有 22 条站走路径需要原创画稿。商城覆盖仍需补齐剩余的衣饰、帽饰、背饰、翼饰和环绕。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+默认角色主衣身站走累计 20/40 条。商城覆盖仍需补齐剩余的衣饰、帽饰、背饰、翼饰和环绕。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
