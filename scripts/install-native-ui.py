@@ -91,6 +91,12 @@ def inspect_replacement(item, source, replacement):
         if any(metadata.get(key) != original.get(key) for key in keys):
             raise ValueError('ICO original header, geometry or transparency envelope changed')
         return metadata, None
+    if item['nativePath'] in ('object/bomb/bomb345_stand.img', 'object/bomb/bomb361_stand.img'):
+        spec = importlib.util.spec_from_file_location(
+            'native_legacy_bubble_envelope', ROOT / 'scripts/native-legacy-bubble-envelope.py')
+        legacy = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(legacy)
+        return legacy.inspect_replacement(item['nativePath'], item, source, replacement, codec)
     native_path = 'res/uiRes/icon/cladorn/cladorn568.img'
     if item['nativePath'] != native_path:
         return codec.inspect_native(replacement, metadata_only=True)
