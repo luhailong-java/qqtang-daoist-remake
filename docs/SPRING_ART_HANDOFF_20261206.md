@@ -157,6 +157,8 @@
 
 12 套翼饰和 6 件帽饰新增 36 条站走路径。随后的一批为 116 套衣装、15 套翼饰、朱绳玉铃兔和武松的原创站走，联合读回累计 8,776 个图形资源、68,166 个非空帧位。指定客户端中的衣饰达到 299/365，翼饰达到 75/146，帽饰达到 295/447。 [新增翼饰](../assets/native-client-world/spring-native-catalog-wing-adornments-cels-v1/installation-receipt.json) · [春节帽饰](../assets/native-client-world/spring-native-festival-caps-clearance-v1/README.md) · [116 套衣装](../assets/native-client-world/spring-native-catalog-band-fitted-apparel-v1/README.md) · [武松四向动作](../assets/native-client-characters/player-pilot-v1/classics-wu-song-native-locomotion-v1/README.md)
 
+武松补齐发层和衣身两类局部染色，唐僧的僧冠、面部、衣身、鞋靴与僧卷接入四向站走。28 套特殊衣装使用各自的衣襟、领巾、鱼尾或甲片。衣饰累计 327/365，联合读回 8,846 个图形资源和 69,686 个非空帧位。 [武松染色](../assets/native-client-characters/player-pilot-v1/classics-wu-song-native-locomotion-dye-v1/README.md) · [唐僧四向动作](../assets/native-client-characters/player-pilot-v1/classics-tang-seng-native-locomotion-v1/README.md) · [特殊衣装](../assets/native-client-world/spring-native-catalog-shaped-costumes-v1/README.md)
+
 ## 仍待完成的原生美术
 
-默认角色主衣身站走累计 22/40 条。商城覆盖仍需补齐剩余的衣饰、帽饰、背饰、翼饰和环绕。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+默认角色主衣身站走累计 24/40 条。商城覆盖仍需补齐剩余的衣饰、帽饰、背饰、翼饰和环绕。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
