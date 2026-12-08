@@ -61,7 +61,8 @@ def artwork_piece(paint, original, item, y_fraction, primary, lean, squash):
         w, h = original.size
         palette = {2152:'#ffda86', 2278:'#ed9ab2', 2365:'#d7aedf', 4427:'#e4b879',
                    1256:'#f2ae9d',2240:'#f7d889',2988:'#f8edb2',4319:'#e5c995',
-                   1891:'#9ccfe5',2279:'#e5a1ba',4320:'#e8e3d8',4567:'#fedc90'}
+                   1891:'#9ccfe5',2279:'#e5a1ba',4320:'#e8e3d8',4567:'#fedc90',
+                   1249:'#fff4d7',2511:'#efcd7e',4349:'#ceb9e4',4350:'#c3ecff'}
         tone = (*ImageColor.getrgb(palette[item]), opacity)
         ImageDraw.Draw(tile).polygon(((w//2, 0), (w-1,h//2),(w//2,h-1),(0,h//2)), fill=tone)
         return tile
