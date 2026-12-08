@@ -28,7 +28,8 @@ def checked(record):
     return path
 
 
-def build(check, *, selected=SELECTED, overlay=OVERLAY, expected=(28, 400), client=None):
+def build(check, *, selected=SELECTED, overlay=OVERLAY, expected=(28, 400), client=None,
+          registry_name='reviewed-candidates.json'):
     reviewed, items, originals, sources = [], [], {}, []
     with ZipFile(STARTER['ARCHIVE']) as archive:
         prefix = STARTER['PREFIX']
@@ -88,7 +89,7 @@ def build(check, *, selected=SELECTED, overlay=OVERLAY, expected=(28, 400), clie
         raise ValueError(f'Expected reviewed routes and occupied positions {expected}, got {len(items)}/{count}')
     contract = IO['json_write'](overlay / 'source-contract.json', {
         'schemaVersion': 1, 'sourceArchiveSha256': R.ARCHIVE_SHA256, 'items': sources}, check)
-    registry = IO['json_write'](overlay.parent / 'reviewed-candidates.json',
+    registry = IO['json_write'](overlay.parent / registry_name,
                                 {'schemaVersion': 1, 'batches': reviewed}, check)
     manifest = overlay / 'manifest.json'
     record = IO['json_write'](manifest, {'schemaVersion': 1, 'purpose': __doc__,

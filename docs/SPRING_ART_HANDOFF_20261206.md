@@ -139,6 +139,8 @@
 
 女儿国国王、沙僧和铁扇公主补齐灰阶待机、触发、胜利和落败，共 12 条路径、139 个帧位。节庆衣装、12 款泡泡和探险奖励锦囊另外补齐 28 条路径、400 个帧位。两批通过指定客户端静态读回，累计 6,248 个图形资源、19,009 个非空帧位。 [三位角色灰阶](../assets/native-client-characters/player-pilot-v1/classics-queen-sha-seng-iron-fan-monochrome-v1/installation-receipt.json) · [衣装、泡泡与锦囊](../assets/native-client-world/spring-native-featured-wardrobe-bubbles-release-v1/README.md)
 
+脚印的 74 套目录物品与 132 条世界路径均已读回。商城的 295 款泡泡已全部装配，其中两款保留原生非标准封套。目录批次增补背饰、翼饰、口饰、帽饰、衣装与玉灵车。另补齐关羽、唐僧、武松、孙尚香、宋江、扈三娘与诸葛亮的 19 条局部染色层，至此固定包中 95 条可查的默认染色路径均使用原创素材。245 份清单累计读回 6,982 个图形资源及 30,273 个非空帧位。 [目录批次](../assets/native-client-world/spring-native-reviewed-catalog-motion-release-v1/README.md) · [19 条染色层](../assets/native-client-characters/player-pilot-v1/classics-default-cloth-monochrome-final-v1/README.md)
+
 ## 仍待完成的原生美术
 
-默认灰阶动作与其余装扮仍有缺项。按已登记世界路径，背饰 13/197、随身饰 7/146、口饰 8/145、环绕 8/62、衣饰 2/365、帽饰 4/447 套已接入全部原生站走路径。更新器、原生对局触发、叠放、画面和动画节拍待实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+固定渲染器将染色资源叠放在彩色衣层上。较早的 76 条染色路径需要复核局部透明轮廓，其中 65 条确认存在扩大覆盖。按已登记世界路径，背饰 47/197、随身饰 23/146、口饰 38/145、环绕 9/62、衣饰 25/365、帽饰 63/447 套已接入全部原生站走路径。仍需补齐目录装备的进场与幻影美术，以及做原生对局触发、换装叠放和动画节拍的实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
