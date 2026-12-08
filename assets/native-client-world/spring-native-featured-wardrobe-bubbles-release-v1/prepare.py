@@ -1,6 +1,7 @@
 """Install the reviewed featured clothing, bubble and expedition-award art together."""
 
 import argparse
+from hashlib import file_digest
 from pathlib import Path
 import runpy
 from zipfile import ZipFile
@@ -50,7 +51,11 @@ def build(check, *, selected=SELECTED, overlay=OVERLAY, expected=(28, 400), clie
             reviewed.append({'manifest': IO['record'](source_manifest),
                              'sourceContract': candidate['sourceContract']})
             entries = {record['nativePath']: record for record in original_contract['items']}
-            if original_contract['sourceArchiveSha256'] != R.ARCHIVE_SHA256:
+            archive_hash = original_contract.get('sourceArchiveSha256')
+            if archive_hash is None:
+                with STARTER['ARCHIVE'].open('rb') as stream:
+                    archive_hash = file_digest(stream, 'sha256').hexdigest()
+            if archive_hash != R.ARCHIVE_SHA256:
                 raise ValueError(f'The reviewed archive differs at {name}')
             for item in candidate['items']:
                 path = item['nativePath']
