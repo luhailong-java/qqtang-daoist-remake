@@ -5,13 +5,13 @@ from pathlib import Path
 import runpy
 from zipfile import ZipFile
 
-from PIL import Image, ImageDraw, ImageOps
+from PIL import Image, ImageDraw
 
 
 HERE = Path(__file__).resolve().parent
 WORLD = HERE.parent
 BASE = runpy.run_path(str(WORLD / 'spring-native-caps-direction-final-candidates-v1/prepare.py'))
-SHADE = runpy.run_path(str(WORLD / 'spring-native-caps-direction-masks-v1/paint_views.py'))
+ATLAS = runpy.run_path(str(WORLD / 'spring-native-festival-caps-mascot-skins-v1/prepare.py'))
 HEAD, FOLLOW, CAP, IO, CODEC, WARDROBE, MOUNT, SHOP = (
     BASE[k] for k in ('HEAD', 'FOLLOW', 'CAP', 'IO', 'CODEC', 'WARDROBE', 'MOUNT', 'SHOP'))
 ITEM = 161
@@ -19,29 +19,17 @@ PATHS = tuple(f'object/cap/cap44_{action}.img' for action in ('stand', 'walk'))
 
 
 def paint(icon):
-    artwork, proof = FOLLOW['cap_art'](ITEM, icon)
-    front = artwork[3].convert('RGBa').resize((300, 300), Image.Resampling.LANCZOS).convert('RGBA')
-    cap = front.crop((0, 0, 300, 193))
-    cap_mask = Image.new('L', cap.size)
-    pen = ImageDraw.Draw(cap_mask)
-    pen.polygon(((15, 52), (49, 35), (122, 23), (125, 0), (177, 0), (181, 24), (253, 37), (286, 56),
-                 (298, 77), (293, 102), (280, 125), (253, 166), (207, 181), (168, 188), (121, 182),
-                 (64, 163), (32, 142), (15, 118), (2, 85)), fill=255)
-    from PIL import ImageChops
-    cap.putalpha(ImageChops.multiply(cap.getchannel('A'), cap_mask))
-    east = Image.new('RGBA', front.size)
-    east.alpha_composite(cap.resize((294, 180), Image.Resampling.LANCZOS), (1, 0))
-    SHADE['feather'](east, front, (39, 45, 64, 100), (69, 45, 98, 100))
-    rear = Image.new('RGBA', front.size)
-    SHADE['plate'](rear, front, (23, 43, 32, 51), (4, 30, 96, 90),
-                   [(0, 18), (25, 0), (77, 0), (100, 18), (95, 50), (80, 75), (61, 95),
-                    (41, 95), (22, 80), (9, 54)])
-    SHADE['feather'](rear, front, (0, 0, 100, 44), (1, 0, 99, 55), True)
-    SHADE['arc'](rear, (13, 27, 87, 79), '#d9b765', 3, (4, 177))
-    SHADE['arc'](rear, (22, 20, 78, 86), '#665083', 2, (17, 166))
-    SHADE['arc'](rear, (29, 44, 70, 70), '#a386aa', 2, (30, 157))
-    east, rear = SHADE['trim'](east), SHADE['trim'](rear)
-    return (east, rear, ImageOps.mirror(east), front), proof
+    inventory, provenance = FOLLOW['art_records'](icon)
+    generation = HERE / 'generation.json'
+    receipt = IO['read'](generation)
+    if receipt['actualInputs'] != [inventory] or not receipt['transparentBackgroundRequested']:
+        raise ValueError('The generated hat did not use its own inventory painting')
+    CAP['checked_path'](inventory)
+    master = CAP['checked_path'](receipt['localMaster'])
+    with Image.open(master) as art:
+        artwork, boxes = ATLAS['isolate_wide_profile'](art, ITEM)
+    return artwork, {'originalInventoryArt': inventory, 'provenance': provenance,
+                     'generation': IO['record'](generation), 'atlasCrops': boxes}
 
 
 def fit(raw, action, views, actors, masks, order):
