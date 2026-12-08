@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Assemble the two missing, registered adventure preparation recipes.",
+  "clientExeSha256": "670af4f24b3db6bac030a61d628cedc8e4522468f4ef4cb88a2239ad6b946f74",
+  "sourceRegistration": {
+    "file": "assets/native-client-effects/spring-native-adventure-prepare-recipes-v1/source-registration.json",
+    "sha256": "5201fb70661cfa46c5f2a3778fce7b3bdb3a40c6d2490fd60ab9e7718c130e14"
+  },
+  "staticTimelinePreview": {
+    "file": "assets/native-client-effects/spring-native-adventure-prepare-recipes-v1/static-timeline-preview.png",
+    "sha256": "61fe0c2893d1168d4b65890da5f9304137ba1bed2d10fc0266a6434833a4939e"
+  },
+  "items": [
+    {
+      "nativePath": "effect/xuli2.eff",
+      "file": "assets/native-client-effects/spring-native-adventure-prepare-recipes-v1/xuli2.eff",
+      "sha256": "5a2718ba9eb2b33b5848b44f053deaf3e13faf532bcbe91480639087f5ebf966",
+      "sourceSha256": null,
+      "sourceAbsent": true,
+      "construction": "original 500 ms preparation assembly",
+      "requires": [
+        {
+          "nativePath": "object/magic/magic0007.img",
+          "sha256": "713e98b224c11dab485794fc90854218073524e9a49266fc5b419b6b437135cb",
+          "artManifest": {
+            "file": "assets/native-client-effects/spring-native-forge-bubble-secondary-v1/forge-secondary-live-v1/manifest.json",
+            "sha256": "96fbc75b4ed489a7462f1c795e2f435d8e3d16d7394dfc06de4c857b6db2cc11"
+          },
+          "frames": 15
+        },
+        {
+          "nativePath": "object/magic/magic0049.img",
+          "sha256": "3692561773743f5b1a93415d90a94c84229488b893e88d2ad0be39e3c3ea4d87",
+          "artManifest": {
+            "file": "assets/native-client-effects/spring-native-adventure-impact-phases-v1/manifest.json",
+            "sha256": "48c1547dff1ebe1cecd56e2ab46fb09c167d0755509fb95a0d189f45589ffe8f"
+          },
+          "frames": 4
+        }
+      ],
+      "keyTimesMs": [
+        [
+          0,
+          80,
+          210,
+          370,
+          500
+        ],
+        [
+          0,
+          120,
+          245,
+          390,
+          500
+        ]
+      ]
+    },
+    {
+      "nativePath": "effect/zhangyuguangquan1.eff",
+      "file": "assets/native-client-effects/spring-native-adventure-prepare-recipes-v1/zhangyuguangquan1.eff",
+      "sha256": "b7ca7585e5df6944bf58bfc1625b27a04b62a3dea3a85913eb1dfb1be8820ee3",
+      "sourceSha256": null,
+      "sourceAbsent": true,
+      "construction": "byte-identical alias of the fixed underscored recipe",
+      "requires": [
+        {
+          "nativePath": "object/magic/magic0008.img",
+          "sha256": "ac641d9195dc4fea97e99d35c6d9e68fc0c8fb3e8068c447a2b84dc6b1a1c145",
+          "artManifest": {
+            "file": "assets/native-client-effects/spring-native-portal-transition-v1/portal-ring-live-v1/manifest.json",
+            "sha256": "8d0f1e9f47af469d0c600c1408d842c02e06b7f6e5f54f8fcc3889e1eaeb01b9"
+          },
+          "frames": 1
+        }
+      ],
+      "keyTimesMs": [
+        [
+          0,
+          1000
+        ],
+        [
+          0,
+          500,
+          1000
+        ]
+      ]
+    }
+  ],
+  "nativeRuntimeVerified": false
+}

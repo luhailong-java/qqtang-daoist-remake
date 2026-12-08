@@ -88,3 +88,23 @@
 最近的四向座驾与披风含原生独立的四帧站立和二十四帧行走。成长宠物同时核对幼体和成体，包括必须共用的尾段。 [春节座驾](../assets/native-client-world/spring-native-festival-jade-vehicles-v1/README.md) · [双兽座驾](../assets/native-client-world/spring-native-festival-mantle-rides-v1/README.md) · [两件环绕披风](../assets/native-client-world/spring-native-split-surrounding-capes-v1/README.md) · [玉潮鲲](../assets/native-client-world/spring-native-pet-growth-glazed-tide-kun-v1/README.md)
 
 候选包依据固定源包实测安装、重复应用与恢复。覆盖统计来自路径和解码画面，原生运行时的图层、触发、回退、特效消失时机和完整对局仍待实际走查。
+
+## 12 月 8 日商城背饰与战斗光效
+
+本轮隔离读回覆盖 10,000 个图形、94,823 个非空帧位。固定商城背饰、翼饰、衣装、帽饰、坐骑及环绕均已全数核对。独立浏览器版以桌面和触屏完成同一场对战，双端均显示结算动画。
+
+197 件固定商城背饰的站立和行走已通过联合回读。以下实装是这批最后追加的原画与原生帧记录。 [节庆兵器与法杖](../assets/native-client-world/spring-native-npack-ritual-polearms-and-charms-v1/README.md) · [道具与玩具](../assets/native-client-world/spring-native-npack-festival-tools-and-toys-v1/README.md) · [骨铃杖与紫霄灵剑](../assets/native-client-world/spring-native-bone-staff-and-spirit-jian-v1/README.md) · [云星杖与流光笔](../assets/native-client-world/spring-native-npack-scroll-charms-v1/README.md)
+
+从 49 张探险地图登记的怪物技能，以及通用与探险可用消耗品的原生配方追溯，补齐了 48 条原先仍调用旧图的光效路径，共 465 个非空帧。下列逐图记录包括实际上传的项目参考、原生时窗、首尾画面及固定包的复验回执。
+
+| 实际玩法 | 原画、装配与验收 |
+| --- | --- |
+| 罐妖毒雾、震地和冰阵附加烟云 | [双层原生时窗](../assets/native-client-effects/spring-native-jar-and-burst-mist-v1/README.md) |
+| 直接冲击、蓄力、减速与持续状态 | [十二个探险状态效果](../assets/native-client-effects/spring-native-adventure-impact-phases-v1/README.md) |
+| 常规行动、火球、夜灵、万能药与解毒 | [十个动作效果与时窗](../assets/native-client-effects/spring-native-legacy-adventure-action-cues-v1/README.md) |
+| 火焰药水、减速圈、目标环、旋晕及爱心 | [十二个技能与药剂提示](../assets/native-client-effects/spring-native-legacy-action-cues-v1/README.md) |
+| 体力、治疗、力量和其他可用消耗品 | [三组消耗品原生光效](../assets/native-client-effects/spring-native-adventure-consumable-field-fx-v1/README.md) |
+
+64 份固定战斗配方的资源号、时刻及哈希已经复核。四向死镰与火弹均保有固定版的方向配方和原创图层。技能号 21092 与 21099 至 21107 共 72 处地图挂接在固定包缺少技能性质记录，实际处理待原生走查。
+
+1606 关的 500 毫秒死镰蓄势采用同类技能作参照，使用原创玉色蓄力与气珠另行编排。1615 关的两处章鱼光圈登记共用现有同族配方的原样别名。两张原生时序的回读与新增文件的重复安装和还原均已验证。 [三处准备动作的配方与时窗](../assets/native-client-effects/spring-native-adventure-prepare-recipes-v1/README.md)
