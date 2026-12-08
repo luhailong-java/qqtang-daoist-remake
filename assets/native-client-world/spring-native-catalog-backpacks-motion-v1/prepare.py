@@ -122,7 +122,63 @@ def face_overlap(picture, offset, face, face_offset):
     return sum(value >= 64 for value in ImageChops.darker(body, portrait).tobytes())
 
 
-def bank(stock, art, check, output, mounting, actors):
+def local_face_limits(metadata, originals, stride, mounting, actors, canonical, mirrored):
+    limits = {slot: [] for slot in canonical}
+    for i, source in enumerate(originals):
+        direction, beat = divmod(i, stride)
+        layers = mounting[SHARED['DIRECTIONS'][direction]]
+        if layers['attachment'] <= layers['face']:
+            continue
+        root = canonical[i]
+        flip = root in mirrored
+        if flip:
+            root = mirrored[root]
+        x, y = metadata['frames'][i]['frameOffset']
+        for actor in actors.values():
+            offset, face = actor['face'][direction * 6 + beat]
+            plate = Image.new('L', (100, 100))
+            plate.paste(face.getchannel('A'), tuple(offset))
+            face_mask = plate.crop((x, y, x + source.width, y + source.height)).point(
+                lambda value: 255 if value >= 64 else 0)
+            maximum = ImageChops.darker(face_mask, alpha_mask(source, 64)).histogram()[255]
+            limits[root].append((ImageOps.mirror(face_mask) if flip else face_mask, maximum + 6))
+    return limits
+
+
+def settle(source, candidate, limits):
+    alpha = candidate.getchannel('A')
+    if not limits or all(ImageChops.darker(alpha_mask(candidate, 64), face).histogram()[255] <= maximum
+                         for face, maximum in limits):
+        return candidate, {'sizeScale': 1, 'trimXY': [0, 0]}
+    left, top, right, bottom = alpha.getbbox()
+    design = candidate.crop((left, top, right, bottom)).convert('RGBa')
+    bounds = [alpha_mask(source, level) for level in (32, 128)]
+    best = None
+    placements = [(0, 0), (0, 1), (-1, 0), (1, 0), (0, 2), (-1, 1), (1, 1),
+                  (-2, 2), (2, 2), (0, 3), (-2, 0), (2, 0)]
+    for amount in (1, .97, .94, .91, .88, .85):
+        span = max(1, round(design.width * amount)), max(1, round(design.height * amount))
+        prop = design.resize(span, Image.Resampling.LANCZOS).convert('RGBA')
+        x = left + (design.width - prop.width) // 2
+        y = top + (design.height - prop.height) // 2
+        for dx, dy in placements:
+            if x + dx < 0 or y + dy < 0 or x + dx + prop.width > source.width or y + dy + prop.height > source.height:
+                continue
+            option = Image.new('RGBA', source.size)
+            option.alpha_composite(prop, (x+dx, y+dy))
+            mask = alpha_mask(option, 64)
+            if any(ImageChops.darker(mask, face).histogram()[255] > maximum for face, maximum in limits):
+                continue
+            overlap = silhouette_score(bounds, option)
+            rank = (overlap, amount, -abs(dx)-abs(dy))
+            if best is None or rank > best[0]:
+                best = (rank, option, {'sizeScale': amount, 'trimXY': [dx, dy]})
+    if best is None or best[0][0] < .43:
+        raise ValueError('No native placement preserves the attachment silhouette and the face')
+    return best[1:]
+
+
+def bank(stock, art, check, output, mounting, actors, reflow=False):
     meta, _ = CODEC['inspect_native'](stock, metadata_only=True)
     if (meta['declaredCanvas'] != [100, 100] or meta['directions'] != 4
         or meta['frameCount'] not in (4, 24) or meta['trailingByteLength']
@@ -130,6 +186,7 @@ def bank(stock, art, check, output, mounting, actors):
         raise ValueError('Needs individually authored structure or empty slot handling')
     originals = [CODEC['decode_native_frame'](stock, row) for row in meta['frames']]
     stride, aliases, mirrors = GARMENT['find_slot_aliases'](meta, originals)
+    limits = local_face_limits(meta, originals, stride, mounting, actors, aliases, mirrors) if reflow else {}
     rendered, layouts, orientation, variants = {}, {}, {}, {}
     for index, first in enumerate(aliases):
         d, beat = divmod(index, stride)
@@ -154,6 +211,9 @@ def bank(stock, art, check, output, mounting, actors):
         # Motion lighting is applied to the painted item alone. The native alpha provided measurements only.
         rendered[index] = BACK['light'](image, beat, d)
         layouts[index] = {'angle': angle + tilt, 'flip': mirrored, 'alphaOverlap': round(score, 4)}
+        if reflow:
+            rendered[index], movement = settle(originals[index], rendered[index], limits.get(index))
+            layouts[index]['opticalFit'] = movement
     patch, headers, decoded = CODEC['replace_frames'](stock, rendered)
     if IO['framing'](stock, meta['frames']) != IO['framing'](patch, headers['frames']):
         raise ValueError('Nonpixel byte changed')
@@ -208,12 +268,14 @@ def contact(items, actor, z):
     return board
 
 
-def build(readback, maximum, check, category):
+def build(readback, maximum, check, category, reflow=False):
     inventory = IO['read'](CATALOG)
     icon_manifest = ROOT / f'assets/native-client-ui/{category}-extra-v1/manifest.json'
     icons = {entry['nativePath']: entry for entry in IO['read'](icon_manifest)['items']}
     source = {entry['item_id']: entry for entry in inventory['items']}
     root = HERE if category == 'npack' else HERE.parent / 'spring-native-catalog-wing-adornments-motion-v1'
+    if reflow:
+        root = root.with_name(root.name.replace('-motion-v1', '-placement-v1'))
     choice = root / 'selection.json'
     selected = choose(readback, inventory, icons, maximum, category) if readback else IO['read'](choice)['items']
     selection_ref = IO['json_write'](choice, {'items': selected}, check)
@@ -251,7 +313,7 @@ def build(readback, maximum, check, category):
             artwork, evidence = own_art(entry, icons)
             output = root / str(item_id)
             try:
-                replacement, metadata, frames, geometry, raster = bank(pair[paths[0]], artwork, check, output, depths, actors)
+                replacement, metadata, frames, geometry, raster = bank(pair[paths[0]], artwork, check, output, depths, actors, reflow)
             except ValueError as error:
                 pending.append({'itemId': item_id, 'reason': str(error)})
                 continue
@@ -289,10 +351,11 @@ if __name__ == '__main__':
     cli = argparse.ArgumentParser(description=__doc__)
     cli.add_argument('--from-readback', type=Path)
     cli.add_argument('--category', choices=('npack', 'fpack'), default='npack')
+    cli.add_argument('--refit-attachment', action='store_true')
     cli.add_argument('--max', type=int)
     cli.add_argument('--check', action='store_true')
     cli.add_argument('--fixture', action='store_true')
     args = cli.parse_args()
-    report = build(args.from_readback, args.max, args.check, args.category)
+    report = build(args.from_readback, args.max, args.check, args.category, args.refit_attachment)
     if args.fixture:
         WORLD['exercise'](*report, args.check)
