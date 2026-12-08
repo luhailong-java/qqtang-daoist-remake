@@ -60,4 +60,14 @@
 | 7 件坐骑与环绕 | [福猪车、云座及飞舱](../assets/native-client-world/spring-native-surroundings-cart-cloud-v1/README.md) · [金玉踏轮和福钱绕身](../assets/native-client-world/spring-native-surroundings-orbits-v1/README.md) |
 | 7 种宠物站走和初始兔 | [灵鸡与颅蝠](../assets/native-client-world/spring-native-catalog-pets-articulated-v1/README.md) · [灵鹤与灵龙](../assets/native-client-world/spring-native-catalog-pets-cranes-and-loongs-v1/README.md) · [朱绳玉铃兔](../assets/native-client-world/spring-native-pet100-silk-rabbit-v1/README.md) |
 
-初始兔只替换 Model 100 的两条松散图。独立的包内微型外观保留源字节，读取优先级与触发条件待实机确认。 [双轨绑定和恢复验证](../assets/native-client-world/spring-native-catalog-pet100-lane-audit-v1/README.md)
+初始灵伴的松散图采用朱绳玉铃兔，包内图采用奶玉小灵团。两条包内资源经过专用入口隔离装配、重复应用和恢复，松散兔始终按冻结哈希校验。客户端加载优先级与触发条件待实机确认。 [双轨绑定](../assets/native-client-world/spring-native-catalog-pet100-lane-audit-v1/README.md) · [小灵团逐图与回执](../assets/native-client-world/spring-native-pet100-cloud-seed-packed-v1/README.md)
+
+后续各组分别保存了实际项目原画、复用位置、视觉预览与可复验清单。
+
+| 追加类型 | 逐图来源和动作 |
+| --- | --- |
+| 帽饰四向 | [14 件侧向与后片](../assets/native-client-world/spring-native-festival-caps-profile-v1/README.md) · [14 件耳罩、护壳和绢带](../assets/native-client-world/spring-native-festival-caps-attachment-v1/README.md) · [15 件绢冠和绒帽](../assets/native-client-world/spring-native-festival-caps-silhouettes-v1/README.md) |
+| 衣装和背饰 | [祭袍与玉兔软鞋](../assets/native-client-world/spring-native-catalog-apparel-fit-finishes-v1/README.md) · [20 件原生背饰](../assets/native-client-world/spring-native-catalog-back-ornament-profiles-v1/ORIGINAL_ART.md) |
+| 翅翼与仪仗 | [8 件旗、花与坠饰](../assets/native-client-world/spring-native-catalog-fpack-props-v1/ORIGINAL_ART.md) · [3 件分层灵饰](../assets/native-client-world/spring-native-catalog-fpack-props-detached-v1/ORIGINAL_ART.md) · [9 件侧向挂件](../assets/native-client-world/spring-native-catalog-wing-adornments-extra-profiles-v1/ORIGINAL_ART.md) · [6 件仪仗](../assets/native-client-world/spring-native-catalog-fpack-ceremony-v1/ORIGINAL_ART.md) · [4 件配对](../assets/native-client-world/spring-native-catalog-wing-adornments-paired-ornaments-v1/ORIGINAL_ART.md) · [3 件长柄挂件](../assets/native-client-world/spring-native-catalog-fpack-relics-v1/ORIGINAL_ART.md) |
+| 成长宠物 | [首组 6 种四级外观](../assets/native-client-world/spring-native-catalog-pets-junior-v1/README.md) · [第二组 6 种四级外观](../assets/native-client-world/spring-native-catalog-pets-junior-second-v1/README.md) · [四级彩羽灵鸡](../assets/native-client-world/spring-native-catalog-pets-chick-growth-v1/README.md) |
+| 春节座驾和商城控件 | [8 件春节座驾](../assets/native-client-world/spring-native-surroundings-festival-vehicles-v1/ORIGINAL_ART.md) · [VNET 专区双态标签](../assets/native-client-ui/spring-native-shop-vnet-tab-v1/README.md) · [纪念篮球图标](../assets/native-client-ui/spring-native-inventory-basketball-v1/README.md) |
