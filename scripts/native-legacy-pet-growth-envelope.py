@@ -148,10 +148,11 @@ def verify_batch_links(items, loose, client):
             continue
         pair = PAIRS[native]
         sibling = entry['legacyPetSibling']
-        if pair.installed_sibling_sha:
+        if pair.installed_sibling_sha and sibling['sha256'] != pair.installed_sibling_sha:
+            raise ValueError(f'Unapproved prerequisite pet bank at {pair.sibling}')
+        if pair.installed_sibling_sha and pair.sibling not in loose:
             target = (client / pair.sibling).resolve()
-            if (sibling['sha256'] != pair.installed_sibling_sha or pair.sibling in loose
-                    or not target.is_relative_to(client) or not target.is_file()
+            if (not target.is_relative_to(client) or not target.is_file()
                     or digest(target.read_bytes()) != pair.installed_sibling_sha):
                 raise ValueError(f'Install the approved prerequisite pet bank first at {pair.sibling}')
             prerequisites[pair.sibling] = pair.installed_sibling_sha
