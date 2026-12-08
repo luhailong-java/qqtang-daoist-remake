@@ -20,6 +20,8 @@ ico = importlib.util.module_from_spec(ico_spec)
 ico_spec.loader.exec_module(ico)
 BACKUP = ROOT/'.artifacts/native-client-ui-backup/review-v1'
 MANIFEST_PATH = ROOT/'assets/native-client-bundle/review-v1/manifest.json'
+LEGACY_MOUTH_STAND = 'object/mouth/mouth226_stand.img'
+LEGACY_MOUTH_WALK = 'object/mouth/mouth229_walk.img'
 
 
 def digest(data):
@@ -73,6 +75,14 @@ def child(root, relative):
     return path
 
 
+def legacy_mouth_envelope():
+    spec = importlib.util.spec_from_file_location(
+        'native_legacy_mouth_envelope', ROOT/'scripts/native-legacy-mouth-envelope.py')
+    legacy = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(legacy)
+    return legacy
+
+
 def inspect_replacement(item, source, replacement):
     """Inspect supported pixels under their exact source envelope contracts."""
     if item['nativePath'] == 'icon/jade.ico':
@@ -97,6 +107,8 @@ def inspect_replacement(item, source, replacement):
         legacy = importlib.util.module_from_spec(spec)
         spec.loader.exec_module(legacy)
         return legacy.inspect_replacement(item['nativePath'], item, source, replacement, codec)
+    if item['nativePath'] in (LEGACY_MOUTH_STAND, LEGACY_MOUTH_WALK):
+        return legacy_mouth_envelope().inspect_replacement(item['nativePath'], item, source, replacement, codec)
     native_path = 'res/uiRes/icon/cladorn/cladorn568.img'
     if item['nativePath'] != native_path:
         return codec.inspect_native(replacement, metadata_only=True)
@@ -202,6 +214,8 @@ def prepare_loose(client, manifest, contract):
         if digest(original) != item['sourceSha256']:
             raise ValueError(f'Loose native source changed: {native_path}')
         files[native_path] = native_replacement(item,sources[native_path])
+    if LEGACY_MOUTH_STAND in files:
+        legacy_mouth_envelope().validate_linked_replacements(files)
     summary = {'sourceManifestSha256':digest(MANIFEST_PATH.read_bytes()), 'clientRoot':str(client),
                'nativeResources':len(files), 'patchedPackedResources':0, 'patchedLooseResources':len(files),
                'nativeRuntimeVerified':False,
@@ -251,6 +265,8 @@ def prepare(client):
             if digest(target.read_bytes()) != item['sourceSha256']:
                 raise ValueError('Loose native image differs from the source contract')
             loose[item['nativePath']] = replacement
+    if LEGACY_MOUTH_STAND in loose:
+        legacy_mouth_envelope().validate_linked_replacements(loose)
     output_package, output_index = bytes(output_package), bytes(output_index)
     inspected_entries = codec.reader.parse_index(output_index, len(output_package))['entries']
     # Every old compressed stream stays untouched. Replaced streams must unpack to the own IMG.
