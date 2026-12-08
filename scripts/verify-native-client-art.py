@@ -41,7 +41,19 @@ def active_portrait_refinement(package, by_path):
     return entry if sha(installed) == entry['sha256'] else None
 
 
-def verify(client, manifest_paths, verified_on=None):
+def declared_replacements(refinement_paths):
+    replacements = {}
+    for path in refinement_paths:
+        for item in json.loads(path.read_bytes())['items']:
+            key = item['nativePath'].casefold()
+            if (key in replacements or not item['sourcePacked'] or item['sourceLoose']
+                    or not key.startswith('object/cloth/') or not key.endswith('_m.img')):
+                raise ValueError(f'Unexpected native cloth refinement at {key}')
+            replacements[key] = item
+    return replacements
+
+
+def verify(client, manifest_paths, verified_on=None, *, refinement_paths=()):
     package = installer.child(client,'data/object.pkg').read_bytes()
     index = installer.child(client,'data/object.idx').read_bytes()
     entries = installer.codec.reader.parse_index(index,len(package))['entries']
@@ -53,7 +65,9 @@ def verify(client, manifest_paths, verified_on=None):
     jar_manifest = JAR/'manifest.json'
     explicitly_requested = set()
     mapped_appearances = []
-    for path in manifest_paths:
+    superseded = set()
+    replacements = declared_replacements(refinement_paths)
+    for path in [*manifest_paths, *refinement_paths]:
         if path.resolve() == portrait_transaction:
             if portrait is None:
                 raise ValueError('Expected original boss portrait is absent')
@@ -77,6 +91,16 @@ def verify(client, manifest_paths, verified_on=None):
                 if item['sha256'] != portrait['activeBeforeSha256'] or item['sourceSha256'] != portrait['sourceSha256']:
                     raise ValueError('The prior installed boss portrait contract differs')
                 item = {**item, **{name:portrait[name] for name in ('file','sha256','frames')}}
+            if path not in refinement_paths and key in replacements:
+                refinement = replacements[key]
+                if (key in superseded or not item['sourcePacked'] or item['sourceLoose']
+                        or refinement['sourceSha256'] != item['sha256']
+                        or refinement['pristineStockSha256'] != item['sourceSha256']):
+                    raise ValueError(f'Cloth refinement does not match its exact installed ancestor at {key}')
+                superseded.add(key)
+                continue
+            if path in refinement_paths and key not in superseded:
+                raise ValueError(f'Cloth refinement lacks its verified ancestor at {key}')
             if key in seen:
                 raise ValueError('Two active batches target the same native art')
             seen.add(key)
@@ -121,7 +145,9 @@ def verify(client, manifest_paths, verified_on=None):
                               'originalDeclaredPositions':len(metadata['frames']),
                               'nonemptyPositions':nonempty,
                               'containerNormalization':item.get('containerNormalization')})
-        batches.append({'manifest':record(path),'nativeResources':len(manifest['items']),'sourcePositions':count,
+        batches.append({'manifest':record(path),'nativeResources':sum(
+                            path in refinement_paths or item['nativePath'].casefold() not in replacements
+                            for item in manifest['items']),'sourcePositions':count,
                         'originalDeclaredPositions':declared_count,'nonemptyPositions':nonempty_count})
     # The package baseline is inert source data; unchanged entries must remain exact.
     source_package = (ROOT/'.artifacts/reference-inputs/object.pkg').read_bytes()
@@ -179,6 +205,8 @@ def verify(client, manifest_paths, verified_on=None):
     if portrait is not None and RHINO_PORTRAIT_PATH not in seen:
         raise ValueError('Boss portrait refinement lacks its verified ancestor')
     refinements = [record(RHINO_PORTRAIT/'manifest.json')] if portrait is not None else []
+    if refinement_paths:
+        refinements.extend(record(path) for path in refinement_paths)
     return {'schemaVersion':1,'verifiedOn':verified_on or date.today().isoformat(),'clientRootAlias':'QQTang-Local/runtime/client-patched',
             'verification':'Static file readback, native image decode and source index comparison; no client executed',
             'batches':batches,'nativeResources':len(resources),
@@ -192,6 +220,7 @@ def verify(client, manifest_paths, verified_on=None):
             'clientExeSha256':sha(executable),'clientExeUnchanged':True,
             'nativeRuntimeVerified':False,'userVisualAccepted':False,'resources':resources,
             'activeRefinements':refinements,
+            'clothRefinementManifests':[record(path) for path in refinement_paths],
             'mappedAdventureAppearances':[
                 {key: row[key] for key in ('npcId', 'sourceImageId', 'privateImageId', 'maps')}
                 for _, entries in mapped_appearances for row in entries]}
@@ -201,10 +230,13 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--client-root',type=Path,required=True)
     parser.add_argument('--manifest',type=Path,action='append',required=True)
+    parser.add_argument('--cloth-refinement',type=Path,action='append',default=[])
     parser.add_argument('--output',type=Path)
     parser.add_argument('--verified-on', type=date.fromisoformat, default=date.today(), help='Receipt date (YYYY-MM-DD)')
     args = parser.parse_args()
-    result = verify(args.client_root.resolve(strict=True),[p.resolve(strict=True) for p in args.manifest], args.verified_on.isoformat())
+    result = verify(args.client_root.resolve(strict=True),[p.resolve(strict=True) for p in args.manifest],
+                    args.verified_on.isoformat(),
+                    refinement_paths=[p.resolve(strict=True) for p in args.cloth_refinement])
     if args.output:
         args.output.write_bytes((json.dumps(result,ensure_ascii=False,indent=2)+'\n').encode())
     print(json.dumps({k:v for k,v in result.items() if k not in ('resources','batches')},ensure_ascii=False))

@@ -141,6 +141,8 @@
 
 脚印的 74 套目录物品与 132 条世界路径均已读回。商城的 295 款泡泡已全部装配，其中两款保留原生非标准封套。目录批次增补背饰、翼饰、口饰、帽饰、衣装与玉灵车。另补齐关羽、唐僧、武松、孙尚香、宋江、扈三娘与诸葛亮的 19 条局部染色层，至此固定包中 95 条可查的默认染色路径均使用原创素材。245 份清单累计读回 6,982 个图形资源及 30,273 个非空帧位。 [目录批次](../assets/native-client-world/spring-native-reviewed-catalog-motion-release-v1/README.md) · [19 条染色层](../assets/native-client-characters/player-pilot-v1/classics-default-cloth-monochrome-final-v1/README.md)
 
+原生渲染器同一帧先画彩色衣层，再叠加局部染色层。依据该渲染顺序修复了较早 76 条染色路径，保留面部、手持道具与彩色主稿。这批覆盖 664 个非空帧，与后补的 19 条合计读回 95 条、925 个染色帧位。新增 8 套装备进场及首 4 套幻影。248 份清单累计读回 6,994 个图形资源及 30,357 个非空帧位。 [局部染色对照](../assets/native-client-characters/player-pilot-v1/classics-cloth-dye-layer-refinement-v1/README.md) · [进场四向对照](../assets/native-client-world/spring-native-featured-entrance-motion-v1/README.md) · [幻影预览](../assets/native-client-world/spring-native-first-afterimages-v1/README.md)
+
 ## 仍待完成的原生美术
 
-固定渲染器将染色资源叠放在彩色衣层上。较早的 76 条染色路径需要复核局部透明轮廓，其中 65 条确认存在扩大覆盖。按已登记世界路径，背饰 47/197、随身饰 23/146、口饰 38/145、环绕 9/62、衣饰 25/365、帽饰 63/447 套已接入全部原生站走路径。仍需补齐目录装备的进场与幻影美术，以及做原生对局触发、换装叠放和动画节拍的实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+20 位默认角色的彩色主衣身站走有 40 条路径，已读回原创 12 条，其中关羽、赵云、猪八戒、鲁智深、林冲和张飞各有两条。其余 28 条仍需原生画稿与对应染色层。按已登记世界路径，背饰 47/197、随身饰 23/146、口饰 38/145、环绕 9/62、衣饰 25/365、帽饰 63/447 套已接入全部原生站走路径。目录进场 9/71、幻影 4/103 已覆盖，原生对局触发、换装叠放和动画节拍待实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
