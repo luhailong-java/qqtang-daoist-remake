@@ -46,10 +46,10 @@ def rear_jersey(source, item_id, formal):
     return output
 
 
-def encode(raw, artwork, rear, item_id, action):
+def encode(raw, artwork, rear, item_id, action, mixed_catalog):
     metadata, _ = CODEC['inspect_native'](raw, metadata_only=True)
     if (metadata['declaredCanvas'] != [100, 100] or metadata['directions'] != 4
-        or metadata['frameCount'] != 24 or metadata['trailingByteLength']
+        or metadata['frameCount'] not in ((4, 8, 12, 16, 20, 24) if mixed_catalog else (24,)) or metadata['trailingByteLength']
         or any(row['empty'] or row['pixelMode'] not in (3, 8) for row in metadata['frames'])):
         raise ValueError('Native clothing needs a separate action or blank frame treatment')
     stock = [CODEC['decode_native_frame'](raw, row) for row in metadata['frames']]
@@ -70,13 +70,14 @@ def encode(raw, artwork, rear, item_id, action):
             raise ValueError(f'Native clothing mirror lost at {i}')
         before = [MOTION['alpha_mask'](old, threshold) for threshold in (32, 128)]
         overlap = MOTION['silhouette_score'](before, new)
-        if overlap < .56:
+        limit = .60 if mixed_catalog else .56
+        if overlap < limit:
             raise ValueError(f'Clothing contour differs at pose {i} ({overlap:.2f})')
         measurements.append(round(overlap, 4))
     return encoded, metadata, images, {'timeline': timeline, 'alphaOverlap': measurements}
 
 
-def build(check, formal):
+def build(check, formal, mixed_catalog, readback, remaining=False):
     catalog = IO['read'](SHARED['CATALOG'])
     refs = IO['read'](ROOT / 'assets/native-client-ui/cladorn-extra-v1/manifest.json')['items']
     by_icon = {item['nativePath']: item for item in refs}
@@ -84,8 +85,43 @@ def build(check, formal):
     existing = IO['read'](HALO['SOURCE'])
     actors = SHARED['load_actors'](existing['previewRoleLayers'])
     resources, contract, raw_files, accepted, pending = [], [], {}, [], []
-    root = HERE.parent / 'spring-native-catalog-formal-garments-motion-v1' if formal else HERE
-    target = FORMALS if formal else BY_ITEM
+    root = HERE
+    target = BY_ITEM
+    if formal:
+        root = HERE.parent / 'spring-native-catalog-formal-garments-motion-v1'
+        target = FORMALS
+    if mixed_catalog:
+        root = HERE.parent / 'spring-native-catalog-additional-garments-motion-v1'
+        formal = True
+        excluded = {*BY_ITEM, *FORMALS}
+        if remaining:
+            previous = IO['read'](root / 'render-evidence.json')
+            excluded.update(entry['itemId'] for entry in previous['registered'])
+            root = HERE.parent / 'spring-native-catalog-later-garments-motion-v1'
+        selection = root / 'selection.json'
+        if readback:
+            active = {entry['nativePath'].casefold(): entry['installedSha256']
+                      for entry in IO['read'](readback)['resources']}
+            target = {}
+            for icon in refs:
+                ident, res = icon['itemId'], icon['resourceNumber']
+                if ident in excluded or not ident or not res:
+                    continue
+                base = f'object/cladorn/cladorn{res}_'
+                if any(path in active for path in (base+'stand.img', base+'walk.img')):
+                    continue
+                if active.get(icon['nativePath'].casefold()) != icon['sha256']:
+                    raise ValueError(f'Original costume icon does not match the verified package: {ident}')
+                note = icon.get('ownArtworkDescription', '')
+                body_only = ('无头','不画头','不画人头','头部不画','不加头')
+                if remaining:
+                    body_only += ('头脸','不加人物','不画人物','人物脸','不画脸','不加角色','不画角色','无脸','只画衣物')
+                if (note.startswith('原创') and any(needle in note for needle in body_only)
+                    and any(needle in note[:35] for needle in ('服','衣','袍','甲','套装','裙','衫','外套'))):
+                    target[ident] = res
+        else:
+            target = {int(ident): res for ident, res in IO['read'](selection)['items'].items()}
+        IO['json_write'](selection, {'items': target}, check)
     with ZipFile(SHARED['ARCHIVE']) as archive:
         prefix = SHARED['PREFIX']
         shop = archive.read(SHOP['SHOP'])
@@ -114,7 +150,7 @@ def build(check, formal):
             try:
                 for action, path in zip(('stand', 'walk'), active, strict=True):
                     raw = archive.read(prefix + path)
-                    poses.append((action, path, raw, encode(raw, artwork, rear, item_id, action)))
+                    poses.append((action, path, raw, encode(raw, artwork, rear, item_id, action, mixed_catalog)))
             except ValueError as error:
                 pending.append({'itemId': item_id, 'reason': str(error)})
                 continue
@@ -152,8 +188,12 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true')
     parser.add_argument('--fixture', action='store_true')
-    parser.add_argument('--formal', action='store_true')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--formal', action='store_true')
+    mode.add_argument('--catalog', action='store_true')
+    mode.add_argument('--later-catalog', action='store_true')
+    parser.add_argument('--from-readback', type=Path)
     args = parser.parse_args()
-    output = build(args.check, args.formal)
+    output = build(args.check, args.formal, args.catalog or args.later_catalog, args.from_readback, args.later_catalog)
     if args.fixture:
         WORLD['exercise'](*output, args.check)

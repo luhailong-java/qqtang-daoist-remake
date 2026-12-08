@@ -113,9 +113,9 @@ def scatter(artwork, source, phase, count):
     return image, {key: value for key, value in facts.items() if key!='artworkXYWH'} | {'fragments': movements}
 
 
-def read_stock(archive, item, registered, packed):
+def read_stock(archive, item, registered, packed, motion):
     ident, rid = item['item_id'], item['resource_id']
-    name = f'object/huanying/huanying{rid}_stand.img'
+    name = f'object/huanying/huanying{rid}_{motion}.img'
     if name in packed or name not in item['installed_files'] or (ident, rid) not in registered:
         raise ValueError(f'Trail world registration changed: {name}')
     source = archive.read(SHARED['PREFIX'] + name)
@@ -178,11 +178,15 @@ def contact(ready):
     return board
 
 
-def build(readback, check, use_scatter):
+def build(readback, check, use_scatter, walk):
     catalog = IO['read'](SHARED['CATALOG'])
     root = HERE.parent / 'spring-native-catalog-afterimages-fragments-v1' if use_scatter else HERE
     icon_rows = {r['itemId']: r for r in IO['read'](ICONS)['items'] if r['category'] == 'huanying'}
-    if use_scatter:
+    if walk:
+        root = HERE.parent / 'spring-native-catalog-afterimages-walk-v1'
+        selected = [1294, 1435, 1436]
+        use_scatter = True
+    elif use_scatter:
         selected = [row['id'] for row in IO['read'](HERE / 'render-evidence.json')['pending']]
     elif readback:
         states = {entry['nativePath'].casefold(): entry['installedSha256'] for entry in IO['read'](readback)['resources']}
@@ -216,7 +220,7 @@ def build(readback, check, use_scatter):
             item, icon = catalog_rows[ident], icon_rows[ident]
             if ident not in offers or icon['resourceNumber'] != item['resource_id']:
                 raise ValueError(f'Catalog trail {ident} no longer has the exact item offer')
-            name, metadata, prior = read_stock(archive, item, registered, packed)
+            name, metadata, prior = read_stock(archive, item, registered, packed, 'walk' if walk else 'stand')
             painting, provenance = art_for(icon)
             try:
                 payload, decoded, measured = render_art(ident, prior, metadata, painting, use_scatter)
@@ -259,8 +263,10 @@ if __name__ == '__main__':
     parser.add_argument('--from-readback', type=Path)
     parser.add_argument('--check', action='store_true')
     parser.add_argument('--fixture', action='store_true')
-    parser.add_argument('--scatter-fragments', action='store_true')
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument('--scatter-fragments', action='store_true')
+    mode.add_argument('--walk-companions', action='store_true')
     args = parser.parse_args()
-    result = build(args.from_readback, args.check, args.scatter_fragments)
+    result = build(args.from_readback, args.check, args.scatter_fragments, args.walk_companions)
     if args.fixture:
         WORLD['exercise'](*result, args.check)
