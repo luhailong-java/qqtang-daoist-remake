@@ -159,6 +159,10 @@
 
 武松补齐发层和衣身两类局部染色，唐僧的僧冠、面部、衣身、鞋靴与僧卷接入四向站走。28 套特殊衣装使用各自的衣襟、领巾、鱼尾或甲片。衣饰累计 327/365，联合读回 8,846 个图形资源和 69,686 个非空帧位。 [武松染色](../assets/native-client-characters/player-pilot-v1/classics-wu-song-native-locomotion-dye-v1/README.md) · [唐僧四向动作](../assets/native-client-characters/player-pilot-v1/classics-tang-seng-native-locomotion-v1/README.md) · [特殊衣装](../assets/native-client-world/spring-native-catalog-shaped-costumes-v1/README.md)
 
+孙尚香的发带、面部、衣身和靴子接入四向站走，唐僧补齐僧冠、衣身和僧卷的局部染色。另新增 15 套翼饰、4 套龙卫甲和 6 件帽饰的站走。衣饰达到 331/365，帽饰 301/447，翼饰 90/146，联合读回 8,912 个图形资源和 71,110 个非空帧位。 [孙尚香四向动作](../assets/native-client-characters/player-pilot-v1/classics-sun-shangxiang-native-locomotion-v1/README.md) · [唐僧局部染色](../assets/native-client-characters/player-pilot-v1/classics-tang-seng-native-locomotion-dye-v1/README.md) · [龙卫甲](../assets/native-client-world/spring-native-dragon-guard-armor-motion-v1/README.md) · [帽饰挂点](../assets/native-client-world/spring-native-festival-caps-mount-calibration-v1/README.md)
+
 ## 仍待完成的原生美术
 
-默认角色主衣身站走累计 24/40 条。商城覆盖仍需补齐剩余的衣饰、帽饰、背饰、翼饰和环绕。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+默认角色主衣身站走累计 26/40 条。商城覆盖仍需补齐剩余的衣饰、帽饰、背饰、翼饰和环绕。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+
+有效角色配置显示，18 位角色共用默认头、身与两套脚部底层。原生帧窗逐帧复核仍见唐僧行走时的衣身外缘、孙尚香的袖口和部分侧向靴边，以及武松、诸葛亮的少量抬步缝隙。后续底层调整需覆盖所有依赖该层的角色与换装。
