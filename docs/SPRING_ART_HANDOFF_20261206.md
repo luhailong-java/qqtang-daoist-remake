@@ -199,8 +199,8 @@
 
 暗鳞灵龙、玉枝锦袍和夜羽肩披完成原生站走，固定目录的 62 款环绕全部读回。碧汐珠豚的四条全长资源补齐后，79 种登记宠物涉及的 124 个模型共 248 条站走路径全部读回。碧汐珠豚的关联图包保持原样，缺失或损坏时安装和重装测试均会拒绝。联合静态读回达到 9,894 条原生资源、92,986 个非空帧位，另有 Model 100 包内形态 48 个帧位。背饰 168/197。 [暗鳞灵龙](../assets/native-client-world/spring-native-shadow-scale-spirit-dragon-v1/README.md) · [碧汐珠豚](../assets/native-client-world/spring-native-pet-growth-jade-current-porpoise-v1/README.md) · [联合读回](../assets/native-client-world/spring-native-flame-blade-and-illusion-staff-v1/installation-receipt.json)
 
-## 仍待完成的原生美术
+最后补齐骷髅杖的四向站立与行走。固定目录的 197 件背饰全部读回，衣饰 365/365、帽饰 447/447、翼饰和随身饰 146/146、环绕 62/62、口饰 145/145 及头饰 35/35 均覆盖全部已登记路径。指定客户端累计静态读回 9,952 条原生资源和 94,358 个非空帧位，另有 Model 100 包内形态的 48 个帧位。地图的 609 项站立图和 85 项破坏图复验通过，325 张选图预览全部可读。项目测试 113 项通过。 [最后一件背饰的装配与逐帧核对](../assets/native-client-world/spring-native-bone-lantern-staff-v1/README.md) · [指定客户端的联合读回](../assets/native-client-world/spring-native-bone-lantern-staff-v1/installation-receipt.json)
 
-商城覆盖仍需补齐背饰的剩余动作。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+## 原生实机验收
 
-20 位默认角色的 40 条主衣身站走路径和固定包内 106 条站走染色路径已全量读回，跨角色换装后的合成表现仍待实机走查。固定界面盘点覆盖 4,212 条图形路径，另有八条条件性路径缺少同版可核对资源。Model 100 的包内灵团和散文件兔形均通过静态读回，实际加载优先级仍待实机验收。
+实机验收包括探险怪物触发、回退与退场、角色换装叠放、对局动画及特效节拍，以及 UI 的实际显示。20 位默认角色的 40 条主衣身站走路径和固定包内 106 条站走染色路径已经全量读回。界面盘点覆盖 4,212 条图形路径，八条条件性路径的触发边界已有静态记录。Model 100 的包内灵团和散文件兔形均通过静态读回，加载优先级仍待实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [界面条件路径](../assets/native-client-ui/spring-native-ui-conditional-literals-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
