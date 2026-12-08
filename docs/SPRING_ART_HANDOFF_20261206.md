@@ -183,8 +183,10 @@
 
 衣饰再接入幽云侍衣的彩层和窄窗局部染色、靛蓝杏叶礼裙与墨玫绢身裙。墨玫裙的声明帧之外还有两张附加裙摆及片段，已单独核对并替换为原创像素。紫晶小车和金南瓜车另完成四条原生站走路径。联合静态读回累计 9,540 条原生资源、84,730 个非空帧位，另外保留 Model 100 的包内 48 帧位。登记衣饰 360/365、环绕 40/62。 [幽云侍衣](../assets/native-client-world/spring-native-cladorn-narrow-dyes-v1/README.md) · [杏叶裙装配](../assets/native-client-world/spring-native-catalog-drawn-garment-views-v1/apricot-gown-loose-transaction-v1/manifest.json) · [墨玫绢身裙](../assets/native-client-world/spring-native-black-rose-dress-v1/README.md) · [两款小车](../assets/native-client-world/spring-native-squash-and-lilac-carts-v1/README.md)
 
+羽弦金玉甲、赤铜身甲、栗云人马、玉鳞小龙染色和暮紫双结短袍完成装配。固定目录的 365 款衣饰均已覆盖全部登记的世界图形路径，20 位默认角色共 40 条主衣身站走、106 条站走染色仍可逐项读回。另接入 13 款帽饰、5 件背饰，以及织羽鸟、月箜乐伶和玉夜蝠的双阶段动作。联合静态读回达到 9,598 条原生资源、86,062 个非空帧位，另有 Model 100 包内形态 48 帧位。帽饰 422/447、背饰 138/197、翼饰与随身饰 136/146、环绕 40/62，宠物站走 128/248。 [玉鳞小龙染色](../assets/native-client-world/spring-native-cladorn-jade-collar-dye-v1/README.md) · [暮紫双结短袍](../assets/native-client-world/spring-native-cladorn-mauve-silk-v1/README.md) · [新背饰](../assets/native-client-world/spring-native-procession-props-v1/README.md) · [玉夜蝠](../assets/native-client-world/spring-native-pet-growth-jade-night-bat-v1/README.md)
+
 ## 仍待完成的原生美术
 
-商城覆盖仍需补齐剩余的衣饰、帽饰、背饰、翼饰和环绕。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+商城覆盖仍需补齐剩余的帽饰、背饰、翼饰与随身饰、环绕及灵伴动作。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
 
 20 位默认角色的 40 条主衣身站走路径和固定包内 106 条站走染色路径已全量读回，跨角色换装后的合成表现仍待实机走查。固定界面盘点覆盖 4,212 条图形路径，另有八条条件性路径缺少同版可核对资源。Model 100 的包内灵团和散文件兔形均通过静态读回，实际加载优先级仍待实机验收。

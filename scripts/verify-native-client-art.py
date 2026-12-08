@@ -73,6 +73,27 @@ def declared_replacements(refinement_paths):
     return replacements
 
 
+def declared_loose_replacements(manifests):
+    replacements = {}
+    for path, manifest in manifests.items():
+        if 'replacesLoose' not in manifest:
+            continue
+        selected = {item['nativePath']: item for item in manifest.get('items', ())}
+        for native_path, ancestor_ref in manifest['replacesLoose'].items():
+            key = native_path.casefold()
+            ancestor = (ROOT / ancestor_ref['file']).resolve()
+            if key in replacements or ancestor == path or ancestor not in manifests or record(ancestor) != ancestor_ref:
+                raise ValueError(f'Invalid loose refinement ancestor at {native_path}')
+            before, = [item for item in manifests[ancestor]['items'] if item['nativePath'] == native_path]
+            after = selected[native_path]
+            if (not key.startswith('object/cladorn/') or not key.endswith('.img') or
+                    any(item['sourcePacked'] or not item['sourceLoose'] for item in (before, after)) or
+                    before['sha256'] != after['sourceSha256']):
+                raise ValueError(f'Loose refinement does not match its exact installed ancestor at {native_path}')
+            replacements[key] = (ancestor, path)
+    return replacements
+
+
 def verify(client, manifest_paths, verified_on=None, *, refinement_paths=()):
     package = installer.child(client,'data/object.pkg').read_bytes()
     index = installer.child(client,'data/object.idx').read_bytes()
@@ -87,7 +108,13 @@ def verify(client, manifest_paths, verified_on=None, *, refinement_paths=()):
     mapped_appearances = []
     superseded = set()
     replacements = declared_replacements(refinement_paths)
-    for path in [*manifest_paths, *refinement_paths]:
+    paths = [path.resolve() for path in [*manifest_paths, *refinement_paths]]
+    if len(paths) != len(set(paths)):
+        raise ValueError('Duplicate native art manifest')
+    manifests = {path: json.loads(path.read_bytes()) for path in paths}
+    loose_replacements = declared_loose_replacements(manifests)
+    refinement_paths = tuple(path.resolve() for path in refinement_paths)
+    for path, manifest in manifests.items():
         if path.resolve() == portrait_transaction:
             if portrait is None:
                 raise ValueError('Expected original boss portrait is absent')
@@ -95,7 +122,6 @@ def verify(client, manifest_paths, verified_on=None, *, refinement_paths=()):
         if path.resolve() in (role_manifest, jar_manifest):
             explicitly_requested.add(path.resolve())
             continue
-        manifest = json.loads(path.read_bytes())
         if manifest.get('nativeAdventureAppearanceVersion') == 1:
             mapped_appearances.append((path, manifest['appearances']))
             continue
@@ -104,9 +130,15 @@ def verify(client, manifest_paths, verified_on=None, *, refinement_paths=()):
             raise ValueError('Source contract differs')
         contract = json.loads(contract_path.read_bytes())
         sources = {e['nativePath']:e for e in contract['items']}
-        count, declared_count, nonempty_count = 0, 0, 0
+        native_count, count, declared_count, nonempty_count = 0, 0, 0, 0
         for item in manifest['items']:
             key = item['nativePath'].lower()
+            if key in loose_replacements:
+                ancestor, replacement = loose_replacements[key]
+                if path == ancestor:
+                    continue
+                if path != replacement:
+                    raise ValueError(f'Unexpected loose art ancestor at {key}')
             if portrait is not None and key == RHINO_PORTRAIT_PATH:
                 if item['sha256'] != portrait['activeBeforeSha256'] or item['sourceSha256'] != portrait['sourceSha256']:
                     raise ValueError('The prior installed boss portrait contract differs')
@@ -156,6 +188,7 @@ def verify(client, manifest_paths, verified_on=None, *, refinement_paths=()):
                 if actual != expected:
                     raise ValueError(f'Installed packed art differs: {item["nativePath"]}')
                 patched.add(key)
+            native_count += 1
             count += len(item['frames'])
             declared_count += len(metadata['frames'])
             nonempty_count += nonempty
@@ -165,9 +198,7 @@ def verify(client, manifest_paths, verified_on=None, *, refinement_paths=()):
                               'originalDeclaredPositions':len(metadata['frames']),
                               'nonemptyPositions':nonempty,
                               'containerNormalization':item.get('containerNormalization')})
-        batches.append({'manifest':record(path),'nativeResources':sum(
-                            path in refinement_paths or item['nativePath'].casefold() not in replacements
-                            for item in manifest['items']),'sourcePositions':count,
+        batches.append({'manifest':record(path),'nativeResources':native_count,'sourcePositions':count,
                         'originalDeclaredPositions':declared_count,'nonemptyPositions':nonempty_count})
     # The package baseline is inert source data; unchanged entries must remain exact.
     source_package = (ROOT/'.artifacts/reference-inputs/object.pkg').read_bytes()
