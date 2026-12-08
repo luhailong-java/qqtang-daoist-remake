@@ -143,6 +143,10 @@
 
 原生渲染器同一帧先画彩色衣层，再叠加局部染色层。依据该渲染顺序修复了较早 76 条染色路径，保留面部、手持道具与彩色主稿。这批覆盖 664 个非空帧，与后补的 19 条合计读回 95 条、925 个染色帧位。新增 8 套装备进场及首 4 套幻影。248 份清单累计读回 6,994 个图形资源及 30,357 个非空帧位。 [局部染色对照](../assets/native-client-characters/player-pilot-v1/classics-cloth-dye-layer-refinement-v1/README.md) · [进场四向对照](../assets/native-client-world/spring-native-featured-entrance-motion-v1/README.md) · [幻影预览](../assets/native-client-world/spring-native-first-afterimages-v1/README.md)
 
+关羽和赵云的站走补上 12 条局部染色层。孙悟空和小乔补齐四向站走的 20 条专属彩色图层、300 个帧位，各自沿用登记的共用头、身和脚层。20 位默认角色的 40 条彩色主衣身站走路径已有 16 条装入原创画稿。 [关羽和赵云的染色层](../assets/native-client-characters/player-pilot-v1/classics-guan-zhao-locomotion-dye-v1/README.md) · [孙悟空站走](../assets/native-client-characters/player-pilot-v1/classics-wukong-native-locomotion-v1/README.md) · [小乔站走](../assets/native-client-characters/player-pilot-v1/classics-xiao-qiao-native-locomotion-v1/README.md)
+
+第三批商城装配覆盖 642 条原生路径、12,177 个非空帧位。145 套口饰与 103 套幻影已完成，幻影的 106 条原生图像均已读回。进场 69/71，背饰 93/197，翼饰 41/146，环绕 17/62，衣饰 131/365，帽饰 271/447。此批联合静态读回为 8,200 个图形资源、55,278 个非空帧位。 [第三批安装与读回](../assets/native-client-world/spring-native-third-catalog-motion-release-v1/README.md) · [最后一组口饰](../assets/native-client-world/spring-native-catalog-mouth-final-candidates-v1/installation-receipt.json) · [三条幻影行走](../assets/native-client-world/spring-native-catalog-afterimages-walk-v1/installation-receipt.json) · [新增衣装](../assets/native-client-world/spring-native-catalog-additional-garments-motion-v1/installation-receipt.json) · [48 条进场](../assets/native-client-world/spring-native-catalog-entrances-completion-v1/installation-receipt.json)
+
 ## 仍待完成的原生美术
 
-20 位默认角色的彩色主衣身站走有 40 条路径，已读回原创 12 条，其中关羽、赵云、猪八戒、鲁智深、林冲和张飞各有两条。其余 28 条仍需原生画稿与对应染色层。按已登记世界路径，背饰 47/197、随身饰 23/146、口饰 38/145、环绕 9/62、衣饰 25/365、帽饰 63/447 套已接入全部原生站走路径。目录进场 9/71、幻影 4/103 已覆盖，原生对局触发、换装叠放和动画节拍待实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+角色主衣身尚有 24 条站走路径需要原创画稿。商城覆盖仍需补齐剩余的衣饰、帽饰、背饰、翼饰以及进场。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
