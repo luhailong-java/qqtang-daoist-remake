@@ -100,7 +100,7 @@ def car(item, direction, beat):
     return board
 
 
-def register(view, original, beat, checks, mode, item):
+def register(view, original, beat, checks, mode, item, painter=car):
     if mode != 3:
         raise ValueError('Open-wheel carts require the registered quantized frame format')
     direction = view
@@ -113,7 +113,7 @@ def register(view, original, beat, checks, mode, item):
         old_support = old_alpha.point(lambda value: 255 if value >= level else 0)
         exposed_face = ImageChops.multiply(face, ImageChops.invert(old_support))
         cap = ImageChops.darker(cap, exposed_face.point(lambda value: level-12 if value else 255))
-    painting = car(item, direction, beat)
+    painting = painter(item, direction, beat)
     picture = painting.crop(painting.getchannel('A').getbbox())
     overlap = BASE['WARDROBE']['overlap']
     for height_scale in (1, .95, .9):
