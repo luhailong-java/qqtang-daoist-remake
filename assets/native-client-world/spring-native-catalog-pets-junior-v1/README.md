@@ -11,7 +11,7 @@
 | 9 赤烛星芽 / 10 赤烛灵焰 | 25005 | 浅口赤盏、单根引火芯和两侧短火舌。[七级原画](../../native-client-ui/extra-icons-v1/painted-cells/class-010.png) | [站立](9/stand/contact.png) · [行走](9/walk/contact.png) |
 | 11 金沙灯芽 / 12 金烛灵焰 | 25006 | 金色灯种、双尖火芽、下方垂束和小圆星，两个火尖分别偏摆。[七级原画](../../native-client-ui/extra-icons-v1/painted-cells/class-013.png) | [站立](11/stand/contact.png) · [行走](11/walk/contact.png) |
 
-12 条松散原生资源共 272 帧位。1 和 3 的站姿各 16 帧，其余每条 24 帧。逐帧核对四向索引、画布、复帧、原生窗口、偏移、像素模式和透明度。隔离安装、重复应用和还原均通过。实际召唤、成长切换、“站走”触发和地图播放节拍待实机验收。 [固定配置和逐帧证据](overlay/art-evidence.json) · [源契约](overlay/source-contract.json) · [安装清单](overlay/manifest.json) · [隔离回执](overlay/fixture-receipt.json)
+12 条松散原生资源共 272 帧位。1 和 3 的站姿各 16 帧，其余每条 24 帧。逐帧核对四向索引、画布、复帧、原生窗口、偏移、像素模式和透明度。隔离安装、重复应用和还原均通过。实际召唤、成长切换、“站走”触发和地图播放节拍待实机验收。 [固定配置和逐帧证据](overlay/art-evidence.json) · [源契约](overlay/source-contract.json) · [安装清单](junior-pets-loose-transaction-v1/manifest.json) · [隔离回执](overlay/fixture-receipt.json) · [指定客户端读回](installation-receipt.json)
 
 ```powershell
 python -B assets/native-client-world/spring-native-catalog-pets-junior-v1/prepare.py --check

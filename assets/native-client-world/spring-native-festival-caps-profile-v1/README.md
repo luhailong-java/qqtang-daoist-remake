@@ -19,7 +19,7 @@
 | 3948 红翎仪冠 | [仪冠原画](../../native-client-ui/cap-extra-v1/painted-cells/class-290.png) | [叠放](3948/native-contact.png) |
 | 4197 毛绒护目帽 | [护目帽原画](../../native-client-ui/cap-extra-v1/painted-cells/class-307.png) | [叠放](4197/native-contact.png) |
 
-28 条原生站走资源、672 个非空帧位。帧窗、偏移、颜色编码、复帧及镜像均与原生登记一致。林冲、关羽和赵云在 4,032 项 Alpha 32／128 叠放检查中保持帽发接触，面部覆盖没有增加。隔离预检、应用、逐字节读回、重复应用及还原通过。1879 的侧面头带贴合和 1884 的耳罩连接需要继续修整。实机换装和步态节拍待走查。[安装清单](overlay/manifest.json) · [逐帧证据](render-evidence.json) · [隔离回执](overlay/fixture-receipt.json)
+28 条原生站走资源、672 个非空帧位。帧窗、偏移、颜色编码、复帧及镜像均与原生登记一致。林冲、关羽和赵云在 4,032 项 Alpha 32／128 叠放检查中保持帽发接触，面部覆盖没有增加。隔离预检、应用、逐字节读回、重复应用及还原通过。1879 的侧面头带贴合和 1884 的耳罩连接需要继续修整。实机换装和步态节拍待走查。 [安装清单](festival-caps-profile-loose-transaction-v1/manifest.json) · [逐帧证据](render-evidence.json) · [隔离回执](overlay/fixture-receipt.json) · [指定客户端读回](installation-receipt.json)
 
 从仓库根目录使用具有 Pillow 的 Python 复验。
 

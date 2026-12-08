@@ -11,7 +11,7 @@
 | 21 碧绒幼鹤 / 22 碧杖灵鹤 | 25011、25027 | 玉青冠、双片披肩和缩短的小云杖，以更窄的身体做小步交替。[七级玉色与粉绢原画](../../native-client-ui/extra-icons-v1/painted-cells/class-020.png) | [站立](21/stand/contact.png) · [行走](21/walk/contact.png) |
 | 23 绛芽幼龙 / 24 绛翼灵龙 | 25012 | 绯翅斑、尖芽短角和小卷尾，前后高度依照原生飞行位置。[七级绯鳞及翼斑原画](../../native-client-ui/extra-icons-v1/painted-cells/class-021.png) | [盘旋](23/stand/contact.png) · [飞行](23/walk/contact.png) |
 
-12 项松散站走图共 280 帧位。灵芽站姿保留 16 帧，行走保留 27 × 37 声明画布。其余资源保留 100 × 100 声明画布。96 个幼龙飞行帧都单独按原生窗口还原身体高度及地面投影。逐帧核对四向索引、偏移、几何、透明度和复帧。隔离安装、重复应用及还原通过，成长触发、召唤和对局播放仍待实机验收。 [固定配置与逐帧证据](overlay/art-evidence.json) · [源契约](overlay/source-contract.json) · [安装清单](overlay/manifest.json) · [验装回执](overlay/fixture-receipt.json)
+12 项松散站走图共 280 帧位。灵芽站姿保留 16 帧，行走保留 27 × 37 声明画布。其余资源保留 100 × 100 声明画布。96 个幼龙飞行帧都单独按原生窗口还原身体高度及地面投影。逐帧核对四向索引、偏移、几何、透明度和复帧。隔离安装、重复应用及还原通过，成长触发、召唤和对局播放仍待实机验收。 [固定配置与逐帧证据](overlay/art-evidence.json) · [源契约](overlay/source-contract.json) · [安装清单](junior-pets-second-loose-transaction-v1/manifest.json) · [隔离回执](overlay/fixture-receipt.json) · [指定客户端读回](installation-receipt.json)
 
 ```powershell
 python -B assets/native-client-world/spring-native-catalog-pets-junior-second-v1/prepare.py --check
