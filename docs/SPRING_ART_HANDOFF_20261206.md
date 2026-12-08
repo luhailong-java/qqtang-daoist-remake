@@ -189,8 +189,10 @@
 
 增加清透罩与朱金盔等九款帽饰、五件背饰、六组翼饰和随身饰、四套骑乘，以及八种双阶段灵伴。联合静态读回达到 9,718 条原生路径、88,902 个非空帧位，另有 Model 100 的包内 48 帧位。固定登记覆盖为衣饰 365/365、帽饰 439/447、背饰 149/197、翼饰和随身饰 144/146、环绕 44/62、宠物站走 168/248。 [清透罩](../assets/native-client-world/spring-native-cap1303-open-visor-v1/README.md) · [五件背饰](../assets/native-client-world/spring-native-back-relics-directional-v1/README.md) · [骑乘](../assets/native-client-world/spring-native-festival-rider-turns-v1/README.md) · [霜灯灵伴](../assets/native-client-world/spring-native-pet-growth-frost-lantern-v1/README.md)
 
+金弧红心弓与青羽爪弓完成原生四向站走，固定目录的 146 款翼饰与随身饰登记路径已全部读回。金钩玉络按实际已装配的冻结资产复核。另接入青玉鼠车、涌泉浴盆和三款帽饰。此次读回为 9,732 条原生路径、89,198 个非空帧位，另有 Model 100 的包内 48 帧位。帽饰 442/447、背饰 149/197、环绕 46/62、宠物站走 168/248。 [两种弓饰](../assets/native-client-world/spring-native-fpack46-and-131-bow-views-v1/README.md) · [金钩玉络的私库冻结版本](https://github.com/luyuan-cpp/qqtang-daoist-art-backup/tree/4b634bcba6c3d002547677709a925e83548c5a00/assets/native-client-world/spring-native-fpack141-jade-tendrils-v1) · [鼠车与浴盆](../assets/native-client-world/spring-native-jade-kart-and-spring-basin-v1/README.md)
+
 ## 仍待完成的原生美术
 
-商城覆盖仍需补齐剩余的帽饰、背饰、翼饰与随身饰、环绕及灵伴动作。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+商城覆盖仍需补齐剩余的帽饰、背饰、环绕及灵伴动作。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
 
 20 位默认角色的 40 条主衣身站走路径和固定包内 106 条站走染色路径已全量读回，跨角色换装后的合成表现仍待实机走查。固定界面盘点覆盖 4,212 条图形路径，另有八条条件性路径缺少同版可核对资源。Model 100 的包内灵团和散文件兔形均通过静态读回，实际加载优先级仍待实机验收。
