@@ -11,7 +11,7 @@
 | 4104 魅卷儿 | [双卷发原画](../../native-client-ui/cap-extra-v1/painted-cells/class-296.png) | [四向叠放](4104/native-contact.png) |
 | 4342 珠花额饰 | [珠花额饰原画](../../native-client-ui/cap-extra-v1/painted-cells/class-331.png) | [四向叠放](4342/native-contact.png) |
 
-12 条原生资源、288 个非空帧位通过隔离预检、安装、逐字节读回、重复应用和还原。原生帧窗、偏移、颜色编码、复帧和镜像保留。林冲、关羽和赵云在 Alpha 32／128 下逐帧保持原有帽发接触，面部覆盖没有增加。2699 后冠仍需对齐，3900 透明玻罩仍需通过遮挡检查，实机换装和站走节拍待验。[安装清单](overlay/manifest.json) · [逐帧证据](render-evidence.json) · [隔离回执](overlay/fixture-receipt.json)
+12 条原生资源、288 个非空帧位通过隔离预检、安装、逐字节读回、重复应用和还原。原生帧窗、偏移、颜色编码、复帧和镜像保留。林冲、关羽和赵云在 Alpha 32／128 下逐帧保持原有帽发接触，面部覆盖没有增加。2699 后冠仍需对齐，3900 透明玻罩仍需通过遮挡检查，实机换装和站走节拍待验。 [安装清单](festival-caps-clearance-loose-transaction-v1/manifest.json) · [逐帧证据](render-evidence.json) · [隔离回执](overlay/fixture-receipt.json) · [指定客户端读回](installation-receipt.json)
 
 从仓库根目录使用具有 Pillow 的 Python 复验。
 
