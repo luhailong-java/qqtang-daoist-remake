@@ -204,3 +204,9 @@
 ## 原生实机验收
 
 实机验收包括探险怪物触发、回退与退场、角色换装叠放、对局动画及特效节拍，以及 UI 的实际显示。20 位默认角色的 40 条主衣身站走路径和固定包内 106 条站走染色路径已经全量读回。界面盘点覆盖 4,212 条图形路径，八条条件性路径的触发边界已有静态记录。Model 100 的包内灵团和散文件兔形均通过静态读回，加载优先级仍待实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [界面条件路径](../assets/native-client-ui/spring-native-ui-conditional-literals-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+
+## 原画与原生帧移交
+
+复核 377 张地图的 609 个实际放置图号，对应 721 条包内图形路径。先前已验收的 715 条均在私库找到逐字节一致的成品。本批补齐四条触发图包的 14 个帧位，以及两个 `LifeTime=-1` 图元的 7 个备用破坏帧位。两个备用图包保留原登记，用途记录在各自清单。 [石闸触发](../assets/maps/spring-native-placed-trigger-art-v1/README.md) · [珊瑚立石、帆船和翡翠帐篷](../assets/maps/spring-native-placed-object-trigger-variants-v1/README.md) · [常青树和珊瑚金器的备用破坏图](../assets/maps/spring-native-nonpositive-die-art-v1/README.md)
+
+1601 露玉水团补齐已登记的桶沿露珠与金光副层，包含 4 个站立和 24 个行走帧位。此次新增合计八条原生图形路径、49 个帧位，各组保留原画、预览、装配清单及固定源隔离装配和还原回执。此批以素材交付为验收范围，接入由用户完成。 [露玉水团副层](../assets/creatures/spring-native-dew-jade-slime-role33-secondary-v1/README.md)
