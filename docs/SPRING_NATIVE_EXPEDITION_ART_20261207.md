@@ -6,7 +6,7 @@
 
 | 动作 | 有原创资源的放置 | 实装路径与验收情况 |
 | --- | ---: | --- |
-| 站立、行走 | 各 467 / 467 | 各 105 条实存路径全部匹配原创清单。1601 的露玉水团 `NPCID 30036`、`ImageID 33` 已使用原创 `cloth13301` 主层。其已登记的第二层 `cladorn13301_stand.img`、`cladorn13301_walk.img` 在固定包和指定客户端均缺文件。各有 466 处放置的全部登记层齐备。 [露玉水团交付](../assets/creatures/spring-native-dew-jade-slime-role33-v1/DELIVERY.md) |
+| 站立、行走 | 各 467 / 467 | 各 105 条实存路径全部匹配原创清单。指定客户端读回时，各有 466 处放置的全部登记层齐备。1601 露玉水团 `NPCID 30036`、`ImageID 33` 的 `cloth13301` 主层使用原创图。补绘的两个 `cladorn13301` 第二层补足了交付素材，已经单独完成隔离验收。 [露玉水团主层](../assets/creatures/spring-native-dew-jade-slime-role33-v1/DELIVERY.md) · [第二层原画与装配清单](../assets/creatures/spring-native-dew-jade-slime-role33-secondary-v1/README.md) |
 | 触发 `trigger` | 32 / 467 | 7 条实存路径已核对，剩余 435 处没有同名动作文件。 |
 | 倒地 `die` | 184 / 467 | 44 条实存路径已核对，剩余 283 处没有同名动作文件。 |
 | 落败 `lose` | 32 / 467 | 7 条实存路径已核对，剩余 435 处没有同名动作文件。 |
