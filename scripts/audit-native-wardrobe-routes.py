@@ -15,6 +15,7 @@ CATALOG = ROOT / 'references/qqtang-item-data/catalog.json'
 SHOP = 'QQTang-Local/runtime/client-patched/config/Commodity.ini'
 ADVENTURE = 'QQTang-Local/configs/adventure-rules.json'
 WEARABLES = ('thadorn', 'npack', 'fpack', 'mouth', 'ear', 'cladorn', 'cap')
+MOTION = ('bomb', 'footprint', 'huanying', 'enter')
 
 
 def shop_routes(raw):
@@ -84,8 +85,9 @@ def audit(archive_path, readback_path):
 
     available = [report(item_id) for item_id in offers
                  if item_id in stock and stock[item_id]['category'] in WEARABLES and world_paths(stock[item_id])]
-    bubbles = [report(item_id) for item_id in offers
-               if item_id in stock and stock[item_id]['category'] == 'bomb' and world_paths(stock[item_id])]
+    motion = {category: [report(item_id) for item_id in offers
+                         if item_id in stock and stock[item_id]['category'] == category and world_paths(stock[item_id])]
+              for category in MOTION}
     acquired = [dict(report(item_id), dropSources=sources) for item_id, sources in drops.items()
                 if item_id in stock and stock[item_id]['category'] in WEARABLES and world_paths(stock[item_id])]
     highlighted = {section: [report(item_id) for item_id in ids if item_id in stock and world_paths(stock[item_id])]
@@ -100,9 +102,10 @@ def audit(archive_path, readback_path):
         'shopWearableCoverage': {category: {'registered': totals[category], 'allWorldPathsReadBack': finished[category]}
                                  for category in WEARABLES},
         'shopWearables': available,
-        'shopBubbleCoverage': {'registered': len(bubbles),
-                               'allWorldPathsReadBack': sum(not row['missingWorldPaths'] for row in bubbles)},
-        'shopBubbles': bubbles,
+        'shopMotionCoverage': {category: {'registered': len(entries),
+                                          'allWorldPathsReadBack': sum(not row['missingWorldPaths'] for row in entries)}
+                               for category, entries in motion.items()},
+        'shopMotionItems': motion,
         'featuredWorldItems': highlighted,
         'adventureDropWearables': acquired,
         'runtimeVisibilityVerified': False,
@@ -119,7 +122,7 @@ if __name__ == '__main__':
     args.output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     for category, row in result['shopWearableCoverage'].items():
         print(f'{category}: {row["allWorldPathsReadBack"]}/{row["registered"]}')
-    bubbles = result['shopBubbleCoverage']
-    print(f'bomb: {bubbles["allWorldPathsReadBack"]}/{bubbles["registered"]}')
+    for category, row in result['shopMotionCoverage'].items():
+        print(f'{category}: {row["allWorldPathsReadBack"]}/{row["registered"]}')
     for section, rows in result['featuredWorldItems'].items():
         print(f'{section}: {sum(not row["missingWorldPaths"] for row in rows)}/{len(rows)}')
