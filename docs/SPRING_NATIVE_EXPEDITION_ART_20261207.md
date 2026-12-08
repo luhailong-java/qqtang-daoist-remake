@@ -1,8 +1,31 @@
 # 12 月 7 日原生探险美术交付
 
-固定 v1.3.4 的 49 张探险地图中，467 处登记放置均在隔离副本中通过原创资源的原生绑定与像素读回。逐图核验使用原关卡放置表、原生衣层配置、可查的动作路径和重装后的解码帧。首领标记和放置坐标由原地图保留。正式对局的触发时机、节拍及视觉表现待实机走查。
+## 指定客户端的怪物动作
 
-| 此次补齐的放置 | 原画、实际参考与装配证据 |
+直接读取指定的 `QQTang-Local/runtime/client-patched`，核对固定 v1.3.4 的 49 张探险地图、467 处登记放置、104 个实装外观号，以及实装资源和原创清单的 SHA-256。42 份地图配置的差异均限于怪物 `ImageID` 字段，原来的首领标记和放置坐标一致。角色动作及各层的统计以本次读回时的 `object.idx` 为准，SHA-256 为 `1ae1cd91c617272b7b87875cbc5a7e369c817fbca9f8b9f60531aed4c7c29242`。 [固定版动作绑定和资源清单](../assets/creatures/spring-native-exploration-bindings-v1/README.md)
+
+| 动作 | 有原创资源的放置 | 实装路径与验收情况 |
+| --- | ---: | --- |
+| 站立、行走 | 各 467 / 467 | 各 105 条实存路径全部匹配原创清单。1601 的露玉水团 `NPCID 30036`、`ImageID 33` 已使用原创 `cloth13301` 主层。其已登记的第二层 `cladorn13301_stand.img`、`cladorn13301_walk.img` 在固定包和指定客户端均缺文件。各有 466 处放置的全部登记层齐备。 [露玉水团交付](../assets/creatures/spring-native-dew-jade-slime-role33-v1/DELIVERY.md) |
+| 触发 `trigger` | 32 / 467 | 7 条实存路径已核对，剩余 435 处没有同名动作文件。 |
+| 倒地 `die` | 184 / 467 | 44 条实存路径已核对，剩余 283 处没有同名动作文件。 |
+| 落败 `lose` | 32 / 467 | 7 条实存路径已核对，剩余 435 处没有同名动作文件。 |
+| `cry` | 32 / 467 | 7 条同名实存路径通过读回，同一衣层的 `cry`、`die`、`lose` 字节一致。单独调用待实机确认。 |
+| 出生 `birth` | 4 / 467 | 4 条同衣层文件通过读回，何时调用待实机确认。 |
+| 胜利 `win`、待机 `wait` | 各 0 / 467 | 当前两种动作各有 104 条已登记普通路径缺文件，实际回退待实机确认。 |
+
+固定包的 150 个可解码资源包括 143 条普通动作路径、3 条字节别名 `cry` 和 4 条同衣层 `birth`。逐放置比较已确认原有站、走、触发、倒地与落败对应路径均已装配本项目图稿。技能攻击、独立受击、动作回退、播放节拍和视觉效果仍待实机走查。 [固定版路径与缺件审计](../assets/creatures/spring-native-adventure-npc-placement-audit-v1/README.md)
+
+| 指定关卡与怪物 | 固定版 ImageID | 指定客户端读回 |
+| --- | ---: | --- |
+| 1603 赤陶罐妖 `NPCID 30005`，6 处 | `69` | 6 处均改接私有 `86` 与衣层 `28601`。三条已装路径解码为 6 帧站立、24 帧四向行走、8 帧倒地。 [配置与安装](../assets/creatures/spring-native-jar-map-binding-v1/README.md) |
+| 1606 云角玉犀 `NPCID 30014`，1 处 | `85` | 现用地图配置与固定版逐字节一致。`85/18501` 的三条已装路径解码为 6 帧站立、24 帧四向行走、6 帧倒地。`icon_85.img` 首领头像也匹配原创清单。 [角色动作](../assets/creatures/spring-native-cloudhorn-rhino-role85-v1/README.md) · [首领头像](../assets/native-client-ui/spring-cloudhorn-rhino-boss-portrait-v1/README.md) |
+
+两份关卡配置的固定版 ImageID 已由两套读取实现交叉核对。两只的三个动作与玉犀头像共七条实装图形均按原创清单校验并解码。玉犀技能 `21029` 的四向移动死镰配方与三套原创图形也已核对。无方向后缀的配方仍缺，是否会在有效非四向目标下触发待实机确认。 [ImageID 双读证据](../assets/creatures/spring-native-cloudhorn-rhino-role85-v1/imageid-evidence.json) · [死镰移动路线](../assets/native-client-effects/spring-native-scythe-move-route-v1/README.md)
+
+## 分批交付
+
+| 本批新增原创覆盖的放置 | 原画、实际参考与装配证据 |
 | --- | --- |
 | 枫甲螳童和青瓦檐灵，10 处 | [惊觉、退场及装配](../assets/creatures/spring-native-adventure-trio-role27-v1/DELIVERY.md) |
 | 墨角蝠童，4 处 | [四向走姿及装配](../assets/creatures/spring-native-adventure-trio-role77-116-v1/DELIVERY.md) |
@@ -12,7 +35,7 @@
 
 同批候选也收录孙悟空和赵云的胜利动作、诸葛亮的胜利、落败和云魂退场，以及唐僧的三种结算动作。每组说明列出项目原画、实际参考、逐帧使用位置和隔离装配回执。 [孙悟空和赵云](../assets/native-client-characters/player-pilot-v1/classics-native-victories-v1/README.md) · [诸葛亮胜利](../assets/native-client-characters/player-pilot-v1/classics-zhuge-liang-native-victory-v1/README.md) · [诸葛亮落败](../assets/native-client-characters/player-pilot-v1/classics-zhuge-liang-native-loss-v1/README.md) · [诸葛亮退场](../assets/native-client-characters/player-pilot-v1/classics-zhuge-liang-native-departure-v1/README.md) · [唐僧结算](../assets/native-client-characters/player-pilot-v1/classics-tang-seng-native-results-v1/README.md)
 
-同版还装配了武松、孙尚香与宋江的胜利、退场和落败，以及玉枢电光球的头饰站走。指定客户端的静态读回包含探险在内的 6,060 个图形资源、16,181 个非空帧位。可移植候选在固定源包副本验证了安装、重复应用、解码和恢复，也核对了四份新特效配置、字体、启动画面及更新器位图。 [武松](../assets/native-client-characters/player-pilot-v1/classics-wu-song-native-results-v1/README.md) · [孙尚香](../assets/native-client-characters/player-pilot-v1/classics-sun-shangxiang-native-results-v1/README.md) · [宋江](../assets/native-client-characters/player-pilot-v1/classics-song-jiang-native-results-v1/README.md) · [玉枢电光球](../assets/native-client-world/spring-native-jade-electric-orb-v1/README.md)
+同版还装配了武松、孙尚香与宋江的胜利、退场和落败，以及玉枢电光球的头饰站走。该批指定客户端的静态读回快照包含探险在内的 6,060 个图形资源、16,181 个非空帧位。可移植候选在固定源包副本验证了安装、重复应用、解码和恢复，也核对了四份新特效配置、字体、启动画面及更新器位图。 [武松](../assets/native-client-characters/player-pilot-v1/classics-wu-song-native-results-v1/README.md) · [孙尚香](../assets/native-client-characters/player-pilot-v1/classics-sun-shangxiang-native-results-v1/README.md) · [宋江](../assets/native-client-characters/player-pilot-v1/classics-song-jiang-native-results-v1/README.md) · [玉枢电光球](../assets/native-client-world/spring-native-jade-electric-orb-v1/README.md)
 
 后续原生动作增加关羽的 11 帧待机和 23 帧机关触发，扈三娘的 11 位胜利、9 位云魂退场、原有 1 位终止空帧及 2 位落败。两组附逐图生成回执、实际传入参考、原生解码联系图及安装恢复记录。 [关羽待机与触发](../assets/native-client-characters/player-pilot-v1/classics-guan-yu-native-wait-trigger-v1/README.md) · [扈三娘结算](../assets/native-client-characters/player-pilot-v1/classics-hu-sanniang-native-results-v1/README.md)
 

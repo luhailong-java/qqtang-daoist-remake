@@ -1,0 +1,569 @@
+{
+  "schemaVersion": 1,
+  "nativeRenderer": {
+    "exeSha256": "670af4f24b3db6bac030a61d628cedc8e4522468f4ef4cb88a2239ad6b946f74",
+    "windows": [
+      {
+        "scope": "native_path_formatter",
+        "virtualAddress": 4488144,
+        "byteLength": 39,
+        "sha256": "a5ddd4e661ee25792585e219188ab1bf3071899ecfd28ad56dfbb6966b12be5e"
+      },
+      {
+        "scope": "native_dye_suffix",
+        "virtualAddress": 4488444,
+        "byteLength": 34,
+        "sha256": "b558fa8fb06aa6c2a1dcb708e54378af48ef2c4734aa09c93685564d825245e2"
+      },
+      {
+        "scope": "cloth_layer_refresh",
+        "virtualAddress": 4349849,
+        "byteLength": 19,
+        "sha256": "e79645e3075fefd800809707db5e99ce8f2bb98834d5f7a8aafabc6c679b690e"
+      },
+      {
+        "scope": "load_base_and_dye",
+        "virtualAddress": 4750048,
+        "byteLength": 129,
+        "sha256": "37dfad63d13de34c2b68b95845d4f35c608bdd330238ae672830fcea74c703eb"
+      },
+      {
+        "scope": "cloth_layer_draw",
+        "virtualAddress": 4351440,
+        "byteLength": 60,
+        "sha256": "c06438a66ea3def66322031835b4bc7131cb3228874f09ae1c874f12d66686a2"
+      },
+      {
+        "scope": "ordered_draw_base_and_dye",
+        "virtualAddress": 4748890,
+        "byteLength": 194,
+        "sha256": "45e6fedd2b75722224f110803e52e696730027d0f9aa6e811df90f517004c1d9"
+      }
+    ],
+    "baseKeyFlag": 0,
+    "baseColorArgument": -1,
+    "dyeKeyFlag": 128,
+    "dyeColorArgument": "effective nonnegative selected color",
+    "drawOriginDirectionAndFrameShared": true
+  },
+  "unregisteredSlots": [
+    {
+      "roleId": 3,
+      "action": "stand",
+      "layer": "leg"
+    },
+    {
+      "roleId": 3,
+      "action": "walk",
+      "layer": "leg"
+    }
+  ],
+  "items": [
+    {
+      "roleId": 3,
+      "identity": "sun-wukong",
+      "action": "stand",
+      "layer": "cap",
+      "nativePath": "object/cap/cap10301_stand_m.img",
+      "normalPath": "object/cap/cap10301_stand.img",
+      "roleIniSha256": "6b714cd7ed8c2cb0a5960d60aaf1fba60f673308b0e4f12e46dff66ea20d9d4f",
+      "resourceKey": 136854785,
+      "dyeKey": 136854913,
+      "normalManifest": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-wukong-native-locomotion-v1/wukong-locomotion-stock-v1/manifest.json",
+        "sha256": "e84448ae3fd8629cc55404281b0be3e9f96cdd7524c11b39c48a36789d5381c2"
+      },
+      "normalArtwork": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-wukong-native-locomotion-v1/stand/cap/cap10301_stand.img",
+        "sha256": "c254c35a7795a862bde47325db61cc7a09dbf66add2b9eb8e7d28fb12d1bcf05",
+        "nativePath": "object/cap/cap10301_stand.img"
+      },
+      "nativeAliases": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "roleId": 3,
+      "identity": "sun-wukong",
+      "action": "stand",
+      "layer": "hair",
+      "nativePath": "object/hair/hair10301_stand_m.img",
+      "normalPath": "object/hair/hair10301_stand.img",
+      "roleIniSha256": "6b714cd7ed8c2cb0a5960d60aaf1fba60f673308b0e4f12e46dff66ea20d9d4f",
+      "resourceKey": 220740865,
+      "dyeKey": 220740993,
+      "normalManifest": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-wukong-native-locomotion-v1/wukong-locomotion-stock-v1/manifest.json",
+        "sha256": "e84448ae3fd8629cc55404281b0be3e9f96cdd7524c11b39c48a36789d5381c2"
+      },
+      "normalArtwork": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-wukong-native-locomotion-v1/stand/hair/hair10301_stand.img",
+        "sha256": "d0b64ceab0c3bb4bbbe864280b7e9fe1d4ae539bac0a9c59cb12a8357da92160",
+        "nativePath": "object/hair/hair10301_stand.img"
+      },
+      "nativeAliases": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "roleId": 3,
+      "identity": "sun-wukong",
+      "action": "stand",
+      "layer": "cloth",
+      "nativePath": "object/cloth/cloth10301_stand_m.img",
+      "normalPath": "object/cloth/cloth10301_stand.img",
+      "roleIniSha256": "6b714cd7ed8c2cb0a5960d60aaf1fba60f673308b0e4f12e46dff66ea20d9d4f",
+      "resourceKey": 371735809,
+      "dyeKey": 371735937,
+      "normalManifest": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-wukong-native-locomotion-v1/wukong-locomotion-stock-v1/manifest.json",
+        "sha256": "e84448ae3fd8629cc55404281b0be3e9f96cdd7524c11b39c48a36789d5381c2"
+      },
+      "normalArtwork": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-wukong-native-locomotion-v1/stand/cloth/cloth10301_stand.img",
+        "sha256": "f03fdf1406051eb6b05de74380e9eba9689803c2d07b0aa3c085457ac0e20143",
+        "nativePath": "object/cloth/cloth10301_stand.img"
+      },
+      "nativeAliases": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "roleId": 3,
+      "identity": "sun-wukong",
+      "action": "walk",
+      "layer": "cap",
+      "nativePath": "object/cap/cap10301_walk_m.img",
+      "normalPath": "object/cap/cap10301_walk.img",
+      "roleIniSha256": "6b714cd7ed8c2cb0a5960d60aaf1fba60f673308b0e4f12e46dff66ea20d9d4f",
+      "resourceKey": 136854788,
+      "dyeKey": 136854916,
+      "normalManifest": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-wukong-native-locomotion-v1/wukong-locomotion-stock-v1/manifest.json",
+        "sha256": "e84448ae3fd8629cc55404281b0be3e9f96cdd7524c11b39c48a36789d5381c2"
+      },
+      "normalArtwork": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-wukong-native-locomotion-v1/walk/cap/cap10301_walk.img",
+        "sha256": "962769465b03b3d47ced36f68c0cfed9603e18d984e7eecdb2becd91f1010617",
+        "nativePath": "object/cap/cap10301_walk.img"
+      },
+      "nativeAliases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        17,
+        20,
+        21
+      ]
+    },
+    {
+      "roleId": 3,
+      "identity": "sun-wukong",
+      "action": "walk",
+      "layer": "hair",
+      "nativePath": "object/hair/hair10301_walk_m.img",
+      "normalPath": "object/hair/hair10301_walk.img",
+      "roleIniSha256": "6b714cd7ed8c2cb0a5960d60aaf1fba60f673308b0e4f12e46dff66ea20d9d4f",
+      "resourceKey": 220740868,
+      "dyeKey": 220740996,
+      "normalManifest": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-wukong-native-locomotion-v1/wukong-locomotion-stock-v1/manifest.json",
+        "sha256": "e84448ae3fd8629cc55404281b0be3e9f96cdd7524c11b39c48a36789d5381c2"
+      },
+      "normalArtwork": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-wukong-native-locomotion-v1/walk/hair/hair10301_walk.img",
+        "sha256": "55e01501f8da2d69cbed734219e755f3b6238f311dd0a43e465e9b994953d108",
+        "nativePath": "object/hair/hair10301_walk.img"
+      },
+      "nativeAliases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "roleId": 3,
+      "identity": "sun-wukong",
+      "action": "walk",
+      "layer": "cloth",
+      "nativePath": "object/cloth/cloth10301_walk_m.img",
+      "normalPath": "object/cloth/cloth10301_walk.img",
+      "roleIniSha256": "6b714cd7ed8c2cb0a5960d60aaf1fba60f673308b0e4f12e46dff66ea20d9d4f",
+      "resourceKey": 371735812,
+      "dyeKey": 371735940,
+      "normalManifest": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-wukong-native-locomotion-v1/wukong-locomotion-stock-v1/manifest.json",
+        "sha256": "e84448ae3fd8629cc55404281b0be3e9f96cdd7524c11b39c48a36789d5381c2"
+      },
+      "normalArtwork": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-wukong-native-locomotion-v1/walk/cloth/cloth10301_walk.img",
+        "sha256": "60c7d66db1432ae40197e11743d9dec1fde1485957e346735b6f17839b9be39f",
+        "nativePath": "object/cloth/cloth10301_walk.img"
+      },
+      "nativeAliases": [
+        0,
+        1,
+        2,
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        10,
+        13,
+        14,
+        15,
+        16,
+        17,
+        15,
+        18,
+        19
+      ]
+    },
+    {
+      "roleId": 5,
+      "identity": "xiao-qiao",
+      "action": "stand",
+      "layer": "cap",
+      "nativePath": "object/cap/cap10501_stand_m.img",
+      "normalPath": "object/cap/cap10501_stand.img",
+      "roleIniSha256": "aa3c59cb445c08408b642c72d8a83b0fab0cd873aedbf3d1974093ed57ac7384",
+      "resourceKey": 136905985,
+      "dyeKey": 136906113,
+      "normalManifest": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-xiao-qiao-native-locomotion-v1/xiao-role5-stock-v1/manifest.json",
+        "sha256": "0f5896528bd62b512421cd6d29090a91763bf348413d3399dd8721d9825848bc"
+      },
+      "normalArtwork": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-xiao-qiao-native-locomotion-v1/native/cap10501_stand.img",
+        "sha256": "351e492c28c48257774fb91a86cbb5a9b400c28dacb107964619ba23f7456b60",
+        "nativePath": "object/cap/cap10501_stand.img"
+      },
+      "nativeAliases": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "roleId": 5,
+      "identity": "xiao-qiao",
+      "action": "stand",
+      "layer": "hair",
+      "nativePath": "object/hair/hair10501_stand_m.img",
+      "normalPath": "object/hair/hair10501_stand.img",
+      "roleIniSha256": "aa3c59cb445c08408b642c72d8a83b0fab0cd873aedbf3d1974093ed57ac7384",
+      "resourceKey": 220792065,
+      "dyeKey": 220792193,
+      "normalManifest": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-xiao-qiao-native-locomotion-v1/xiao-role5-stock-v1/manifest.json",
+        "sha256": "0f5896528bd62b512421cd6d29090a91763bf348413d3399dd8721d9825848bc"
+      },
+      "normalArtwork": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-xiao-qiao-native-locomotion-v1/native/hair10501_stand.img",
+        "sha256": "2344e149a51e886f5a38371f8852f6cf2a75758f72e2b5b9dd4abf92f0a70a1f",
+        "nativePath": "object/hair/hair10501_stand.img"
+      },
+      "nativeAliases": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "roleId": 5,
+      "identity": "xiao-qiao",
+      "action": "stand",
+      "layer": "cloth",
+      "nativePath": "object/cloth/cloth10501_stand_m.img",
+      "normalPath": "object/cloth/cloth10501_stand.img",
+      "roleIniSha256": "aa3c59cb445c08408b642c72d8a83b0fab0cd873aedbf3d1974093ed57ac7384",
+      "resourceKey": 371787009,
+      "dyeKey": 371787137,
+      "normalManifest": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-xiao-qiao-native-locomotion-v1/xiao-role5-stock-v1/manifest.json",
+        "sha256": "0f5896528bd62b512421cd6d29090a91763bf348413d3399dd8721d9825848bc"
+      },
+      "normalArtwork": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-xiao-qiao-native-locomotion-v1/native/cloth10501_stand.img",
+        "sha256": "b42a9119da925b9a705998aea046a271507e0f2f30cbc3c9091cf331f6a31fe6",
+        "nativePath": "object/cloth/cloth10501_stand.img"
+      },
+      "nativeAliases": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "roleId": 5,
+      "identity": "xiao-qiao",
+      "action": "stand",
+      "layer": "leg",
+      "nativePath": "object/leg/leg10501_stand_m.img",
+      "normalPath": "object/leg/leg10501_stand.img",
+      "roleIniSha256": "aa3c59cb445c08408b642c72d8a83b0fab0cd873aedbf3d1974093ed57ac7384",
+      "resourceKey": 455673089,
+      "dyeKey": 455673217,
+      "normalManifest": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-xiao-qiao-native-locomotion-v1/xiao-role5-stock-v1/manifest.json",
+        "sha256": "0f5896528bd62b512421cd6d29090a91763bf348413d3399dd8721d9825848bc"
+      },
+      "normalArtwork": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-xiao-qiao-native-locomotion-v1/native/leg10501_stand.img",
+        "sha256": "aec781872d46fe44dfc61322c8e9fcb18258fc02d01f24601480112b46310d41",
+        "nativePath": "object/leg/leg10501_stand.img"
+      },
+      "nativeAliases": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "roleId": 5,
+      "identity": "xiao-qiao",
+      "action": "walk",
+      "layer": "cap",
+      "nativePath": "object/cap/cap10501_walk_m.img",
+      "normalPath": "object/cap/cap10501_walk.img",
+      "roleIniSha256": "aa3c59cb445c08408b642c72d8a83b0fab0cd873aedbf3d1974093ed57ac7384",
+      "resourceKey": 136905988,
+      "dyeKey": 136906116,
+      "normalManifest": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-xiao-qiao-native-locomotion-v1/xiao-role5-stock-v1/manifest.json",
+        "sha256": "0f5896528bd62b512421cd6d29090a91763bf348413d3399dd8721d9825848bc"
+      },
+      "normalArtwork": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-xiao-qiao-native-locomotion-v1/native/cap10501_walk.img",
+        "sha256": "53d800e122b087cea8b6996a347a7e3f3ba5833c9b3e5dfe73dda042d42ffc17",
+        "nativePath": "object/cap/cap10501_walk.img"
+      },
+      "nativeAliases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22
+      ]
+    },
+    {
+      "roleId": 5,
+      "identity": "xiao-qiao",
+      "action": "walk",
+      "layer": "hair",
+      "nativePath": "object/hair/hair10501_walk_m.img",
+      "normalPath": "object/hair/hair10501_walk.img",
+      "roleIniSha256": "aa3c59cb445c08408b642c72d8a83b0fab0cd873aedbf3d1974093ed57ac7384",
+      "resourceKey": 220792068,
+      "dyeKey": 220792196,
+      "normalManifest": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-xiao-qiao-native-locomotion-v1/xiao-role5-stock-v1/manifest.json",
+        "sha256": "0f5896528bd62b512421cd6d29090a91763bf348413d3399dd8721d9825848bc"
+      },
+      "normalArtwork": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-xiao-qiao-native-locomotion-v1/native/hair10501_walk.img",
+        "sha256": "50330452ce9655b9a5a81f609ea81d8c0a8fc40fa76834d0157f86147292ef88",
+        "nativePath": "object/hair/hair10501_walk.img"
+      },
+      "nativeAliases": [
+        0,
+        1,
+        2,
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        10,
+        13,
+        14,
+        15,
+        16,
+        17,
+        15,
+        18,
+        19
+      ]
+    },
+    {
+      "roleId": 5,
+      "identity": "xiao-qiao",
+      "action": "walk",
+      "layer": "cloth",
+      "nativePath": "object/cloth/cloth10501_walk_m.img",
+      "normalPath": "object/cloth/cloth10501_walk.img",
+      "roleIniSha256": "aa3c59cb445c08408b642c72d8a83b0fab0cd873aedbf3d1974093ed57ac7384",
+      "resourceKey": 371787012,
+      "dyeKey": 371787140,
+      "normalManifest": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-xiao-qiao-native-locomotion-v1/xiao-role5-stock-v1/manifest.json",
+        "sha256": "0f5896528bd62b512421cd6d29090a91763bf348413d3399dd8721d9825848bc"
+      },
+      "normalArtwork": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-xiao-qiao-native-locomotion-v1/native/cloth10501_walk.img",
+        "sha256": "5707db62ee2e0861b85b9436048d64749eb07ceec0f44f2e24720935e2ec2bc3",
+        "nativePath": "object/cloth/cloth10501_walk.img"
+      },
+      "nativeAliases": [
+        0,
+        1,
+        2,
+        0,
+        3,
+        4,
+        5,
+        6,
+        7,
+        5,
+        8,
+        9,
+        10,
+        11,
+        12,
+        10,
+        13,
+        14,
+        15,
+        16,
+        17,
+        15,
+        18,
+        19
+      ]
+    },
+    {
+      "roleId": 5,
+      "identity": "xiao-qiao",
+      "action": "walk",
+      "layer": "leg",
+      "nativePath": "object/leg/leg10501_walk_m.img",
+      "normalPath": "object/leg/leg10501_walk.img",
+      "roleIniSha256": "aa3c59cb445c08408b642c72d8a83b0fab0cd873aedbf3d1974093ed57ac7384",
+      "resourceKey": 455673092,
+      "dyeKey": 455673220,
+      "normalManifest": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-xiao-qiao-native-locomotion-v1/xiao-role5-stock-v1/manifest.json",
+        "sha256": "0f5896528bd62b512421cd6d29090a91763bf348413d3399dd8721d9825848bc"
+      },
+      "normalArtwork": {
+        "file": "assets/native-client-characters/player-pilot-v1/classics-xiao-qiao-native-locomotion-v1/native/leg10501_walk.img",
+        "sha256": "9823983e7b3a8cd7f44576313cb6479d6552472ef582b4780751f4d1b9811ceb",
+        "nativePath": "object/leg/leg10501_walk.img"
+      },
+      "nativeAliases": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        17,
+        20,
+        21
+      ]
+    }
+  ],
+  "nativeRuntimeVerified": false,
+  "userVisualAccepted": false
+}
