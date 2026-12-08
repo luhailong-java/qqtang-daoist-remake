@@ -18,7 +18,7 @@ ROWS = (2152, 2278, 2365, 4427)
 SOURCE_SHA256 = '307d528922a72c53a86f07ef9a71c0cef30db9010e675689bfb7cbe0d945b0d5'
 
 
-def atlas(here, rows, source_sha, alpha_floor, crop_alpha, check):
+def atlas(here, rows, source_sha, alpha_floor, crop_alpha, check, row_edges, margin):
     source = here / 'master.png'
     if IO['digest'](source.read_bytes()) != source_sha:
         raise ValueError('Original generated garment atlas differs')
@@ -29,12 +29,13 @@ def atlas(here, rows, source_sha, alpha_floor, crop_alpha, check):
         for row, item in enumerate(rows):
             cells = []
             for column, heading in enumerate(('east', 'north', 'south')):
-                left, top = column * 362, row * 362
-                crop = (left, top, left + 362, top + 362)
+                left = column * 362
+                top, bottom = row_edges[row:row+2]
+                crop = (left, top, left + 362, bottom)
                 cell = master.crop(crop)
                 alpha = cell.getchannel('A')
                 box = alpha.point(lambda value: 255 if value >= crop_alpha else 0).getbbox()
-                if not box or min(box[0], box[1], 362-box[2], 362-box[3]) < 12:
+                if not box or min(box[0], box[1], cell.width-box[2], cell.height-box[3]) < margin:
                     raise ValueError(f'{item}: garment overlaps its source cell edge')
                 cell.putalpha(alpha.point(lambda value: 0 if value < alpha_floor else value))
                 garment = cell.crop(box)
@@ -62,7 +63,8 @@ def artwork_piece(paint, original, item, y_fraction, primary, lean, squash):
         palette = {2152:'#ffda86', 2278:'#ed9ab2', 2365:'#d7aedf', 4427:'#e4b879',
                    1256:'#f2ae9d',2240:'#f7d889',2988:'#f8edb2',4319:'#e5c995',
                    1891:'#9ccfe5',2279:'#e5a1ba',4320:'#e8e3d8',4567:'#fedc90',
-                   1249:'#fff4d7',2511:'#efcd7e',4349:'#ceb9e4',4350:'#c3ecff'}
+                   1249:'#fff4d7',2511:'#efcd7e',4349:'#ceb9e4',4350:'#c3ecff',
+                   2280:'#aedcf8',3943:'#efbd78',3958:'#9dbfc4',4126:'#e7cb9d'}
         tone = (*ImageColor.getrgb(palette[item]), opacity)
         ImageDraw.Draw(tile).polygon(((w//2, 0), (w-1,h//2),(w//2,h-1),(0,h//2)), fill=tone)
         return tile
@@ -138,13 +140,13 @@ def align_decoded(paint, original, lean, squash, item, quantized):
 
 
 def main(here=HERE, rows=ROWS, source_sha=SOURCE_SHA256, alpha_floor=24, crop_alpha=48,
-         normalize=False, panel_views=None):
+         normalize=False, panel_views=None, row_edges=(0, 362, 724, 1086, 1448), margin=12):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--from-readback', type=Path)
     parser.add_argument('--check', action='store_true')
     parser.add_argument('--fixture', action='store_true')
     args = parser.parse_args()
-    views = atlas(here, rows, source_sha, alpha_floor, crop_alpha, args.check)
+    views = atlas(here, rows, source_sha, alpha_floor, crop_alpha, args.check, row_edges, margin)
     if panel_views is not None:
         views = panel_views(views, args.check)
     original_encode = BASE['encode']

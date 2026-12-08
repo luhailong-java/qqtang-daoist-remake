@@ -103,9 +103,8 @@ def pack(package, index, rows, replacement):
         template_entry = existing[template]
         source = reader.unpack_resource(package, template_entry)[0]
         portable_template = row.get('portableTemplateSha256')
-        expect(portable_template is None or added and template in {
-            'object/foot/foot2_stand.img', 'object/foot/foot2_walk.img',
-        }, f'Unrecognized portable template predecessor: {template}')
+        expect(portable_template is None or added,
+               f'Portable predecessor is only valid for a private layer template: {template}')
         template_sha = row['sourceSha256'] if portable_template is None else portable_template
         expect(digest(source) == template_sha, f'Original authored input no longer applies: {template}')
         envelope, frames = metadata(data)
