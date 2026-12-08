@@ -15,23 +15,28 @@ ROOT, WORLD, GARMENT, SHARED, HALO, IO, CODEC, READER, SHOP = (
 BY_ITEM = {233: 2, 405: 3, 431: 12, 432: 13, 440: 14, 452: 25, 455: 26,
            461: 34, 462: 28, 1156: 33, 1157: 32, 1158: 31, 1159: 30, 1160: 29,
            1161: 27, 1327: 60}
+FORMALS = {1036: 20, 1037: 21, 1038: 22, 1039: 23, 1055: 24, 1198: 39, 1200: 41,
+           1250: 43, 1251: 44, 1252: 45, 1253: 46, 1254: 47, 1255: 48, 1256: 49,
+           1257: 50, 1260: 53, 1323: 58, 1419: 64, 1420: 66}
 # Front center motifs are removed only between the measured shirt shoulder and hem.
 PLAIN_BACK = {452, 461, 462, 1156, 1157, 1158, 1159, 1160, 1161, 1327}
 
 
-def rear_jersey(source, item_id):
+def rear_jersey(source, item_id, formal):
     output = source.copy()
-    if item_id not in PLAIN_BACK:
+    if not formal and item_id not in PLAIN_BACK:
         return output
     width, height = source.size
     # Fold color from each side of the same neck and cloth onto the back's center.
-    for row in range(round(height * .14), round(height * .69)):
-        left, right = round(width * .37), round(width * .65)
+    start, end = (.18, .75) if formal else (.14, .69)
+    front_left, front_right = (.36, .66) if formal else (.37, .65)
+    for row in range(round(height * start), round(height * end)):
+        left, right = round(width * front_left), round(width * front_right)
         band = source.crop((round(width * .29), row, round(width * .37), row + 1))
         band = band.resize((right - left, 1), Image.Resampling.BICUBIC)
         mix = Image.new('L', band.size)
         y = row / height
-        envelope = min(1, (y - .14) / .13, (.69 - y) / .13)
+        envelope = min(1, (y - start) / .13, (end - y) / .13)
         mix.putdata([round(230 * max(0, envelope) * min(1, x / 9, (band.width - 1 - x) / 9))
                      for x in range(band.width)])
         mix = MOTION['ImageChops'].multiply(mix, band.getchannel('A'))
@@ -71,7 +76,7 @@ def encode(raw, artwork, rear, item_id, action):
     return encoded, metadata, images, {'timeline': timeline, 'alphaOverlap': measurements}
 
 
-def build(check):
+def build(check, formal):
     catalog = IO['read'](SHARED['CATALOG'])
     refs = IO['read'](ROOT / 'assets/native-client-ui/cladorn-extra-v1/manifest.json')['items']
     by_icon = {item['nativePath']: item for item in refs}
@@ -79,6 +84,8 @@ def build(check):
     existing = IO['read'](HALO['SOURCE'])
     actors = SHARED['load_actors'](existing['previewRoleLayers'])
     resources, contract, raw_files, accepted, pending = [], [], {}, [], []
+    root = HERE.parent / 'spring-native-catalog-formal-garments-motion-v1' if formal else HERE
+    target = FORMALS if formal else BY_ITEM
     with ZipFile(SHARED['ARCHIVE']) as archive:
         prefix = SHARED['PREFIX']
         shop = archive.read(SHOP['SHOP'])
@@ -89,7 +96,7 @@ def build(check):
         index = archive.read(prefix + 'data/object.idx')
         packed = {row['path'].replace('\\', '/').casefold() for row in READER.parse_index(
             index, archive.getinfo(prefix + 'data/object.pkg').file_size)['entries']}
-        for item_id, rid in BY_ITEM.items():
+        for item_id, rid in target.items():
             definition = defs[item_id]
             active = [f'object/cladorn/cladorn{rid}_{action}.img' for action in ('stand', 'walk')]
             if (item_id not in offers or set(active) & packed or not set(active) <= set(definition['installed_files'])
@@ -102,7 +109,7 @@ def build(check):
                 WORLD['verified'](token)
             with Image.open(ROOT / recorded['paintedCell']['file']) as original:
                 artwork = MOTION['BACK']['trim'](original.convert('RGBA'))
-            rear = rear_jersey(artwork, item_id)
+            rear = rear_jersey(artwork, item_id, formal)
             poses = []
             try:
                 for action, path in zip(('stand', 'walk'), active, strict=True):
@@ -111,9 +118,9 @@ def build(check):
             except ValueError as error:
                 pending.append({'itemId': item_id, 'reason': str(error)})
                 continue
-            folder = HERE / str(item_id)
+            folder = root / str(item_id)
             evidence = {'originalArt': recorded, 'itemId': item_id, 'actions': {}}
-            if item_id in PLAIN_BACK:
+            if formal or item_id in PLAIN_BACK:
                 evidence['paintedRear'] = IO['png_write'](folder / 'reconstructed-back.png', rear, check)
             for action, path, raw, (payload, metadata, images, analysis) in poses:
                 files = [{'index': i, **IO['png_write'](folder / action / f'{i:02}.png', picture, check)}
@@ -126,11 +133,11 @@ def build(check):
                 evidence['actions'][action] = {**analysis, 'preview': IO['png_write'](
                     folder / f'{action}-contact.png', image, check)}
             accepted.append(evidence)
-    report = IO['json_write'](HERE / 'render-evidence.json', {'registered': accepted, 'needsArt': pending,
+    report = IO['json_write'](root / 'render-evidence.json', {'registered': accepted, 'needsArt': pending,
         'sourceCommodity': {'member': SHOP['SHOP'], 'sha256': IO['digest'](shop)}}, check)
-    source = IO['json_write'](HERE / 'source-contract.json', {'schemaVersion': 1,
+    source = IO['json_write'](root / 'source-contract.json', {'schemaVersion': 1,
         'sourceArchiveSha256': catalog['sourceArchiveSha256'], 'items': contract}, check)
-    manifest = HERE / 'manifest.json'
+    manifest = root / 'manifest.json'
     pinned = IO['json_write'](manifest, {'schemaVersion': 1, 'purpose': __doc__,
         'sourceContract': source, 'renderEvidence': report, 'items': resources}, check)
     print(f'{len(accepted)} complete clothing designs, {len(pending)} need new direction artwork')
@@ -145,7 +152,8 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--check', action='store_true')
     parser.add_argument('--fixture', action='store_true')
+    parser.add_argument('--formal', action='store_true')
     args = parser.parse_args()
-    output = build(args.check)
+    output = build(args.check, args.formal)
     if args.fixture:
         WORLD['exercise'](*output, args.check)
