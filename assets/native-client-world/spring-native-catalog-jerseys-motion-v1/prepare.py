@@ -46,7 +46,27 @@ def rear_jersey(source, item_id, formal):
     return output
 
 
-def encode(raw, artwork, rear, item_id, action, mixed_catalog):
+def fit_clothing_region(artwork, image, item_id):
+    crop_boxes = ((0,0,1,1), (0,0,1,.84), (0,.12,1,1), (.06,0,.94,1),
+                  (.04,.06,.96,.95), (.04,0,.96,.89))
+    base_alpha = artwork.getchannel('A')
+    baseline = base_alpha.histogram()[0]
+    minimum = (artwork.width*artwork.height - baseline)*.72
+    reference = [MOTION['alpha_mask'](image, t) for t in (32,128)]
+    choices = []
+    for candidates in crop_boxes:
+        x0,y0,x1,y1 = candidates
+        bbox = [round(x0*artwork.width),round(y0*artwork.height),round(x1*artwork.width),round(y1*artwork.height)]
+        design = artwork.crop(bbox)
+        if design.width*design.height - design.getchannel('A').histogram()[0] < minimum:
+            continue
+        estimate = GARMENT['registered'](design, image, 0, 1, item_id)
+        choices.append((MOTION['silhouette_score'](reference, estimate), design, candidates))
+    _, result, rectangle = max(choices, key=lambda candidate: candidate[0])
+    return result, rectangle
+
+
+def encode(raw, artwork, rear, item_id, action, mixed_catalog, regions=False):
     metadata, _ = CODEC['inspect_native'](raw, metadata_only=True)
     if (metadata['declaredCanvas'] != [100, 100] or metadata['directions'] != 4
         or metadata['frameCount'] not in ((4, 8, 12, 16, 20, 24) if mixed_catalog else (24,)) or metadata['trailingByteLength']
@@ -56,6 +76,12 @@ def encode(raw, artwork, rear, item_id, action, mixed_catalog):
     eastern = artwork.convert('RGBa').resize((round(artwork.width * .78), artwork.height),
                                              Image.Resampling.LANCZOS).convert('RGBA')
     source = [eastern, rear, ImageOps.mirror(eastern), artwork]
+    crops = []
+    if regions:
+        stride = metadata['frameCount']//4
+        registered = [fit_clothing_region(pose, stock[i*stride], item_id) for i,pose in enumerate(source)]
+        source = [entry[0] for entry in registered]
+        crops = [entry[1] for entry in registered]
     shaped, aliases, mirrors, timeline = GARMENT['slot_art'](item_id, metadata, stock, source, action)
     encoded, after, frames = CODEC['replace_frames'](raw, shaped)
     if IO['framing'](raw, metadata['frames']) != IO['framing'](encoded, after['frames']):
@@ -74,10 +100,13 @@ def encode(raw, artwork, rear, item_id, action, mixed_catalog):
         if overlap < limit:
             raise ValueError(f'Clothing contour differs at pose {i} ({overlap:.2f})')
         measurements.append(round(overlap, 4))
-    return encoded, metadata, images, {'timeline': timeline, 'alphaOverlap': measurements}
+    record = {'timeline': timeline, 'alphaOverlap': measurements}
+    if crops:
+        record['appliedCrops'] = crops
+    return encoded, metadata, images, record
 
 
-def build(check, formal, mixed_catalog, readback, remaining=False):
+def build(check, formal, mixed_catalog, readback, remaining=False, regions=False):
     catalog = IO['read'](SHARED['CATALOG'])
     refs = IO['read'](ROOT / 'assets/native-client-ui/cladorn-extra-v1/manifest.json')['items']
     by_icon = {item['nativePath']: item for item in refs}
@@ -98,8 +127,12 @@ def build(check, formal, mixed_catalog, readback, remaining=False):
             previous = IO['read'](root / 'render-evidence.json')
             excluded.update(entry['itemId'] for entry in previous['registered'])
             root = HERE.parent / 'spring-native-catalog-later-garments-motion-v1'
+        if regions:
+            preview = IO['read'](root / 'render-evidence.json')
+            target = {row['itemId']: defs[row['itemId']]['resource_id'] for row in preview['needsArt']}
+            root = HERE.parent / 'spring-native-catalog-tailored-garments-motion-v1'
         selection = root / 'selection.json'
-        if readback:
+        if readback and not regions:
             active = {entry['nativePath'].casefold(): entry['installedSha256']
                       for entry in IO['read'](readback)['resources']}
             target = {}
@@ -119,7 +152,7 @@ def build(check, formal, mixed_catalog, readback, remaining=False):
                 if (note.startswith('原创') and any(needle in note for needle in body_only)
                     and any(needle in note[:35] for needle in ('服','衣','袍','甲','套装','裙','衫','外套'))):
                     target[ident] = res
-        else:
+        elif not regions:
             target = {int(ident): res for ident, res in IO['read'](selection)['items'].items()}
         IO['json_write'](selection, {'items': target}, check)
     with ZipFile(SHARED['ARCHIVE']) as archive:
@@ -150,7 +183,7 @@ def build(check, formal, mixed_catalog, readback, remaining=False):
             try:
                 for action, path in zip(('stand', 'walk'), active, strict=True):
                     raw = archive.read(prefix + path)
-                    poses.append((action, path, raw, encode(raw, artwork, rear, item_id, action, mixed_catalog)))
+                    poses.append((action, path, raw, encode(raw, artwork, rear, item_id, action, mixed_catalog, regions)))
             except ValueError as error:
                 pending.append({'itemId': item_id, 'reason': str(error)})
                 continue
@@ -192,8 +225,10 @@ if __name__ == '__main__':
     mode.add_argument('--formal', action='store_true')
     mode.add_argument('--catalog', action='store_true')
     mode.add_argument('--later-catalog', action='store_true')
+    mode.add_argument('--retarget-regions', action='store_true')
     parser.add_argument('--from-readback', type=Path)
     args = parser.parse_args()
-    output = build(args.check, args.formal, args.catalog or args.later_catalog, args.from_readback, args.later_catalog)
+    output = build(args.check, args.formal, args.catalog or args.later_catalog or args.retarget_regions, args.from_readback,
+                   args.later_catalog or args.retarget_regions, args.retarget_regions)
     if args.fixture:
         WORLD['exercise'](*output, args.check)
