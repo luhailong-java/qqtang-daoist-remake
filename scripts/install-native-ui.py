@@ -109,6 +109,12 @@ def inspect_replacement(item, source, replacement):
         return legacy.inspect_replacement(item['nativePath'], item, source, replacement, codec)
     if item['nativePath'] in (LEGACY_MOUTH_STAND, LEGACY_MOUTH_WALK):
         return legacy_mouth_envelope().inspect_replacement(item['nativePath'], item, source, replacement, codec)
+    if item['nativePath'] in ('object/cladorn/cladorn568_stand.img', 'object/cladorn/cladorn568_walk.img'):
+        spec = importlib.util.spec_from_file_location(
+            'native_legacy_apparel_envelope', ROOT / 'scripts/native-legacy-apparel-envelope.py')
+        legacy = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(legacy)
+        return legacy.inspect_replacement(item['nativePath'], item, source, replacement, codec)
     native_path = 'res/uiRes/icon/cladorn/cladorn568.img'
     if item['nativePath'] != native_path:
         return codec.inspect_native(replacement, metadata_only=True)
