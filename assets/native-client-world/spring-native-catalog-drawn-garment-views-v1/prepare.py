@@ -60,7 +60,8 @@ def artwork_piece(paint, original, item, y_fraction, primary, lean, squash):
         tile = Image.new('RGBA', original.size)
         w, h = original.size
         palette = {2152:'#ffda86', 2278:'#ed9ab2', 2365:'#d7aedf', 4427:'#e4b879',
-                   1256:'#f2ae9d',2240:'#f7d889',2988:'#f8edb2',4319:'#e5c995'}
+                   1256:'#f2ae9d',2240:'#f7d889',2988:'#f8edb2',4319:'#e5c995',
+                   1891:'#9ccfe5',2279:'#e5a1ba',4320:'#e8e3d8',4567:'#fedc90'}
         tone = (*ImageColor.getrgb(palette[item]), opacity)
         ImageDraw.Draw(tile).polygon(((w//2, 0), (w-1,h//2),(w//2,h-1),(0,h//2)), fill=tone)
         return tile
@@ -135,13 +136,16 @@ def align_decoded(paint, original, lean, squash, item, quantized):
     return best[1]
 
 
-def main(here=HERE, rows=ROWS, source_sha=SOURCE_SHA256, alpha_floor=24, crop_alpha=48, normalize=False):
+def main(here=HERE, rows=ROWS, source_sha=SOURCE_SHA256, alpha_floor=24, crop_alpha=48,
+         normalize=False, panel_views=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--from-readback', type=Path)
     parser.add_argument('--check', action='store_true')
     parser.add_argument('--fixture', action='store_true')
     args = parser.parse_args()
     views = atlas(here, rows, source_sha, alpha_floor, crop_alpha, args.check)
+    if panel_views is not None:
+        views = panel_views(views, args.check)
     original_encode = BASE['encode']
     slots = GARMENT['slot_art'].__globals__
 
