@@ -12,6 +12,7 @@ class SourcePair(NamedTuple):
     sibling_sha: str
     frame_headers_sha: str
     tail_sha: str
+    installed_sibling_sha: str | None = None
 
 
 PAIRS = {
@@ -56,6 +57,38 @@ PAIRS = {
         '1c4c9a9beb870451b003b59aa41c0a09d8f79b4203e5cf05bdef2d980f167a26',
         '44454d25202152e06ad60d04a6a50d8a61870515841f944c5ad5f953fd845d6d',
         '4673f511ba0116b5b1070f782ee0affb7e4f8128822d80b43fb0d48213b0f6d0',
+    ),
+    'object/pet/pet107_stand.img': SourcePair(
+        'object/pet/pet111_stand.img', 230224, 205416,
+        '85daa504f8277a149b8f6969c5283f009b51ffa4db5aa6af2a0627810b93a344',
+        'b1f715651c63823a3cf29aff5e7f0561a1e4a39a6cba22c8f5760535f0acd2e6',
+        'a2ff73de3d6dda95198bf41f70621bfec07957fa1ef2d80a316b91dd7050cd38',
+        '9478d4df773fd62a957d0f851adce6ca9b2aaa1f6267afee0c59386babf3b234',
+        '2ce138c4048c6b702beff6b7dfddc8ca316385304ab49bc51218a6b33e81baf4',
+    ),
+    'object/pet/pet107_walk.img': SourcePair(
+        'object/pet/pet111_walk.img', 230224, 204248,
+        'd064db257367a037119637ad15fdfad771076960e9631a131285fd39eda8a19f',
+        'ad0d586629d758f2b46a55b7677b0bd4298d03e872de26c1be52aa8df9ebdc60',
+        '864aba355043aecd0d80d68ca7ee5e58c90d3b04e6b975c6ce66a10d36845076',
+        '0079ca83b409ea64f0676899bf114879ea3c9ed1c63a652cf0655757ade2c926',
+        '342840d9f9be055ded958639f04a138e6a0be8138bd73d3548558376f19dfe09',
+    ),
+    'object/pet/pet108_stand.img': SourcePair(
+        'object/pet/pet112_stand.img', 700700, 579804,
+        '0d6336d4912e1c03553ae76e1d201fded57b06ba7e9cedcf8885f88e115061af',
+        'ec70faa1b9aec1d85df54935fe1eb717c182f2ed1e55ebd96dc27160b967f314',
+        '310b7aad7379ad4bf57840e72081a29797c00e8261fca266af6133fd76509fb3',
+        'd9e0eceafe5688c9127f5fc7cfe8806a580ae3f7311ff931273c5c3e8eb3203d',
+        '0d99e491b1cd550e219593d5cc7dc7e253768d9001e49404e6cbae280215c21b',
+    ),
+    'object/pet/pet108_walk.img': SourcePair(
+        'object/pet/pet112_walk.img', 700700, 573556,
+        'ddf4dce3009026c224722e01580bc69c2a6eea13ab4978dabe0665cac01a85c0',
+        'b63a3a245b89d438de814a45fa385a0d2272920b4ca98d2a689c448c49dd2c5c',
+        '591ecb2900052e56f87af370974994e5c62d674feb7283aa8e2c92d34c972c13',
+        '626d07d868e11e95bc7e5e5f347e51abd49241863d7986572f9832e13be88f47',
+        '662ec67125df5f793bf75a129a77a9cd64092f6426b95abc8764b11d89c25786',
     ),
 }
 
@@ -106,15 +139,25 @@ def inspect_replacement(item, source, replacement, codec, root):
     return result, None
 
 
-def verify_batch_links(items, loose):
+def verify_batch_links(items, loose, client):
     manifests = {entry['nativePath']: entry for entry in items}
+    prerequisites = {}
     for entry in items:
         native = entry['nativePath']
         if native not in PAIRS:
             continue
         pair = PAIRS[native]
         sibling = entry['legacyPetSibling']
+        if pair.installed_sibling_sha:
+            target = (client / pair.sibling).resolve()
+            if (sibling['sha256'] != pair.installed_sibling_sha or pair.sibling in loose
+                    or not target.is_relative_to(client) or not target.is_file()
+                    or digest(target.read_bytes()) != pair.installed_sibling_sha):
+                raise ValueError(f'Install the approved prerequisite pet bank first at {pair.sibling}')
+            prerequisites[pair.sibling] = pair.installed_sibling_sha
+            continue
         adult = manifests.get(pair.sibling, {})
         if (adult.get('sourceSha256') != pair.sibling_sha or adult.get('sha256') != sibling['sha256']
                 or pair.sibling not in loose or digest(loose[pair.sibling]) != sibling['sha256']):
             raise ValueError(f'Install both approved pet banks together at {native}')
+    return prerequisites

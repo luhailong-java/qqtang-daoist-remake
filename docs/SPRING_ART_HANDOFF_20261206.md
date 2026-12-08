@@ -197,8 +197,10 @@
 
 截至 2026 年 12 月 8 日本批，联合静态读回覆盖 9,864 条原生资源、92,306 个非空帧位，另有 Model 100 包内形态 48 个帧位。固定目录覆盖衣饰 365/365、帽饰 447/447、翼饰与随身饰 146/146、背饰 164/197、环绕 59/62，宠物站走 232/248。新增尚方宝剑与霜晶杖分别保留细窄侧向和南向独立挂法。 [两款背饰](../assets/native-client-world/spring-native-special-back-mounts-v1/README.md) · [绿蛙车与双灯轨车](../assets/native-client-world/spring-native-frog-and-twin-lantern-rovers-v1/README.md) · [新增宠物成长线读回](../assets/native-client-world/spring-native-pet-growth-rose-pinion-v1/installation-receipt.json)
 
+暗鳞灵龙、玉枝锦袍和夜羽肩披完成原生站走，固定目录的 62 款环绕全部读回。碧汐珠豚的四条全长资源补齐后，79 种登记宠物涉及的 124 个模型共 248 条站走路径全部读回。碧汐珠豚的关联图包保持原样，缺失或损坏时安装和重装测试均会拒绝。联合静态读回达到 9,894 条原生资源、92,986 个非空帧位，另有 Model 100 包内形态 48 个帧位。背饰 168/197。 [暗鳞灵龙](../assets/native-client-world/spring-native-shadow-scale-spirit-dragon-v1/README.md) · [碧汐珠豚](../assets/native-client-world/spring-native-pet-growth-jade-current-porpoise-v1/README.md) · [联合读回](../assets/native-client-world/spring-native-flame-blade-and-illusion-staff-v1/installation-receipt.json)
+
 ## 仍待完成的原生美术
 
-商城覆盖仍需补齐背饰、环绕及灵伴的剩余动作。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+商城覆盖仍需补齐背饰的剩余动作。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
 
 20 位默认角色的 40 条主衣身站走路径和固定包内 106 条站走染色路径已全量读回，跨角色换装后的合成表现仍待实机走查。固定界面盘点覆盖 4,212 条图形路径，另有八条条件性路径缺少同版可核对资源。Model 100 的包内灵团和散文件兔形均通过静态读回，实际加载优先级仍待实机验收。

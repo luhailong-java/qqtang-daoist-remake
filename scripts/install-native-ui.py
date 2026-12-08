@@ -228,12 +228,14 @@ def prepare_loose(client, manifest, contract):
         files[native_path] = native_replacement(item,sources[native_path])
     if LEGACY_MOUTH_STAND in files:
         legacy_mouth_envelope().validate_linked_replacements(files)
-    legacy_pet.verify_batch_links(manifest['items'], files)
+    prerequisites = legacy_pet.verify_batch_links(manifest['items'], files, client)
     summary = {'sourceManifestSha256':digest(MANIFEST_PATH.read_bytes()), 'clientRoot':str(client),
                'nativeResources':len(files), 'patchedPackedResources':0, 'patchedLooseResources':len(files),
                'nativeRuntimeVerified':False,
                'files':{name:{'beforeSha256':digest(child(client,name).read_bytes()),'afterSha256':digest(data)}
                         for name,data in files.items()}}
+    if prerequisites:
+        summary['pinnedNativeDependencies'] = prerequisites
     return files,summary
 
 
@@ -281,7 +283,7 @@ def prepare(client):
     if LEGACY_MOUTH_STAND in loose:
         legacy_mouth_envelope().validate_linked_replacements(loose)
     output_package, output_index = bytes(output_package), bytes(output_index)
-    legacy_pet.verify_batch_links(manifest['items'], loose)
+    prerequisites = legacy_pet.verify_batch_links(manifest['items'], loose, client)
     inspected_entries = codec.reader.parse_index(output_index, len(output_package))['entries']
     # Every old compressed stream stays untouched. Replaced streams must unpack to the own IMG.
     for before, after in zip(entries, inspected_entries, strict=True):
@@ -300,6 +302,8 @@ def prepare(client):
                'originalPackagePrefixPreserved': True, 'nativeRuntimeVerified':False,
                'files': {name: {'beforeSha256': digest(child(client,name).read_bytes()), 'afterSha256':digest(data)}
                          for name, data in files.items()}}
+    if prerequisites:
+        summary['pinnedNativeDependencies'] = prerequisites
     return files, summary
 
 
@@ -346,6 +350,9 @@ def main():
         previous = read(BACKUP/'receipt.json')
         if previous['clientRoot'] == str(client) and all(digest(child(client,n).read_bytes()) == r['afterSha256'] for n,r in previous['files'].items()):
             if previous['sourceManifestSha256'] == digest(MANIFEST_PATH.read_bytes()):
+                for path, expected in previous.get('pinnedNativeDependencies', {}).items():
+                    if digest(child(client,path).read_bytes()) != expected:
+                        raise ValueError(f'An installed native dependency changed at {path}')
                 print(json.dumps({'alreadyInstalled':True,'nativeResources':previous['nativeResources']}))
                 return
             if not options.apply:
