@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "role": {
+    "roleId": 19,
+    "archiveMember": "QQTang-Local/runtime/client-patched/object/player/player19.ini",
+    "sha256": "ea097fe70e25699d91b9220c9b7e31872e5669b60b42ebd9db2be7eb54476988",
+    "encoding": "utf-8-sig",
+    "sections": {
+      "walk": {
+        "hair": "11901",
+        "face": "11901",
+        "cloth": "11901",
+        "leg": "11901",
+        "head": "1",
+        "body": "1",
+        "foot": "1",
+        "cap": "11901"
+      },
+      "stand": {
+        "hair": "11901",
+        "face": "11901",
+        "cloth": "11901",
+        "leg": "11901",
+        "head": "1",
+        "body": "1",
+        "foot": "1",
+        "cap": "11901"
+      },
+      "trigger": {
+        "cloth": "11902"
+      },
+      "die": {
+        "cloth": "11905"
+      },
+      "win": {
+        "cloth": "11904"
+      },
+      "cry": {
+        "cloth": "11905"
+      },
+      "lose": {
+        "cloth": "11905"
+      },
+      "wait": {
+        "cloth": "11906"
+      }
+    }
+  },
+  "roleHashes": {
+    "object/player/player19.ini": "ea097fe70e25699d91b9220c9b7e31872e5669b60b42ebd9db2be7eb54476988",
+    "object/player/player_z.ini": "17e6ba5775cadb8ae57cfb341587acefedbaefdb22b396b598036e5e97496276",
+    "object/player/player_z.cfg": "de5faf2143bd9b2657985872c3f91313368932aef6798868a9ad90e099a5bcb8",
+    "Client.exe": "670af4f24b3db6bac030a61d628cedc8e4522468f4ef4cb88a2239ad6b946f74"
+  },
+  "normalManifest": {
+    "file": "assets/native-client-characters/player-pilot-v1/classics-queen-native-locomotion-v1/queen-locomotion-stock-v1/manifest.json",
+    "sha256": "6aed66c068c96e70d1a1102b588bffd533eac1589e1c846e21ca837403cbb07d"
+  },
+  "nativeRenderer": {
+    "exeSha256": "670af4f24b3db6bac030a61d628cedc8e4522468f4ef4cb88a2239ad6b946f74",
+    "windows": [
+      {
+        "scope": "native_path_formatter",
+        "virtualAddress": 4488144,
+        "byteLength": 39,
+        "sha256": "a5ddd4e661ee25792585e219188ab1bf3071899ecfd28ad56dfbb6966b12be5e"
+      },
+      {
+        "scope": "native_dye_suffix",
+        "virtualAddress": 4488444,
+        "byteLength": 34,
+        "sha256": "b558fa8fb06aa6c2a1dcb708e54378af48ef2c4734aa09c93685564d825245e2"
+      },
+      {
+        "scope": "cloth_layer_refresh",
+        "virtualAddress": 4349849,
+        "byteLength": 19,
+        "sha256": "e79645e3075fefd800809707db5e99ce8f2bb98834d5f7a8aafabc6c679b690e"
+      },
+      {
+        "scope": "load_base_and_dye",
+        "virtualAddress": 4750048,
+        "byteLength": 129,
+        "sha256": "37dfad63d13de34c2b68b95845d4f35c608bdd330238ae672830fcea74c703eb"
+      },
+      {
+        "scope": "cloth_layer_draw",
+        "virtualAddress": 4351440,
+        "byteLength": 60,
+        "sha256": "c06438a66ea3def66322031835b4bc7131cb3228874f09ae1c874f12d66686a2"
+      },
+      {
+        "scope": "ordered_draw_base_and_dye",
+        "virtualAddress": 4748890,
+        "byteLength": 194,
+        "sha256": "45e6fedd2b75722224f110803e52e696730027d0f9aa6e811df90f517004c1d9"
+      }
+    ],
+    "baseKeyFlag": 0,
+    "baseColorArgument": -1,
+    "dyeKeyFlag": 128,
+    "dyeColorArgument": "effective nonnegative selected color",
+    "drawOriginDirectionAndFrameShared": true
+  },
+  "dyeMaterials": {
+    "hair": [
+      "rose",
+      "roseShade",
+      "roseLight",
+      "midHair",
+      "hairGlint"
+    ],
+    "cloth": [
+      "rose",
+      "roseShade",
+      "roseLight"
+    ],
+    "leg": [
+      "jade",
+      "jadeDeep"
+    ]
+  },
+  "routes": [
+    {
+      "roleId": 19,
+      "layer": "hair",
+      "action": "stand",
+      "nativePath": "object/hair/hair11901_stand_m.img",
+      "normalPath": "object/hair/hair11901_stand.img",
+      "normalArtwork": {
+        "nativePath": "object/hair/hair11901_stand.img",
+        "file": "assets/native-client-characters/player-pilot-v1/classics-queen-native-locomotion-v1/native/hair11901_stand.img",
+        "sha256": "79b7fa7ec737d01bc409ba4b0fe076b7f08fe33f00f019d5643a3ff00ccc4696"
+      },
+      "resourceKey": 221150465,
+      "dyeKey": 221150593,
+      "mirrorFramePairs": [
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "roleId": 19,
+      "layer": "cloth",
+      "action": "stand",
+      "nativePath": "object/cloth/cloth11901_stand_m.img",
+      "normalPath": "object/cloth/cloth11901_stand.img",
+      "normalArtwork": {
+        "nativePath": "object/cloth/cloth11901_stand.img",
+        "file": "assets/native-client-characters/player-pilot-v1/classics-queen-native-locomotion-v1/native/cloth11901_stand.img",
+        "sha256": "414532f503ce1afc899b04a7de342fb0b059dfaec1e5542d2328b86c06d8fa0d"
+      },
+      "resourceKey": 372145409,
+      "dyeKey": 372145537,
+      "mirrorFramePairs": [
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "roleId": 19,
+      "layer": "leg",
+      "action": "stand",
+      "nativePath": "object/leg/leg11901_stand_m.img",
+      "normalPath": "object/leg/leg11901_stand.img",
+      "normalArtwork": {
+        "nativePath": "object/leg/leg11901_stand.img",
+        "file": "assets/native-client-characters/player-pilot-v1/classics-queen-native-locomotion-v1/native/leg11901_stand.img",
+        "sha256": "ef35fb05e31abf1a82b0f72e31734b8df05f002b6bd15834b8aaef14e38361fe"
+      },
+      "resourceKey": 456031489,
+      "dyeKey": 456031617,
+      "mirrorFramePairs": [
+        [
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "roleId": 19,
+      "layer": "hair",
+      "action": "walk",
+      "nativePath": "object/hair/hair11901_walk_m.img",
+      "normalPath": "object/hair/hair11901_walk.img",
+      "normalArtwork": {
+        "nativePath": "object/hair/hair11901_walk.img",
+        "file": "assets/native-client-characters/player-pilot-v1/classics-queen-native-locomotion-v1/native/hair11901_walk.img",
+        "sha256": "93d9f1aa8ef3a5bed032fb570be688e8896a5d4b0e0d38bda473fffd1ccea80d"
+      },
+      "resourceKey": 221150468,
+      "dyeKey": 221150596,
+      "mirrorFramePairs": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          5,
+          17
+        ]
+      ]
+    },
+    {
+      "roleId": 19,
+      "layer": "cloth",
+      "action": "walk",
+      "nativePath": "object/cloth/cloth11901_walk_m.img",
+      "normalPath": "object/cloth/cloth11901_walk.img",
+      "normalArtwork": {
+        "nativePath": "object/cloth/cloth11901_walk.img",
+        "file": "assets/native-client-characters/player-pilot-v1/classics-queen-native-locomotion-v1/native/cloth11901_walk.img",
+        "sha256": "ebbfb17b05e34371715b3c4e86457763245a4c87bd183d99a671998238356005"
+      },
+      "resourceKey": 372145412,
+      "dyeKey": 372145540,
+      "mirrorFramePairs": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          5,
+          17
+        ]
+      ]
+    },
+    {
+      "roleId": 19,
+      "layer": "leg",
+      "action": "walk",
+      "nativePath": "object/leg/leg11901_walk_m.img",
+      "normalPath": "object/leg/leg11901_walk.img",
+      "normalArtwork": {
+        "nativePath": "object/leg/leg11901_walk.img",
+        "file": "assets/native-client-characters/player-pilot-v1/classics-queen-native-locomotion-v1/native/leg11901_walk.img",
+        "sha256": "7f8a3cc5a26d9f9a28760fee76918856cb644ed626a1e6e5d3bec39b81da225c"
+      },
+      "resourceKey": 456031492,
+      "dyeKey": 456031620,
+      "mirrorFramePairs": [
+        [
+          0,
+          12
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          2,
+          14
+        ],
+        [
+          3,
+          15
+        ],
+        [
+          4,
+          16
+        ],
+        [
+          5,
+          17
+        ]
+      ]
+    }
+  ],
+  "absentDyePaths": [
+    {
+      "roleId": 19,
+      "layer": "face",
+      "action": "stand",
+      "nativePath": "object/face/face11901_stand_m.img",
+      "normalPath": "object/face/face11901_stand.img",
+      "fixedArchivePacked": false,
+      "activePackageEntry": false
+    },
+    {
+      "roleId": 19,
+      "layer": "cap",
+      "action": "stand",
+      "nativePath": "object/cap/cap11901_stand_m.img",
+      "normalPath": "object/cap/cap11901_stand.img",
+      "fixedArchivePacked": false,
+      "activePackageEntry": false
+    },
+    {
+      "roleId": 19,
+      "layer": "face",
+      "action": "walk",
+      "nativePath": "object/face/face11901_walk_m.img",
+      "normalPath": "object/face/face11901_walk.img",
+      "fixedArchivePacked": false,
+      "activePackageEntry": false
+    },
+    {
+      "roleId": 19,
+      "layer": "cap",
+      "action": "walk",
+      "nativePath": "object/cap/cap11901_walk_m.img",
+      "normalPath": "object/cap/cap11901_walk.img",
+      "fixedArchivePacked": false,
+      "activePackageEntry": false
+    }
+  ]
+}

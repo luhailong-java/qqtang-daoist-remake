@@ -169,8 +169,10 @@
 
 女儿国国王的凤冠、侧发、面部、粉金绢袍和青玉如意按原生站走叠放装入。另有 20 件背饰、19 件翼饰与随身饰、14 件帽饰、8 件环绕座车和一只幼年灵伴接入。联合读回 9,170 个图形资源及 76,698 个非空帧位，衣饰 333/365、帽饰 329/447、背饰 133/197、翼饰与随身饰 120/146、环绕 32/62。 [女儿国国王站走](../assets/native-client-characters/player-pilot-v1/classics-queen-native-locomotion-v1/README.md) · [背饰与挂点](../assets/native-client-world/spring-native-catalog-back-ornament-profiles-v1/installation-receipt.json) · [座车](../assets/native-client-world/spring-native-surroundings-festival-vehicles-v1/installation-receipt.json)
 
+扈三娘、沙僧与铁扇公主完成四向彩色站走，女儿国国王的局部染色也已装入。20 位默认角色的 40 条主衣身站走路径均与直接解包哈希和联合读回一致。此批联合读回 9,200 个图形资源、77,118 个非空帧位。 [扈三娘](../assets/native-client-characters/player-pilot-v1/classics-hu-sanniang-native-locomotion-v1/README.md) · [沙僧](../assets/native-client-characters/player-pilot-v1/classics-sha-seng-native-locomotion-v1/README.md) · [铁扇公主](../assets/native-client-characters/player-pilot-v1/classics-iron-fan-native-locomotion-v1/README.md) · [女儿国国王染色](../assets/native-client-characters/player-pilot-v1/classics-queen-native-locomotion-dye-v1/README.md)
+
 ## 仍待完成的原生美术
 
-默认角色主衣身站走累计 32/40 条。商城覆盖仍需补齐剩余的衣饰、帽饰、背饰、翼饰和环绕。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+商城覆盖仍需补齐剩余的衣饰、帽饰、背饰、翼饰和环绕，以及默认装束剩余的染色变体。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
 
 有效角色配置显示，18 位角色共用默认头、身与两套脚部底层。足层重绘沿用了原生帧窗和透明轮廓，基础角色 12 的暗色鞋沿会可见。唐僧的衣身外缘、孙尚香的袖口及其他共用身层接缝仍需逐角色配准。

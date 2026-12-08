@@ -4,6 +4,7 @@ import argparse
 from dataclasses import dataclass
 from pathlib import Path
 import runpy
+from struct import unpack_from
 from zipfile import ZipFile
 
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageOps
@@ -27,6 +28,7 @@ class Motion:
     private: dict
     painter: object
     purpose: str
+    active_cfg_hash: str | None = None
 
     @property
     def master(self):
@@ -46,6 +48,7 @@ SUN_ER_NIANG = Motion(HERE, 'sun-er-niang', 14, '9d3c646643c972657e37c4509975d19
 
 def registration(motion, client):
     role_path = f'object/player/player{motion.role}.ini'
+    compiled_path = role_path.removesuffix('.ini') + '.cfg'
     with ZipFile(PRISTINE) as archive:
         names = {name.casefold() for name in archive.namelist()}
         profiles = [name for name in archive.namelist() if GUAN['INI_RE'].fullmatch(name)]
@@ -59,23 +62,45 @@ def registration(motion, client):
                 if any(other.get(action, part, fallback='0') == ident
                        for action in ACTIONS for part, ident in motion.private.items()):
                     raise ValueError(f'Role{motion.role} shares a private layer with {profile}')
-        for path in (role_path.removesuffix('.ini') + '.cfg',
-                     *(motion.native_path(action, part) for action in ACTIONS for part in motion.private)):
+        for path in (motion.native_path(action, part) for action in ACTIONS for part in motion.private):
             if (PREFIX + path).casefold() in names or client and (client / path).exists():
                 raise ValueError(f'Another native file shadows the fixed registration for {path}')
+        if (PREFIX + compiled_path).casefold() in names:
+            raise ValueError(f'A compiled source key shadows the native text route: {compiled_path}')
         authorities = {path: archive.read(PREFIX + path)
                        for path in (role_path, 'Client.exe', 'object/player/player_z.ini', 'object/player/player_z.cfg')}
         if client and any((client / path).read_bytes() != data for path, data in authorities.items()):
             raise ValueError('Live client differs from the captured role or renderer configuration')
+        if client:
+            compiled = client / compiled_path
+            if motion.active_cfg_hash:
+                check_compiled_role(compiled, motion)
+            elif compiled.exists():
+                raise ValueError(f'An unverified compiled file shadows the native text route: {compiled_path}')
     depth = GUAN['ini'](authorities['object/player/player_z.ini'])
     z_order = {action: [sorted(motion.bindings, key=lambda part: depth.getint(action, f'{part}_z_{facing}'))
                         for facing in DIRECTIONS] for action in ACTIONS}
     reference = IO['read'](motion.master)['packagedMaster']
     if IO['record'](ROOT / reference['file']) != reference:
         raise ValueError(f'Project master bytes changed for {motion.slug}')
-    return {'roleId': motion.role, 'partRegistry': motion.bindings, 'profileCount': len(profiles), 'zOrder': z_order,
-            'sourceHashes': {path: IO['digest'](data) for path, data in authorities.items()},
-            'projectArt': [IO['record'](motion.master), reference, IO['record'](motion.directory / 'paint.py')]}
+    evidence = {'roleId': motion.role, 'partRegistry': motion.bindings, 'profileCount': len(profiles), 'zOrder': z_order,
+                'sourceHashes': {path: IO['digest'](data) for path, data in authorities.items()},
+                'projectArt': [IO['record'](motion.master), reference, IO['record'](motion.directory / 'paint.py')]}
+    if motion.active_cfg_hash:
+        evidence['activeRoleCfg'] = {'nativePath': compiled_path, 'sha256': motion.active_cfg_hash,
+                                     'actions': list(ACTIONS), 'sameLayerIdsAsFixedIni': True}
+    return evidence
+
+
+def check_compiled_role(path, motion):
+    binary = path.read_bytes()
+    if len(binary) != 532 or IO['digest'](binary) != motion.active_cfg_hash:
+        raise ValueError(f'The verified compiled player profile changed: {path.name}')
+    rows = {'cap': 0, 'head': 4, 'hair': 5, 'face': 6, 'body': 12, 'cloth': 13, 'leg': 17, 'foot': 18}
+    for part, row in rows.items():
+        expected = (int(motion.bindings.get(part, 0)),) * len(ACTIONS)
+        if unpack_from('<2I', binary, 28 * row) != expected:
+            raise ValueError(f'Compiled {part} differs from the pinned stand and walk registration')
 
 
 def fit(motion, part, direction, phase, frame, source):
