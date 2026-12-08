@@ -171,8 +171,10 @@
 
 扈三娘、沙僧与铁扇公主完成四向彩色站走，女儿国国王的局部染色也已装入。20 位默认角色的 40 条主衣身站走路径均与直接解包哈希和联合读回一致。此批联合读回 9,200 个图形资源、77,118 个非空帧位。 [扈三娘](../assets/native-client-characters/player-pilot-v1/classics-hu-sanniang-native-locomotion-v1/README.md) · [沙僧](../assets/native-client-characters/player-pilot-v1/classics-sha-seng-native-locomotion-v1/README.md) · [铁扇公主](../assets/native-client-characters/player-pilot-v1/classics-iron-fan-native-locomotion-v1/README.md) · [女儿国国王染色](../assets/native-client-characters/player-pilot-v1/classics-queen-native-locomotion-dye-v1/README.md)
 
+扈三娘、沙僧、孙二娘与铁扇公主补齐剩余的默认站走染色。固定包实际存在的 106 条默认站走染色路径均已用原创层替换并逐一读回。沙僧有六个侧向帧位因原生窗口内没有可染布料而保留透明记录。另新增 29 件帽饰、4 套随身饰与两阶段茶雾宠物动作，联合读回 9,290 个图形资源、79,058 个非空帧位。帽饰 358/447，翼饰与随身饰 124/146。Model 100 的包内奶玉小灵团另读回两条动画路径、48 帧位，同时保留散文件白兔。 [沙僧染色](../assets/native-client-characters/player-pilot-v1/classics-sha-seng-native-locomotion-dye-v1/README.md) · [孙二娘染色](../assets/native-client-characters/player-pilot-v1/classics-sun-er-niang-native-locomotion-dye-v1/README.md) · [铁扇公主染色](../assets/native-client-characters/player-pilot-v1/classics-iron-fan-native-locomotion-dye-v1/README.md) · [双形态灵伴](../assets/native-client-world/spring-native-pet100-cloud-seed-packed-v1/README.md)
+
 ## 仍待完成的原生美术
 
-商城覆盖仍需补齐剩余的衣饰、帽饰、背饰、翼饰和环绕，以及默认装束剩余的染色变体。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
+商城覆盖仍需补齐剩余的衣饰、帽饰、背饰、翼饰和环绕。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
 
 有效角色配置显示，18 位角色共用默认头、身与两套脚部底层。足层重绘沿用了原生帧窗和透明轮廓，基础角色 12 的暗色鞋沿会可见。唐僧的衣身外缘、孙尚香的袖口及其他共用身层接缝仍需逐角色配准。

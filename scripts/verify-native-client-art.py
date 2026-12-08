@@ -19,6 +19,7 @@ ROLE15 = ROOT/'assets/native-client-characters/player-pilot-v1/classics-lin-nati
 JAR = ROOT/'assets/creatures/spring-native-jar-map-binding-v1'
 RHINO_PORTRAIT = ROOT/'assets/native-client-ui/spring-cloudhorn-rhino-boss-portrait-v1'
 RHINO_PORTRAIT_PATH = 'object/ui/room/char/icon_85.img'
+PACKED_MODEL_100 = ('object/pet/pet100_stand.img', 'object/pet/pet100_walk.img')
 
 
 def sha(data):
@@ -27,6 +28,25 @@ def sha(data):
 
 def record(path):
     return {'file':path.relative_to(ROOT).as_posix(),'sha256':sha(path.read_bytes())}
+
+
+def packed_model_100(client, package, by_path, source_package, old_entries):
+    original_entries = {entry['path'].replace('\\', '/').lower(): entry for entry in old_entries}
+    if all(by_path.get(path) == original_entries.get(path) for path in PACKED_MODEL_100):
+        return {}
+    model = runpy.run_path(str(ROOT/'scripts/install-native-pet100-packed.py'))
+    assets = model['artwork'](model['DEFAULT_MANIFEST'])
+    loose = model['loose_guard'](client)
+    results = []
+    for path in PACKED_MODEL_100:
+        bank, original = assets[path]
+        before, _ = installer.codec.reader.unpack_resource(source_package, original_entries[path])
+        actual, _ = installer.codec.reader.unpack_resource(package, by_path[path])
+        if sha(before) != original['sha256'] or actual != bank:
+            raise ValueError(f'Unexpected packed Model 100 art in {path}')
+        results.append({'nativePath': path, 'sourceSha256': sha(before), 'installedSha256': sha(actual),
+                        'looseRabbitSha256': loose[path], 'nonemptyPositions': original['frameCount']})
+    return {'contract': record(model['DEFAULT_MANIFEST']), 'resources': results}
 
 
 def active_portrait_refinement(package, by_path):
@@ -153,6 +173,9 @@ def verify(client, manifest_paths, verified_on=None, *, refinement_paths=()):
     source_package = (ROOT/'.artifacts/reference-inputs/object.pkg').read_bytes()
     source_index = (ROOT/'.artifacts/reference-inputs/object.idx').read_bytes()
     old_entries = installer.codec.reader.parse_index(source_index,len(source_package))['entries']
+    alternate = packed_model_100(client, package, by_path, source_package, old_entries)
+    if alternate:
+        patched.update(row['nativePath'] for row in alternate['resources'])
     added = set()
     appended = entries[len(old_entries):]
     appended_paths = {entry['path'].replace('\\','/').lower() for entry in appended}
@@ -215,6 +238,7 @@ def verify(client, manifest_paths, verified_on=None, *, refinement_paths=()):
             'originalDeclaredPositions':sum(e['originalDeclaredPositions'] for e in resources),
             'nonemptyPositions':sum(e['nonemptyPositions'] for e in resources),
             'packedResources':len(patched),'looseResources':sum(e['sourceLoose'] for e in resources),
+            'packedAlternateArt':alternate,
             'unchangedPackedResources':len(entries)-len(patched),'originalPackagePrefixPreserved':True,
             'installedPackageSha256':sha(package),'installedIndexSha256':sha(index),
             'clientExeSha256':sha(executable),'clientExeUnchanged':True,
