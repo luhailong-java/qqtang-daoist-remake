@@ -66,16 +66,18 @@ def fit_clothing_region(artwork, image, item_id):
     return result, rectangle
 
 
-def encode(raw, artwork, rear, item_id, action, mixed_catalog, regions=False):
+def encode(raw, artwork, rear, item_id, action, mixed_catalog, regions=False, views=None):
     metadata, _ = CODEC['inspect_native'](raw, metadata_only=True)
     if (metadata['declaredCanvas'] != [100, 100] or metadata['directions'] != 4
         or metadata['frameCount'] not in ((4, 8, 12, 16, 20, 24) if mixed_catalog else (24,)) or metadata['trailingByteLength']
         or any(row['empty'] or row['pixelMode'] not in (3, 8) for row in metadata['frames'])):
         raise ValueError('Native clothing needs a separate action or blank frame treatment')
     stock = [CODEC['decode_native_frame'](raw, row) for row in metadata['frames']]
-    eastern = artwork.convert('RGBa').resize((round(artwork.width * .78), artwork.height),
-                                             Image.Resampling.LANCZOS).convert('RGBA')
-    source = [eastern, rear, ImageOps.mirror(eastern), artwork]
+    if views is None:
+        eastern = artwork.convert('RGBa').resize((round(artwork.width * .78), artwork.height),
+                                                 Image.Resampling.LANCZOS).convert('RGBA')
+        views = [eastern, rear, ImageOps.mirror(eastern), artwork]
+    source = views
     crops = []
     if regions:
         stride = metadata['frameCount']//4
