@@ -106,10 +106,10 @@ def encode(raw, artwork, rear, item_id, action, mixed_catalog, regions=False):
     return encoded, metadata, images, record
 
 
-def build(check, formal, mixed_catalog, readback, remaining=False, regions=False, custom=None):
+def build(check, formal, mixed_catalog, readback, remaining=False, regions=False, custom=None, original_icons=()):
     catalog = IO['read'](SHARED['CATALOG'])
     refs = IO['read'](ROOT / 'assets/native-client-ui/cladorn-extra-v1/manifest.json')['items']
-    by_icon = {item['nativePath']: item for item in refs}
+    by_icon = {item['nativePath']: item for item in (*refs, *original_icons)}
     defs = {item['item_id']: item for item in catalog['items']}
     existing = IO['read'](HALO['SOURCE'])
     actors = SHARED['load_actors'](existing['previewRoleLayers'])

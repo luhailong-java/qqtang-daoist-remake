@@ -46,3 +46,18 @@
 商城 295 款糖泡的落地循环和 74 件足迹的 132 条原生路径已全部通过隔离安装读回。最后两种糖泡封装保留原始文件长度、帧头和附加区间，附加的完整帧和切片均已换成原创像素。藏在声明帧之外的像素在原生运行时何时被读取仍待实机确认。 [常规糖泡逐款原画](../assets/native-client-world/spring-native-catalog-bubbles-motion-v1/README.md) · [特殊糖泡逐张生图与原生帧](../assets/native-client-world/spring-native-extended-bubbles-v1/README.md) · [逐款足迹原画及用途](../assets/native-client-world/spring-native-catalog-footprints-motion-v1/ORIGINAL_ART.md)
 
 商城有世界图形的三组精选商品，每组 12 件，都已通过原生路径读回。新衣装进一步覆盖 12 件短衫球衣和 16 件礼服战袍。背饰和翅饰本轮新增 49 件，头饰已覆盖 35 件。按固定配置确认宠物类型和模型路径，首个原创跟随模型完成原生试装。 [玄玉机甲与座车](../assets/native-client-world/spring-native-featured-ear-automaton-v1/README.md) · [短衫球衣](../assets/native-client-world/spring-native-catalog-jerseys-motion-v1/README.md) · [礼服战袍](../assets/native-client-world/spring-native-catalog-formal-garments-motion-v1/README.md) · [背饰](../assets/native-client-world/spring-native-catalog-backpacks-motion-v1/README.md) · [翅饰](../assets/native-client-world/spring-native-catalog-wing-adornments-motion-v1/README.md) · [宠物模型](../assets/native-client-world/spring-native-catalog-pets-next-v1/README.md)
+
+## 追加的对局外观
+
+入场动画的 71 款、幻影的 103 款、口饰的 145 件均已通过隔离装配读回。最后两套入场分别是六人贺彩队和绿衫舞童，有独立肢体动作并保留原生帧位和复帧。 [两套入场预览及逐图参考](../assets/native-client-world/spring-native-catalog-entrances-final-cels-v1/README.md) · [幻影驻留](../assets/native-client-world/spring-native-catalog-afterimages-motion-v1/README.md) · [口饰交付](../assets/native-client-world/spring-native-catalog-mouth-final-candidates-v1/README.md)
+
+| 追加资产 | 实际原画及用途 |
+| --- | --- |
+| 148 套衣装 | [116 套春节袍甲](../assets/native-client-world/spring-native-catalog-band-fitted-apparel-v1/ORIGINAL_ART.md) · [28 套特殊衣装与领巾](../assets/native-client-world/spring-native-catalog-shaped-costumes-v1/ORIGINAL_ART.md) · [4 套青龙护法衣装](../assets/native-client-world/spring-native-dragon-guard-armor-motion-v1/README.md) |
+| 30 款帽饰的新增视向 | [14 款独立后视](../assets/native-client-world/spring-native-festival-caps-rear-angles-v1/README.md) · [2 款帽身后片与正面](../assets/native-client-world/spring-native-festival-caps-direction-refinement-v1/README.md) · [2 款帽檐与绢环](../assets/native-client-world/spring-native-caps-side-margin-v1/README.md) · [6 款帽身叠放](../assets/native-client-world/spring-native-festival-caps-clearance-v1/README.md) · [6 款帽体与透明罩](../assets/native-client-world/spring-native-festival-caps-mount-calibration-v1/README.md) |
+| 16 件背饰 | [第一组四向原画](../assets/native-client-world/spring-native-catalog-backpack-specials-v1/ORIGINAL_ART.md) · [第二组四向原画](../assets/native-client-world/spring-native-catalog-held-backpack-cels-v1/ORIGINAL_ART.md) |
+| 42 件翼饰 | [首组 12 件](../assets/native-client-world/spring-native-catalog-wing-adornments-cels-v1/ORIGINAL_ART.md) · [第二组 8 件](../assets/native-client-world/spring-native-catalog-wing-adornments-panels-v1/ORIGINAL_ART.md) · [第三组 7 件](../assets/native-client-world/spring-native-catalog-wing-adornments-surfaces-v1/ORIGINAL_ART.md) · [第四组 7 件](../assets/native-client-world/spring-native-catalog-wing-adornments-lacquer-v1/ORIGINAL_ART.md) · [第五组 8 件](../assets/native-client-world/spring-native-catalog-wing-adornments-filigree-v1/ORIGINAL_ART.md) |
+| 7 件坐骑与环绕 | [福猪车、云座及飞舱](../assets/native-client-world/spring-native-surroundings-cart-cloud-v1/README.md) · [金玉踏轮和福钱绕身](../assets/native-client-world/spring-native-surroundings-orbits-v1/README.md) |
+| 7 种宠物站走和初始兔 | [灵鸡与颅蝠](../assets/native-client-world/spring-native-catalog-pets-articulated-v1/README.md) · [灵鹤与灵龙](../assets/native-client-world/spring-native-catalog-pets-cranes-and-loongs-v1/README.md) · [朱绳玉铃兔](../assets/native-client-world/spring-native-pet100-silk-rabbit-v1/README.md) |
+
+初始兔只替换 Model 100 的两条松散图。独立的包内微型外观保留源字节，读取优先级与触发条件待实机确认。 [双轨绑定和恢复验证](../assets/native-client-world/spring-native-catalog-pet100-lane-audit-v1/README.md)
