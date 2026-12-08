@@ -161,6 +161,8 @@
 
 孙尚香的发带、面部、衣身和靴子接入四向站走，唐僧补齐僧冠、衣身和僧卷的局部染色。另新增 15 套翼饰、4 套龙卫甲和 6 件帽饰的站走。衣饰达到 331/365，帽饰 301/447，翼饰 90/146，联合读回 8,912 个图形资源和 71,110 个非空帧位。 [孙尚香四向动作](../assets/native-client-characters/player-pilot-v1/classics-sun-shangxiang-native-locomotion-v1/README.md) · [唐僧局部染色](../assets/native-client-characters/player-pilot-v1/classics-tang-seng-native-locomotion-dye-v1/README.md) · [龙卫甲](../assets/native-client-world/spring-native-dragon-guard-armor-motion-v1/README.md) · [帽饰挂点](../assets/native-client-world/spring-native-festival-caps-mount-calibration-v1/README.md)
 
+孙尚香的发带、衣身和软靴新增 6 条站走染色路径，保留弓与金扣原色。两套衣装补齐衣袖及落脚动作，八套旗饰与随身饰完成四向站走。衣饰达到 333/365，翼饰与随身饰达到 98/146。联合读回 8,938 个图形资源、71,654 个非空帧位。 [孙尚香染色](../assets/native-client-characters/player-pilot-v1/classics-sun-shangxiang-native-locomotion-dye-v1/README.md) · [两套衣装](../assets/native-client-world/spring-native-catalog-apparel-fit-finishes-v1/installation-receipt.json) · [旗饰与背部装饰](../assets/native-client-world/spring-native-catalog-fpack-props-v1/installation-receipt.json)
+
 ## 仍待完成的原生美术
 
 默认角色主衣身站走累计 26/40 条。商城覆盖仍需补齐剩余的衣饰、帽饰、背饰、翼饰和环绕。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
