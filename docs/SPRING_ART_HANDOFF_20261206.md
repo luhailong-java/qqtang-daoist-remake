@@ -137,6 +137,8 @@
 
 刘备和孙二娘补齐 8 条彩色与灰阶等待和机关反应。其余 32 条已验收的彩色原画已装进指定客户端，20 位角色登记的 100 条默认彩色动作全部读回。已批准的其余 8 套头饰补完四向站走，累计达到 35/35 套。桃锦绢冠、绛罗云檐帽、鸡羽小背翼、蔷薇和翠蔓的原生站走及挂点也已核对。婚礼烟花接入两组原画共 56 帧，合成核对心焰和花焰的实际收束时间。236 份清单累计读回 6,208 个图形资源、18,470 个非空帧位。 [彩色动作联合装配](../assets/native-client-characters/player-pilot-v1/classics-native-default-actions-release-v1/README.md) · [完整头饰](../assets/native-client-world/spring-native-head-adornments-completion-v1/installation-receipt.json) · [原生婚礼烟花](../assets/native-client-effects/spring-native-wedding-fireworks-v1/README.md)
 
+女儿国国王、沙僧和铁扇公主补齐灰阶待机、触发、胜利和落败，共 12 条路径、139 个帧位。节庆衣装、12 款泡泡和探险奖励锦囊另外补齐 28 条路径、400 个帧位。两批通过指定客户端静态读回，累计 6,248 个图形资源、19,009 个非空帧位。 [三位角色灰阶](../assets/native-client-characters/player-pilot-v1/classics-queen-sha-seng-iron-fan-monochrome-v1/installation-receipt.json) · [衣装、泡泡与锦囊](../assets/native-client-world/spring-native-featured-wardrobe-bubbles-release-v1/README.md)
+
 ## 仍待完成的原生美术
 
 默认灰阶动作与其余装扮仍有缺项。按已登记世界路径，背饰 13/197、随身饰 7/146、口饰 8/145、环绕 8/62、衣饰 2/365、帽饰 4/447 套已接入全部原生站走路径。更新器、原生对局触发、叠放、画面和动画节拍待实机验收。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)

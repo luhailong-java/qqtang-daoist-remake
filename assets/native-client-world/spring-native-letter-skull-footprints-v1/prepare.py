@@ -205,9 +205,9 @@ def fixture(manifest, record, originals, check, output=OVERLAY):
         expected = {row['nativePath']: row['sha256'] for row in IO['read'](manifest)['items']}
         installed = {path: IO['digest']((client / path).read_bytes()) for path in expected}
         repeat, restored = install(client, '--apply'), install(client, '--restore')
-        if (check_only['patchedLooseResources'] != 4 or check_only['patchedPackedResources']
+        if (check_only['patchedLooseResources'] != len(originals) or check_only['patchedPackedResources']
                 or not applied['applied'] or installed != expected or not repeat['alreadyInstalled']
-                or restored['restoredFiles'] != 4
+                or restored['restoredFiles'] != len(originals)
                 or (client / 'Client.exe').read_bytes() != sentinel
                 or any((client / native).read_bytes() != binary for native, binary in originals.items())):
             raise ValueError('Isolated install, readback, repeat or restore fails')
