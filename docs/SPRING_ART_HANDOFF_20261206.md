@@ -177,6 +177,8 @@
 
 六套衣装、13 件帽饰、三套翼饰、两种双阶段灵伴以及金环、云灵四向环绕完成装配。联合静态读回累计 9,350 个原生路径、80,458 个非空帧位，另有 Model 100 包内形态 48 个帧位。固定商城目录中衣饰达到 339/365、帽饰 371/447、背饰 133/197、翼饰与随身饰 127/146、环绕 34/62。固定宠物配置的 248 条站走路径有 76 条通过原创读回。 [金环与云灵](../assets/native-client-world/spring-native-golden-halos-and-wisps-v1/README.md) · [衣装第一组](../assets/native-client-world/spring-native-catalog-apparel-held-fits-v1/installation-receipt.json) · [衣装第二组](../assets/native-client-world/spring-native-catalog-apparel-held-fits-v2/installation-receipt.json)
 
+随后装入 9 套衣装、25 件帽饰、4 套翼饰与随身饰、4 套四向赛车，以及莲铃童子、榫甲石蝎、桃芽童、月芽鹿、玉铃奶牛和云绒羊驼的两阶段原生站走。联合静态读回达到 9,458 个原生路径、82,922 个非空帧位，另有包内 Model 100 的 48 帧位。衣饰达到 348/365、帽饰 396/447、背饰 133/197、翼饰与随身饰 131/146、环绕 38/62。固定宠物配置的 248 条站走路径已有 100 条原创读回。 [新增衣装](../assets/native-client-world/spring-native-catalog-apparel-held-fits-v4/README.md) · [分向帽饰](../assets/native-client-world/spring-native-caps-direction-final-candidates-v1/README.md) · [四款赛车](../assets/native-client-world/spring-native-open-wheel-cars-v1/README.md) · [云绒羊驼](../assets/native-client-world/spring-native-pet-growth-cloud-alpaca-v1/README.md)
+
 ## 仍待完成的原生美术
 
 商城覆盖仍需补齐剩余的衣饰、帽饰、背饰、翼饰和环绕。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
