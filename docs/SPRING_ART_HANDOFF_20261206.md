@@ -187,6 +187,8 @@
 
 七件立体帽饰与深绒雕花冠补齐站走，背饰另有三款巡游旗、扫帚、禅杖与风筝。竞技弓和丝带按原生视角分别装配，青团绒猫与月穗巫偶保留双阶段的分层动作。联合静态读回达到 9,638 条原生资源、87,022 个非空帧位，另有 Model 100 包内形态的 48 帧位。对应衣饰 365/365、帽饰 430/447、背饰 144/197、翼饰与随身饰 138/146、环绕 40/62、宠物站走 136/248。 [深绒雕花冠](../assets/native-client-world/spring-native-cap1192-engraved-v1/README.md) · [旗饰与风筝](../assets/native-client-world/spring-native-parade-banners-and-props-v1/README.md) · [竞技弓](../assets/native-client-world/spring-native-fpack137-jade-bow-v1/README.md) · [月穗巫偶](../assets/native-client-world/spring-native-pet-growth-moon-talisman-v1/README.md)
 
+增加清透罩与朱金盔等九款帽饰、五件背饰、六组翼饰和随身饰、四套骑乘，以及八种双阶段灵伴。联合静态读回达到 9,718 条原生路径、88,902 个非空帧位，另有 Model 100 的包内 48 帧位。固定登记覆盖为衣饰 365/365、帽饰 439/447、背饰 149/197、翼饰和随身饰 144/146、环绕 44/62、宠物站走 168/248。 [清透罩](../assets/native-client-world/spring-native-cap1303-open-visor-v1/README.md) · [五件背饰](../assets/native-client-world/spring-native-back-relics-directional-v1/README.md) · [骑乘](../assets/native-client-world/spring-native-festival-rider-turns-v1/README.md) · [霜灯灵伴](../assets/native-client-world/spring-native-pet-growth-frost-lantern-v1/README.md)
+
 ## 仍待完成的原生美术
 
 商城覆盖仍需补齐剩余的帽饰、背饰、翼饰与随身饰、环绕及灵伴动作。实机验收包括探险怪物触发与退场、角色换装叠放、对局动画节拍和 UI 的实际显示。 [原生界面覆盖](../assets/native-client-ui/spring-native-ui-launch-census-v1/README.md) · [更新器原画](../assets/native-client-ui/spring-updater-banner-v1/README.md) · [直接特效取证](native-direct-effect-delivery-20261206.json)
