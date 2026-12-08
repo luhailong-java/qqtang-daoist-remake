@@ -79,6 +79,13 @@ def open_hood(front, item):
             ((0, 57, 13, 98), (6, 57, 19, 96), True),
             ((87, 57, 100, 98), (81, 57, 94, 96), True),
         ])
+    if item == 4496:
+        north = PROFILE['back_panel'](front, (36, 34, 46, 42), (5, 8, 97, 93), [
+            ((23, 0, 57, 24), (18, 0, 65, 34), False),
+            ((1, 57, 30, 97), (1, 51, 32, 93), True),
+            ((25, 73, 70, 100), (26, 68, 83, 100), True),
+        ])
+        north = rounded_border(north, 21)
     return side, north, 'One near ear or drape and a structurally closed nape in the original textile'
 
 
@@ -87,7 +94,14 @@ def draped_headwrap(front, item):
         ((1, 0, 78, 57), (2, 0, 98, 68), False),
         ((61, 20, 98, 98), (44, 24, 82, 98), False),
     ])
-    top = (27, 15, 43, 27) if item != 4554 else (21, 45, 39, 58)
+    if item == 4554:
+        north = PROFILE['finished'](front, [
+            ((1, 0, 99, 36), (0, 0, 100, 49), True),
+            ((0, 30, 30, 100), (0, 33, 36, 98), True),
+            ((68, 31, 100, 100), (64, 34, 100, 99), True),
+        ])
+        return side, north, 'Open flower wreath and two pale silk ties preserve the nape opening'
+    top = (27, 15, 43, 27)
     north = PROFILE['back_panel'](front, top, (6, 9, 94, 67), [
         ((1, 42, 30, 96), (1, 42, 30, 99), True),
         ((69, 41, 98, 95), (70, 42, 99, 99), True),
