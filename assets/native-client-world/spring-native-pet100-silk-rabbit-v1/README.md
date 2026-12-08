@@ -8,7 +8,7 @@
 | [璎珞绒兔](../../native-client-ui/extra-icons-v1/painted-cells/class-012.png) | 朱绳、金线和玉件的春节配色参考 |
 | [雪地山兔的四向原画](../../creatures/spring-native-adventure-pair-role141-v1/30101-half1.png) | 正、侧、背的耳根、脚掌和绒尾结构参考 |
 
-[站姿原生回读](stand/contact.png) · [跃步原生回读](walk/contact.png) · [逐帧几何与原画路径](overlay/art-evidence.json) · [清单](overlay/manifest.json) · [隔离试装及独立包内轨哈希](overlay/fixture-receipt.json)
+[站姿原生回读](stand/contact.png) · [跃步原生回读](walk/contact.png) · [逐帧几何与原画路径](overlay/art-evidence.json) · [安装清单](pet100-silk-rabbit-loose-transaction-v1/manifest.json) · [隔离试装及独立包内轨哈希](overlay/fixture-receipt.json) · [指定客户端读回](installation-receipt.json)
 
 隔离套件保留原生对象包和索引，并核验两份松散替换都可重复应用和完整恢复。[Model 100 的独立包内资源](../spring-native-catalog-pet100-lane-audit-v1/README.md)也在隔离套件里按原哈希核对。两轨的客户端加载优先级、召唤及动画节拍待实机验收。
 
