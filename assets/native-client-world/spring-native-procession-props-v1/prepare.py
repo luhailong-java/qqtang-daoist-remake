@@ -11,10 +11,10 @@ IO = MOTION['IO']
 ITEMS = (1219, 1362, 2645, 2646, 4162, 4166, 4273, 4341)
 
 
-def select(readback, catalog, icons):
+def select(readback, catalog, icons, items=ITEMS):
     live = {row['nativePath'].casefold(): row['installedSha256'] for row in IO['read'](readback)['resources']}
     result = []
-    for item in ITEMS:
+    for item in items:
         entry = catalog[item]
         number = entry['resource_id']
         key = f'res/uiRes/icon/npack/npack{number}.img'
@@ -37,14 +37,15 @@ def register(raw, item, art, actors, depth):
     return result
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
+def main(scope=HERE, items=ITEMS, purpose=__doc__):
+    parser = argparse.ArgumentParser(description=purpose)
     parser.add_argument('--from-readback',type=Path)
     parser.add_argument('--check',action='store_true')
     parser.add_argument('--fixture',action='store_true')
     args = parser.parse_args()
     build = MOTION['build']
-    build.__globals__.update(HERE=HERE,select=select,render=register,__doc__=__doc__)
+    build.__globals__.update(HERE=scope,select=lambda base,db,icons:select(base,db,icons,items),
+                             render=register,__doc__=purpose)
     result = build(args.from_readback,args.check)
     if result[3] and args.fixture:
         MOTION['WORLD']['exercise'](*result,args.check)

@@ -1,12 +1,13 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "clientExecutableSha256": "670af4f24b3db6bac030a61d628cedc8e4522468f4ef4cb88a2239ad6b946f74",
-  "clientIndexSha256": "f655b1a843dcb70e33399f43176ba23bd240648094e842ab50dab39d88072a89",
-  "combinedVerificationSha256": "913ad533d8b41925d4079d51e50f1a9fb61c670f7825eb00d0636119c736ade9",
-  "exactFilenameConsumers": 27,
-  "verifiedUniqueMagicGraphics": 29,
+  "clientIndexSha256": "8b73658f83204ebf019e84ebb0ebb8fe53cc31c11a87246fe8c5dbe7f2eb3be3",
+  "combinedVerificationSha256": "5f55c68d332e097ab0da09c71c87b93990cc2b3e349cf2b5118a2f969273ca06",
+  "exactFilenameConsumers": 31,
+  "verifiedUniqueMagicGraphics": 30,
   "orderedUniqueGraphics": [
     "object/magic/magic0003.img",
+    "object/magic/magic0007.img",
     "object/magic/magic0008.img",
     "object/magic/magic0013.img",
     "object/magic/magic0020.img",
@@ -36,12 +37,7 @@
     "object/magic/magic0191.img",
     "object/magic/magic0192.img"
   ],
-  "knownMissingDescriptors": [
-    "effect/halo_compete.eff",
-    "effect/halo_excite.eff",
-    "effect/stone_fog.eff",
-    "effect/stone_ice.eff"
-  ],
+  "knownMissingDescriptors": [],
   "descriptors": [
     {
       "file": "effect/baohuzhao.eff",
@@ -1030,5 +1026,179 @@
       ]
     }
   ],
-  "nativeRuntimeVerified": false
+  "nativeRuntimeVerified": false,
+  "originalArchiveFilenameConsumers": 27,
+  "authoredForMissingArchivePaths": [
+    {
+      "file": "effect/Halo_Compete.eff",
+      "authoredSha256": "ef4ef252c52e4af075a2544441a16fc46711642c2d852e1df823a2899bc72bed",
+      "version": 9,
+      "tracks": [
+        {
+          "imageId": 8,
+          "authoredGraphic": "object/magic/magic0008.img",
+          "installedSha256": "ac641d9195dc4fea97e99d35c6d9e68fc0c8fb3e8068c447a2b84dc6b1a1c145",
+          "intervalMs": 100,
+          "keyTimesMs": [
+            0,
+            300,
+            1050,
+            1650,
+            2450,
+            3000
+          ]
+        },
+        {
+          "imageId": 133,
+          "authoredGraphic": "object/magic/magic0133.img",
+          "installedSha256": "99120bd736816c819f8cf89a53bdf8666fa2f866b97eb01a5c91512574796372",
+          "intervalMs": 150,
+          "keyTimesMs": [
+            0,
+            350,
+            1200,
+            2100,
+            2700,
+            3000
+          ]
+        }
+      ],
+      "projectManifest": {
+        "file": "assets/native-client-effects/spring-native-halo-floor-cues-v1/manifest.json",
+        "sha256": "306ef9b00900e4a41528047ea72f3a3d5060b9b7c2d4857f31e50bae66342489"
+      },
+      "nativeRegistration": {
+        "file": "assets/native-client-effects/spring-native-halo-floor-cues-v1/source-registration.json",
+        "sha256": "3ca4a7f3380f0378b3e7af43cd87b3a93ce1ed4b32d0bd2b8a6ea04372babb46"
+      },
+      "installationReceipt": {
+        "file": "assets/native-client-effects/spring-native-halo-floor-cues-v1/installation-receipt.json",
+        "sha256": "daf0e0295573fd931ba8234a4870eea4caea1ca5cb32b57b9fb60021ed2f9b50"
+      }
+    },
+    {
+      "file": "effect/Halo_Excite.eff",
+      "authoredSha256": "527c57ae04107c624f4f320f6aaf3dea24031b4403342da9afcf99b2c578f59b",
+      "version": 9,
+      "tracks": [
+        {
+          "imageId": 8,
+          "authoredGraphic": "object/magic/magic0008.img",
+          "installedSha256": "ac641d9195dc4fea97e99d35c6d9e68fc0c8fb3e8068c447a2b84dc6b1a1c145",
+          "intervalMs": 100,
+          "keyTimesMs": [
+            0,
+            300,
+            1050,
+            1650,
+            2450,
+            3000
+          ]
+        },
+        {
+          "imageId": 131,
+          "authoredGraphic": "object/magic/magic0131.img",
+          "installedSha256": "ae8c252145c2850df52cf86a3aef141fdbc5eea69368b2af9dab5af24fd417c2",
+          "intervalMs": 250,
+          "keyTimesMs": [
+            0,
+            350,
+            1200,
+            2100,
+            2700,
+            3000
+          ]
+        }
+      ],
+      "projectManifest": {
+        "file": "assets/native-client-effects/spring-native-halo-floor-cues-v1/manifest.json",
+        "sha256": "306ef9b00900e4a41528047ea72f3a3d5060b9b7c2d4857f31e50bae66342489"
+      },
+      "nativeRegistration": {
+        "file": "assets/native-client-effects/spring-native-halo-floor-cues-v1/source-registration.json",
+        "sha256": "3ca4a7f3380f0378b3e7af43cd87b3a93ce1ed4b32d0bd2b8a6ea04372babb46"
+      },
+      "installationReceipt": {
+        "file": "assets/native-client-effects/spring-native-halo-floor-cues-v1/installation-receipt.json",
+        "sha256": "daf0e0295573fd931ba8234a4870eea4caea1ca5cb32b57b9fb60021ed2f9b50"
+      }
+    },
+    {
+      "file": "effect/Stone_Fog.eff",
+      "authoredSha256": "b9f468e4313e4322918516bceaa21c59b34d60f72781ccb4ac810d6692599d94",
+      "version": 9,
+      "tracks": [
+        {
+          "imageId": 7,
+          "authoredGraphic": "object/magic/magic0007.img",
+          "installedSha256": "713e98b224c11dab485794fc90854218073524e9a49266fc5b419b6b437135cb",
+          "intervalMs": 55,
+          "keyTimesMs": [
+            0,
+            220,
+            430,
+            620,
+            800
+          ]
+        },
+        {
+          "imageId": 96,
+          "authoredGraphic": "object/magic/magic0096.img",
+          "installedSha256": "7ce29f9859b414a1723170998fbbc37e5421fdb7ebd4d0ed9cafa9d74d326ebe",
+          "intervalMs": 50,
+          "keyTimesMs": [
+            110,
+            300,
+            510,
+            660,
+            800
+          ]
+        }
+      ],
+      "projectManifest": {
+        "file": "assets/native-client-effects/spring-native-fog-stone-ground-mist-v1/manifest.json",
+        "sha256": "b5c2f2310835e2981a80e08215e306b372d7e7a85cf22489bd5074af966ff967"
+      },
+      "nativeRegistration": {
+        "file": "assets/native-client-effects/spring-native-fog-stone-ground-mist-v1/source-registration.json",
+        "sha256": "2a8b396fc5270775dae1238097c923fc148e85c17db589b856a3b6b1f30abfec"
+      },
+      "installationReceipt": {
+        "file": "assets/native-client-effects/spring-native-fog-stone-ground-mist-v1/installation-receipt.json",
+        "sha256": "54f29b0393524156734f624cbbf5bb389b25f0bd6aebc8dc51bddf36dc950e11"
+      }
+    },
+    {
+      "file": "effect/Stone_Ice.eff",
+      "authoredSha256": "d465e6a2ce71c8359e2203c24d5011fd11da36c874a61b0a75da266b7b5c2832",
+      "version": 9,
+      "tracks": [
+        {
+          "imageId": 132,
+          "authoredGraphic": "object/magic/magic0132.img",
+          "installedSha256": "45166ef5a33ebebb04209f9f8ec788f0abef9cf324300e7c8b3c4f1bbe4c45c2",
+          "intervalMs": 100,
+          "keyTimesMs": [
+            0,
+            330,
+            650,
+            920,
+            1195
+          ]
+        }
+      ],
+      "projectManifest": {
+        "file": "assets/native-client-effects/spring-native-ice-stone-ground-frost-v1/manifest.json",
+        "sha256": "9627aa6cb7b7c4d40faaa93a7902e4439e8e59ddf8fcb7bf04ecd2ac71a95435"
+      },
+      "nativeRegistration": {
+        "file": "assets/native-client-effects/spring-native-ice-stone-ground-frost-v1/source-registration.json",
+        "sha256": "9e6a53f1cbb1c91416b9a680facb46d0674dc60da8a573099ee96f3b8c7b33e7"
+      },
+      "installationReceipt": {
+        "file": "assets/native-client-effects/spring-native-ice-stone-ground-frost-v1/installation-receipt.json",
+        "sha256": "13bc3d30cfb2246e628978ad845ff32691f0fddcc3d47e596ed5161108819dba"
+      }
+    }
+  ]
 }

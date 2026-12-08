@@ -22,7 +22,7 @@
 
 在指定客户端 `QQTang-Local/runtime/client-patched` 对 102 份清单做联合静态读回，确认 5,526 个图形资源、8,750 个非空帧位，其中 1,657 个包内资源和 3,869 个松散资源。377 张留存地图中 609 个有放置记录且能解码的站立资源已全部替换，覆盖 163,296 个放置位。85 个有放置记录且具有正生命期的爆毁资源全部替换。376 条选图目录记录使用的 325 个唯一预览路径均已换用原创画面并读回。统计对应最后一批地图破坏安装的快照，原生实机画面待验收。 [地图覆盖读回](../assets/maps/spring-native-final-carts-break-v1/map-coverage-receipt.json)
 
-五组锻造翼饰装配后，联合静态读回包含 129 份清单、5,649 个图形资源和 10,225 个非空帧位。固定客户端直接点名且随归档提供的 27 份效果配方中，共有 29 个实名图形路径，全部与指定客户端实际装配的原创资源一致。另有四个被点名的配方缺少对应的同版文件，仍待核实。帽饰、衣饰、翼饰和泡泡共 180 份实际登记锻造配方的 35 个图形文件也全部读回。 [联合安装读回](../assets/native-client-effects/spring-native-forge-gold-feather-wing-aura-v1/installation-receipt.json) · [直接引用逐轨核对](native-direct-effect-delivery-20261206.json) · [锻造逐配方核对](native-forge-effect-delivery-20261206.json)
+五组锻造翼饰装配后，联合静态读回包含 129 份清单、5,649 个图形资源和 10,225 个非空帧位。固定客户端随归档提供 27 份直接引用的配方，雾石、冰石、激斗和竞技光环的四份原创配方已接到原生调用路径。指定客户端的 31 份配方所用 30 个唯一图形路径均与原创清单逐轨匹配。帽饰、衣饰、翼饰和泡泡共 180 份实际登记锻造配方涉及的 35 个图形文件也全部读回。 [联合安装读回](../assets/native-client-effects/spring-native-forge-gold-feather-wing-aura-v1/installation-receipt.json) · [直接引用逐轨核对](native-direct-effect-delivery-20261206.json) · [锻造逐配方核对](native-forge-effect-delivery-20261206.json)
 
 八种变身站走装配后，联合静态读回覆盖 146 份清单、5,715 个图形资源及 11,204 个非空帧位。原生站姿 29 个帧位，原生走姿 130 个帧位。其中玉甲蟹沿用单向两步，各立三足；其余七种各沿用四向的原生索引。 [联合数目及最新装配读回](../assets/native-client-characters/player-pilot-v1/native-transformation-panda-walk-v1/installation-receipt.json)
 
@@ -184,6 +184,8 @@
 衣饰再接入幽云侍衣的彩层和窄窗局部染色、靛蓝杏叶礼裙与墨玫绢身裙。墨玫裙的声明帧之外还有两张附加裙摆及片段，已单独核对并替换为原创像素。紫晶小车和金南瓜车另完成四条原生站走路径。联合静态读回累计 9,540 条原生资源、84,730 个非空帧位，另外保留 Model 100 的包内 48 帧位。登记衣饰 360/365、环绕 40/62。 [幽云侍衣](../assets/native-client-world/spring-native-cladorn-narrow-dyes-v1/README.md) · [杏叶裙装配](../assets/native-client-world/spring-native-catalog-drawn-garment-views-v1/apricot-gown-loose-transaction-v1/manifest.json) · [墨玫绢身裙](../assets/native-client-world/spring-native-black-rose-dress-v1/README.md) · [两款小车](../assets/native-client-world/spring-native-squash-and-lilac-carts-v1/README.md)
 
 羽弦金玉甲、赤铜身甲、栗云人马、玉鳞小龙染色和暮紫双结短袍完成装配。固定目录的 365 款衣饰均已覆盖全部登记的世界图形路径，20 位默认角色共 40 条主衣身站走、106 条站走染色仍可逐项读回。另接入 13 款帽饰、5 件背饰，以及织羽鸟、月箜乐伶和玉夜蝠的双阶段动作。联合静态读回达到 9,598 条原生资源、86,062 个非空帧位，另有 Model 100 包内形态 48 帧位。帽饰 422/447、背饰 138/197、翼饰与随身饰 136/146、环绕 40/62，宠物站走 128/248。 [玉鳞小龙染色](../assets/native-client-world/spring-native-cladorn-jade-collar-dye-v1/README.md) · [暮紫双结短袍](../assets/native-client-world/spring-native-cladorn-mauve-silk-v1/README.md) · [新背饰](../assets/native-client-world/spring-native-procession-props-v1/README.md) · [玉夜蝠](../assets/native-client-world/spring-native-pet-growth-jade-night-bat-v1/README.md)
+
+七件立体帽饰与深绒雕花冠补齐站走，背饰另有三款巡游旗、扫帚、禅杖与风筝。竞技弓和丝带按原生视角分别装配，青团绒猫与月穗巫偶保留双阶段的分层动作。联合静态读回达到 9,638 条原生资源、87,022 个非空帧位，另有 Model 100 包内形态的 48 帧位。对应衣饰 365/365、帽饰 430/447、背饰 144/197、翼饰与随身饰 138/146、环绕 40/62、宠物站走 136/248。 [深绒雕花冠](../assets/native-client-world/spring-native-cap1192-engraved-v1/README.md) · [旗饰与风筝](../assets/native-client-world/spring-native-parade-banners-and-props-v1/README.md) · [竞技弓](../assets/native-client-world/spring-native-fpack137-jade-bow-v1/README.md) · [月穗巫偶](../assets/native-client-world/spring-native-pet-growth-moon-talisman-v1/README.md)
 
 ## 仍待完成的原生美术
 
