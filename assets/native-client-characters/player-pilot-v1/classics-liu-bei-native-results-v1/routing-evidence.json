@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "roleId": 13,
+  "identity": "liu-bei",
+  "baseClothIdFromStand": 11301,
+  "sourceIniSha256": "bd4d941ba3657928f518cdd9170a0c607dddea6478723754e9cce57a29237764",
+  "sourceScriptSha256": "b8360a982ee80938b147f1a6c704ec5fe99e56495ceab4237401b1393b0e3d66",
+  "loaderEvidence": {
+    "file": "assets/native-client-characters/player-pilot-v1/classics-native-cloth-action-routing-v1/routing-evidence.json",
+    "sha256": "d2b06e6f9cd2341f1d02273bd17616b45a5e520c3ffb333a11e24402f3f50057"
+  },
+  "sourceClientSha256": "670af4f24b3db6bac030a61d628cedc8e4522468f4ef4cb88a2239ad6b946f74",
+  "numberedIni": 109,
+  "numberedCfg": 2,
+  "routes": {
+    "win": {
+      "nativePath": "object/cloth/cloth11301_win.img",
+      "nativeActionCode": 10,
+      "configuredGate": 11304,
+      "typedAssetId": 371991818,
+      "defaultConsumers": [
+        13
+      ],
+      "absentGateNumberPath": "object/cloth/cloth11304_win.img",
+      "unverifiedMonochromePath": "object/cloth/cloth11301_win_m.img"
+    },
+    "die": {
+      "nativePath": "object/cloth/cloth11301_die.img",
+      "nativeActionCode": 6,
+      "configuredGate": 11305,
+      "typedAssetId": 371991814,
+      "defaultConsumers": [
+        13
+      ],
+      "absentGateNumberPath": "object/cloth/cloth11305_die.img",
+      "unverifiedMonochromePath": "object/cloth/cloth11301_die_m.img"
+    },
+    "lose": {
+      "nativePath": "object/cloth/cloth11301_lose.img",
+      "nativeActionCode": 8,
+      "configuredGate": 11305,
+      "typedAssetId": 371991816,
+      "defaultConsumers": [
+        13
+      ],
+      "absentGateNumberPath": "object/cloth/cloth11305_lose.img",
+      "unverifiedMonochromePath": "object/cloth/cloth11301_lose_m.img"
+    }
+  },
+  "separateCrySourceAlias": "object/cloth/cloth11301_cry.img",
+  "sharedSourcePayloadSha256": "61f7cbdc2c2270b31f387fd0c6bd29e2b1d89e3322cf99f758515df309fb05b0",
+  "independentCryLoadingVerified": false
+}

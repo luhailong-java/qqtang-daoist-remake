@@ -15,7 +15,7 @@
 
 [母图 A 生成记录与原提示词](atlas-a.generation.json) · [母图 B 生成记录与原提示词](atlas-b.generation.json)
 
-4702 沿用 BGRA，站立四帧、行走二十四帧。其余七件沿用 RGB565 和各自的站走帧表。角色实际佩戴与客户端步态节拍待走查。
+八件合计 16 条原生路径和 364 个帧位。4702 沿用 BGRA，站立四帧、行走二十四帧。其余七件沿用 RGB565 和各自的站走帧表。隔离应用、重复应用、逐字节回读与还原通过，关羽和赵云的面部遮挡逐帧比较了 2820 次。角色实际佩戴与客户端步态节拍待走查。
 
 [角色四向总览一](preview/01.png) · [角色四向总览二](preview/02.png) · [安装清单](manifest.json) · [逐帧验证](render-evidence.json) · [隔离回执](fixture-receipt.json)
 
